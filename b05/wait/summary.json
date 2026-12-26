@@ -1,0 +1,52 @@
+{
+  "geometry": {
+    "instant": {
+      "joint": 40,
+      "unresolved": 8,
+      "false_accept": 0,
+      "reads": 96,
+      "delayed": 0,
+      "total_frames": 0,
+      "max_delay": 0
+    },
+    "wait": {
+      "joint": 48,
+      "unresolved": 0,
+      "false_accept": 0,
+      "reads": 96,
+      "delayed": 8,
+      "total_frames": 8,
+      "max_delay": 1
+    },
+    "delta_pp": 16.666666666666668,
+    "ci95": [
+      8.333333333333334,
+      27.083333333333332
+    ]
+  },
+  "learned": {
+    "instant": {
+      "joint": 41,
+      "unresolved": 7,
+      "false_accept": 0,
+      "reads": 96,
+      "delayed": 0,
+      "total_frames": 0,
+      "max_delay": 0
+    },
+    "wait": {
+      "joint": 48,
+      "unresolved": 0,
+      "false_accept": 0,
+      "reads": 96,
+      "delayed": 7,
+      "total_frames": 7,
+      "max_delay": 1
+    },
+    "delta_pp": 14.583333333333334,
+    "ci95": [
+      6.25,
+      22.916666666666668
+    ]
+  }
+}

@@ -96,7 +96,7 @@ def probability(x,net):
     return float(1/(1+np.exp(-(np.tanh(features(x)@w+b)@v+c))))
 
 
-def decide(folder,policy,net,reader=rgb):
+def decide(folder,policy,net,reader=rgb,wait=False):
     queries=[]
     def read(t):
         queries.append(t)
@@ -106,6 +106,11 @@ def decide(folder,policy,net,reader=rgb):
     picked=None
     selected=None
     for t,i,pos,x in front(folder):
+        if wait and result=="same" and selected is None:
+            picked,selected=t,pos
+            if pos is not None:
+                break
+            continue
         if policy=="front":
             return "same",queries,t,pos
         trigger=(policy in ("early","dense") or (policy=="third" and i==2) or
@@ -117,7 +122,7 @@ def decide(folder,policy,net,reader=rgb):
                 picked,selected=t,pos
                 if observed is not None and ref is not None:
                     result="same" if observed==ref else "different"
-            if policy!="dense":
+            if policy!="dense" and not (wait and result=="same" and pos is None):
                 break
     return result,queries,picked,selected
 
@@ -132,6 +137,9 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("folder",type=Path)
     p.add_argument("--policy",choices=POLICIES,default="learned")
+    p.add_argument("--wait",action="store_true",help="Wait for a position inside the same five frames")
     a=p.parse_args()
+    if a.wait and a.policy not in ("geometry","learned"):
+        p.error("Wait mode supports geometry and learned")
     print(decide(a.folder,a.policy,
-          load_net(Path(__file__).parent/"b05/net.npz")))
+          load_net(Path(__file__).parent/"b05/net.npz"),wait=a.wait))

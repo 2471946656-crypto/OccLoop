@@ -65,3 +65,34 @@ class TestViews(unittest.TestCase):
                 self.assertEqual(actual,allowed)
                 self.assertEqual(answer,r["decision"])
         self.assertEqual(analyze(ROOT/"decisions.csv"),json.loads((ROOT/"summary.json").read_text()))
+
+    def test_wait_budget(self):
+        from b05_wait import analyze as recompute
+        base=ROOT/"wait"
+        self.assertEqual(recompute(base/"decisions.csv"),json.loads((base/"summary.json").read_text()))
+        with (base/"decisions.csv").open(newline="") as f:
+            rows=list(csv.DictReader(f))
+        with ZipFile(base/"inputs.zip") as z:
+            self.assertIsNone(z.testzip())
+            self.assertEqual(sum(k.endswith(".png") for k in z.namelist()),2112)
+            for early,late in zip(rows[::2],rows[1::2],strict=True):
+                for key in ("seed","case","policy","decision","paid_frame","reads"):
+                    self.assertEqual(early[key],late[key])
+                self.assertEqual(late["reads"],"2")
+                self.assertTrue(0<=int(late["delay"])<=4)
+                if late["delay"]!="0":
+                    self.assertFalse(early["x"])
+                    self.assertEqual(early["decision"],"same")
+            r=next(row for row in rows if row["delay"]!="0")
+            prefix=r["seed"]+"/"+r["case"]+"/"
+            with tempfile.TemporaryDirectory() as tmp:
+                d=Path(tmp)
+                (d/"overview").mkdir()
+                (d/"top").mkdir()
+                for k in ["frames.csv"]+[f"overview/{i:03}.png" for i in range(int(r["frame"])+1)]+["top/000.png",f"top/{int(r['paid_frame']):03}.png"]:
+                    (d/k).write_bytes(z.read(prefix+k))
+                ans,q,t,pos=decide(d,r["policy"],load_net(ROOT/"net.npz"),wait=True)
+                self.assertEqual(q,[0,int(r["paid_frame"])])
+                self.assertEqual(ans,r["decision"])
+                self.assertEqual(t,int(r["frame"]))
+                np.testing.assert_allclose(pos,[float(r["x"]),float(r["y"])])
