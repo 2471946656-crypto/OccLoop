@@ -1,0 +1,157 @@
+{
+  "control": {
+    "blocked": 0,
+    "checks": 950,
+    "nearest": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "motion_nn": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "one": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "shared": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "gate": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "motion_one": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "motion": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    },
+    "full": {
+      "visible": 950,
+      "correct": 950,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 0
+    }
+  },
+  "decoy": {
+    "blocked": 0,
+    "checks": 920,
+    "nearest": {
+      "visible": 950,
+      "correct": 383,
+      "wrong": 550,
+      "hidden": 170,
+      "false_update": 156
+    },
+    "motion_nn": {
+      "visible": 950,
+      "correct": 905,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 5
+    },
+    "one": {
+      "visible": 950,
+      "correct": 383,
+      "wrong": 567,
+      "hidden": 170,
+      "false_update": 167
+    },
+    "shared": {
+      "visible": 950,
+      "correct": 383,
+      "wrong": 550,
+      "hidden": 170,
+      "false_update": 157
+    },
+    "gate": {
+      "visible": 950,
+      "correct": 367,
+      "wrong": 516,
+      "hidden": 170,
+      "false_update": 157
+    },
+    "motion_one": {
+      "visible": 950,
+      "correct": 912,
+      "wrong": 0,
+      "hidden": 170,
+      "false_update": 10
+    },
+    "motion": {
+      "visible": 950,
+      "correct": 892,
+      "wrong": 18,
+      "hidden": 170,
+      "false_update": 10
+    },
+    "full": {
+      "visible": 950,
+      "correct": 892,
+      "wrong": 18,
+      "hidden": 170,
+      "false_update": 10
+    }
+  },
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
+  ],
+  "parameters": 640
+}
