@@ -5,7 +5,7 @@ XML = SCENE.replace('0 -3 0','0 -1.8 2.4').replace('1 0 0 0 0 1','1 0 0 0 .8 .6'
 ROOT = Path('b08')
 
 
-def generate(edge=None, root=ROOT, splits=None):
+def generate(edge=None, root=ROOT, splits=None, persistent=()):
     project,views = adapter(edge)
     assert tuple(views)==('overview','top')
     m = mj.MjModel.from_xml_string(XML)
@@ -18,6 +18,8 @@ def generate(edge=None, root=ROOT, splits=None):
             for seed in range(start,start+n):
                 g = np.random.default_rng(seed)
                 p = g.permutation(3)
+                if start in persistent and g.random()<.75:
+                    p = np.arange(3)
                 truth.append(p)
                 color = [.80,.34,.22]+g.uniform(-.035,.035,(3,3))
                 seq = []
