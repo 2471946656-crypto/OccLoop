@@ -1,5 +1,7 @@
 # OccLoop
 
+**输送带实验**　[下载两套 RGB 仿真数据、查看双参考方法与离线复查示例](data/README.md) · [跟踪脚本](belt.py) · [逐条件统计](data/belt-summary.json)
+
 **When should a tiny tracker refuse to update its memory?**
 一个可在 CPU 上从零训练的具身视觉研究原型。给第一帧中的目标点，跟踪器逐帧选择一个候选，或在证据不足时保留上一次可信状态。640 个可训练参数只计算候选评分网络，不包括 RGB 连通域提取和手写运动逻辑。
 

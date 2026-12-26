@@ -1,0 +1,206 @@
+{
+  "nominal": {
+    "motion_one": {
+      "correct": 390,
+      "wrong": 38,
+      "miss": 248,
+      "false_update": 21,
+      "hold": 119
+    },
+    "rule": {
+      "correct": 598,
+      "wrong": 0,
+      "miss": 78,
+      "false_update": 0,
+      "hold": 140
+    },
+    "rule_dual": {
+      "correct": 590,
+      "wrong": 0,
+      "miss": 86,
+      "false_update": 0,
+      "hold": 140
+    },
+    "origin": {
+      "correct": 637,
+      "wrong": 22,
+      "miss": 17,
+      "false_update": 0,
+      "hold": 140
+    },
+    "recent": {
+      "correct": 495,
+      "wrong": 103,
+      "miss": 78,
+      "false_update": 47,
+      "hold": 93
+    },
+    "dual": {
+      "correct": 637,
+      "wrong": 15,
+      "miss": 24,
+      "false_update": 0,
+      "hold": 140
+    },
+    "guarded": {
+      "correct": 600,
+      "wrong": 0,
+      "miss": 76,
+      "false_update": 0,
+      "hold": 140
+    }
+  },
+  "drift": {
+    "motion_one": {
+      "correct": 390,
+      "wrong": 38,
+      "miss": 248,
+      "false_update": 21,
+      "hold": 119
+    },
+    "rule": {
+      "correct": 389,
+      "wrong": 37,
+      "miss": 250,
+      "false_update": 0,
+      "hold": 140
+    },
+    "rule_dual": {
+      "correct": 388,
+      "wrong": 4,
+      "miss": 284,
+      "false_update": 0,
+      "hold": 140
+    },
+    "origin": {
+      "correct": 558,
+      "wrong": 92,
+      "miss": 26,
+      "false_update": 53,
+      "hold": 87
+    },
+    "recent": {
+      "correct": 514,
+      "wrong": 93,
+      "miss": 69,
+      "false_update": 45,
+      "hold": 95
+    },
+    "dual": {
+      "correct": 498,
+      "wrong": 52,
+      "miss": 126,
+      "false_update": 27,
+      "hold": 113
+    },
+    "guarded": {
+      "correct": 522,
+      "wrong": 0,
+      "miss": 154,
+      "false_update": 0,
+      "hold": 140
+    }
+  },
+  "dropout": {
+    "motion_one": {
+      "correct": 390,
+      "wrong": 38,
+      "miss": 248,
+      "false_update": 21,
+      "hold": 119
+    },
+    "rule": {
+      "correct": 574,
+      "wrong": 0,
+      "miss": 102,
+      "false_update": 0,
+      "hold": 140
+    },
+    "rule_dual": {
+      "correct": 573,
+      "wrong": 0,
+      "miss": 103,
+      "false_update": 0,
+      "hold": 140
+    },
+    "origin": {
+      "correct": 600,
+      "wrong": 15,
+      "miss": 61,
+      "false_update": 0,
+      "hold": 140
+    },
+    "recent": {
+      "correct": 474,
+      "wrong": 106,
+      "miss": 96,
+      "false_update": 30,
+      "hold": 110
+    },
+    "dual": {
+      "correct": 600,
+      "wrong": 15,
+      "miss": 61,
+      "false_update": 0,
+      "hold": 140
+    },
+    "guarded": {
+      "correct": 576,
+      "wrong": 0,
+      "miss": 100,
+      "false_update": 0,
+      "hold": 140
+    }
+  },
+  "slip": {
+    "motion_one": {
+      "correct": 411,
+      "wrong": 15,
+      "miss": 195,
+      "false_update": 24,
+      "hold": 171
+    },
+    "rule": {
+      "correct": 426,
+      "wrong": 0,
+      "miss": 195,
+      "false_update": 0,
+      "hold": 195
+    },
+    "rule_dual": {
+      "correct": 426,
+      "wrong": 0,
+      "miss": 195,
+      "false_update": 0,
+      "hold": 195
+    },
+    "origin": {
+      "correct": 582,
+      "wrong": 23,
+      "miss": 16,
+      "false_update": 0,
+      "hold": 195
+    },
+    "recent": {
+      "correct": 567,
+      "wrong": 21,
+      "miss": 33,
+      "false_update": 47,
+      "hold": 148
+    },
+    "dual": {
+      "correct": 582,
+      "wrong": 23,
+      "miss": 16,
+      "false_update": 0,
+      "hold": 195
+    },
+    "guarded": {
+      "correct": 534,
+      "wrong": 0,
+      "miss": 87,
+      "false_update": 0,
+      "hold": 195
+    }
+  }
+}
