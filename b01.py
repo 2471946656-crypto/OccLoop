@@ -57,7 +57,7 @@ def generate(folder,seed,group):
             gt.writerow([t,x,y,visible])
 
 
-def predict(folder,old,weights):
+def predict(folder,old,weights,config=CONFIG):
     cover=json.loads((folder/"cover.json").read_text())
     rows=[]
     for t,blobs,d in observations(folder):
@@ -67,7 +67,7 @@ def predict(folder,old,weights):
             models["matched"].model=Matched(first,d,old,"guarded")
             models["geometry"]=Joint(first,d,cover)
             for name,w in weights.items():
-                models[name]=Joint(first,d,cover,w,CONFIG[name][0])
+                models[name]=Joint(first,d,cover,w,config[name][0])
             continue
         for m,model in models.items():
             pos,status=model.step(t,blobs,d) if isinstance(model,Joint) else model.step(blobs,d)
