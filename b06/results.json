@@ -1,0 +1,116 @@
+{
+  "settings": {
+    "geometry": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "classical": [
+      1,
+      0.05,
+      2,
+      4
+    ]
+  },
+  "threshold": 0.8081759810447693,
+  "regular": {
+    "n": 180,
+    "accepted": 160,
+    "wrong_accepted": 3,
+    "geometry": {
+      "groups": 107,
+      "parts": 384,
+      "gain95": [
+        0.2889,
+        0.4333
+      ]
+    },
+    "classical": {
+      "groups": 158,
+      "parts": 495,
+      "gain95": [
+        0.0333,
+        0.1278
+      ]
+    },
+    "loop1": {
+      "groups": 171,
+      "parts": 521,
+      "gain95": [
+        0.0,
+        0.0167
+      ]
+    },
+    "loop3": {
+      "groups": 172,
+      "parts": 523,
+      "gain95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "similar": {
+    "n": 180,
+    "accepted": 71,
+    "wrong_accepted": 5,
+    "geometry": {
+      "groups": 107,
+      "parts": 384,
+      "gain95": [
+        0.0833,
+        0.2278
+      ]
+    },
+    "classical": {
+      "groups": 114,
+      "parts": 400,
+      "gain95": [
+        0.0444,
+        0.1889
+      ]
+    },
+    "loop1": {
+      "groups": 130,
+      "parts": 434,
+      "gain95": [
+        0.0,
+        0.0611
+      ]
+    },
+    "loop3": {
+      "groups": 135,
+      "parts": 445,
+      "gain95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "twin": {
+    "n": 6,
+    "accepted": 0,
+    "wrong_accepted": 0,
+    "geometry": {
+      "groups": 1,
+      "parts": 6,
+      "gain95": null
+    },
+    "classical": {
+      "groups": 1,
+      "parts": 6,
+      "gain95": null
+    },
+    "loop1": {
+      "groups": 1,
+      "parts": 6,
+      "gain95": null
+    },
+    "loop3": {
+      "groups": 1,
+      "parts": 6,
+      "gain95": null
+    }
+  }
+}
