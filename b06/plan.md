@@ -1,0 +1,5 @@
+# B06 protocol before testing
+
+Train on seeds 1000–1119, tune on 2000–2059, evaluate once on 3000–3179. Each seed has a random permutation of three identical-size markerless parts under complete cover. Pair ordinary batch and low-contrast batch with the same motion. Add a fully exchangeable control with six hidden histories per observation. Use synchronized V003 cameras and two fixed top RGB reads per sequence. No simulator IDs, hidden motion, or color codes in scoring.
+
+Primary endpoint is all three identities correct on ordinary batches. Compare the three-loop joint scorer with tuned geometric assignment and tuned classical RGB plus geometry assignment. Require positive lower paired 95% bootstrap bound against each separately to claim gains over that baseline. Report individual accuracy, stress results, one-loop ablation and validation-selected selective recovery targeting 95% group precision. Report coverage even on failure. Control must score exactly 1/6 forced group accuracy. No novelty or real-world claims from these tests alone.
