@@ -5,15 +5,15 @@ XML = SCENE.replace('0 -3 0','0 -1.8 2.4').replace('1 0 0 0 0 1','1 0 0 0 .8 .6'
 ROOT = Path('b08')
 
 
-def generate(edge=None):
+def generate(edge=None, root=ROOT, splits=None):
     project,views = adapter(edge)
     assert tuple(views)==('overview','top')
     m = mj.MjModel.from_xml_string(XML)
     d = mj.MjData(m)
-    (ROOT/'scene.xml').write_text(XML)
+    (root/'scene.xml').write_text(XML)
     with mj.Renderer(m,height=H,width=W) as r:
         r.scene.flags[mj.mjtRndFlag.mjRND_SHADOW] = 0
-        for start,n in [(60000,600),(61000,200),(62000,600),(63000,600)]:
+        for start,n in splits or [(60000,600),(61000,200),(62000,600),(63000,600)]:
             frames,truth = [],[]
             for seed in range(start,start+n):
                 g = np.random.default_rng(seed)
@@ -33,7 +33,7 @@ def generate(edge=None):
                 frames.append(seq)
             roi = np.rint([[[project(m,d,v,[x,.42*j,.07],W,H)[:2]
                              for j in [-1,0,1]] for v in views] for x in [-.78,.78]]).astype(int)
-            np.savez_compressed(ROOT/f'{start}.npz',frames=frames,truth=truth,roi=roi)
+            np.savez_compressed(root/f'{start}.npz',frames=frames,truth=truth,roi=roi)
             print(start,flush=True)
 
 

@@ -1,0 +1,76 @@
+{
+  "config": [
+    0.2,
+    0.08,
+    1.25
+  ],
+  "online_rate": 0.1,
+  "cuts": {
+    "rule": 71.90039342203957,
+    "rnn": 49.08051488548607,
+    "bank": 43.56286640694982,
+    "hybrid": 43.40920889454,
+    "frozen_head": 25.663202961831658,
+    "no_memory": 34.453125
+  },
+  "rule": {
+    "released": 1440,
+    "wrong": 360,
+    "total_wrong": 523,
+    "forecast_mse": 0.4213861537207587
+  },
+  "rnn": {
+    "released": 1440,
+    "wrong": 355,
+    "total_wrong": 533,
+    "forecast_mse": 0.42544456163425215
+  },
+  "bank": {
+    "released": 1440,
+    "wrong": 280,
+    "total_wrong": 453,
+    "forecast_mse": 0.36348525083912503
+  },
+  "hybrid": {
+    "released": 1440,
+    "wrong": 269,
+    "total_wrong": 435,
+    "forecast_mse": 0.3614536411089608
+  },
+  "frozen_head": {
+    "released": 1440,
+    "wrong": 403,
+    "total_wrong": 577,
+    "forecast_mse": 0.45238027887701604
+  },
+  "no_memory": {
+    "released": 1440,
+    "wrong": 683,
+    "total_wrong": 911,
+    "forecast_mse": 0.8432562576356738
+  },
+  "common_cut_wrong": {
+    "rule": 360,
+    "rnn": 361,
+    "bank": 295,
+    "hybrid": 282,
+    "frozen_head": 394,
+    "no_memory": 683
+  },
+  "bank_hybrid_ci": [
+    0.0,
+    0.015277777777777777
+  ],
+  "rule_ci": [
+    -0.018055555555555557,
+    0.025694444444444447
+  ],
+  "no_memory_ci": [
+    0.20277777777777775,
+    0.2534722222222222
+  ],
+  "frozen_head_ci": [
+    0.01875,
+    0.04791666666666666
+  ]
+}
