@@ -1,0 +1,66 @@
+{
+  "front": {
+    "correct": 48,
+    "joint": 0,
+    "same_accepted": 48,
+    "false_accept": 48,
+    "abstain": 0,
+    "top_reads": 0,
+    "clone_false_accept": 48,
+    "learned_delta_pp": 45.833333333333336,
+    "ci975": [
+      37.5,
+      50.0
+    ]
+  },
+  "early": {
+    "correct": 14,
+    "joint": 7,
+    "same_accepted": 7,
+    "false_accept": 0,
+    "abstain": 82,
+    "top_reads": 192,
+    "clone_false_accept": 7
+  },
+  "third": {
+    "correct": 42,
+    "joint": 42,
+    "same_accepted": 21,
+    "false_accept": 0,
+    "abstain": 54,
+    "top_reads": 192,
+    "clone_false_accept": 21
+  },
+  "geometry": {
+    "correct": 94,
+    "joint": 86,
+    "same_accepted": 47,
+    "false_accept": 0,
+    "abstain": 2,
+    "top_reads": 192,
+    "clone_false_accept": 47,
+    "learned_delta_pp": -2.0833333333333335,
+    "ci975": [
+      -8.333333333333334,
+      0.0
+    ]
+  },
+  "learned": {
+    "correct": 92,
+    "joint": 83,
+    "same_accepted": 46,
+    "false_accept": 0,
+    "abstain": 4,
+    "top_reads": 192,
+    "clone_false_accept": 46
+  },
+  "dense": {
+    "correct": 94,
+    "joint": 82,
+    "same_accepted": 47,
+    "false_accept": 0,
+    "abstain": 2,
+    "top_reads": 576,
+    "clone_false_accept": 47
+  }
+}
