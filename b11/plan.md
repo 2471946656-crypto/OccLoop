@@ -1,0 +1,5 @@
+# B11 frozen comparison
+
+V003 paired counterfactual episodes, 30 groups each. The short and sustained lighting shifts share the entire RGB prefix until the short shift ends. No onset, duration or branch indicator at inference. Seeds 90000–91799 train, 92000–92599 development, 93000–94799 test, 95000–96799 stress. Two branches per base sequence. Same clean entrance and two observed exit crops, eight causal releases per ten groups.
+
+Fit a recurrent mixture of causal forecasts using next observation prediction. Compare against development-selected classical methods including B09 filter bank and change-sensitive smoothing. Primary metric is released group error difference (rule minus network), positive lower 95% paired bootstrap bound required, resampling the 60 independent base sequences with branches together. Report all-group errors, prefix equality, and balanced persistence accuracy before and after divergence from forecast proximity to the two simulated light states (scoring only). Stress and follow-up mechanisms exploratory.
