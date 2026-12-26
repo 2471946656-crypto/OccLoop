@@ -13,6 +13,12 @@ WEIGHTS = Path(__file__).parent/"v2/confirm/weights/three_42.npz"
 METHODS = ("v2", "clock", "box", "both", "recover", "rule")
 
 
+def chroma(blobs,first):
+    def key(c):
+        return c[[0,2]]-c[1]
+    return [b for b in blobs if np.max(np.abs(key(b.color)-key(first.color)))<=12]
+
+
 def measure(rgb, blobs):
     # Measure the vertical span through each centroid in the component mask.
     mask = np.ptp(rgb.astype(np.int16), axis=2)>70
@@ -116,10 +122,15 @@ def replay(folder,methods=METHODS,point=(14,22)):
                 if not blobs or not np.isfinite(d):
                     raise ValueError("Need valid initialization")
                 k=int(np.argmin([np.linalg.norm(b.pos-point) for b in blobs]))
-                models={m:Recovery(blobs[k],spans[k],d,cover,weights,m) for m in methods}
+                first=blobs[k]
+                models={m:Recovery(first,spans[k],d,cover,weights,"recover" if m=="chroma" else m) for m in methods}
                 continue
             for m,model in models.items():
-                pos,status=model.step(t,blobs,spans,d)
+                if m=="chroma":
+                    keep=chroma(blobs,first)
+                    pos,status=model.step(t,keep,measure(rgb,keep),d)
+                else:
+                    pos,status=model.step(t,blobs,spans,d)
                 yield t,m,pos,status
 
 
@@ -127,7 +138,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("folder",type=Path)
     p.add_argument("--point",nargs=2,type=float,required=True)
-    p.add_argument("--method",choices=METHODS,default="recover")
+    p.add_argument("--method",choices=METHODS+("chroma",),default="recover")
     a=p.parse_args()
     print("frame,x,y,status")
     for t,_,pos,status in replay(a.folder,[a.method],a.point):
