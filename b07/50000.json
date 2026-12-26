@@ -1,0 +1,80 @@
+{
+  "rule_config": [
+    1,
+    1,
+    0.1,
+    0.1,
+    4
+  ],
+  "action_disagreement": 175,
+  "rule": [
+    102,
+    342,
+    663
+  ],
+  "model": [
+    64,
+    308,
+    605
+  ],
+  "same_rule": [
+    65,
+    306,
+    601
+  ],
+  "same_model": [
+    101,
+    339,
+    667
+  ],
+  "loop_analytic": [
+    64,
+    306,
+    603
+  ],
+  "fixed": [
+    150,
+    453,
+    761
+  ],
+  "bayes_rule": [
+    102,
+    346,
+    673
+  ],
+  "bayes_loop": [
+    85,
+    331,
+    644
+  ],
+  "CI": {
+    "rule-model": [
+      0.00667,
+      0.0225
+    ],
+    "loop_analytic-model": [
+      -0.0025,
+      0.00208
+    ],
+    "fixed-model": [
+      0.04582,
+      0.07584
+    ],
+    "rule-same_rule": [
+      0.00917,
+      0.0225
+    ],
+    "bayes_rule-bayes_loop": [
+      -0.00333,
+      0.01501
+    ],
+    "loop_analytic-bayes_loop": [
+      -0.01958,
+      -0.00083
+    ],
+    "rule-bayes_rule": [
+      -0.01,
+      0.00667
+    ]
+  }
+}
