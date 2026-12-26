@@ -1,0 +1,253 @@
+{
+  "forward": {
+    "v2": {
+      "ok": 2207,
+      "wrong": 10,
+      "miss": 422,
+      "false": 0,
+      "hold": 193,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 7,
+      "eligible": 48,
+      "three_correct": 0,
+      "ever": 46,
+      "median_delay": 4.0
+    },
+    "clock": {
+      "ok": 2349,
+      "wrong": 11,
+      "miss": 279,
+      "false": 0,
+      "hold": 193,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 12,
+      "eligible": 48,
+      "three_correct": 0,
+      "ever": 47,
+      "median_delay": 3.0
+    },
+    "box": {
+      "ok": 2439,
+      "wrong": 0,
+      "miss": 200,
+      "false": 0,
+      "hold": 193,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 35,
+      "eligible": 48,
+      "three_correct": 19,
+      "ever": 48,
+      "median_delay": 0.0
+    },
+    "both": {
+      "ok": 2638,
+      "wrong": 0,
+      "miss": 1,
+      "false": 0,
+      "hold": 193,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 48,
+      "eligible": 48,
+      "three_correct": 47,
+      "ever": 48,
+      "median_delay": 0.0
+    },
+    "recover": {
+      "ok": 2639,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 193,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 48,
+      "eligible": 48,
+      "three_correct": 48,
+      "ever": 48,
+      "median_delay": 0.0
+    },
+    "rule": {
+      "ok": 2639,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 193,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 48,
+      "eligible": 48,
+      "three_correct": 48,
+      "ever": 48,
+      "median_delay": 0.0
+    }
+  },
+  "reverse": {
+    "v2": {
+      "ok": 2077,
+      "wrong": 20,
+      "miss": 424,
+      "false": 0,
+      "hold": 311,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 9,
+      "eligible": 48,
+      "three_correct": 0,
+      "ever": 48,
+      "median_delay": 4.0
+    },
+    "clock": {
+      "ok": 2105,
+      "wrong": 24,
+      "miss": 392,
+      "false": 0,
+      "hold": 311,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 13,
+      "eligible": 48,
+      "three_correct": 0,
+      "ever": 48,
+      "median_delay": 3.0
+    },
+    "box": {
+      "ok": 2387,
+      "wrong": 0,
+      "miss": 134,
+      "false": 0,
+      "hold": 311,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 38,
+      "eligible": 48,
+      "three_correct": 27,
+      "ever": 48,
+      "median_delay": 0.0
+    },
+    "both": {
+      "ok": 2521,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 311,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 48,
+      "eligible": 48,
+      "three_correct": 48,
+      "ever": 48,
+      "median_delay": 0.0
+    },
+    "recover": {
+      "ok": 2521,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 311,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 48,
+      "eligible": 48,
+      "three_correct": 48,
+      "ever": 48,
+      "median_delay": 0.0
+    },
+    "rule": {
+      "ok": 2521,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 311,
+      "ghost": 0,
+      "absent": 0,
+      "recovered": 48,
+      "eligible": 48,
+      "three_correct": 48,
+      "ever": 48,
+      "median_delay": 0.0
+    }
+  },
+  "removed": {
+    "v2": {
+      "ok": 889,
+      "wrong": 10,
+      "miss": 93,
+      "false": 0,
+      "hold": 0,
+      "ghost": 17,
+      "absent": 1823
+    },
+    "clock": {
+      "ok": 889,
+      "wrong": 11,
+      "miss": 92,
+      "false": 0,
+      "hold": 0,
+      "ghost": 44,
+      "absent": 1796
+    },
+    "box": {
+      "ok": 982,
+      "wrong": 0,
+      "miss": 10,
+      "false": 0,
+      "hold": 0,
+      "ghost": 67,
+      "absent": 1773
+    },
+    "both": {
+      "ok": 992,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 0,
+      "ghost": 71,
+      "absent": 1769
+    },
+    "recover": {
+      "ok": 992,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 0,
+      "ghost": 0,
+      "absent": 1840
+    },
+    "rule": {
+      "ok": 992,
+      "wrong": 0,
+      "miss": 0,
+      "false": 0,
+      "hold": 0,
+      "ghost": 0,
+      "absent": 1840
+    }
+  },
+  "comparisons": {
+    "v2": {
+      "delta_pp": 83.33333333333333,
+      "ci975": [
+        73.95833333333333,
+        91.66666666666667
+      ]
+    },
+    "rule": {
+      "delta_pp": 0.0,
+      "ci975": [
+        0.0,
+        0.0
+      ]
+    },
+    "both": {
+      "delta_pp": 0.0,
+      "ci975": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
