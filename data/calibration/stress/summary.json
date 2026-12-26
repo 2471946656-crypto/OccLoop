@@ -1,0 +1,58 @@
+{
+  "vary": {
+    "guarded": {
+      "correct": 540,
+      "miss": 286,
+      "hold": 115,
+      "wrong": 3
+    },
+    "shape": {
+      "correct": 600,
+      "hold": 115,
+      "miss": 227,
+      "wrong": 2
+    },
+    "gain": {
+      "correct": 769,
+      "miss": 60,
+      "hold": 115
+    },
+    "rule_plus": {
+      "correct": 829,
+      "hold": 115
+    },
+    "calibrated": {
+      "correct": 829,
+      "hold": 115
+    }
+  },
+  "mixed": {
+    "guarded": {
+      "correct": 527,
+      "miss": 230,
+      "hold": 168,
+      "wrong": 19
+    },
+    "shape": {
+      "correct": 575,
+      "hold": 168,
+      "miss": 177,
+      "wrong": 24
+    },
+    "gain": {
+      "correct": 583,
+      "miss": 193,
+      "hold": 168
+    },
+    "rule_plus": {
+      "correct": 469,
+      "hold": 168,
+      "miss": 307
+    },
+    "calibrated": {
+      "correct": 637,
+      "hold": 168,
+      "miss": 139
+    }
+  }
+}

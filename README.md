@@ -1,5 +1,7 @@
 # OccLoop
 
+[新实验 · 挡板边缘补全与在线校准，含 1,920 张压力测试图像](data/calibration/README.md)
+
 **输送带实验**　[下载两套 RGB 仿真数据、查看双参考方法与离线复查示例](data/README.md) · [跟踪脚本](belt.py) · [逐条件统计](data/belt-summary.json)
 
 **When should a tiny tracker refuse to update its memory?**

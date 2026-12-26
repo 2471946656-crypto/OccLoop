@@ -1,0 +1,105 @@
+{
+  "nominal": {
+    "guarded": {
+      "correct": 600,
+      "miss": 76,
+      "hold": 140
+    },
+    "shape": {
+      "correct": 676,
+      "hold": 140
+    },
+    "gain": {
+      "correct": 599,
+      "miss": 77,
+      "hold": 140
+    },
+    "rule_plus": {
+      "correct": 676,
+      "hold": 140
+    },
+    "calibrated": {
+      "correct": 676,
+      "hold": 140
+    }
+  },
+  "drift": {
+    "guarded": {
+      "correct": 522,
+      "miss": 154,
+      "hold": 140
+    },
+    "shape": {
+      "correct": 598,
+      "hold": 140,
+      "miss": 78
+    },
+    "gain": {
+      "correct": 603,
+      "miss": 73,
+      "hold": 140
+    },
+    "rule_plus": {
+      "correct": 676,
+      "hold": 140
+    },
+    "calibrated": {
+      "correct": 676,
+      "hold": 140
+    }
+  },
+  "dropout": {
+    "guarded": {
+      "correct": 576,
+      "miss": 100,
+      "hold": 140
+    },
+    "shape": {
+      "correct": 625,
+      "hold": 140,
+      "miss": 51
+    },
+    "gain": {
+      "correct": 575,
+      "miss": 101,
+      "hold": 140
+    },
+    "rule_plus": {
+      "correct": 625,
+      "hold": 140,
+      "miss": 51
+    },
+    "calibrated": {
+      "correct": 625,
+      "hold": 140,
+      "miss": 51
+    }
+  },
+  "slip": {
+    "guarded": {
+      "correct": 534,
+      "miss": 87,
+      "hold": 195
+    },
+    "shape": {
+      "correct": 616,
+      "hold": 195,
+      "miss": 5
+    },
+    "gain": {
+      "correct": 534,
+      "miss": 87,
+      "hold": 195
+    },
+    "rule_plus": {
+      "correct": 563,
+      "hold": 195,
+      "miss": 58
+    },
+    "calibrated": {
+      "correct": 605,
+      "hold": 195,
+      "miss": 16
+    }
+  }
+}
