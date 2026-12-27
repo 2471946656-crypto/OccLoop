@@ -11,33 +11,33 @@ TEST = (260000,261000,262000)
 N,R = 600,4
 
 
-def render(edge):
+def render(edge,root=ROOT,splits=TEST):
     bg,q,eye = fixture(edge)
     maps = mapping(q)
-    for s,p in zip(TEST,(237000,238000,239000)):
+    for s,p in zip(splits,(237000,238000,239000)):
         twins = np.random.default_rng(s+710000).permutation(N)<N//5
         for r in range(R):
-            path = ROOT/f'patch{s}_{r}.npz'
+            path = root/f'patch{s}_{r}.npz'
             if path.exists():
                 continue
             images,perm,env = map(np.array,zip(*(episode(s+i,p,t,bg,maps,eye,True,r)
                                                for i,t in enumerate(twins))))
             patch = crop(images,q)
             if r:
-                with np.load(ROOT/f'patch{s}_0.npz') as ref:
+                with np.load(root/f'patch{s}_0.npz') as ref:
                     assert np.array_equal(ref['patch'][:,:3],patch[:,:3])
                     assert np.array_equal(ref['env'],env) and np.array_equal(ref['perm'],perm)
             np.savez_compressed(path,patch=patch,env=env,perm=perm,twins=twins,quads=q,eye=eye)
             print(path,flush=True)
 
 
-def prepare():
-    for s in TEST:
+def prepare(root=ROOT,splits=TEST):
+    for s in splits:
         for r in range(R):
-            path = ROOT/f'cache{s}_{r}.npz'
+            path = root/f'cache{s}_{r}.npz'
             if path.exists():
                 continue
-            with np.load(ROOT/f'patch{s}_{r}.npz') as f:
+            with np.load(root/f'patch{s}_{r}.npz') as f:
                 x = torch.from_numpy(f['patch']).float().mean(-1)/255
                 y = (f['perm'][:,None]==PERM).all(-1).argmax(-1)
                 twins = f['twins']
