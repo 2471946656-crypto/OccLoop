@@ -1,0 +1,3 @@
+# B22.2 frozen credit policy
+
+After the first allocator underperformed, leave weights and exposure choices unchanged. On new regular (245000), transposed (246000) and high-glare (247000) groups, save only at initial confidence >=0.98. Carry at most two saved flashes and spend on post-flash confidence in [0.45,0.95), exhausting unused credits by the end of each block. Never borrow. Keep the same baselines, online 15/30 quota, optional 0.95 confidence and block intervals as plan.md. Require positive lower bounds versus uniform in both regular and transposed. Three new independent batches, no direct paired comparisons across rounds.

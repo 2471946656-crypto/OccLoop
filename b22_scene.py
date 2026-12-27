@@ -7,7 +7,7 @@ from b21_scene import fixture,mapping,episode,crop,LIGHTS,SCENE
 ROOT = Path('b22')
 # Each tuple selects a new RNG range and a B21 environment profile.
 SPLITS = [(240000,990,237000),(241000,360,237000),(242000,900,237000),
-          (243000,900,238000),(244000,900,239000)]
+          (243000,900,238000),(244000,900,239000),(245000,900,237000),(246000,900,238000),(247000,900,239000)]
 
 
 def render(s,n,profile,edge=None):

@@ -46,14 +46,14 @@ def interval(values):
     return [float(values.mean()),*np.percentile(draws,[1.25,98.75]).tolist()]
 
 
-def run(s):
-    cfg = json.loads((ROOT/'config.json').read_text())
+def run(s,allocator=allocate,prefix=""):
+    cfg = json.loads((ROOT/f'{prefix}config.json').read_text())
     data = paths(s)
     y,twin = labels(s)
     n = len(y)
     ix = np.arange(n)
     stats,blocks = {},{}
-    with (ROOT/f'{s}.csv').open('w',newline='') as f:
+    with (ROOT/f'{prefix}{s}.csv').open('w',newline='') as f:
         w = csv.writer(f,lineterminator='\n')
         w.writerow(['seed','method','truth','twin','flash1','flash2','extra','forced_extra',
                     'guess','confidence','accept','forced_accept','threshold95','latest','prior','p0','p1','p2'])
@@ -90,7 +90,7 @@ def run(s):
         for seed in SEEDS:
             k = str(seed)
             p = posterior(data,seed)
-            counts,forced = allocate(p.max(2),cfg['policy'])
+            counts,forced = allocator(p.max(2),cfg['policy'])
             for name,num,must in [('dynamic',counts,forced),('uniform',once,zero)]:
                 chosen = p[ix,num]
                 add(name+k,num,must,chosen.argmax(1),chosen.max(1),cfg[k][name],p)
@@ -104,7 +104,7 @@ def run(s):
                          for j in stats[keys(name)[0]] if stats[keys(name)[0]][j] is not None}
     paired = {name:[interval(v) for v in (mean(name)-mean('dynamic')).T] for name in ['uniform','rule']}
     out = dict(counts=stats,summary=summary,paired=paired)
-    (ROOT/f'{s}.json').write_text(json.dumps(out,indent=2)+'\n')
+    (ROOT/f'{prefix}{s}.json').write_text(json.dumps(out,indent=2)+'\n')
     print(s,{k:v['quota'] for k,v in summary.items()},paired['uniform'][0],flush=True)
 
 
