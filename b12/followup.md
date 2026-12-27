@@ -1,0 +1,3 @@
+# B12.1 exploratory follow-up
+
+The primary B12 comparison failed against step feedback, while the stress ranking reversed. On the unused reserve 108000 and a fresh independent stress set 111000–113399, test a causal mixture of step and B11 estimates, updating relative log weights with discounted clipped forecast losses on accepted memory writes only. Use decay 0.85 and scale 4, clip squared losses at 1. Compare against equal weights, step alone, RNN alone and the same adaptive mixture replacing the RNN with six classical filters. Keep original step/RNN thresholds and quotas throughout. Report no-jump and multi-change separately. Require gains on both sets for a robustness claim. Do not change primary conclusions based on this follow-up.

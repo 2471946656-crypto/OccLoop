@@ -5,7 +5,7 @@ import numpy as np
 from b08_scene import generate
 
 ROOT = Path('b12')
-SPLITS = [(100000,1200),(102000,2400),(105000,2400),(108000,2400)]
+SPLITS = [(100000,1200),(102000,2400),(105000,2400),(108000,2400),(111000,2400)]
 
 
 def sensor(start,n):
@@ -18,7 +18,7 @@ def sensor(start,n):
     raw = np.stack([crop(5),crop(4)],1).reshape(-1,40,2,3,4,4,3)
     rgb = np.empty((n//40,2,*raw.shape[1:]),dtype='uint8')
     events = []
-    stress = start==105000
+    stress = start in (105000,111000)
     for i,seq in enumerate(raw):
         g = np.random.default_rng(420000+start+i)
         phase = g.uniform(0,2*np.pi,(3,3))
@@ -56,6 +56,6 @@ def sensor(start,n):
 
 if __name__=='__main__':
     if '--sensor-only' not in sys.argv:
-        generate(Path(sys.argv[1]) if len(sys.argv)>1 else None,ROOT,SPLITS,(105000,))
+        generate(Path(sys.argv[1]) if len(sys.argv)>1 else None,ROOT,SPLITS,(105000,111000))
     for split in SPLITS:
         sensor(*split)
