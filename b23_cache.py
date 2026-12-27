@@ -3,7 +3,7 @@ import numpy as np
 import torch
 from b20_net import PERM
 from b22_model import paths
-from b23_bank import ROOT,TRAIN,DEV,TEST,extract,state,align,trained,posterior,cues
+from b23_bank import ROOT,TRAIN,DEV,TEST,FOLLOW,extract,state,align,trained,posterior,cues
 
 
 def source(s):
@@ -60,5 +60,5 @@ def prepare(s):
 
 
 if __name__=='__main__':
-    for s in TRAIN+DEV+TEST:
+    for s in TRAIN+DEV+TEST+FOLLOW:
         prepare(s)

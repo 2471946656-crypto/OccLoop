@@ -12,6 +12,7 @@ ROOT = Path('b23')
 TRAIN = (242000,243000,244000)
 DEV = (245000,246000,247000)
 TEST = (250000,251000,252000)
+FOLLOW = (253000,254000,255000)
 
 
 def render(s,profile,n=900,edge=None):
@@ -26,5 +27,5 @@ def render(s,profile,n=900,edge=None):
 
 
 if __name__=='__main__':
-    for s,p in zip(TEST,(237000,238000,239000)):
+    for s,p in zip(TEST+FOLLOW,(237000,238000,239000)*2):
         render(s,p,edge=Path(sys.argv[1]) if len(sys.argv)>1 else None)
