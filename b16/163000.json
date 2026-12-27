@@ -1,0 +1,54 @@
+{
+  "n": 500,
+  "localized": 500,
+  "median_px": 0.6086430674808794,
+  "p95_px": 1.1932630961676853,
+  "classic": {
+    "errors": 23,
+    "matched_errors": 23,
+    "raw": 23,
+    "ci": [
+      0.018,
+      0.064
+    ]
+  },
+  "network": {
+    "errors": 3,
+    "matched_errors": 3,
+    "raw": 3,
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "uniform": {
+    "errors": 43,
+    "matched_errors": 43,
+    "raw": 43,
+    "ci": [
+      0.05,
+      0.112
+    ]
+  },
+  "no_write": {
+    "errors": 18,
+    "matched_errors": 18,
+    "raw": 18,
+    "ci": [
+      0.012,
+      0.052
+    ]
+  },
+  "no_read": {
+    "errors": 14,
+    "matched_errors": 14,
+    "raw": 14,
+    "ci": [
+      0.006,
+      0.042
+    ]
+  },
+  "fixed_pixels": {
+    "raw": 423
+  }
+}
