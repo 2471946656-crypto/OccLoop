@@ -81,9 +81,12 @@ class Gate(nn.Module):
 def fit(seed,mode):
     torch.manual_seed(seed)
     x,y,_ = load(180000)
+    if mode=="wide":
+        u,v,_ = load(187000)
+        x,y = np.concatenate([x,u]),np.concatenate([y,v])
     ids = labels(x,y)
     data = torch.from_numpy(x)
-    net = Gate(mode=='mono',mode=='delta')
+    net = Gate(mode=='mono',mode in ('delta','wide'))
     opt = torch.optim.AdamW(net.parameters(),lr=.009)
     log = []
     for epoch in range(24):
@@ -108,7 +111,7 @@ def fit(seed,mode):
 
 
 def restore(seed,mode):
-    net = Gate(mode=='mono',mode=='delta')
+    net = Gate(mode=='mono',mode in ('delta','wide'))
     with np.load(ROOT/f'{mode}{seed}.npz') as f:
         net.load_state_dict({k:torch.from_numpy(f[k]) for k in net.state_dict()})
     return net.eval()
@@ -117,6 +120,6 @@ def restore(seed,mode):
 if __name__=='__main__':
     for s,n in SPLITS:
         prepare(s)
-    for mode in ('mono','dual','delta'):
+    for mode in ('mono','dual','delta','wide'):
         for seed in (18,19,20):
             fit(seed,mode)

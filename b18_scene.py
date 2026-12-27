@@ -2,7 +2,7 @@
 from b08_scene import XML,Path,sys,mj,np,adapter
 
 ROOT = Path('b18')
-SPLITS = [(180000,1400),(182000,300),(183000,400),(184000,400),(185000,400)]
+SPLITS = [(180000,1400),(182000,300),(183000,400),(184000,400),(185000,400),(186000,400),(187000,1200),(189000,260)]
 W,H = 96,72
 
 
@@ -22,6 +22,8 @@ def render(start,n,edge=None):
             g = np.random.default_rng(seed)
             stress = start>=184000
             angle = g.uniform(46,52) if stress else g.uniform(30,42)
+            if start>=187000:
+                angle = g.uniform(24,45)
             a = np.deg2rad(angle)
             m.cam_pos[0] = [0,-3*np.sin(a),3*np.cos(a)]
             m.cam_quat[0] = [np.cos(a/2),np.sin(a/2),0,0]
@@ -53,6 +55,8 @@ def render(start,n,edge=None):
                     geom.size[:] = [.54,.035,.015]
                     geom.rgba[:3] = np.clip(g.uniform(.15,.55)+g.uniform(-.06,.06,3),0,1)
                     th = g.uniform(-1.5,1.5)
+                    if start>=186000 and j<2:
+                        geom.rgba[:3] = [.65,.24,.11] if j else [.22,.57,.73]
                     d.mocap_quat[i] = [np.cos(th),0,0,np.sin(th)]
                 ids = parts+list(range(4,6 if stress else 5))
                 used = []
