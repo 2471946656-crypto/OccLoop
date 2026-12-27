@@ -1,0 +1,54 @@
+{
+  "122000": {
+    "low": {
+      "n": 207,
+      "base": 54,
+      "rnn_fixed": {
+        "saved": 4,
+        "harmed": 4
+      },
+      "rnn_trust": {
+        "saved": 2,
+        "harmed": 1
+      }
+    },
+    "high": {
+      "n": 2673,
+      "base": 634,
+      "rnn_fixed": {
+        "saved": 124,
+        "harmed": 27
+      },
+      "rnn_trust": {
+        "saved": 123,
+        "harmed": 26
+      }
+    }
+  },
+  "126000": {
+    "low": {
+      "n": 279,
+      "base": 75,
+      "rnn_fixed": {
+        "saved": 4,
+        "harmed": 3
+      },
+      "rnn_trust": {
+        "saved": 0,
+        "harmed": 1
+      }
+    },
+    "high": {
+      "n": 2601,
+      "base": 642,
+      "rnn_fixed": {
+        "saved": 96,
+        "harmed": 33
+      },
+      "rnn_trust": {
+        "saved": 89,
+        "harmed": 27
+      }
+    }
+  }
+}
