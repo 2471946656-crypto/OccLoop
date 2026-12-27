@@ -1,0 +1,5 @@
+# Frozen B21 comparison
+
+230000 train 1000, 231000 development 300. Test 232000 and 233000 (600 each, original vs transposed machining direction). 234000 (600) reserved for follow-up. Every split includes 20% exact twins, shuffled independently of the label. Within each episode all methods receive two entry flashes, one exit probe, then choose one of four equal-power exit lights. Two simultaneous cameras, eight RGB frames consumed. All alternate observations are logged for audit but excluded from policy input. Known three stations. Exact all-three permutation. Use frozen B20.2 seed 20, three new head seeds, average results, no voting.
+
+Primary test is reduction in error among the top 50% released vs tuned traditional rule. Require positive lower 97.5% paired intervals in both domains. Separately require same vs fixed and expert choices on the same memory network for a learned-action claim. Secondary 75% and 100%, margin-only ordering, twin ranking AUROC and online fixed development-median thresholds. Bootstrap resample 10000 whole episodes paired across methods and re-rank within draw. No claim of real-world safety.
