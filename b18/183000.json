@@ -1,0 +1,121 @@
+{
+  "counts": {
+    "fixed": {
+      "localized": 388,
+      "correct": 380,
+      "false_new": 4
+    },
+    "calibrated": {
+      "localized": 389,
+      "correct": 381,
+      "false_new": 4
+    },
+    "mono18": {
+      "localized": 4,
+      "correct": 4,
+      "false_new": 0
+    },
+    "mono19": {
+      "localized": 9,
+      "correct": 9,
+      "false_new": 0
+    },
+    "mono20": {
+      "localized": 6,
+      "correct": 6,
+      "false_new": 0
+    },
+    "dual18": {
+      "localized": 387,
+      "correct": 383,
+      "false_new": 2
+    },
+    "dual19": {
+      "localized": 388,
+      "correct": 384,
+      "false_new": 2
+    },
+    "dual20": {
+      "localized": 389,
+      "correct": 385,
+      "false_new": 2
+    },
+    "delta18": {
+      "localized": 397,
+      "correct": 393,
+      "false_new": 2
+    },
+    "swap18": {
+      "localized": 3,
+      "correct": 3,
+      "false_new": 0
+    },
+    "color18": {
+      "localized": 397,
+      "correct": 389,
+      "false_new": 4
+    },
+    "delta19": {
+      "localized": 398,
+      "correct": 393,
+      "false_new": 3
+    },
+    "swap19": {
+      "localized": 6,
+      "correct": 6,
+      "false_new": 0
+    },
+    "color19": {
+      "localized": 398,
+      "correct": 390,
+      "false_new": 4
+    },
+    "delta20": {
+      "localized": 399,
+      "correct": 394,
+      "false_new": 2
+    },
+    "swap20": {
+      "localized": 5,
+      "correct": 5,
+      "false_new": 0
+    },
+    "color20": {
+      "localized": 399,
+      "correct": 391,
+      "false_new": 4
+    }
+  },
+  "paired": {
+    "mono": [
+      0.9675,
+      0.9491666666666667,
+      0.9825
+    ],
+    "dual": [
+      0.02333333333333333,
+      0.005833333333333333,
+      0.04416666666666666
+    ],
+    "swap": [
+      0.9716666666666666,
+      0.955,
+      0.9858333333333335
+    ],
+    "color": [
+      0.008333333333333333,
+      -0.005,
+      0.02333333333333333
+    ],
+    "fixed": [
+      0.03333333333333333,
+      0.01083333333333333,
+      0.05833333333333333
+    ],
+    "calibrated": [
+      0.03083333333333333,
+      0.008333333333333333,
+      0.05583333333333333
+    ]
+  }
+}
