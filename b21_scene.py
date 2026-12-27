@@ -12,7 +12,7 @@ LIGHTS = np.array([[-.37,.38,1],[.37,.38,1],[0,.34,1],
                    [-.32,.06,1],[.32,.06,1],[-.32,.68,1],[.32,.68,1]])
 
 
-def episode(seed,start,twin,bg,maps,eye):
+def episode(seed,start,twin,bg,maps,eye,independent=False):
     g = np.random.default_rng(seed)
     perm = np.random.default_rng(seed+900000).permutation(3)
     rotated = start in (233000,234000,236000,238000,239000)
@@ -31,6 +31,8 @@ def episode(seed,start,twin,bg,maps,eye):
     power = g.uniform(.58,1.26) * (1.3 if start in (234000,239000) else 1.)
     # Common random numbers for counterfactual exit choices.
     noise = g.normal(0,2.5,(4,2,3,24,24,3))
+    if independent:
+        noise = g.normal(0,2.5,(7,2,3,24,24,3))
     frames = bg[[0,1,0,1]+[4,5]*5].copy().reshape(7,2,H,W,3)
     for f,light in enumerate(LIGHTS):
         t = int(f>=2)
@@ -38,7 +40,7 @@ def episode(seed,start,twin,bg,maps,eye):
         for j in range(2):
             diffuse,spec = shade(material,ids,eye[t,j],unit(light),power,shift[t],True)
             rgb = (diffuse[...,None]*[.92,.96,1]+spec[...,None])*gain[t,j]
-            pixel = np.sqrt(rgb.clip(0,1))*255+noise[min(f,3),j]
+            pixel = np.sqrt(rgb.clip(0,1))*255+noise[f if independent else min(f,3),j]
             for i in range(3):
                 y,x,uv = maps[6*t+3*j+i]
                 frames[f,j,y,x] = cv2.remap(pixel[i].astype('f'),uv,None,cv2.INTER_LINEAR)[:,0].clip(0,255)
