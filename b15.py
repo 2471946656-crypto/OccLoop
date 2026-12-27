@@ -12,6 +12,16 @@ MASK = np.eye(3)[P].astype('f')
 
 def load(start):
     grid = np.load(ROOT/'grid.npy')
+    if start>=155000:
+        with np.load(ROOT/f'batch{start}.npz') as f:
+            patch = f['patches'].reshape(-1,2,2,3,36,36,3)
+            y = (f['truth'][:,None]==P).all(2).argmax(1)
+        offset = grid-np.rint(grid.mean((3,4),keepdims=True)).astype(int)+18
+        assert offset.min()>=0 and offset.max()<36
+        data = np.stack([patch[:,t,v,j,idx[...,1],idx[...,0]]
+            for (t,v,j) in np.ndindex(2,2,3)
+            for idx in [offset[t,v,j].reshape(36,2)]],axis=1)
+        return (data.reshape(-1,2,2,3,36,3).transpose(0,1,3,4,2,5).astype('f')-128)/64,y
     with np.load(ROOT/f'{start}.npz') as f:
         frames = f['frames']
         y = (f['truth'][:,None]==P).all(2).argmax(1)

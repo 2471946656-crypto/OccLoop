@@ -16,6 +16,20 @@ SCENE = SCENE.replace('</worldbody>',BARS+'</worldbody>')
 SPLITS = [(150000,1200),(152000,240),(153000,600),(154000,600)]
 
 
+def pack_batch(start,frames,truth,angles,grid):
+    # Retain all rectangular RGB patches (including unsampled pixels).
+    patches = []
+    for t in range(2):
+        for v in range(2):
+            for j in range(3):
+                u,y = np.rint(grid[t,v,j].mean((0,1))).astype(int)
+                patch = frames[:,4*t+v,y-18:y+18,u-18:u+18]
+                assert patch.shape[1:3]==(36,36)
+                patches.append(patch)
+    np.savez_compressed(ROOT/f'batch{start}.npz',patches=np.stack(patches,1),
+                        examples=frames[:3],truth=truth,angles=angles)
+
+
 def render(edge=None,splits=SPLITS):
     project,views = adapter(edge)
     assert tuple(views)==('overview','top')
@@ -78,7 +92,10 @@ def render(edge=None,splits=SPLITS):
             frames = np.array(rgb)
             # The cover must remove all identity information.
             assert np.all(frames[:,2:4]==frames[:1,2:4])
-            np.savez_compressed(ROOT/f'{start}.npz',frames=frames,truth=truth,angles=angles)
+            if shift:
+                pack_batch(start,frames,truth,angles,grid)
+            else:
+                np.savez_compressed(ROOT/f'{start}.npz',frames=frames,truth=truth,angles=angles)
             print(start,flush=True)
 
 
