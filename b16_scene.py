@@ -1,5 +1,5 @@
 """Moving three-part streams with held-out material and camera families."""
-from b15_scene import Path,sys,np,mj,adapter,W,H,SCENE
+from b15_scene import TILES,Path,sys,np,mj,adapter,W,H,SCENE
 
 ROOT = Path('b16')
 SPLITS = [(160000,800),(161000,200),(162000,500),(163000,500),(164000,500)]
@@ -8,7 +8,14 @@ SPLITS = [(160000,800),(161000,200),(162000,500),(163000,500),(164000,500)]
 def render(start,n,edge):
     project,views = adapter(edge)
     domain = max(0,start//1000-161)
-    xml = SCENE.replace('fovy="36"',f'fovy="{[36,40,38,42][domain]}"')
+    side = 9 if domain==4 else 6
+    xml = SCENE.replace('fovy="36"',f'fovy="{[36,40,38,42,39][domain]}"')
+    if side==9:
+        r = .138/side
+        coords = (np.arange(side)-4)*2*r
+        tiles9 = ''.join(f'<geom type="box" pos="{x} {y} .07" size="{r} {r} .002"/>'
+                         for y in coords for x in coords)
+        xml = xml.replace(TILES,tiles9)
     if domain:
         xml = xml.replace('0 -1.8 2.4','0 -1.5 2.598076').replace('0 .8 .6','0 .8660254 .5')
     m = mj.MjModel.from_xml_string(xml)
@@ -17,7 +24,7 @@ def render(start,n,edge):
     # A single calibration per camera, from four plane corners, no object locations.
     corners = np.array([[x,y] for x in [-.93,.93] for y in [-.54,.54]])
     cal = np.array([[project(m,d,v,[x,y,.072],W,H)[:2] for x,y in corners] for v in views])
-    tiles = np.array([m.geom(f'p{i}').id+1+np.arange(36) for i in range(3)])
+    tiles = np.array([m.geom(f'p{i}').id+1+np.arange(side**2) for i in range(3)])
     rgb,truth,centers = [],[],[]
     with mj.Renderer(m,height=H,width=W) as r:
         r.scene.flags[mj.mjtRndFlag.mjRND_SHADOW] = 0
@@ -25,7 +32,7 @@ def render(start,n,edge):
             g = np.random.default_rng(seed)
             p = g.permutation(3)
             truth.append(p)
-            field = g.normal(size=(3,6,6))
+            field = g.normal(size=(3,side,side))
             if domain==0:
                 base = [.72,.43,.24] if g.random()<.5 else [.21,.63,.35]
                 field += .4*np.roll(field,1,1)
@@ -35,11 +42,14 @@ def render(start,n,edge):
             elif domain==2:
                 base = [.62,.27,.65]
                 field = .65*field+g.normal(size=(1,6,6))
+            elif domain==4:
+                base = [.69,.53,.34]
+                field = .75*field+.55*np.roll(field,1,1)+g.normal(size=(1,side,side))
             else:
                 base = [.22,.59,.63]
                 field = .55*field+.55*np.roll(field,1,2)+g.normal(size=(1,6,6))
-            texture = base+field.reshape(3,36,1)*.06
-            angle = g.integers(4,size=3)*np.pi/2+g.uniform(-.2,.2,3)
+            texture = base+field.reshape(3,side**2,1)*.06
+            angle = g.integers(4,size=3)*np.pi/2+g.uniform(-.2,.2,3)*(1.65 if domain==4 else 1)
             seq,xy = [],[]
             for t,c in enumerate([-.77,0,.77]):
                 loc = np.column_stack([c+g.uniform(-.125,.125,3),
