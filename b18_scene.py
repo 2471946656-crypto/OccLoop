@@ -6,7 +6,7 @@ SPLITS = [(180000,1400),(182000,300),(183000,400),(184000,400),(185000,400),(186
 W,H = 96,72
 
 
-def render(start,n,edge=None):
+def render(start,n,edge=None,neutral=False):
     project,views = adapter(edge)
     assert tuple(views)==('overview','top')
     xml = XML.split('<body')[0]
@@ -55,7 +55,7 @@ def render(start,n,edge=None):
                     geom.size[:] = [.54,.035,.015]
                     geom.rgba[:3] = np.clip(g.uniform(.15,.55)+g.uniform(-.06,.06,3),0,1)
                     th = g.uniform(-1.5,1.5)
-                    if start>=186000 and start!=190000 and j<2:
+                    if not neutral and start>=186000 and start!=190000 and j<2:
                         geom.rgba[:3] = [.65,.24,.11] if j else [.22,.57,.73]
                     d.mocap_quat[i] = [np.cos(th),0,0,np.sin(th)]
                 ids = parts+list(range(4,6 if stress else 5))
@@ -90,7 +90,8 @@ def render(start,n,edge=None):
                     seq.append(r.render().copy())
             labels.append(truth)
             frames.append(seq)
-    np.savez_compressed(ROOT/f'{start}.npz',frames=frames,points=labels,angles=angles,meta=meta,xml=xml)
+    suffix = '_neutral' if neutral else ''
+    np.savez_compressed(ROOT/f'{start}{suffix}.npz',frames=frames,points=labels,angles=angles,meta=meta,xml=xml)
     print(start,flush=True)
 
 
