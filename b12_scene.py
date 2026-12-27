@@ -8,8 +8,8 @@ ROOT = Path('b12')
 SPLITS = [(100000,1200),(102000,2400),(105000,2400),(108000,2400),(111000,2400)]
 
 
-def sensor(start,n):
-    with np.load(ROOT/f'{start}.npz') as f:
+def sensor(start,n,root=ROOT,hard=False):
+    with np.load(root/f'{start}.npz') as f:
         frames,roi = f['frames'],f['roi']
     assert np.all(frames[:,2:4]==frames[:1,2:4])
     def crop(k):
@@ -18,7 +18,7 @@ def sensor(start,n):
     raw = np.stack([crop(5),crop(4)],1).reshape(-1,40,2,3,4,4,3)
     rgb = np.empty((n//40,2,*raw.shape[1:]),dtype='uint8')
     events = []
-    stress = start in (105000,111000,114000)
+    stress = hard or start in (105000,111000,114000)
     for i,seq in enumerate(raw):
         g = np.random.default_rng(420000+start+i)
         phase = g.uniform(0,2*np.pi,(3,3))
@@ -50,8 +50,8 @@ def sensor(start,n):
             rgb[i,branch] = (seq+noise+light[:,None,:,None,None,:]).round().clip(0,255)
         assert np.array_equal(rgb[i,0,:t1],rgb[i,1,:t1])
         events.append(([t1,t1+a,t2,t3,t3+b],base,jump,glare))
-    np.savez_compressed(ROOT/f'rgb{start}.npz',entry=ref,exit=rgb)
-    np.savez(ROOT/f'events{start}.npz',**dict(zip(['changes','base','jump','glare'],map(np.array,zip(*events)))))
+    np.savez_compressed(root/f'rgb{start}.npz',entry=ref,exit=rgb)
+    np.savez(root/f'events{start}.npz',**dict(zip(['changes','base','jump','glare'],map(np.array,zip(*events)))))
 
 
 def order_rate(index):
