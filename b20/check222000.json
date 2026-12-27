@@ -1,0 +1,34 @@
+{
+  "n": 360,
+  "methods": {
+    "strong": {
+      "correct": 54,
+      "accepted": 10,
+      "wrong": 10,
+      "top_half_wrong": 154
+    },
+    "paired20": {
+      "correct": 53,
+      "accepted": 0,
+      "wrong": 0,
+      "top_half_wrong": 148
+    },
+    "paired21": {
+      "correct": 60,
+      "accepted": 0,
+      "wrong": 0,
+      "top_half_wrong": 154
+    },
+    "paired22": {
+      "correct": 59,
+      "accepted": 0,
+      "wrong": 0,
+      "top_half_wrong": 148
+    }
+  },
+  "paired": [
+    0.009259259259259248,
+    -0.03518518518518519,
+    0.05185185185185184
+  ]
+}

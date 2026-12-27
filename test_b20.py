@@ -12,7 +12,7 @@ from b202 import trained,align
 class Metal(unittest.TestCase):
     def test_fixture(self):
         seen = set()
-        for s,n in SPLITS+[(217000,720),(218000,240),(219000,400),(220000,400)]:
+        for s,n in SPLITS+[(217000,720),(218000,240),(219000,400),(220000,400),(221000,400),(222000,360)]:
             self.assertFalse(seen.intersection(range(s,s+n)))
             seen.update(range(s,s+n))
             with np.load(ROOT/f'{s}.npz') as f:
@@ -95,3 +95,26 @@ class Metal(unittest.TestCase):
                     methods = [k] if k in rec else [k+str(i) for i in SEEDS]
                     observed = np.mean([sum(rec[m].values())/len(truth) for m in methods])
                     self.assertAlmostEqual(observed,rate)
+
+    def test_transfer(self):
+        thresholds = json.loads((ROOT/'policy.json').read_text())
+        for s in (221000,222000):
+            with np.load(ROOT/f'{s}.npz') as f:
+                truth = f['perm']
+                if s==222000:
+                    np.testing.assert_array_equal(f['clean'][:,0,0],f['clean'][:,1,2])
+            data = json.loads((ROOT/f'check{s}.json').read_text())
+            with (ROOT/f'check{s}.csv').open() as f:
+                rows = list(csv.DictReader(f))
+            for k,metrics in data['methods'].items():
+                sub = [r for r in rows if r['method']==k]
+                self.assertEqual([int(r['seed'])-s for r in sub],list(range(len(truth))))
+                z = np.float32([ast.literal_eval(r['scores']) for r in sub])
+                ok = (PERM[z.argmax(1)]==truth).all(1)
+                margin = np.diff(np.sort(z,axis=1)[:,-2:]).flatten()
+                accept = margin>thresholds[k]
+                half = np.argsort(-margin,kind='stable')[:len(z)//2]
+                self.assertEqual(int(ok.sum()),metrics['correct'])
+                self.assertEqual(int(accept.sum()),metrics['accepted'])
+                self.assertEqual(int((accept&~ok).sum()),metrics['wrong'])
+                self.assertEqual(int((~ok[half]).sum()),metrics['top_half_wrong'])
