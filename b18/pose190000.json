@@ -1,0 +1,136 @@
+{
+  "counts": {
+    "known": {
+      "localized": 361,
+      "correct": 313,
+      "false_new": 41
+    },
+    "knownOffset": {
+      "localized": 283,
+      "correct": 237,
+      "false_new": 39
+    },
+    "wide18": {
+      "localized": 148,
+      "correct": 130,
+      "false_new": 18
+    },
+    "pose18": {
+      "localized": 388,
+      "correct": 355,
+      "false_new": 32
+    },
+    "shuffle18": {
+      "localized": 0,
+      "correct": 0,
+      "false_new": 0
+    },
+    "offset18": {
+      "localized": 118,
+      "correct": 106,
+      "false_new": 12
+    },
+    "hybrid18": {
+      "localized": 361,
+      "correct": 329,
+      "false_new": 31
+    },
+    "color18": {
+      "localized": 388,
+      "correct": 339,
+      "false_new": 42
+    },
+    "wide19": {
+      "localized": 88,
+      "correct": 76,
+      "false_new": 12
+    },
+    "pose19": {
+      "localized": 388,
+      "correct": 357,
+      "false_new": 29
+    },
+    "shuffle19": {
+      "localized": 0,
+      "correct": 0,
+      "false_new": 0
+    },
+    "offset19": {
+      "localized": 118,
+      "correct": 106,
+      "false_new": 12
+    },
+    "hybrid19": {
+      "localized": 361,
+      "correct": 331,
+      "false_new": 28
+    },
+    "color19": {
+      "localized": 388,
+      "correct": 339,
+      "false_new": 42
+    },
+    "wide20": {
+      "localized": 137,
+      "correct": 123,
+      "false_new": 14
+    },
+    "pose20": {
+      "localized": 383,
+      "correct": 351,
+      "false_new": 30
+    },
+    "shuffle20": {
+      "localized": 2,
+      "correct": 1,
+      "false_new": 1
+    },
+    "offset20": {
+      "localized": 115,
+      "correct": 103,
+      "false_new": 12
+    },
+    "hybrid20": {
+      "localized": 361,
+      "correct": 330,
+      "false_new": 29
+    },
+    "color20": {
+      "localized": 383,
+      "correct": 334,
+      "false_new": 42
+    }
+  },
+  "paired": {
+    "known": [
+      0.10333333333333332,
+      0.06333333333333332,
+      0.14416666666666667
+    ],
+    "hybrid": [
+      0.060833333333333336,
+      0.029166666666666664,
+      0.09417708333333395
+    ],
+    "wide": [
+      0.6116666666666667,
+      0.5641666666666667,
+      0.6583333333333334
+    ],
+    "color": [
+      0.0425,
+      0.018333333333333333,
+      0.06916666666666665
+    ],
+    "shuffle": [
+      0.885,
+      0.8491666666666667,
+      0.9183333333333333
+    ],
+    "offset": [
+      0.6233333333333334,
+      0.57,
+      0.6758333333333333
+    ]
+  }
+}
