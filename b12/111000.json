@@ -1,0 +1,248 @@
+{
+  "rnn_qwr": {
+    "control": {
+      "wrong": 342,
+      "total": 541,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 709,
+      "force_release": 713,
+      "alerts": 17,
+      "alert_episodes": 16,
+      "commits": 4,
+      "restores": 11,
+      "ci": [
+        -0.015104166666666667,
+        0.003125
+      ]
+    },
+    "multi": {
+      "wrong": 479,
+      "total": 724,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 777,
+      "force_release": 916,
+      "alerts": 148,
+      "alert_episodes": 60,
+      "commits": 121,
+      "restores": 82,
+      "hits": [
+        40,
+        38,
+        39,
+        42,
+        34
+      ],
+      "ci": [
+        -0.0140625,
+        0.0067708333333333336
+      ]
+    }
+  },
+  "step_qwr": {
+    "control": {
+      "wrong": 388,
+      "total": 589,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 717,
+      "force_release": 744,
+      "alerts": 28,
+      "alert_episodes": 23,
+      "commits": 8,
+      "restores": 14,
+      "ci": [
+        0.005208333333333333,
+        0.03125
+      ]
+    },
+    "multi": {
+      "wrong": 533,
+      "total": 760,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 766,
+      "force_release": 948,
+      "alerts": 161,
+      "alert_episodes": 60,
+      "commits": 124,
+      "restores": 95,
+      "hits": [
+        42,
+        41,
+        41,
+        44,
+        39
+      ],
+      "ci": [
+        0.010416666666666666,
+        0.03854166666666667
+      ]
+    }
+  },
+  "six_qwr": {
+    "control": {
+      "wrong": 357,
+      "total": 547,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 713,
+      "force_release": 703,
+      "alerts": 27,
+      "alert_episodes": 22,
+      "commits": 10,
+      "restores": 16,
+      "ci": [
+        -0.010416666666666666,
+        0.0140625
+      ]
+    },
+    "multi": {
+      "wrong": 484,
+      "total": 715,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 768,
+      "force_release": 928,
+      "alerts": 159,
+      "alert_episodes": 60,
+      "commits": 130,
+      "restores": 86,
+      "hits": [
+        38,
+        33,
+        35,
+        40,
+        37
+      ],
+      "ci": [
+        -0.01875,
+        0.017708333333333333
+      ]
+    }
+  },
+  "adaptive_qwr": {
+    "control": {
+      "wrong": 354,
+      "total": 558,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 725,
+      "force_release": 750,
+      "alerts": 22,
+      "alert_episodes": 18,
+      "commits": 6,
+      "restores": 13,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "multi": {
+      "wrong": 486,
+      "total": 722,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 771,
+      "force_release": 929,
+      "alerts": 156,
+      "alert_episodes": 60,
+      "commits": 124,
+      "restores": 90,
+      "hits": [
+        43,
+        42,
+        40,
+        44,
+        38
+      ],
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "analytic_qwr": {
+    "control": {
+      "wrong": 356,
+      "total": 561,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 715,
+      "force_release": 728,
+      "alerts": 28,
+      "alert_episodes": 24,
+      "commits": 7,
+      "restores": 18,
+      "ci": [
+        -0.009375,
+        0.0109375
+      ]
+    },
+    "multi": {
+      "wrong": 488,
+      "total": 713,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 780,
+      "force_release": 964,
+      "alerts": 155,
+      "alert_episodes": 60,
+      "commits": 125,
+      "restores": 90,
+      "hits": [
+        40,
+        38,
+        38,
+        38,
+        39
+      ],
+      "ci": [
+        -0.014583333333333334,
+        0.0171875
+      ]
+    }
+  },
+  "fixed_qwr": {
+    "control": {
+      "wrong": 366,
+      "total": 561,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 734,
+      "force_release": 746,
+      "alerts": 23,
+      "alert_episodes": 19,
+      "commits": 7,
+      "restores": 14,
+      "ci": [
+        0.0005208333333333333,
+        0.013020833333333334
+      ]
+    },
+    "multi": {
+      "wrong": 506,
+      "total": 738,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 774,
+      "force_release": 952,
+      "alerts": 156,
+      "alert_episodes": 60,
+      "commits": 126,
+      "restores": 89,
+      "hits": [
+        43,
+        41,
+        39,
+        44,
+        37
+      ],
+      "ci": [
+        0.0046875,
+        0.016666666666666666
+      ]
+    }
+  }
+}

@@ -24,6 +24,14 @@ class Router:
     keys = ('level','speed','hidden','loss','last','pred')
 
     def __init__(self,n,kind):
+        self.mix = kind in ('adaptive','fixed','analytic')
+        if self.mix:
+            self.keys = self.keys+('level_step','branch','regret')
+            self.level_step = np.zeros((n,3,3))
+            self.branch = self.level_step.copy()
+            self.regret = np.zeros(n)
+        self.mode = kind
+        kind = 'rnn' if kind in ('adaptive','fixed') else 'six' if kind=='analytic' else kind
         self.kind = kind
         self.level = np.zeros((n,6,3,3))
         self.speed = np.zeros_like(self.level)
@@ -67,6 +75,16 @@ class Router:
             size = 4 if self.kind=='four' else 6
             a = soft(-4*self.loss[:,:size])
         self.pred = (expert[:,:a.shape[1]]*a[:,:,None,None]).sum(1)
+        if self.mix:
+            # Predict first, score against arriving observation, update for next step.
+            d = x-self.level_step
+            err_step = mse(d)
+            diff = np.minimum(err_step,1)-np.minimum(mse(x-self.branch),1)
+            self.regret = .85*self.regret+diff
+            weight = .5 if self.mode=='fixed' else (1/(1+np.exp(-4*self.regret)))[:,None,None]
+            self.level_step += np.where(err_step>.9,.85,.25)[:,None,None]*d
+            self.branch = self.pred.copy()
+            self.pred = weight*self.branch+(1-weight)*self.level_step
 
 
 def fuse(ref,top,read_second,q):

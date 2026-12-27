@@ -1,0 +1,140 @@
+{
+  "102000": {
+    "same_lane": {
+      "total": 1971,
+      "fixed_wrong": 1572,
+      "on_rnn_list": 1578
+    },
+    "rnn_": {
+      "common": 1670,
+      "other_errors": 209,
+      "full_errors": 195,
+      "different_queries": 466,
+      "different_predictions": 196,
+      "ci": [
+        0.03229166666666667,
+        0.0640625
+      ]
+    },
+    "rnn_qw": {
+      "common": 1750,
+      "other_errors": 209,
+      "full_errors": 209,
+      "different_queries": 0,
+      "different_predictions": 0,
+      "ci": [
+        0.017708333333333333,
+        0.03854166666666667
+      ]
+    },
+    "rnn_wr": {
+      "common": 1896,
+      "other_errors": 243,
+      "full_errors": 245,
+      "different_queries": 284,
+      "different_predictions": 40,
+      "ci": [
+        -0.0046875,
+        0.008854166666666666
+      ]
+    },
+    "rnn_qr": {
+      "common": 1816,
+      "other_errors": 233,
+      "full_errors": 221,
+      "different_queries": 248,
+      "different_predictions": 170,
+      "ci": [
+        0.0005143229166666726,
+        0.023958333333333335
+      ]
+    },
+    "step_qwr": {
+      "common": 1821,
+      "other_errors": 179,
+      "full_errors": 203,
+      "different_queries": 226,
+      "different_predictions": 140,
+      "ci": [
+        -0.03697916666666667,
+        -0.011458333333333333
+      ]
+    }
+  },
+  "105000": {
+    "same_lane": {
+      "total": 494,
+      "fixed_wrong": 401,
+      "on_rnn_list": 391
+    },
+    "rnn_": {
+      "common": 1668,
+      "other_errors": 391,
+      "full_errors": 380,
+      "different_queries": 358,
+      "different_predictions": 324,
+      "ci": [
+        -0.0010416666666666667,
+        0.0328125
+      ]
+    },
+    "rnn_qw": {
+      "common": 1731,
+      "other_errors": 405,
+      "full_errors": 405,
+      "different_queries": 0,
+      "different_predictions": 0,
+      "ci": [
+        -0.003125,
+        0.0140625
+      ]
+    },
+    "rnn_wr": {
+      "common": 1867,
+      "other_errors": 466,
+      "full_errors": 466,
+      "different_queries": 264,
+      "different_predictions": 108,
+      "ci": [
+        -0.008333333333333333,
+        0.015625
+      ]
+    },
+    "rnn_qr": {
+      "common": 1815,
+      "other_errors": 444,
+      "full_errors": 435,
+      "different_queries": 186,
+      "different_predictions": 278,
+      "ci": [
+        -0.0078125,
+        0.021354166666666667
+      ]
+    },
+    "step_qwr": {
+      "common": 1762,
+      "other_errors": 449,
+      "full_errors": 419,
+      "different_queries": 250,
+      "different_predictions": 277,
+      "ci": [
+        0.0067708333333333336,
+        0.040625
+      ]
+    }
+  },
+  "108000": {
+    "same_lane": {
+      "total": 2011,
+      "fixed_wrong": 1601,
+      "on_rnn_list": 1598
+    }
+  },
+  "111000": {
+    "same_lane": {
+      "total": 505,
+      "fixed_wrong": 405,
+      "on_rnn_list": 415
+    }
+  }
+}
