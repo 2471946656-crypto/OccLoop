@@ -1,0 +1,3 @@
+# B20 independent transfer
+
+After both prior tests, freeze the 36% independent coefficient and transpose both surface axes, including the normal components. Use 400 new groups at 221000, and 360 exact-twin groups at 222000. Keep all weights, geometry and selected rule. Primary contrast is exact recovery, paired model minus rule on 221000 with a central 97.5% paired interval. Report the offline top half by margin per method at exactly 50% acceptance. Also report online decisions above the fixed development median without assuming equal coverage. Do not use either selection to claim recovery on twins.

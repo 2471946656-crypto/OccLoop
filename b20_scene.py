@@ -103,13 +103,16 @@ def sample(seed,start,bg,maps,eyes,variant='full'):
     hard = start>=213000
     subtle = start>=217000
     stress = start>=212000
-    twins = start==215000
+    twins = start in (215000,222000)
     surface = surfaces(g,hard,twins)
     if subtle:
         # Common tooling pattern plus independent residuals, no machine-readable marks.
         shared = surfaces(g,True,True)
-        amount = .36 if start==220000 else .50
+        amount = .36 if start in (220000,221000,222000) else .50
         surface = tuple(amount*v+(1-amount)*common for v,common in zip(surface,shared))
+    if start in (221000,222000):
+        surface = tuple(np.swapaxes(v,1,2).copy() for v in surface)
+        surface[2][...,[0,1]] = surface[2][...,[1,0]]
     # Identity permutation is independent of lighting, motion and noise.
     perm = np.random.default_rng(seed+900000).permutation(3)
     if twins:
