@@ -11,7 +11,7 @@ def trajectory(start,index):
     g = np.random.default_rng(start+index//T*T+800000)
     sign = g.choice([-1,1])
     base = g.uniform(31,45)
-    jump = start in (204000,205000) or (start<203000 and g.random()<.3)
+    jump = start in (204000,205000,207000) or (start<203000 and g.random()<.3)
     t = index%T
     if jump:
         return base+sign*(12 if t>=4 else 0)+g.normal(0,.4,T)[t]

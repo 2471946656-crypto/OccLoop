@@ -77,7 +77,7 @@ def run(split):
         writer.writerow(['seed','method','inAngle','outAngle','entry','exit','links','localized','correct','false_new'])
         def add(k,ang,gate,sim,det,cut):
             guess = ang.numpy()
-            res = score(x,y,gate,sim,det,cut,writer,205000,k,guess)
+            res = score(x,y,gate,sim,det,cut,writer,int(str(split).split('_')[0]),k,guess)
             err = np.abs(guess-a[:,None])
             rows[k] = np.stack([res[:,1],err.mean(1)],1)
             stats[k] = dict(localized=int(res[:,0].sum()),correct=int(res[:,1].sum()),
