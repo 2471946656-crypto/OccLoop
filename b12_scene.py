@@ -18,7 +18,7 @@ def sensor(start,n):
     raw = np.stack([crop(5),crop(4)],1).reshape(-1,40,2,3,4,4,3)
     rgb = np.empty((n//40,2,*raw.shape[1:]),dtype='uint8')
     events = []
-    stress = start in (105000,111000)
+    stress = start in (105000,111000,114000)
     for i,seq in enumerate(raw):
         g = np.random.default_rng(420000+start+i)
         phase = g.uniform(0,2*np.pi,(3,3))
@@ -54,7 +54,18 @@ def sensor(start,n):
     np.savez(ROOT/f'events{start}.npz',**dict(zip(['changes','base','jump','glare'],map(np.array,zip(*events)))))
 
 
+def order_rate(index):
+    mode = index//1200
+    late = index%40>=20
+    return .75*int(mode==1 or (mode==2 and not late) or (mode==3 and late))
+
+
 if __name__=='__main__':
+    if '--order' in sys.argv:
+        edge = Path(sys.argv[1]) if sys.argv[1]!='--order' else None
+        generate(edge,ROOT,[(114000,4800)],order_rate=order_rate)
+        sensor(114000,4800)
+        sys.exit(0)
     if '--sensor-only' not in sys.argv:
         generate(Path(sys.argv[1]) if len(sys.argv)>1 else None,ROOT,SPLITS,(105000,111000))
     for split in SPLITS:
