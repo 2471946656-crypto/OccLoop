@@ -1,0 +1,74 @@
+{
+  "robust": {
+    "errors": 67,
+    "part_errors": 139,
+    "ci": [
+      -0.01,
+      0.055
+    ]
+  },
+  "green": {
+    "errors": 414,
+    "part_errors": 972,
+    "ci": [
+      0.55,
+      0.64833
+    ]
+  },
+  "select": {
+    "errors": 54,
+    "part_errors": 109,
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "mean": {
+    "errors": 95,
+    "part_errors": 206,
+    "ci": [
+      0.04,
+      0.09833
+    ]
+  },
+  "only_write": {
+    "errors": 69,
+    "part_errors": 143,
+    "ci": [
+      0.00667,
+      0.045
+    ]
+  },
+  "only_read": {
+    "errors": 77,
+    "part_errors": 164,
+    "ci": [
+      0.015,
+      0.06167
+    ]
+  },
+  "disable_write": {
+    "errors": 81,
+    "part_errors": 172,
+    "ci": [
+      0.02,
+      0.07167
+    ]
+  },
+  "disable_read": {
+    "errors": 62,
+    "part_errors": 129,
+    "ci": [
+      -0.00667,
+      0.03333
+    ]
+  },
+  "learned": {
+    "errors": 354,
+    "part_errors": 820,
+    "ci": [
+      0.44833,
+      0.55002
+    ]
+  }
+}
