@@ -6,7 +6,7 @@ import numpy as np
 from b20_scene import fixture,mapping,surfaces,shade,unit,SQUARE,U,V,D,H,W,SCENE
 
 ROOT = Path('b21')
-SPLITS = [(230000,1000),(231000,300),(232000,600),(233000,600),(234000,600),(235000,600),(236000,600)]
+SPLITS = [(230000,1000),(231000,300),(232000,600),(233000,600),(234000,600),(235000,600),(236000,600),(237000,900),(238000,900),(239000,900)]
 # Equal flash power and symmetric selectable directions. Last four are alternatives.
 LIGHTS = np.array([[-.37,.38,1],[.37,.38,1],[0,.34,1],
                    [-.32,.06,1],[.32,.06,1],[-.32,.68,1],[.32,.68,1]])
@@ -15,10 +15,10 @@ LIGHTS = np.array([[-.37,.38,1],[.37,.38,1],[0,.34,1],
 def episode(seed,start,twin,bg,maps,eye):
     g = np.random.default_rng(seed)
     perm = np.random.default_rng(seed+900000).permutation(3)
-    rotated = start in (233000,234000,236000)
+    rotated = start in (233000,234000,236000,238000,239000)
     private = surfaces(g,True,twin)
     shared = surfaces(g,True,True)
-    a = g.uniform(.28,.5) if start!=234000 else g.uniform(.23,.41)
+    a = g.uniform(.28,.5) if start not in (234000,239000) else g.uniform(.23,.41)
     material = tuple(a*v+(1-a)*q for v,q in zip(private,shared))
     if rotated:
         material = tuple(np.swapaxes(v,1,2).copy() for v in material)
@@ -28,7 +28,7 @@ def episode(seed,start,twin,bg,maps,eye):
     material[2][...,:2] += tilt
     shift = g.uniform(-1,1,(2,3,3))*[2,2,6]
     gain = g.uniform(.64,1.55,(2,2,1))*g.uniform(.88,1.12,(2,2,3))
-    power = g.uniform(.58,1.26) * (1.3 if start==234000 else 1.)
+    power = g.uniform(.58,1.26) * (1.3 if start in (234000,239000) else 1.)
     # Common random numbers for counterfactual exit choices.
     noise = g.normal(0,2.5,(4,2,3,24,24,3))
     frames = bg[[0,1,0,1]+[4,5]*5].copy().reshape(7,2,H,W,3)
