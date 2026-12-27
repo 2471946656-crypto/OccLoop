@@ -1,0 +1,5 @@
+# B21.2 frozen follow-up
+
+After the first two tests train on the same 230000 episodes, reusing their four outcomes. Predict centered true-vs-runner-up score differences with a common value model over reflected station order. Augment confidence and twin detection with within-endpoint resemblance gaps, using only observed frames. Give the classical comparator a development-tuned entry resemblance weight as well. No test-specific choice of matcher or cutoff. Development 231000, reserve 234000 (higher flash power, more shared pattern), new 235000 normal and 236000 transposed. All 600 groups with 120 exact twins.
+
+Primary endpoint is fewer wrong permutations in the released half than enhanced classical on both new normal and transposed splits, require positive lower central 97.5% paired bounds. 234000 stress, 75/100% and fixed median online deployment are additional diagnostics. Same requirements vs expert and fixed on shared matcher before attributing gains to the direction learner. Compare margin and old acceptance on the exact same action and prediction.

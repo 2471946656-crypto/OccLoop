@@ -6,7 +6,7 @@ import numpy as np
 from b20_scene import fixture,mapping,surfaces,shade,unit,SQUARE,U,V,D,H,W,SCENE
 
 ROOT = Path('b21')
-SPLITS = [(230000,1000),(231000,300),(232000,600),(233000,600),(234000,600)]
+SPLITS = [(230000,1000),(231000,300),(232000,600),(233000,600),(234000,600),(235000,600),(236000,600)]
 # Equal flash power and symmetric selectable directions. Last four are alternatives.
 LIGHTS = np.array([[-.37,.38,1],[.37,.38,1],[0,.34,1],
                    [-.32,.06,1],[.32,.06,1],[-.32,.68,1],[.32,.68,1]])
@@ -15,7 +15,7 @@ LIGHTS = np.array([[-.37,.38,1],[.37,.38,1],[0,.34,1],
 def episode(seed,start,twin,bg,maps,eye):
     g = np.random.default_rng(seed)
     perm = np.random.default_rng(seed+900000).permutation(3)
-    rotated = start in (233000,234000)
+    rotated = start in (233000,234000,236000)
     private = surfaces(g,True,twin)
     shared = surfaces(g,True,True)
     a = g.uniform(.28,.5) if start!=234000 else g.uniform(.23,.41)
