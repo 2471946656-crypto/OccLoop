@@ -13,7 +13,7 @@ from b17_eval import assess
 class Drift(unittest.TestCase):
     def test_split(self):
         seen = set()
-        for s,n in SPLITS:
+        for s,n in SPLITS+[(206000,640),(207000,640)]:
             self.assertEqual(n%T,0)
             self.assertFalse(seen.intersection(range(s,s+n)))
             seen.update(range(s,s+n))
@@ -23,9 +23,9 @@ class Drift(unittest.TestCase):
                 first = f['frames'][0]
                 for j,index in enumerate([1,0,5,4]):
                     np.testing.assert_array_equal(regions(first[index]),x[0,j//2,j%2])
-            if s==203000:
+            if s in (203000,206000):
                 np.testing.assert_allclose(np.abs(np.diff(a.reshape(-1,T))),2.6)
-            if s==204000:
+            if s in (204000,207000):
                 self.assertTrue((np.abs(a[4::T]-a[3::T])>9).all())
 
     def test_causal(self):
@@ -66,7 +66,9 @@ class Drift(unittest.TestCase):
                     np.testing.assert_array_equal(cond[:,:,:6],f['conditions'][:,:,:6])
 
     def test_reports(self):
-        for path in ROOT.glob('[0-9]*.csv'):
+        paths = list(ROOT.glob('[0-9]*.csv'))
+        self.assertEqual(len(paths),9)
+        for path in paths:
             s = path.stem
             _,y,a = load(s)
             stats = json.loads(path.with_suffix('.json').read_text())['counts']
