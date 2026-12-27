@@ -11,10 +11,10 @@ TEST = (260000,261000,262000)
 N,R = 600,4
 
 
-def render(edge,root=ROOT,splits=TEST):
+def render(edge,root=ROOT,splits=TEST,profiles=(237000,238000,239000)):
     bg,q,eye = fixture(edge)
     maps = mapping(q)
-    for s,p in zip(splits,(237000,238000,239000)):
+    for s,p in zip(splits,profiles):
         twins = np.random.default_rng(s+710000).permutation(N)<N//5
         for r in range(R):
             path = root/f'patch{s}_{r}.npz'
