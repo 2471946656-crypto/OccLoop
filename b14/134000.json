@@ -1,0 +1,412 @@
+{
+  "rule": "four_length",
+  "dev": {
+    "rnn_none": 436,
+    "rnn_fixed": 351,
+    "rnn_slow": 338,
+    "rnn_reset": 337,
+    "rnn_trust": 343,
+    "rnn_length": 348,
+    "rnn_gated": 351,
+    "step_none": 476,
+    "step_fixed": 384,
+    "step_slow": 379,
+    "step_reset": 381,
+    "step_trust": 386,
+    "step_length": 375,
+    "step_gated": 384,
+    "six_none": 443,
+    "six_fixed": 359,
+    "six_slow": 353,
+    "six_reset": 359,
+    "six_trust": 363,
+    "six_length": 357,
+    "six_gated": 362,
+    "four_none": 427,
+    "four_fixed": 338,
+    "four_slow": 343,
+    "four_reset": 341,
+    "four_trust": 341,
+    "four_length": 337,
+    "four_gated": 340
+  },
+  "none": {
+    "control": {
+      "wrong": [
+        149,
+        141,
+        148
+      ],
+      "changed": 289,
+      "all_changed": 463,
+      "early": 51
+    },
+    "multi": {
+      "wrong": [
+        245,
+        236,
+        244
+      ],
+      "changed": 480,
+      "all_changed": 693,
+      "early": 77
+    },
+    "ci": [
+      0.004166666666666667,
+      0.030729166666666665
+    ]
+  },
+  "fixed": {
+    "control": {
+      "wrong": [
+        120,
+        131,
+        142
+      ],
+      "changed": 273,
+      "all_changed": 403,
+      "early": 53
+    },
+    "multi": {
+      "wrong": [
+        204,
+        216,
+        238
+      ],
+      "changed": 454,
+      "all_changed": 635,
+      "early": 83
+    },
+    "ci": [
+      -0.003125,
+      0.010416666666666666
+    ]
+  },
+  "slow": {
+    "control": {
+      "wrong": [
+        122,
+        128,
+        150
+      ],
+      "changed": 278,
+      "all_changed": 408,
+      "early": 60
+    },
+    "multi": {
+      "wrong": [
+        194,
+        219,
+        232
+      ],
+      "changed": 451,
+      "all_changed": 632,
+      "early": 85
+    },
+    "ci": [
+      -0.005208333333333333,
+      0.009895833333333333
+    ]
+  },
+  "reset": {
+    "control": {
+      "wrong": [
+        123,
+        128,
+        143
+      ],
+      "changed": 271,
+      "all_changed": 401,
+      "early": 54
+    },
+    "multi": {
+      "wrong": [
+        200,
+        220,
+        238
+      ],
+      "changed": 458,
+      "all_changed": 641,
+      "early": 84
+    },
+    "ci": [
+      -0.0015625,
+      0.013541666666666667
+    ]
+  },
+  "trust": {
+    "control": {
+      "wrong": [
+        124,
+        130,
+        144
+      ],
+      "changed": 274,
+      "all_changed": 409,
+      "early": 52
+    },
+    "multi": {
+      "wrong": [
+        206,
+        219,
+        238
+      ],
+      "changed": 457,
+      "all_changed": 643,
+      "early": 83
+    },
+    "ci": [
+      -0.0026041666666666665,
+      0.013541666666666667
+    ]
+  },
+  "length": {
+    "control": {
+      "wrong": [
+        123,
+        129,
+        143
+      ],
+      "changed": 272,
+      "all_changed": 399,
+      "early": 51
+    },
+    "multi": {
+      "wrong": [
+        203,
+        221,
+        234
+      ],
+      "changed": 455,
+      "all_changed": 637,
+      "early": 84
+    },
+    "ci": [
+      -0.003125,
+      0.011458333333333333
+    ]
+  },
+  "gated": {
+    "control": {
+      "wrong": [
+        118,
+        132,
+        143
+      ],
+      "changed": 275,
+      "all_changed": 408,
+      "early": 50
+    },
+    "multi": {
+      "wrong": [
+        207,
+        219,
+        236
+      ],
+      "changed": 455,
+      "all_changed": 643,
+      "early": 81
+    },
+    "ci": [
+      -0.0046875,
+      0.0140625
+    ]
+  },
+  "four_length": {
+    "control": {
+      "wrong": [
+        140,
+        138,
+        156
+      ],
+      "changed": 294,
+      "all_changed": 450,
+      "early": 64
+    },
+    "multi": {
+      "wrong": [
+        208,
+        224,
+        221
+      ],
+      "changed": 445,
+      "all_changed": 628,
+      "early": 84
+    },
+    "ci": [
+      -0.0203125,
+      0.01875
+    ]
+  },
+  "cf1": {
+    "control": {
+      "wrong": [
+        118,
+        124,
+        141
+      ],
+      "changed": 265,
+      "all_changed": 396,
+      "early": 54
+    },
+    "multi": {
+      "wrong": [
+        201,
+        215,
+        236
+      ],
+      "changed": 451,
+      "all_changed": 639,
+      "early": 86
+    },
+    "actions": [
+      784,
+      2591,
+      135
+    ],
+    "ci": [
+      -0.003125,
+      0.008333333333333333
+    ]
+  },
+  "four_cf1": {
+    "control": {
+      "wrong": [
+        143,
+        137,
+        148
+      ],
+      "changed": 285,
+      "all_changed": 449,
+      "early": 68
+    },
+    "multi": {
+      "wrong": [
+        211,
+        226,
+        219
+      ],
+      "changed": 445,
+      "all_changed": 632,
+      "early": 88
+    },
+    "ci": [
+      -0.020833333333333332,
+      0.01875
+    ]
+  },
+  "cf3": {
+    "control": {
+      "wrong": [
+        118,
+        129,
+        143
+      ],
+      "changed": 272,
+      "all_changed": 403,
+      "early": 62
+    },
+    "multi": {
+      "wrong": [
+        195,
+        210,
+        237
+      ],
+      "changed": 447,
+      "all_changed": 629,
+      "early": 88
+    },
+    "actions": [
+      1076,
+      2355,
+      79
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "four_cf3": {
+    "control": {
+      "wrong": [
+        137,
+        139,
+        148
+      ],
+      "changed": 287,
+      "all_changed": 449,
+      "early": 75
+    },
+    "multi": {
+      "wrong": [
+        206,
+        233,
+        219
+      ],
+      "changed": 452,
+      "all_changed": 634,
+      "early": 92
+    },
+    "ci": [
+      -0.0171875,
+      0.022916666666666665
+    ]
+  },
+  "cf6": {
+    "control": {
+      "wrong": [
+        119,
+        127,
+        140
+      ],
+      "changed": 267,
+      "all_changed": 401,
+      "early": 57
+    },
+    "multi": {
+      "wrong": [
+        202,
+        215,
+        236
+      ],
+      "changed": 451,
+      "all_changed": 636,
+      "early": 88
+    },
+    "actions": [
+      702,
+      2587,
+      221
+    ],
+    "ci": [
+      -0.003125,
+      0.007291666666666667
+    ]
+  },
+  "four_cf6": {
+    "control": {
+      "wrong": [
+        147,
+        138,
+        149
+      ],
+      "changed": 287,
+      "all_changed": 451,
+      "early": 68
+    },
+    "multi": {
+      "wrong": [
+        207,
+        228,
+        221
+      ],
+      "changed": 449,
+      "all_changed": 635,
+      "early": 89
+    },
+    "ci": [
+      -0.01875,
+      0.020833333333333332
+    ]
+  }
+}
