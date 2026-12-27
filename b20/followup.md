@@ -1,0 +1,5 @@
+# Paired surface follow-up B20.2
+
+After the first test, add shared machining texture, stronger highlights and greater surface displacement. 217000 training (720), 218000 development (240), 219000 (400, 50% independent coefficient) and 220000 (400, 36% independent coefficient) held out. These coefficients are linear mixing weights, not variance fractions. Also test transfer to reserved 214000 and replay the 215000 twin control. Do not select post hoc across these domains.
+
+Primary endpoint is exact permutation accuracy of paired supervision versus a development-selected 80-configuration rule on 219000 and 220000. Require positive lower central 97.5% paired intervals on both. Compare with same architecture trained without reflection targets, equal weighting, top only, one flash, first-generation model and specular-disabled image references. Fit raw confidence margin cutoffs at development 20th percentile. Report actual acceptance and errors, never assume matched test coverage. No oracle image or object seed enters inference.

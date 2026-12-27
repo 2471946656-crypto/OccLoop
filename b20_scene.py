@@ -1,5 +1,6 @@
 """B20. Synchronous V003 fixture images with a custom metallic face shader."""
 import sys
+import itertools
 from pathlib import Path
 import cv2
 import numpy as np
@@ -99,24 +100,36 @@ def mapping(quads):
 
 def sample(seed,start,bg,maps,eyes,variant='full'):
     g = np.random.default_rng(seed)
-    hard = start in (213000,214000,215000,216000,217000)
+    hard = start>=213000
+    subtle = start>=217000
     stress = start>=212000
     twins = start==215000
     surface = surfaces(g,hard,twins)
+    if subtle:
+        # Common tooling pattern plus independent residuals, no machine-readable marks.
+        shared = surfaces(g,True,True)
+        amount = .36 if start==220000 else .50
+        surface = tuple(amount*v+(1-amount)*common for v,common in zip(surface,shared))
     # Identity permutation is independent of lighting, motion and noise.
     perm = np.random.default_rng(seed+900000).permutation(3)
     if twins:
-        perm = np.array(list(__import__('itertools').permutations(range(3))))[(seed-start)%6]
+        perm = np.array(list(itertools.permutations(range(3))))[(seed-start)%6]
     frames = np.repeat(bg[[0,1,4,5]].reshape(2,1,2,H,W,3),2,axis=1)
     meta = []
     clean = []
     for t in range(2):
         ids = np.arange(3) if t==0 else perm
         lim = 1.25 if hard else .55
+        if subtle:
+            lim = 2.0
         shift = g.uniform(-1,1,(3,3))*[lim,lim,lim*3]
         for flash in range(2):
             light = unit(np.array([g.uniform(-.32,.32),g.uniform(-.26,.88),1.]))
             energy = g.uniform(.14,.75) if stress else g.uniform(.08,.47)
+            if subtle:
+                energy *= 1.65
+            if variant=='off':
+                energy = 0
             if variant=='low':
                 energy *= .08
             for j in range(2):
@@ -156,7 +169,11 @@ def render(start,n,edge=None,variant='full'):
     rows = [sample(s,start,bg,maps,eye,variant) for s in range(start,start+n)]
     frames,ids,clean,meta = map(np.array,zip(*rows))
     tag = str(start) if variant=='full' else f'{start}_{variant}'
-    np.savez_compressed(ROOT/f'{tag}.npz',frames=frames,covered=bg[2:4],quads=q,eye=eye,
+    unlit = {}
+    if start>=217000:
+        raw = np.stack([sample(s,start,bg,maps,eye,'off')[0] for s in range(start,start+n)])
+        unlit['reference'] = patches(raw,q)
+    np.savez_compressed(ROOT/f'{tag}.npz',**unlit,frames=frames,covered=bg[2:4],quads=q,eye=eye,
                         perm=ids,clean=clean,light=meta,patches=patches(frames,q),xml=SCENE)
     print(tag,flush=True)
 
