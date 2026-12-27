@@ -1,0 +1,58 @@
+{
+  "rule": {
+    "errors": 18,
+    "part_errors": 38,
+    "ci": [
+      0.01333,
+      0.04167
+    ]
+  },
+  "learned": {
+    "errors": 2,
+    "part_errors": 4,
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "uniform": {
+    "errors": 9,
+    "part_errors": 19,
+    "ci": [
+      0.00333,
+      0.02333
+    ]
+  },
+  "entry": {
+    "errors": 2,
+    "part_errors": 4,
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "exit": {
+    "errors": 3,
+    "part_errors": 7,
+    "ci": [
+      0.0,
+      0.00667
+    ]
+  },
+  "disable_entry": {
+    "errors": 3,
+    "part_errors": 7,
+    "ci": [
+      0.0,
+      0.00667
+    ]
+  },
+  "disable_exit": {
+    "errors": 2,
+    "part_errors": 4,
+    "ci": [
+      0.0,
+      0.0
+    ]
+  }
+}
