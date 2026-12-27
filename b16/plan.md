@@ -1,0 +1,5 @@
+# B16 frozen protocol
+
+Train on fresh warm and green synthetic parts (160000–160799), develop only on 161000–161199. No target images for development. Freeze all learned weights and rule parameters before scoring unseen blue directional surfaces (162000–162499) and violet correlated batch textures (163000–163499), with camera and lighting shifts. Reserve 164000–164499 for follow-up. Use the same V003-calibrated cameras and full RGB inputs. No exact object centers at inference. Count any group with a missing part or top-view center error above five pixels at either endpoint as failed, even with correct assignment.
+
+Test all-group error reduction vs development-selected rotation-aware traditional matching and vs disabling the learned write weights, both domains separately. Require positive lower bounds in all four paired 98.75% percentile bootstrap intervals (10000 draws each). Report localization, conditional matching, fixed B15 positions and no-rejection totals. Only simulated cross-domain claims.
