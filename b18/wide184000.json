@@ -1,0 +1,126 @@
+{
+  "counts": {
+    "constant": {
+      "localized": 45,
+      "correct": 39,
+      "false_new": 6
+    },
+    "known": {
+      "localized": 347,
+      "correct": 304,
+      "false_new": 40
+    },
+    "wide18": {
+      "localized": 148,
+      "correct": 136,
+      "false_new": 11
+    },
+    "shuffle18": {
+      "localized": 0,
+      "correct": 0,
+      "false_new": 0
+    },
+    "hybrid18": {
+      "localized": 347,
+      "correct": 317,
+      "false_new": 29
+    },
+    "rgb18": {
+      "localized": 148,
+      "correct": 130,
+      "false_new": 17
+    },
+    "delta18": {
+      "localized": 198,
+      "correct": 178,
+      "false_new": 19
+    },
+    "wide19": {
+      "localized": 83,
+      "correct": 72,
+      "false_new": 9
+    },
+    "shuffle19": {
+      "localized": 0,
+      "correct": 0,
+      "false_new": 0
+    },
+    "hybrid19": {
+      "localized": 347,
+      "correct": 316,
+      "false_new": 28
+    },
+    "rgb19": {
+      "localized": 83,
+      "correct": 68,
+      "false_new": 14
+    },
+    "delta19": {
+      "localized": 204,
+      "correct": 182,
+      "false_new": 22
+    },
+    "wide20": {
+      "localized": 137,
+      "correct": 124,
+      "false_new": 12
+    },
+    "shuffle20": {
+      "localized": 0,
+      "correct": 0,
+      "false_new": 0
+    },
+    "hybrid20": {
+      "localized": 347,
+      "correct": 318,
+      "false_new": 28
+    },
+    "rgb20": {
+      "localized": 137,
+      "correct": 118,
+      "false_new": 18
+    },
+    "delta20": {
+      "localized": 207,
+      "correct": 188,
+      "false_new": 18
+    }
+  },
+  "paired": {
+    "wide-known": [
+      -0.48333333333333334,
+      -0.5416666666666666,
+      -0.4241666666666667
+    ],
+    "wide-constant": [
+      0.17916666666666664,
+      0.14,
+      0.21916666666666665
+    ],
+    "wide-shuffle": [
+      0.2766666666666666,
+      0.2349895833333333,
+      0.31916666666666665
+    ],
+    "wide-delta": [
+      -0.18,
+      -0.23083333333333336,
+      -0.12833333333333335
+    ],
+    "wide-rgb": [
+      0.013333333333333332,
+      0.0008333333333333326,
+      0.0275
+    ],
+    "hybrid-known": [
+      0.0325,
+      0.0125,
+      0.05416666666666666
+    ],
+    "hybrid-wide": [
+      0.5158333333333334,
+      0.46,
+      0.5691770833333339
+    ]
+  }
+}
