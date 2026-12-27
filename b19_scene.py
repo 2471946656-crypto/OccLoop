@@ -48,6 +48,9 @@ def render(start,n,edge=None,variant='full'):
             shine = env.uniform(.02,.94 if hard else .52,(3,6))
             if variant=='matte':
                 shine[:] = .03
+            if variant=='aug':
+                gain = np.clip(1+(gain-1)*1.65,.43,1.65)
+                shine = np.minimum(shine*1.8,.96)
             if variant=='unity':
                 gain[:] = 1.
             conditions.append(np.concatenate([shine,gain.reshape(3,6)],axis=1))

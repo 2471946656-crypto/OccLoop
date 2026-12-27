@@ -1,0 +1,3 @@
+# B19.2 exploratory follow-up
+
+After the first two tests, learn a Bayesian/GRU mixture using the original frozen GRU, a new candidate gate and an identity embedding trained on matched source rerenders. free removes the embedding agreement loss but shares data, architecture and seeds. Models and strengthened rule tune only on 202000 and its augmented counterpart. Include original online rule and loop. Freeze before 205000 evaluation. No selection between base and variants. Compare recovery and pose by 50 independent trajectory blocks. Record removal of angle drift, background tint, material variation or exposure variation relative to full. Same geometry and IDs across paired variants. This is a follow-up under the same family of disturbances, not an independent site.
