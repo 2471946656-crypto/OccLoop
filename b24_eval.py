@@ -52,7 +52,7 @@ def diagnose(ok,g,p,a):
     order = np.argsort(predicted)
     return dict(pair_win=pair_score.mean(),mixed=mixed.sum().item(),
                 unstable=((n>0)&(n<R)).mean(),always_right=(n==R).mean(),
-                lucky=((n==1)&ok[0,i,a]).mean(),predicted=predicted.mean(),
+                lucky=((n==1)&ok[0,i,a]).mean(),predicted=float(predicted.mean()),
                 disagreement=disagree.mean(),low=disagree[order[:N//2]].mean(),
                 high=disagree[order[N//2:]].mean())
 
