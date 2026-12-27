@@ -1,0 +1,3 @@
+# B18.3 equal calibration follow-up
+
+New 400-episode 190000 neutral and 191000 colored moving backgrounds, both with two elevated objects and 46–52 degree cameras. Post-hoc design after B18.2, frozen before these two tests. Reuse the B18.2 calibrated baseline and temporal MLPs, train admission from reprojection residual, color discrepancy and observed areas. Primary exploratory comparison is pose minus known with positive lower paired 97.5% bounds required on both. Compare with geometry admission and learned links (hybrid), swapped overview, +5 degree miscalibration and learned admission with rule association. This version explicitly requires geometry.
