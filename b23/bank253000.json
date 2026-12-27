@@ -1,0 +1,388 @@
+{
+  "counts": {
+    "uniform": {
+      "counts": [
+        0,
+        900,
+        0
+      ],
+      "forced_extra": 0,
+      "retained": 0,
+      "wrong": 234,
+      "released_wrong": 15,
+      "twins_released": 7,
+      "repairs": 0,
+      "damage": 0,
+      "save_net": 0,
+      "second_net": 0
+    },
+    "credit": {
+      "counts": [
+        102,
+        696,
+        102
+      ],
+      "forced_extra": 11,
+      "retained": 0,
+      "wrong": 235,
+      "released_wrong": 16,
+      "twins_released": 6,
+      "repairs": 2,
+      "damage": 3,
+      "save_net": -1,
+      "second_net": 0
+    },
+    "value23": {
+      "counts": [
+        144,
+        612,
+        144
+      ],
+      "forced_extra": 26,
+      "retained": 6,
+      "wrong": 226,
+      "released_wrong": 13,
+      "twins_released": 5,
+      "repairs": 22,
+      "damage": 14,
+      "save_net": 1,
+      "second_net": 7
+    },
+    "write23": {
+      "counts": [
+        144,
+        612,
+        144
+      ],
+      "forced_extra": 26,
+      "retained": 0,
+      "wrong": 226,
+      "released_wrong": 13,
+      "twins_released": 5,
+      "repairs": 22,
+      "damage": 14,
+      "save_net": 1,
+      "second_net": 7
+    },
+    "oldlight23": {
+      "counts": [
+        144,
+        612,
+        144
+      ],
+      "forced_extra": 26,
+      "retained": 0,
+      "wrong": 223,
+      "released_wrong": 13,
+      "twins_released": 6,
+      "repairs": 23,
+      "damage": 12,
+      "save_net": 1,
+      "second_net": 10
+    },
+    "reroute23": {
+      "counts": [
+        102,
+        696,
+        102
+      ],
+      "forced_extra": 11,
+      "retained": 0,
+      "wrong": 238,
+      "released_wrong": 17,
+      "twins_released": 6,
+      "repairs": 1,
+      "damage": 5,
+      "save_net": -1,
+      "second_net": -3
+    },
+    "value24": {
+      "counts": [
+        142,
+        616,
+        142
+      ],
+      "forced_extra": 24,
+      "retained": 12,
+      "wrong": 227,
+      "released_wrong": 16,
+      "twins_released": 8,
+      "repairs": 19,
+      "damage": 12,
+      "save_net": 2,
+      "second_net": 5
+    },
+    "write24": {
+      "counts": [
+        142,
+        616,
+        142
+      ],
+      "forced_extra": 24,
+      "retained": 0,
+      "wrong": 227,
+      "released_wrong": 16,
+      "twins_released": 8,
+      "repairs": 19,
+      "damage": 12,
+      "save_net": 2,
+      "second_net": 5
+    },
+    "oldlight24": {
+      "counts": [
+        142,
+        616,
+        142
+      ],
+      "forced_extra": 24,
+      "retained": 0,
+      "wrong": 225,
+      "released_wrong": 15,
+      "twins_released": 8,
+      "repairs": 21,
+      "damage": 12,
+      "save_net": 2,
+      "second_net": 7
+    },
+    "reroute24": {
+      "counts": [
+        102,
+        696,
+        102
+      ],
+      "forced_extra": 11,
+      "retained": 0,
+      "wrong": 237,
+      "released_wrong": 17,
+      "twins_released": 6,
+      "repairs": 1,
+      "damage": 4,
+      "save_net": -1,
+      "second_net": -2
+    },
+    "value25": {
+      "counts": [
+        132,
+        636,
+        132
+      ],
+      "forced_extra": 31,
+      "retained": 12,
+      "wrong": 231,
+      "released_wrong": 11,
+      "twins_released": 4,
+      "repairs": 16,
+      "damage": 13,
+      "save_net": 0,
+      "second_net": 3
+    },
+    "write25": {
+      "counts": [
+        132,
+        636,
+        132
+      ],
+      "forced_extra": 31,
+      "retained": 0,
+      "wrong": 231,
+      "released_wrong": 11,
+      "twins_released": 4,
+      "repairs": 16,
+      "damage": 13,
+      "save_net": 0,
+      "second_net": 3
+    },
+    "oldlight25": {
+      "counts": [
+        132,
+        636,
+        132
+      ],
+      "forced_extra": 31,
+      "retained": 0,
+      "wrong": 228,
+      "released_wrong": 14,
+      "twins_released": 6,
+      "repairs": 19,
+      "damage": 13,
+      "save_net": 0,
+      "second_net": 6
+    },
+    "reroute25": {
+      "counts": [
+        102,
+        696,
+        102
+      ],
+      "forced_extra": 11,
+      "retained": 0,
+      "wrong": 237,
+      "released_wrong": 18,
+      "twins_released": 7,
+      "repairs": 1,
+      "damage": 4,
+      "save_net": -1,
+      "second_net": -2
+    }
+  },
+  "summary": {
+    "value": {
+      "counts": [
+        139.33333333333334,
+        621.3333333333334,
+        139.33333333333334
+      ],
+      "forced_extra": 27.0,
+      "retained": 10.0,
+      "wrong": 228.0,
+      "released_wrong": 13.333333333333334,
+      "twins_released": 5.666666666666667,
+      "repairs": 19.0,
+      "damage": 13.0,
+      "save_net": 1.0,
+      "second_net": 5.0
+    },
+    "uniform": {
+      "counts": [
+        0.0,
+        900.0,
+        0.0
+      ],
+      "forced_extra": 0.0,
+      "retained": 0.0,
+      "wrong": 234.0,
+      "released_wrong": 15.0,
+      "twins_released": 7.0,
+      "repairs": 0.0,
+      "damage": 0.0,
+      "save_net": 0.0,
+      "second_net": 0.0
+    },
+    "credit": {
+      "counts": [
+        102.0,
+        696.0,
+        102.0
+      ],
+      "forced_extra": 11.0,
+      "retained": 0.0,
+      "wrong": 235.0,
+      "released_wrong": 16.0,
+      "twins_released": 6.0,
+      "repairs": 2.0,
+      "damage": 3.0,
+      "save_net": -1.0,
+      "second_net": 0.0
+    },
+    "write": {
+      "counts": [
+        139.33333333333334,
+        621.3333333333334,
+        139.33333333333334
+      ],
+      "forced_extra": 27.0,
+      "retained": 0.0,
+      "wrong": 228.0,
+      "released_wrong": 13.333333333333334,
+      "twins_released": 5.666666666666667,
+      "repairs": 19.0,
+      "damage": 13.0,
+      "save_net": 1.0,
+      "second_net": 5.0
+    },
+    "oldlight": {
+      "counts": [
+        139.33333333333334,
+        621.3333333333334,
+        139.33333333333334
+      ],
+      "forced_extra": 27.0,
+      "retained": 0.0,
+      "wrong": 225.33333333333334,
+      "released_wrong": 14.0,
+      "twins_released": 6.666666666666667,
+      "repairs": 21.0,
+      "damage": 12.333333333333334,
+      "save_net": 1.0,
+      "second_net": 7.666666666666667
+    },
+    "reroute": {
+      "counts": [
+        102.0,
+        696.0,
+        102.0
+      ],
+      "forced_extra": 11.0,
+      "retained": 0.0,
+      "wrong": 237.33333333333334,
+      "released_wrong": 17.333333333333332,
+      "twins_released": 6.333333333333333,
+      "repairs": 1.0,
+      "damage": 4.333333333333333,
+      "save_net": -1.0,
+      "second_net": -2.3333333333333335
+    }
+  },
+  "contrasts": {
+    "uniform": [
+      [
+        0.0066666666666666645,
+        -0.005925925925925933,
+        0.019263888888889164
+      ],
+      [
+        0.0037037037037037034,
+        -0.007407407407407408,
+        0.014814814814814814
+      ]
+    ],
+    "credit": [
+      [
+        0.007777777777777775,
+        -0.00592592592592593,
+        0.021486111111111386
+      ],
+      [
+        0.0059259259259259265,
+        -0.0059259259259259265,
+        0.017777777777777778
+      ]
+    ],
+    "write": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "oldlight": [
+      [
+        -0.00296296296296296,
+        -0.014074074074074064,
+        0.008518518518518526
+      ],
+      [
+        0.0014814814814814814,
+        0.0,
+        0.003703703703703704
+      ]
+    ],
+    "reroute": [
+      [
+        0.010370370370370374,
+        -0.002226851851851861,
+        0.02296296296296296
+      ],
+      [
+        0.00888888888888889,
+        -2.312964634635743e-19,
+        0.019259259259259264
+      ]
+    ]
+  }
+}
