@@ -1,0 +1,443 @@
+[
+  {
+    "counts": {
+      "previous": {
+        "correct": 658,
+        "repair": 177,
+        "damage": 42,
+        "released_wrong": 28,
+        "selected_twins": 6,
+        "actions": [
+          317,
+          320,
+          136,
+          127
+        ]
+      },
+      "fixed": {
+        "correct": 658,
+        "repair": 183,
+        "damage": 48,
+        "released_wrong": 28,
+        "selected_twins": 10,
+        "actions": [
+          0,
+          0,
+          0,
+          900
+        ]
+      },
+      "value23": {
+        "correct": 673,
+        "repair": 195,
+        "damage": 45,
+        "released_wrong": 19,
+        "selected_twins": 5,
+        "actions": [
+          63,
+          55,
+          395,
+          387
+        ]
+      },
+      "repair23": {
+        "correct": 667,
+        "repair": 190,
+        "damage": 46,
+        "released_wrong": 24,
+        "selected_twins": 5,
+        "actions": [
+          73,
+          69,
+          375,
+          383
+        ]
+      },
+      "value24": {
+        "correct": 668,
+        "repair": 188,
+        "damage": 43,
+        "released_wrong": 21,
+        "selected_twins": 6,
+        "actions": [
+          28,
+          40,
+          426,
+          406
+        ]
+      },
+      "repair24": {
+        "correct": 663,
+        "repair": 186,
+        "damage": 46,
+        "released_wrong": 21,
+        "selected_twins": 6,
+        "actions": [
+          26,
+          42,
+          426,
+          406
+        ]
+      },
+      "value25": {
+        "correct": 669,
+        "repair": 189,
+        "damage": 43,
+        "released_wrong": 21,
+        "selected_twins": 5,
+        "actions": [
+          9,
+          12,
+          451,
+          428
+        ]
+      },
+      "repair25": {
+        "correct": 665,
+        "repair": 189,
+        "damage": 47,
+        "released_wrong": 21,
+        "selected_twins": 5,
+        "actions": [
+          3,
+          1,
+          453,
+          443
+        ]
+      },
+      "rule": {
+        "correct": 630,
+        "repair": 188,
+        "damage": 81,
+        "released_wrong": 36,
+        "selected_twins": 13,
+        "actions": [
+          286,
+          301,
+          167,
+          146
+        ]
+      }
+    },
+    "contrasts": {
+      "previous": [
+        [
+          0.013333333333333336,
+          -0.009629629629629616,
+          0.0362962962962963
+        ],
+        [
+          0.017037037037037035,
+          0.002962962962962962,
+          0.031851851851851846
+        ]
+      ],
+      "fixed": [
+        [
+          0.013333333333333332,
+          -0.005189814814814813,
+          0.030740740740740742
+        ],
+        [
+          0.017037037037037035,
+          -0.0037037037037037043,
+          0.03925925925925926
+        ]
+      ],
+      "repair": [
+        [
+          0.005555555555555553,
+          -7.401486830834377e-18,
+          0.01074074074074074
+        ],
+        [
+          0.0037037037037037034,
+          0.0,
+          0.00814814814814815
+        ]
+      ],
+      "rule": [
+        [
+          0.04444444444444444,
+          0.010370370370370382,
+          0.07888888888888888
+        ],
+        [
+          0.034814814814814826,
+          0.004444444444444449,
+          0.06444444444444444
+        ]
+      ]
+    },
+    "diagnostics": {
+      "23": {
+        "repair": {
+          "auc": 0.777420376977296,
+          "conditional": 0.7252454804074516,
+          "brier": 0.12612205743789673,
+          "prevalence": 0.1780555546283722
+        },
+        "damage": {
+          "auc": 0.7107038085258786,
+          "conditional": 0.8510478653886556,
+          "brier": 0.04942626133561134,
+          "prevalence": 0.053611110895872116
+        },
+        "recoverable": 0.9465526345042241,
+        "recoverable_when_wrong": 0.9253731343283582,
+        "oracle_correct": 771,
+        "pre_correct": 523,
+        "recoverable_wrong_n": 201,
+        "wrong_n": 377
+      },
+      "24": {
+        "repair": {
+          "auc": 0.775690020503828,
+          "conditional": 0.7346202498618976,
+          "brier": 0.1276090294122696,
+          "prevalence": 0.1780555546283722
+        },
+        "damage": {
+          "auc": 0.7135705063181411,
+          "conditional": 0.8518554897996491,
+          "brier": 0.04931227117776871,
+          "prevalence": 0.053611110895872116
+        },
+        "recoverable": 0.9456841929746554,
+        "recoverable_when_wrong": 0.920737222976029,
+        "oracle_correct": 771,
+        "pre_correct": 523,
+        "recoverable_wrong_n": 201,
+        "wrong_n": 377
+      },
+      "25": {
+        "repair": {
+          "auc": 0.776542018084914,
+          "conditional": 0.7211788817573465,
+          "brier": 0.12570618093013763,
+          "prevalence": 0.1780555546283722
+        },
+        "damage": {
+          "auc": 0.7098628091205093,
+          "conditional": 0.849465358096844,
+          "brier": 0.049406345933675766,
+          "prevalence": 0.053611110895872116
+        },
+        "recoverable": 0.9469278012449978,
+        "recoverable_when_wrong": 0.9258254183627318,
+        "oracle_correct": 771,
+        "pre_correct": 523,
+        "recoverable_wrong_n": 201,
+        "wrong_n": 377
+      }
+    }
+  },
+  {
+    "counts": {
+      "previous": {
+        "correct": 665,
+        "repair": 36,
+        "damage": 29,
+        "released_wrong": 22,
+        "selected_twins": 7,
+        "actions": [
+          323,
+          329,
+          124,
+          124
+        ]
+      },
+      "fixed": {
+        "correct": 676,
+        "repair": 48,
+        "damage": 30,
+        "released_wrong": 18,
+        "selected_twins": 6,
+        "actions": [
+          136,
+          127,
+          317,
+          320
+        ]
+      },
+      "value23": {
+        "correct": 668,
+        "repair": 45,
+        "damage": 35,
+        "released_wrong": 20,
+        "selected_twins": 7,
+        "actions": [
+          135,
+          128,
+          318,
+          319
+        ]
+      },
+      "repair23": {
+        "correct": 669,
+        "repair": 48,
+        "damage": 37,
+        "released_wrong": 20,
+        "selected_twins": 7,
+        "actions": [
+          130,
+          148,
+          294,
+          328
+        ]
+      },
+      "value24": {
+        "correct": 670,
+        "repair": 44,
+        "damage": 32,
+        "released_wrong": 18,
+        "selected_twins": 6,
+        "actions": [
+          143,
+          137,
+          306,
+          314
+        ]
+      },
+      "repair24": {
+        "correct": 673,
+        "repair": 48,
+        "damage": 33,
+        "released_wrong": 18,
+        "selected_twins": 7,
+        "actions": [
+          149,
+          114,
+          318,
+          319
+        ]
+      },
+      "value25": {
+        "correct": 670,
+        "repair": 44,
+        "damage": 32,
+        "released_wrong": 20,
+        "selected_twins": 7,
+        "actions": [
+          196,
+          208,
+          249,
+          247
+        ]
+      },
+      "repair25": {
+        "correct": 672,
+        "repair": 45,
+        "damage": 31,
+        "released_wrong": 18,
+        "selected_twins": 6,
+        "actions": [
+          140,
+          123,
+          321,
+          316
+        ]
+      }
+    },
+    "contrasts": {
+      "previous": [
+        [
+          0.004814814814814808,
+          -0.01555555555555556,
+          0.025185185185185175
+        ],
+        [
+          0.0059259259259259265,
+          -0.012592592592592593,
+          0.022962962962962963
+        ]
+      ],
+      "fixed": [
+        [
+          -0.0074074074074074086,
+          -0.0162962962962963,
+          0.000370370370370357
+        ],
+        [
+          -0.0029629629629629637,
+          -0.006666666666666668,
+          0.0
+        ]
+      ],
+      "repair": [
+        [
+          -0.0022222222222222253,
+          -0.008518518518518517,
+          0.005185185185185185
+        ],
+        [
+          -0.0014814814814814818,
+          -0.005185185185185185,
+          0.0014814814814814808
+        ]
+      ]
+    },
+    "diagnostics": {
+      "23": {
+        "repair": {
+          "auc": 0.8426252427184466,
+          "conditional": 0.6603793677204659,
+          "brier": 0.040946733206510544,
+          "prevalence": 0.046296294778585434
+        },
+        "damage": {
+          "auc": 0.8101277139208174,
+          "conditional": 0.9198513800424628,
+          "brier": 0.03091219812631607,
+          "prevalence": 0.03333333507180214
+        },
+        "recoverable": 0.9403851851851852,
+        "recoverable_when_wrong": 0.8296781232951446,
+        "oracle_correct": 728,
+        "pre_correct": 658,
+        "recoverable_wrong_n": 47,
+        "wrong_n": 242
+      },
+      "24": {
+        "repair": {
+          "auc": 0.8362500970873786,
+          "conditional": 0.6575174708818635,
+          "brier": 0.04150477424263954,
+          "prevalence": 0.046296294778585434
+        },
+        "damage": {
+          "auc": 0.7944827586206896,
+          "conditional": 0.902718801604152,
+          "brier": 0.031037557870149612,
+          "prevalence": 0.03333333507180214
+        },
+        "recoverable": 0.9380016460905349,
+        "recoverable_when_wrong": 0.8226950354609929,
+        "oracle_correct": 728,
+        "pre_correct": 658,
+        "recoverable_wrong_n": 47,
+        "wrong_n": 242
+      },
+      "25": {
+        "repair": {
+          "auc": 0.8426283495145631,
+          "conditional": 0.6667154742096506,
+          "brier": 0.040647558867931366,
+          "prevalence": 0.046296294778585434
+        },
+        "damage": {
+          "auc": 0.7998212005108557,
+          "conditional": 0.9122493512620902,
+          "brier": 0.031078245490789413,
+          "prevalence": 0.03333333507180214
+        },
+        "recoverable": 0.9425646090534979,
+        "recoverable_when_wrong": 0.8370976541189307,
+        "oracle_correct": 728,
+        "pre_correct": 658,
+        "recoverable_wrong_n": 47,
+        "wrong_n": 242
+      }
+    }
+  }
+]
