@@ -2,12 +2,12 @@
 from b08_scene import XML,Path,sys,mj,np,adapter
 ROOT = Path('b17')
 W,H = 96,72
-SPLITS = [(170000,1800),(172000,300),(173000,500),(174000,500),(175000,500)]
+SPLITS = [(170000,1800),(172000,300),(173000,500),(174000,500),(175000,500),(176000,500),(177000,500),(178000,500)]
 
 
 def render(start,n,edge=None):
     project,views = adapter(edge)
-    level = max(0,start//1000-172)
+    level = 3 if start>=176000 else max(0,start//1000-172)
     shapes = ['box','cylinder','ellipsoid','capsule']
     xml = XML.split('<body')[0].replace('fovy="36"',f'fovy="{[36,38,40,37][level]}"')
     xml += ''.join(f'<body mocap="true"><geom name="p{i}" type="box" size=".16 .16 .16"/></body>'
@@ -67,10 +67,18 @@ def render(start,n,edge=None):
                         for _ in range(1 if not level else 3):
                             u,v = g.integers([2,2],[90,68])
                             frame[v:v+g.integers(1,4),u:u+g.integers(6,19)] = g.integers(40,220,3)
-                        if level>=2:
+                        if level>=2 and start<176000:
                             u = 74 if not t else 19
                             frame[30:38,u-4:u+4] = [55,180,120]
                     seq.append(frame)
+            if start>=176000:
+                # Different overlay per endpoint with cross-camera parallax.
+                for k in [0,4]:
+                    u,v = g.integers([8,9],[88,63])
+                    color = g.integers(25,230,3)
+                    a,b = (4,4) if start==176000 else g.integers(3,6,2)
+                    for j,dx in enumerate([g.choice([-4,4] if start==176000 else [-3,0,3]),0]):
+                        seq[k+j][v-b:v+b,u+dx-a:u+dx+a] = color
             rgb.append(seq)
             points.append(centers)
     frames = np.array(rgb)

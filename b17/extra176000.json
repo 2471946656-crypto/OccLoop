@@ -1,0 +1,92 @@
+{
+  "net": {
+    "localized": 91,
+    "correct": 60,
+    "false_new": 8,
+    "births_detected": 39,
+    "missing_pass": 27,
+    "missing_n": 246,
+    "by_count": [
+      14,
+      16,
+      17,
+      13
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rgb": {
+    "localized": 91,
+    "correct": 41,
+    "false_new": 22,
+    "births_detected": 39,
+    "missing_pass": 17,
+    "missing_n": 246,
+    "by_count": [
+      9,
+      11,
+      13,
+      8
+    ],
+    "ci": [
+      0.014,
+      0.064
+    ]
+  },
+  "original": {
+    "localized": 86,
+    "correct": 58,
+    "false_new": 9,
+    "births_detected": 39,
+    "missing_pass": 29,
+    "missing_n": 246,
+    "by_count": [
+      12,
+      15,
+      19,
+      12
+    ],
+    "ci": [
+      -0.014,
+      0.022
+    ]
+  },
+  "rule": {
+    "localized": 14,
+    "correct": 2,
+    "false_new": 0,
+    "births_detected": 7,
+    "missing_pass": 2,
+    "missing_n": 246,
+    "by_count": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "ci": [
+      0.084,
+      0.15
+    ]
+  },
+  "flat_rule": {
+    "localized": 12,
+    "correct": 10,
+    "false_new": 2,
+    "births_detected": 3,
+    "missing_pass": 2,
+    "missing_n": 246,
+    "by_count": [
+      9,
+      1,
+      0,
+      0
+    ],
+    "ci": [
+      0.066,
+      0.138
+    ]
+  }
+}

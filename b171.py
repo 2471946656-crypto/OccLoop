@@ -21,7 +21,7 @@ def augment(x,p,g):
     return out
 
 
-def fit():
+def fit(hard=False):
     torch.set_num_threads(2)
     torch.manual_seed(171)
     g = np.random.default_rng(171)
@@ -31,13 +31,20 @@ def fit():
     for epoch in range(4):
         ids = g.permutation(len(x))[:960]
         batch = augment(x[ids],p[ids],g)
+        changed = (batch[:,:,1] != x[ids,:,1]).any(-1)
         for start in range(0,len(batch),48):
             opt.zero_grad()
             loss = objective(model,tensor(batch[start:start+48]),torch.from_numpy(p[ids[start:start+48]]))
+            if hard:
+                # Penalize confident false peaks on training overlays.
+                mask = torch.from_numpy(changed[start:start+48]).flatten(0,1)[:,1::3,1::3]
+                if mask.any():
+                    h,_ = model(tensor(batch[start:start+48]))
+                    loss = loss + .4*F.softplus(h[mask]).mean()
             loss.backward()
             opt.step()
         print(epoch,loss.item(),flush=True)
-    np.savez(ROOT/'augmented.npz',**{k:v.numpy() for k,v in model.state_dict().items()})
+    np.savez(ROOT/('hard.npz' if hard else 'augmented.npz'),**{k:v.numpy() for k,v in model.state_dict().items()})
 
 
 if __name__=='__main__':

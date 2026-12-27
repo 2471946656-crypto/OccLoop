@@ -1,0 +1,74 @@
+{
+  "net": {
+    "localized": 99,
+    "correct": 77,
+    "false_new": 8,
+    "births_detected": 49,
+    "missing_pass": 35,
+    "missing_n": 246,
+    "by_count": [
+      18,
+      21,
+      20,
+      18
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rgb": {
+    "localized": 99,
+    "correct": 45,
+    "false_new": 29,
+    "births_detected": 49,
+    "missing_pass": 19,
+    "missing_n": 246,
+    "by_count": [
+      10,
+      12,
+      12,
+      11
+    ],
+    "ci": [
+      0.036,
+      0.092
+    ]
+  },
+  "rule": {
+    "localized": 14,
+    "correct": 2,
+    "false_new": 0,
+    "births_detected": 7,
+    "missing_pass": 2,
+    "missing_n": 246,
+    "by_count": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "ci": [
+      0.116,
+      0.188
+    ]
+  },
+  "rectangle": {
+    "localized": 214,
+    "correct": 124,
+    "false_new": 27,
+    "births_detected": 101,
+    "missing_pass": 70,
+    "missing_n": 246,
+    "by_count": [
+      64,
+      35,
+      16,
+      9
+    ],
+    "ci": [
+      -0.15,
+      -0.04
+    ]
+  }
+}

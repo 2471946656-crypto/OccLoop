@@ -1,0 +1,56 @@
+{
+  "net": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rgb": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "strict": {
+    "localized": 451,
+    "correct": 307,
+    "false_new": 42,
+    "births_detected": 221,
+    "missing_pass": 148,
+    "missing_n": 232,
+    "by_count": [
+      88,
+      89,
+      70,
+      60
+    ],
+    "ci": [
+      -0.662,
+      -0.566
+    ]
+  }
+}

@@ -151,8 +151,12 @@ def evaluate(net,cfg,start):
     x,y = load(start)
     z = neural(net,x)
     inputs = dict(net=z,rgb=z,rule=traditional(x,cfg['rule'][0]=='dual'))
+    report(inputs,y,cfg,start)
+
+
+def report(inputs,y,cfg,start,prefix=''):
     stats,passes = {},{}
-    with (ROOT/f'{start}.csv').open('w',newline='') as f:
+    with (ROOT/f'{prefix}{start}.csv').open('w',newline='') as f:
         writer = csv.writer(f,lineterminator='\n')
         writer.writerow(['seed','method','entry_xy','exit_xy','links','localized','correct','false_new'])
         for k,rec in inputs.items():
@@ -172,8 +176,8 @@ def evaluate(net,cfg,start):
     for k,ok in passes.items():
         draws = np.random.default_rng(17).choice(passes['net']-ok,(10000,len(ok)))
         stats[k]['ci'] = np.percentile(draws.mean(1),[1.25,98.75]).tolist()
-    (ROOT/f'{start}.json').write_text(json.dumps(stats,indent=2)+'\n')
-    print(start,stats)
+    (ROOT/f'{prefix}{start}.json').write_text(json.dumps(stats,indent=2)+'\n')
+    print(start,{k:v['correct'] for k,v in stats.items()},flush=True)
 
 
 if __name__=='__main__':

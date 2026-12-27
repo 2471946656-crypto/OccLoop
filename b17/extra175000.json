@@ -1,0 +1,92 @@
+{
+  "net": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rgb": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "original": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rule": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "flat_rule": {
+    "localized": 4,
+    "correct": 4,
+    "false_new": 0,
+    "births_detected": 1,
+    "missing_pass": 1,
+    "missing_n": 232,
+    "by_count": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      -0.018,
+      0.0
+    ]
+  }
+}

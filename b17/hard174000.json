@@ -1,0 +1,74 @@
+{
+  "net": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rgb": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rule": {
+    "localized": 0,
+    "correct": 0,
+    "false_new": 0,
+    "births_detected": 0,
+    "missing_pass": 0,
+    "missing_n": 232,
+    "by_count": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "rectangle": {
+    "localized": 235,
+    "correct": 126,
+    "false_new": 23,
+    "births_detected": 106,
+    "missing_pass": 66,
+    "missing_n": 232,
+    "by_count": [
+      54,
+      44,
+      18,
+      10
+    ],
+    "ci": [
+      -0.296,
+      -0.21
+    ]
+  }
+}
