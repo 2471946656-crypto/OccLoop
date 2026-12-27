@@ -1,0 +1,298 @@
+{
+  "rule": "four_length",
+  "dev": {
+    "rnn_none": 436,
+    "rnn_fixed": 351,
+    "rnn_slow": 338,
+    "rnn_reset": 337,
+    "rnn_trust": 343,
+    "rnn_length": 348,
+    "rnn_gated": 351,
+    "step_none": 476,
+    "step_fixed": 384,
+    "step_slow": 379,
+    "step_reset": 381,
+    "step_trust": 386,
+    "step_length": 375,
+    "step_gated": 384,
+    "six_none": 443,
+    "six_fixed": 359,
+    "six_slow": 353,
+    "six_reset": 359,
+    "six_trust": 363,
+    "six_length": 357,
+    "six_gated": 362,
+    "four_none": 427,
+    "four_fixed": 338,
+    "four_slow": 343,
+    "four_reset": 341,
+    "four_trust": 341,
+    "four_length": 337,
+    "four_gated": 340
+  },
+  "none": {
+    "control": {
+      "wrong": [
+        152,
+        121,
+        166
+      ],
+      "changed": 287,
+      "all_changed": 467,
+      "early": 50
+    },
+    "multi": {
+      "wrong": [
+        238,
+        215,
+        236
+      ],
+      "changed": 451,
+      "all_changed": 682,
+      "early": 81
+    },
+    "ci": [
+      0.021875,
+      0.0515625
+    ]
+  },
+  "fixed": {
+    "control": {
+      "wrong": [
+        101,
+        110,
+        129
+      ],
+      "changed": 239,
+      "all_changed": 365,
+      "early": 60
+    },
+    "multi": {
+      "wrong": [
+        183,
+        199,
+        202
+      ],
+      "changed": 401,
+      "all_changed": 577,
+      "early": 94
+    },
+    "ci": [
+      0.0026041666666666665,
+      0.01875
+    ]
+  },
+  "slow": {
+    "control": {
+      "wrong": [
+        97,
+        118,
+        133
+      ],
+      "changed": 251,
+      "all_changed": 381,
+      "early": 63
+    },
+    "multi": {
+      "wrong": [
+        176,
+        203,
+        213
+      ],
+      "changed": 416,
+      "all_changed": 595,
+      "early": 96
+    },
+    "ci": [
+      0.009895833333333333,
+      0.027083333333333334
+    ]
+  },
+  "reset": {
+    "control": {
+      "wrong": [
+        100,
+        109,
+        129
+      ],
+      "changed": 238,
+      "all_changed": 363,
+      "early": 60
+    },
+    "multi": {
+      "wrong": [
+        176,
+        202,
+        206
+      ],
+      "changed": 408,
+      "all_changed": 581,
+      "early": 95
+    },
+    "ci": [
+      0.005729166666666666,
+      0.022916666666666665
+    ]
+  },
+  "trust": {
+    "control": {
+      "wrong": [
+        100,
+        113,
+        129
+      ],
+      "changed": 242,
+      "all_changed": 369,
+      "early": 59
+    },
+    "multi": {
+      "wrong": [
+        177,
+        200,
+        204
+      ],
+      "changed": 404,
+      "all_changed": 578,
+      "early": 95
+    },
+    "ci": [
+      0.003125,
+      0.021354166666666667
+    ]
+  },
+  "length": {
+    "control": {
+      "wrong": [
+        103,
+        111,
+        125
+      ],
+      "changed": 236,
+      "all_changed": 357,
+      "early": 60
+    },
+    "multi": {
+      "wrong": [
+        180,
+        199,
+        197
+      ],
+      "changed": 396,
+      "all_changed": 569,
+      "early": 93
+    },
+    "ci": [
+      0.0005208333333333333,
+      0.015625
+    ]
+  },
+  "gated": {
+    "control": {
+      "wrong": [
+        105,
+        110,
+        130
+      ],
+      "changed": 240,
+      "all_changed": 364,
+      "early": 58
+    },
+    "multi": {
+      "wrong": [
+        184,
+        198,
+        199
+      ],
+      "changed": 397,
+      "all_changed": 573,
+      "early": 91
+    },
+    "ci": [
+      0.0005208333333333333,
+      0.016666666666666666
+    ]
+  },
+  "four_length": {
+    "control": {
+      "wrong": [
+        120,
+        143,
+        118
+      ],
+      "changed": 261,
+      "all_changed": 398,
+      "early": 71
+    },
+    "multi": {
+      "wrong": [
+        194,
+        210,
+        201
+      ],
+      "changed": 411,
+      "all_changed": 584,
+      "early": 96
+    },
+    "ci": [
+      -0.0036458333333333334,
+      0.034895833333333334
+    ]
+  },
+  "cf3": {
+    "control": {
+      "wrong": [
+        96,
+        111,
+        126
+      ],
+      "changed": 237,
+      "all_changed": 361,
+      "early": 65
+    },
+    "multi": {
+      "wrong": [
+        173,
+        186,
+        195
+      ],
+      "changed": 381,
+      "all_changed": 561,
+      "early": 95
+    },
+    "actions": [
+      1245,
+      2214,
+      51
+    ],
+    "ci": [
+      0.0,
+      0.0
+    ]
+  },
+  "four_cf3": {
+    "control": {
+      "wrong": [
+        115,
+        141,
+        111
+      ],
+      "changed": 252,
+      "all_changed": 391,
+      "early": 68
+    },
+    "multi": {
+      "wrong": [
+        186,
+        203,
+        197
+      ],
+      "changed": 400,
+      "all_changed": 573,
+      "early": 94
+    },
+    "ci": [
+      -0.008333333333333333,
+      0.027604166666666666
+    ]
+  }
+}

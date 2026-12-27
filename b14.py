@@ -53,7 +53,7 @@ def rollout(options,future):
     return pay/len(future)
 
 
-def trace(z,w=None,horizon=0,seed=0):
+def trace(z,w=None,horizon=0,seed=0,ban=None):
     rng = np.random.default_rng(seed)
     ev = soft(z).swapaxes(0,1)
     c = np.zeros_like(ev[0])
@@ -68,6 +68,8 @@ def trace(z,w=None,horizon=0,seed=0):
             values = np.zeros((len(e),3))
         else:
             values,_ = forward(w,x)
+            if ban is not None:
+                values[:,ban] = -1e6
             action = values.argmax(1)
         rows.append(np.column_stack([pred,action,values]))
         if horizon and t+horizon<len(ev):
