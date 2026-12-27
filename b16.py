@@ -21,13 +21,13 @@ def project(h,p):
     return q[...,:2]/q[...,2:]
 
 
-def locate(top,diameter):
+def locate(top,diameter,verify=None):
     # Global square-window search on chromatic pixels. Separate peaks by NMS.
     mask = np.ptp(top,axis=2)>42
     support = top.max(2)>35
     d = int(round(diameter))
     centers = []
-    for i in range(3):
+    for i in range(3 if verify is None else 6):
         a = np.pad(mask,((1,0),(1,0))).cumsum(0,dtype=np.int32).cumsum(1,dtype=np.int32)
         mass = a[d:,d:]-a[:-d,d:]-a[d:,:-d]+a[:-d,:-d]
         y,x = np.unravel_index(mass.argmax(),mass.shape)
@@ -50,12 +50,15 @@ def locate(top,diameter):
                 right += 1
             if .85*d<right-left+1<1.30*d:
                 v = lo+(left+right)/2
-        centers.append([u,v])
+        if verify is None or verify(u,v):
+            centers.append([u,v])
+            if len(centers)==3:
+                break
         mask[max(0,int(v-.8*d)):int(v+.8*d),max(0,int(u-.8*d)):int(u+.8*d)] = False
-    return np.array(sorted(centers,key=lambda c:-c[1]))
+    return np.array(sorted(centers,key=lambda c:-c[1])) if len(centers)==3 else None
 
 
-def sample(frames,cal,corners):
+def sample(frames,cal,corners,check=False):
     inv = homography(cal[1],corners)
     hs = [homography(corners,c) for c in cal]
     diameter = .276*hs[1][0,0]
@@ -65,7 +68,12 @@ def sample(frames,cal,corners):
     x = np.zeros((n,2,3,36,10,3),dtype='f')
     for t in range(2):
         for i,image in enumerate(frames[:,4*t+1]):
-            found = locate(image,diameter)
+            def confirm(u,v):
+                a,b = np.rint(project(hs[0],project(inv,np.array([u,v])))).astype(int)
+                r = int(round(.55*diameter))
+                piece = frames[i,4*t,max(0,b-r):b+r,max(0,a-r):a+r]
+                return (np.ptp(piece,axis=2)>42).sum()>.14*diameter**2
+            found = locate(image,diameter,confirm if check else None)
             if found is None:
                 valid[i] = False
             else:
