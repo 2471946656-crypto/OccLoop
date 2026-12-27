@@ -1,0 +1,658 @@
+{
+  "rnn_": {
+    "control": {
+      "wrong": 352,
+      "total": 524,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 676,
+      "force_release": 550,
+      "alerts": 85,
+      "alert_episodes": 53,
+      "commits": 60,
+      "restores": 10,
+      "ci": [
+        0.014583333333333334,
+        0.042708333333333334
+      ]
+    },
+    "multi": {
+      "wrong": 511,
+      "total": 711,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 668,
+      "force_release": 545,
+      "alerts": 170,
+      "alert_episodes": 60,
+      "commits": 134,
+      "restores": 70,
+      "hits": [
+        38,
+        29,
+        27,
+        37,
+        22
+      ],
+      "ci": [
+        -0.0010416666666666667,
+        0.0328125
+      ]
+    }
+  },
+  "rnn_qwr": {
+    "control": {
+      "wrong": 297,
+      "total": 475,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 683,
+      "force_release": 628,
+      "alerts": 18,
+      "alert_episodes": 15,
+      "commits": 4,
+      "restores": 11,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "multi": {
+      "wrong": 480,
+      "total": 700,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 762,
+      "force_release": 829,
+      "alerts": 147,
+      "alert_episodes": 59,
+      "commits": 121,
+      "restores": 75,
+      "hits": [
+        39,
+        29,
+        28,
+        40,
+        29
+      ],
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "rnn_q": {
+    "control": {
+      "wrong": 336,
+      "total": 516,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 716,
+      "force_release": 537,
+      "alerts": 71,
+      "alert_episodes": 49,
+      "commits": 53,
+      "restores": 7,
+      "ci": [
+        0.007291666666666667,
+        0.033854166666666664
+      ]
+    },
+    "multi": {
+      "wrong": 513,
+      "total": 704,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 761,
+      "force_release": 540,
+      "alerts": 162,
+      "alert_episodes": 60,
+      "commits": 137,
+      "restores": 67,
+      "hits": [
+        38,
+        27,
+        31,
+        38,
+        25
+      ],
+      "ci": [
+        0.0010416666666666667,
+        0.0328125
+      ]
+    }
+  },
+  "rnn_w": {
+    "control": {
+      "wrong": 316,
+      "total": 484,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 660,
+      "force_release": 561,
+      "alerts": 28,
+      "alert_episodes": 21,
+      "commits": 7,
+      "restores": 15,
+      "ci": [
+        0.0005208333333333333,
+        0.019791666666666666
+      ]
+    },
+    "multi": {
+      "wrong": 500,
+      "total": 704,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 685,
+      "force_release": 533,
+      "alerts": 152,
+      "alert_episodes": 59,
+      "commits": 114,
+      "restores": 78,
+      "hits": [
+        39,
+        30,
+        28,
+        41,
+        31
+      ],
+      "ci": [
+        0.0,
+        0.021354166666666667
+      ]
+    }
+  },
+  "rnn_r": {
+    "control": {
+      "wrong": 344,
+      "total": 524,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 676,
+      "force_release": 722,
+      "alerts": 85,
+      "alert_episodes": 53,
+      "commits": 60,
+      "restores": 10,
+      "ci": [
+        0.0109375,
+        0.03750651041666704
+      ]
+    },
+    "multi": {
+      "wrong": 496,
+      "total": 711,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 668,
+      "force_release": 894,
+      "alerts": 170,
+      "alert_episodes": 60,
+      "commits": 134,
+      "restores": 70,
+      "hits": [
+        38,
+        29,
+        27,
+        37,
+        22
+      ],
+      "ci": [
+        -0.008333333333333333,
+        0.025006510416667047
+      ]
+    }
+  },
+  "rnn_qw": {
+    "control": {
+      "wrong": 301,
+      "total": 475,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 683,
+      "force_release": 548,
+      "alerts": 18,
+      "alert_episodes": 15,
+      "commits": 4,
+      "restores": 11,
+      "ci": [
+        -0.005208333333333333,
+        0.009895833333333333
+      ]
+    },
+    "multi": {
+      "wrong": 491,
+      "total": 700,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 762,
+      "force_release": 531,
+      "alerts": 147,
+      "alert_episodes": 59,
+      "commits": 121,
+      "restores": 75,
+      "hits": [
+        39,
+        29,
+        28,
+        40,
+        29
+      ],
+      "ci": [
+        -0.003125,
+        0.0140625
+      ]
+    }
+  },
+  "rnn_qr": {
+    "control": {
+      "wrong": 332,
+      "total": 516,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 716,
+      "force_release": 654,
+      "alerts": 71,
+      "alert_episodes": 49,
+      "commits": 53,
+      "restores": 7,
+      "ci": [
+        0.005729166666666666,
+        0.03125
+      ]
+    },
+    "multi": {
+      "wrong": 493,
+      "total": 704,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 761,
+      "force_release": 850,
+      "alerts": 162,
+      "alert_episodes": 60,
+      "commits": 137,
+      "restores": 67,
+      "hits": [
+        38,
+        27,
+        31,
+        38,
+        25
+      ],
+      "ci": [
+        -0.0078125,
+        0.021354166666666667
+      ]
+    }
+  },
+  "rnn_wr": {
+    "control": {
+      "wrong": 305,
+      "total": 484,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 660,
+      "force_release": 664,
+      "alerts": 28,
+      "alert_episodes": 21,
+      "commits": 7,
+      "restores": 15,
+      "ci": [
+        -0.0020833333333333333,
+        0.010944010416667045
+      ]
+    },
+    "multi": {
+      "wrong": 486,
+      "total": 704,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 685,
+      "force_release": 887,
+      "alerts": 152,
+      "alert_episodes": 59,
+      "commits": 114,
+      "restores": 78,
+      "hits": [
+        39,
+        30,
+        28,
+        41,
+        31
+      ],
+      "ci": [
+        -0.008333333333333333,
+        0.015625
+      ]
+    }
+  },
+  "six_": {
+    "control": {
+      "wrong": 369,
+      "total": 573,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 651,
+      "force_release": 994,
+      "alerts": 78,
+      "alert_episodes": 53,
+      "commits": 55,
+      "restores": 12,
+      "ci": [
+        0.021875,
+        0.05364583333333333
+      ]
+    },
+    "multi": {
+      "wrong": 514,
+      "total": 749,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 683,
+      "force_release": 972,
+      "alerts": 165,
+      "alert_episodes": 60,
+      "commits": 127,
+      "restores": 69,
+      "hits": [
+        34,
+        22,
+        27,
+        31,
+        24
+      ],
+      "ci": [
+        -0.0015625,
+        0.0375
+      ]
+    }
+  },
+  "six_qwr": {
+    "control": {
+      "wrong": 352,
+      "total": 545,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 684,
+      "force_release": 1109,
+      "alerts": 25,
+      "alert_episodes": 21,
+      "commits": 6,
+      "restores": 16,
+      "ci": [
+        0.015104166666666667,
+        0.042708333333333334
+      ]
+    },
+    "multi": {
+      "wrong": 488,
+      "total": 710,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 763,
+      "force_release": 1293,
+      "alerts": 150,
+      "alert_episodes": 60,
+      "commits": 113,
+      "restores": 80,
+      "hits": [
+        36,
+        29,
+        31,
+        38,
+        31
+      ],
+      "ci": [
+        -0.011458333333333333,
+        0.019791666666666666
+      ]
+    }
+  },
+  "four_": {
+    "control": {
+      "wrong": 394,
+      "total": 607,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 650,
+      "force_release": 1025,
+      "alerts": 50,
+      "alert_episodes": 39,
+      "commits": 43,
+      "restores": 2,
+      "ci": [
+        0.03177083333333333,
+        0.06927083333333334
+      ]
+    },
+    "multi": {
+      "wrong": 512,
+      "total": 740,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 675,
+      "force_release": 1030,
+      "alerts": 116,
+      "alert_episodes": 57,
+      "commits": 102,
+      "restores": 39,
+      "hits": [
+        25,
+        18,
+        17,
+        21,
+        16
+      ],
+      "ci": [
+        -0.0036458333333333334,
+        0.036458333333333336
+      ]
+    }
+  },
+  "four_qwr": {
+    "control": {
+      "wrong": 356,
+      "total": 554,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 671,
+      "force_release": 1126,
+      "alerts": 2,
+      "alert_episodes": 2,
+      "commits": 0,
+      "restores": 2,
+      "ci": [
+        0.015104166666666667,
+        0.046875
+      ]
+    },
+    "multi": {
+      "wrong": 504,
+      "total": 720,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 735,
+      "force_release": 1285,
+      "alerts": 92,
+      "alert_episodes": 53,
+      "commits": 82,
+      "restores": 50,
+      "hits": [
+        25,
+        22,
+        17,
+        23,
+        22
+      ],
+      "ci": [
+        -0.0046875,
+        0.029166666666666667
+      ]
+    }
+  },
+  "step_": {
+    "control": {
+      "wrong": 404,
+      "total": 596,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 663,
+      "force_release": 556,
+      "alerts": 92,
+      "alert_episodes": 54,
+      "commits": 70,
+      "restores": 11,
+      "ci": [
+        0.03697916666666667,
+        0.075
+      ]
+    },
+    "multi": {
+      "wrong": 538,
+      "total": 764,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 660,
+      "force_release": 561,
+      "alerts": 184,
+      "alert_episodes": 60,
+      "commits": 150,
+      "restores": 87,
+      "hits": [
+        38,
+        27,
+        25,
+        39,
+        29
+      ],
+      "ci": [
+        0.009375,
+        0.050520833333333334
+      ]
+    }
+  },
+  "step_qwr": {
+    "control": {
+      "wrong": 363,
+      "total": 548,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 696,
+      "force_release": 614,
+      "alerts": 22,
+      "alert_episodes": 18,
+      "commits": 6,
+      "restores": 11,
+      "ci": [
+        0.021354166666666667,
+        0.04739583333333333
+      ]
+    },
+    "multi": {
+      "wrong": 525,
+      "total": 757,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 764,
+      "force_release": 884,
+      "alerts": 161,
+      "alert_episodes": 60,
+      "commits": 126,
+      "restores": 87,
+      "hits": [
+        40,
+        33,
+        31,
+        44,
+        38
+      ],
+      "ci": [
+        0.0067708333333333336,
+        0.040625
+      ]
+    }
+  },
+  "no_state_": {
+    "control": {
+      "wrong": 384,
+      "total": 564,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 666,
+      "force_release": 547,
+      "alerts": 85,
+      "alert_episodes": 53,
+      "commits": 61,
+      "restores": 10,
+      "ci": [
+        0.028125,
+        0.0625
+      ]
+    },
+    "multi": {
+      "wrong": 501,
+      "total": 706,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 645,
+      "force_release": 530,
+      "alerts": 168,
+      "alert_episodes": 60,
+      "commits": 133,
+      "restores": 70,
+      "hits": [
+        33,
+        26,
+        23,
+        36,
+        25
+      ],
+      "ci": [
+        -0.0067708333333333336,
+        0.028645833333333332
+      ]
+    }
+  },
+  "no_state_qwr": {
+    "control": {
+      "wrong": 330,
+      "total": 523,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 680,
+      "force_release": 641,
+      "alerts": 26,
+      "alert_episodes": 20,
+      "commits": 8,
+      "restores": 15,
+      "ci": [
+        0.005208333333333333,
+        0.0296875
+      ]
+    },
+    "multi": {
+      "wrong": 476,
+      "total": 704,
+      "queries": 1200,
+      "released": 1920,
+      "force_q": 750,
+      "force_release": 852,
+      "alerts": 144,
+      "alert_episodes": 60,
+      "commits": 111,
+      "restores": 79,
+      "hits": [
+        34,
+        27,
+        28,
+        41,
+        34
+      ],
+      "ci": [
+        -0.014583333333333334,
+        0.010416666666666666
+      ]
+    }
+  }
+}
