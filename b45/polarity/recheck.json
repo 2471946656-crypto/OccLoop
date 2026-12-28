@@ -1,0 +1,123 @@
+{
+  "source": "e28f435a44295d30bb6d5e1c82886ffb3a9e84e5298adab4a43024a379734e79",
+  "checks": {
+    "T": {
+      "max_center": 1.249000902703301e-16,
+      "max_reading": 1.8196555373606316e-13,
+      "answers": 327680,
+      "answers_differences": 0,
+      "routes": 286720,
+      "routes_differences": 0,
+      "timing": 40960,
+      "timing_differences": 0,
+      "packets": 20480,
+      "screened": 491520,
+      "paths": 61440
+    },
+    "Q": {
+      "max_center": 1.249000902703301e-16,
+      "max_reading": 1.758593271006248e-13,
+      "answers": 327680,
+      "answers_differences": 0,
+      "routes": 286720,
+      "routes_differences": 0,
+      "timing": 40960,
+      "timing_differences": 0,
+      "packets": 20480,
+      "screened": 491520,
+      "paths": 61440
+    },
+    "R": {
+      "max_center": 1.3877787807814457e-16,
+      "max_reading": 1.4732659536775827e-13,
+      "answers": 51200,
+      "answers_differences": 0,
+      "routes": 44800,
+      "routes_differences": 0,
+      "timing": 6400,
+      "timing_differences": 0,
+      "packets": 3200,
+      "screened": 76800,
+      "paths": 7374
+    },
+    "J": {
+      "max_center": 1.1796119636642288e-16,
+      "max_reading": 1.503241975342462e-13,
+      "answers": 51200,
+      "answers_differences": 0,
+      "routes": 44800,
+      "routes_differences": 0,
+      "timing": 6400,
+      "timing_differences": 0,
+      "packets": 3200,
+      "screened": 76800,
+      "paths": 6656
+    },
+    "L": {
+      "max_center": 1.3877787807814457e-16,
+      "max_reading": 2.291500322826323e-13,
+      "answers": 51200,
+      "answers_differences": 0,
+      "routes": 44800,
+      "routes_differences": 0,
+      "timing": 6400,
+      "timing_differences": 0,
+      "packets": 3200,
+      "screened": 76800,
+      "paths": 19536
+    }
+  },
+  "totals": {
+    "answers": 808960,
+    "answers_differences": 0,
+    "routes": 707840,
+    "routes_differences": 0,
+    "timing": 101120,
+    "timing_differences": 0,
+    "packets": 50560,
+    "screened": 1213440,
+    "paths": 156446
+  },
+  "primary": {
+    "fit_keep": {
+      "net": 50,
+      "p": "0.0492757928991557668",
+      "passed": false
+    },
+    "classic_profile": {
+      "net": 751,
+      "p": "3.40863043166217850E-78",
+      "passed": true
+    },
+    "classic_vote": {
+      "net": 256,
+      "p": "9.18839672306613047E-14",
+      "passed": true
+    },
+    "fit_vote": {
+      "net": 2,
+      "p": "0.964587738988350080",
+      "passed": false
+    },
+    "classic_trim": {
+      "net": 758,
+      "p": "2.34116692528359136E-82",
+      "passed": true
+    },
+    "fit_trim": {
+      "net": 1,
+      "p": "1",
+      "passed": false
+    },
+    "classic_majority": {
+      "net": 780,
+      "p": "2.78245203500965778E-75",
+      "passed": true
+    },
+    "fit_majority": {
+      "net": -8,
+      "p": "0.727374635849879565",
+      "passed": false
+    }
+  }
+}

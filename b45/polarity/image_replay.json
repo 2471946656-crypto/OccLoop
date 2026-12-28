@@ -1,0 +1,50 @@
+{
+  "scores": "e28f435a44295d30bb6d5e1c82886ffb3a9e84e5298adab4a43024a379734e79",
+  "laws": {
+    "T": {
+      "gray": 884736000,
+      "images": 46080,
+      "gray_differences": 0,
+      "collision_radius": [
+        0,
+        0,
+        640
+      ],
+      "equal_pairs": 10240
+    },
+    "Q": {
+      "gray": 884736000,
+      "images": 46080,
+      "gray_differences": 0,
+      "collision_radius": [
+        0,
+        0,
+        640
+      ],
+      "equal_pairs": 10240
+    },
+    "R": {
+      "gray": 442368000,
+      "images": 23040,
+      "gray_differences": 0,
+      "collision_radius": null,
+      "equal_pairs": 0
+    },
+    "J": {
+      "gray": 442368000,
+      "images": 23040,
+      "gray_differences": 0,
+      "collision_radius": null,
+      "equal_pairs": 0
+    },
+    "L": {
+      "gray": 442368000,
+      "images": 23040,
+      "gray_differences": 0,
+      "collision_radius": null,
+      "equal_pairs": 0
+    }
+  },
+  "gray": 3096576000,
+  "differences": 0
+}
