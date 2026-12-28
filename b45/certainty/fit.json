@@ -1,0 +1,41 @@
+{
+ "train": 320,
+ "cal": 200,
+ "rank": 191,
+ "grid": [
+  0.1,
+  0.3,
+  0.5,
+  1.0,
+  2.0,
+  3.0,
+  10.0
+ ],
+ "development_errors": [
+  275,
+  172,
+  128,
+  119,
+  118,
+  133,
+  238
+ ],
+ "ratio": 2.0,
+ "cuts": {
+  "dp_outer": 0.7590806979715251,
+  "dp_single": 0.4274701140522892,
+  "dp_joint": 0.0,
+  "physical_outer": 0.2737308561046927,
+  "physical_single": 0.1530194406233566,
+  "physical_joint": 0.04178103742206263,
+  "learned_outer": 2.1467660474508437,
+  "learned_single": 2.589643826945876,
+  "learned_joint": 0.0
+ },
+ "parameters": 304,
+ "cal_errors": {
+  "dp": 4,
+  "physical": 24,
+  "learned": 0
+ }
+}
