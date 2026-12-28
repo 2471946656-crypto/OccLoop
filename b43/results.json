@@ -1,0 +1,1438 @@
+{
+  "main": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "base": {
+        "errors": 2749,
+        "all_errors": 3027,
+        "first": 690,
+        "missing": 0,
+        "persistent": 657,
+        "same_wrong": 629,
+        "saved": [
+          887,
+          512.0,
+          1275.0125000000007
+        ],
+        "saved_first": [
+          225,
+          128.9875,
+          325.0
+        ],
+        "saved_persistent": [
+          208,
+          120.0,
+          300.0
+        ],
+        "better": 265,
+        "worse": 8
+      },
+      "b42": {
+        "errors": 747,
+        "all_errors": 806,
+        "first": 184,
+        "missing": 0,
+        "persistent": 180,
+        "same_wrong": 180,
+        "saved": [
+          -1115,
+          -1690.0125,
+          -573.9874999999993
+        ],
+        "saved_first": [
+          -281,
+          -424.0,
+          -145.0
+        ],
+        "saved_persistent": [
+          -269,
+          -408.0,
+          -138.0
+        ],
+        "better": 41,
+        "worse": 336
+      },
+      "tuned": {
+        "errors": 1895,
+        "all_errors": 2087,
+        "first": 474,
+        "missing": 0,
+        "persistent": 456,
+        "same_wrong": 446,
+        "saved": [
+          33,
+          -7.012499999999989,
+          79.0
+        ],
+        "saved_first": [
+          9,
+          -2.0,
+          22.0
+        ],
+        "saved_persistent": [
+          7,
+          -4.0,
+          20.0
+        ],
+        "better": 18,
+        "worse": 4
+      },
+      "cubic": {
+        "errors": 1007,
+        "all_errors": 1091,
+        "first": 252,
+        "missing": 0,
+        "persistent": 235,
+        "same_wrong": 233,
+        "saved": [
+          -855,
+          -1558.0,
+          -185.97499999999854
+        ],
+        "saved_first": [
+          -213,
+          -387.0,
+          -44.0
+        ],
+        "saved_persistent": [
+          -214,
+          -384.0,
+          -53.98749999999927
+        ],
+        "better": 136,
+        "worse": 356
+      },
+      "smooth": {
+        "errors": 1167,
+        "all_errors": 1276,
+        "first": 291,
+        "missing": 0,
+        "persistent": 267,
+        "same_wrong": 263,
+        "saved": [
+          -695,
+          -1275.025,
+          -136.0
+        ],
+        "saved_first": [
+          -174,
+          -320.0,
+          -34.0
+        ],
+        "saved_persistent": [
+          -182,
+          -327.0125,
+          -43.0
+        ],
+        "better": 120,
+        "worse": 311
+      },
+      "linear": {
+        "errors": 1134,
+        "all_errors": 1247,
+        "first": 283,
+        "missing": 0,
+        "persistent": 270,
+        "same_wrong": 268,
+        "saved": [
+          -728,
+          -1495.0,
+          14.0
+        ],
+        "saved_first": [
+          -182,
+          -374.0125,
+          6.0
+        ],
+        "saved_persistent": [
+          -179,
+          -365.0125,
+          3.0
+        ],
+        "better": 186,
+        "worse": 378
+      },
+      "phase": {
+        "errors": 1610,
+        "all_errors": 1760,
+        "first": 399,
+        "missing": 0,
+        "persistent": 386,
+        "same_wrong": 359,
+        "saved": [
+          -252,
+          -395.0125,
+          -131.0
+        ],
+        "saved_first": [
+          -66,
+          -103.0,
+          -34.0
+        ],
+        "saved_persistent": [
+          -63,
+          -100.0,
+          -32.0
+        ],
+        "better": 62,
+        "worse": 141
+      },
+      "bounded": {
+        "errors": 1451,
+        "all_errors": 1599,
+        "first": 359,
+        "missing": 0,
+        "persistent": 344,
+        "same_wrong": 340,
+        "saved": [
+          -411,
+          -612.0125,
+          -226.0
+        ],
+        "saved_first": [
+          -106,
+          -158.0,
+          -58.0
+        ],
+        "saved_persistent": [
+          -105,
+          -156.0,
+          -58.0
+        ],
+        "better": 27,
+        "worse": 133
+      },
+      "no_phase": {
+        "errors": 965,
+        "all_errors": 1047,
+        "first": 240,
+        "missing": 0,
+        "persistent": 227,
+        "same_wrong": 227,
+        "saved": [
+          -897,
+          -1328.0,
+          -491.0
+        ],
+        "saved_first": [
+          -225,
+          -334.0,
+          -122.0
+        ],
+        "saved_persistent": [
+          -222,
+          -328.0,
+          -122.0
+        ],
+        "better": 32,
+        "worse": 271
+      },
+      "dp": {
+        "errors": 1596,
+        "all_errors": 1761,
+        "first": 398,
+        "missing": 0,
+        "persistent": 365,
+        "same_wrong": 353,
+        "saved": [
+          -266,
+          -830.0125,
+          289.0125000000007
+        ],
+        "saved_first": [
+          -67,
+          -207.0,
+          70.01250000000073
+        ],
+        "saved_persistent": [
+          -84,
+          -221.0125,
+          49.0
+        ],
+        "better": 180,
+        "worse": 255
+      },
+      "fitted": {
+        "errors": 1594,
+        "all_errors": 1759,
+        "first": 398,
+        "missing": 0,
+        "persistent": 355,
+        "same_wrong": 344,
+        "saved": [
+          -268,
+          -829.0374999999999,
+          288.02500000000146
+        ],
+        "saved_first": [
+          -67,
+          -208.0,
+          72.01250000000073
+        ],
+        "saved_persistent": [
+          -94,
+          -234.0,
+          42.01250000000073
+        ],
+        "better": 175,
+        "worse": 256
+      },
+      "b43": {
+        "errors": 1862,
+        "all_errors": 2040,
+        "first": 465,
+        "missing": 0,
+        "persistent": 449,
+        "same_wrong": 429,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      }
+    },
+    "passed": false,
+    "routing_passed": true,
+    "routing": {
+      "disagree": 1861,
+      "changed": 1360,
+      "rescued": 914,
+      "harmed": 27,
+      "oracle": 927,
+      "random_net": 645.5423444613466,
+      "cleared": 214,
+      "created": 6
+    },
+    "risk": {
+      "events": 663,
+      "predicted": 591.6353811214539,
+      "auc": 0.9622006961505833,
+      "brier": 0.0668189531082069,
+      "constant_brier": 0.21265625000000007,
+      "flagged": 630,
+      "hits": 547,
+      "bins": [
+        [
+          0,
+          1558,
+          0.010645623432072052,
+          69
+        ],
+        [
+          0.1,
+          47,
+          0.1684299820640258,
+          18
+        ],
+        [
+          0.25,
+          69,
+          0.3987364470795233,
+          29
+        ],
+        [
+          0.5,
+          141,
+          0.6403398566969505,
+          89
+        ],
+        [
+          0.75,
+          489,
+          0.9188804826472786,
+          458
+        ]
+      ]
+    }
+  },
+  "cycloid": {
+    "released": 1152,
+    "trials": 4608,
+    "results": {
+      "base": {
+        "errors": 0,
+        "all_errors": 0,
+        "first": 0,
+        "missing": 0,
+        "persistent": 0,
+        "same_wrong": 0,
+        "saved": [
+          -19,
+          -41.0,
+          -2.0
+        ],
+        "saved_first": [
+          -5,
+          -11.0,
+          -1.0
+        ],
+        "saved_persistent": [
+          -4,
+          -10.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 6
+      },
+      "b42": {
+        "errors": 134,
+        "all_errors": 137,
+        "first": 33,
+        "missing": 0,
+        "persistent": 31,
+        "same_wrong": 31,
+        "saved": [
+          115,
+          69.98750000000001,
+          167.0
+        ],
+        "saved_first": [
+          28,
+          16.0,
+          42.0
+        ],
+        "saved_persistent": [
+          27,
+          16.0,
+          40.0
+        ],
+        "better": 34,
+        "worse": 3
+      },
+      "tuned": {
+        "errors": 37,
+        "all_errors": 39,
+        "first": 10,
+        "missing": 0,
+        "persistent": 8,
+        "same_wrong": 8,
+        "saved": [
+          18,
+          0.0,
+          44.0
+        ],
+        "saved_first": [
+          5,
+          0.0,
+          12.0
+        ],
+        "saved_persistent": [
+          4,
+          0.0,
+          10.0
+        ],
+        "better": 5,
+        "worse": 0
+      },
+      "cubic": {
+        "errors": 419,
+        "all_errors": 451,
+        "first": 105,
+        "missing": 0,
+        "persistent": 95,
+        "same_wrong": 95,
+        "saved": [
+          400,
+          319.0,
+          493.0
+        ],
+        "saved_first": [
+          100,
+          79.0,
+          124.0
+        ],
+        "saved_persistent": [
+          91,
+          74.0,
+          112.0
+        ],
+        "better": 110,
+        "worse": 0
+      },
+      "smooth": {
+        "errors": 358,
+        "all_errors": 390,
+        "first": 90,
+        "missing": 0,
+        "persistent": 82,
+        "same_wrong": 82,
+        "saved": [
+          339,
+          268.0,
+          417.0
+        ],
+        "saved_first": [
+          85,
+          67.0,
+          104.0
+        ],
+        "saved_persistent": [
+          78,
+          60.0,
+          97.0
+        ],
+        "better": 93,
+        "worse": 0
+      },
+      "linear": {
+        "errors": 572,
+        "all_errors": 630,
+        "first": 144,
+        "missing": 0,
+        "persistent": 138,
+        "same_wrong": 138,
+        "saved": [
+          553,
+          471.0,
+          639.0
+        ],
+        "saved_first": [
+          139,
+          117.0,
+          162.0
+        ],
+        "saved_persistent": [
+          134,
+          113.0,
+          155.0
+        ],
+        "better": 146,
+        "worse": 0
+      },
+      "phase": {
+        "errors": 13,
+        "all_errors": 13,
+        "first": 3,
+        "missing": 0,
+        "persistent": 3,
+        "same_wrong": 3,
+        "saved": [
+          -6,
+          -34.0,
+          20.0
+        ],
+        "saved_first": [
+          -2,
+          -9.0,
+          5.0
+        ],
+        "saved_persistent": [
+          -1,
+          -8.0,
+          5.0
+        ],
+        "better": 4,
+        "worse": 6
+      },
+      "bounded": {
+        "errors": 11,
+        "all_errors": 11,
+        "first": 3,
+        "missing": 0,
+        "persistent": 2,
+        "same_wrong": 2,
+        "saved": [
+          -8,
+          -30.0,
+          6.0
+        ],
+        "saved_first": [
+          -2,
+          -8.0,
+          0.0
+        ],
+        "saved_persistent": [
+          -2,
+          -8.0,
+          3.0
+        ],
+        "better": 2,
+        "worse": 4
+      },
+      "no_phase": {
+        "errors": 53,
+        "all_errors": 53,
+        "first": 14,
+        "missing": 0,
+        "persistent": 12,
+        "same_wrong": 12,
+        "saved": [
+          34,
+          4.987500000000011,
+          61.0
+        ],
+        "saved_first": [
+          9,
+          2.0,
+          16.0
+        ],
+        "saved_persistent": [
+          8,
+          1.0,
+          15.0
+        ],
+        "better": 14,
+        "worse": 4
+      },
+      "dp": {
+        "errors": 564,
+        "all_errors": 632,
+        "first": 140,
+        "missing": 0,
+        "persistent": 124,
+        "same_wrong": 114,
+        "saved": [
+          545,
+          455.0,
+          654.0125000000007
+        ],
+        "saved_first": [
+          135,
+          114.0,
+          160.0
+        ],
+        "saved_persistent": [
+          120,
+          97.0,
+          146.0
+        ],
+        "better": 158,
+        "worse": 5
+      },
+      "fitted": {
+        "errors": 559,
+        "all_errors": 628,
+        "first": 140,
+        "missing": 0,
+        "persistent": 121,
+        "same_wrong": 111,
+        "saved": [
+          540,
+          444.0,
+          653.0
+        ],
+        "saved_first": [
+          135,
+          110.0,
+          162.0
+        ],
+        "saved_persistent": [
+          117,
+          93.0,
+          144.0
+        ],
+        "better": 155,
+        "worse": 5
+      },
+      "b43": {
+        "errors": 19,
+        "all_errors": 21,
+        "first": 5,
+        "missing": 0,
+        "persistent": 4,
+        "same_wrong": 4,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      }
+    },
+    "passed": false,
+    "routing_passed": false,
+    "routing": {
+      "disagree": 37,
+      "changed": 19,
+      "rescued": 0,
+      "harmed": 19,
+      "oracle": 0,
+      "random_net": -19.0,
+      "cleared": 0,
+      "created": 4
+    },
+    "risk": {
+      "events": 0,
+      "predicted": 61.43548838377013,
+      "auc": null,
+      "brier": 0.02824651728076925,
+      "constant_brier": 0.04000000000000001,
+      "flagged": 49,
+      "hits": 0,
+      "bins": [
+        [
+          0,
+          1049,
+          0.009967947304305365,
+          0
+        ],
+        [
+          0.1,
+          23,
+          0.16123809905404238,
+          0
+        ],
+        [
+          0.25,
+          31,
+          0.3832841775972029,
+          0
+        ],
+        [
+          0.5,
+          29,
+          0.5964635824668248,
+          0
+        ],
+        [
+          0.75,
+          20,
+          0.9045690993129805,
+          0
+        ]
+      ]
+    }
+  },
+  "slow": {
+    "released": 1152,
+    "trials": 4608,
+    "results": {
+      "base": {
+        "errors": 2749,
+        "all_errors": 3027,
+        "first": 690,
+        "missing": 0,
+        "persistent": 657,
+        "same_wrong": 629,
+        "saved": [
+          906,
+          805.0,
+          1016.0
+        ],
+        "saved_first": [
+          230,
+          202.0,
+          259.0
+        ],
+        "saved_persistent": [
+          212,
+          186.0,
+          240.0
+        ],
+        "better": 265,
+        "worse": 2
+      },
+      "b42": {
+        "errors": 613,
+        "all_errors": 669,
+        "first": 151,
+        "missing": 0,
+        "persistent": 149,
+        "same_wrong": 149,
+        "saved": [
+          -1230,
+          -1387.0,
+          -1072.0
+        ],
+        "saved_first": [
+          -309,
+          -349.0,
+          -270.0
+        ],
+        "saved_persistent": [
+          -296,
+          -337.0,
+          -256.0
+        ],
+        "better": 7,
+        "worse": 333
+      },
+      "tuned": {
+        "errors": 1858,
+        "all_errors": 2048,
+        "first": 464,
+        "missing": 0,
+        "persistent": 448,
+        "same_wrong": 438,
+        "saved": [
+          15,
+          -19.0,
+          57.0
+        ],
+        "saved_first": [
+          4,
+          -5.0,
+          16.0
+        ],
+        "saved_persistent": [
+          3,
+          -7.0,
+          15.0
+        ],
+        "better": 13,
+        "worse": 4
+      },
+      "cubic": {
+        "errors": 588,
+        "all_errors": 640,
+        "first": 147,
+        "missing": 0,
+        "persistent": 140,
+        "same_wrong": 138,
+        "saved": [
+          -1255,
+          -1433.0,
+          -1087.0
+        ],
+        "saved_first": [
+          -313,
+          -357.0,
+          -271.0
+        ],
+        "saved_persistent": [
+          -305,
+          -351.0,
+          -262.9874999999993
+        ],
+        "better": 26,
+        "worse": 356
+      },
+      "smooth": {
+        "errors": 809,
+        "all_errors": 886,
+        "first": 201,
+        "missing": 0,
+        "persistent": 185,
+        "same_wrong": 181,
+        "saved": [
+          -1034,
+          -1191.0,
+          -875.0
+        ],
+        "saved_first": [
+          -259,
+          -301.0,
+          -219.0
+        ],
+        "saved_persistent": [
+          -260,
+          -301.0,
+          -217.0
+        ],
+        "better": 27,
+        "worse": 311
+      },
+      "linear": {
+        "errors": 562,
+        "all_errors": 617,
+        "first": 139,
+        "missing": 0,
+        "persistent": 132,
+        "same_wrong": 130,
+        "saved": [
+          -1281,
+          -1461.0125,
+          -1125.0
+        ],
+        "saved_first": [
+          -321,
+          -366.0,
+          -281.0
+        ],
+        "saved_persistent": [
+          -313,
+          -357.0,
+          -276.0
+        ],
+        "better": 40,
+        "worse": 378
+      },
+      "phase": {
+        "errors": 1597,
+        "all_errors": 1747,
+        "first": 396,
+        "missing": 0,
+        "persistent": 383,
+        "same_wrong": 356,
+        "saved": [
+          -246,
+          -342.0,
+          -170.0
+        ],
+        "saved_first": [
+          -64,
+          -89.0,
+          -44.0
+        ],
+        "saved_persistent": [
+          -62,
+          -87.0,
+          -42.0
+        ],
+        "better": 58,
+        "worse": 135
+      },
+      "bounded": {
+        "errors": 1440,
+        "all_errors": 1588,
+        "first": 356,
+        "missing": 0,
+        "persistent": 342,
+        "same_wrong": 338,
+        "saved": [
+          -403,
+          -507.0,
+          -290.9874999999993
+        ],
+        "saved_first": [
+          -104,
+          -131.0,
+          -76.0
+        ],
+        "saved_persistent": [
+          -103,
+          -129.0,
+          -74.98749999999927
+        ],
+        "better": 25,
+        "worse": 129
+      },
+      "no_phase": {
+        "errors": 912,
+        "all_errors": 994,
+        "first": 226,
+        "missing": 0,
+        "persistent": 215,
+        "same_wrong": 215,
+        "saved": [
+          -931,
+          -1095.0125,
+          -778.0
+        ],
+        "saved_first": [
+          -234,
+          -275.0,
+          -195.0
+        ],
+        "saved_persistent": [
+          -230,
+          -270.0,
+          -192.0
+        ],
+        "better": 18,
+        "worse": 267
+      },
+      "dp": {
+        "errors": 1032,
+        "all_errors": 1129,
+        "first": 258,
+        "missing": 0,
+        "persistent": 241,
+        "same_wrong": 239,
+        "saved": [
+          -811,
+          -928.0125,
+          -688.0
+        ],
+        "saved_first": [
+          -202,
+          -232.0,
+          -172.0
+        ],
+        "saved_persistent": [
+          -204,
+          -237.0,
+          -169.0
+        ],
+        "better": 22,
+        "worse": 250
+      },
+      "fitted": {
+        "errors": 1035,
+        "all_errors": 1131,
+        "first": 258,
+        "missing": 0,
+        "persistent": 234,
+        "same_wrong": 233,
+        "saved": [
+          -808,
+          -930.0,
+          -672.0
+        ],
+        "saved_first": [
+          -202,
+          -232.0,
+          -169.0
+        ],
+        "saved_persistent": [
+          -211,
+          -247.0,
+          -170.0
+        ],
+        "better": 20,
+        "worse": 251
+      },
+      "b43": {
+        "errors": 1843,
+        "all_errors": 2019,
+        "first": 460,
+        "missing": 0,
+        "persistent": 445,
+        "same_wrong": 425,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      }
+    },
+    "passed": false,
+    "routing_passed": true,
+    "routing": {
+      "disagree": 1824,
+      "changed": 1341,
+      "rescued": 914,
+      "harmed": 8,
+      "oracle": 927,
+      "random_net": 664.5423444613466,
+      "cleared": 214,
+      "created": 2
+    },
+    "risk": {
+      "events": 663,
+      "predicted": 530.1998927376837,
+      "auc": 0.9625054363415966,
+      "brier": 0.10539138893564455,
+      "constant_brier": 0.3853125000000001,
+      "flagged": 581,
+      "hits": 547,
+      "bins": [
+        [
+          0,
+          509,
+          0.012042248693422252,
+          69
+        ],
+        [
+          0.1,
+          24,
+          0.17532220328192652,
+          18
+        ],
+        [
+          0.25,
+          38,
+          0.41134224586773205,
+          29
+        ],
+        [
+          0.5,
+          112,
+          0.6517006777029651,
+          89
+        ],
+        [
+          0.75,
+          469,
+          0.9194907761796581,
+          458
+        ]
+      ]
+    }
+  },
+  "stress": {
+    "released": 864,
+    "trials": 3456,
+    "results": {
+      "base": {
+        "errors": 1427,
+        "all_errors": 1566,
+        "first": 356,
+        "missing": 0,
+        "persistent": 342,
+        "same_wrong": 330,
+        "saved": [
+          332,
+          291.0,
+          379.0
+        ],
+        "saved_first": [
+          80,
+          70.0,
+          93.0
+        ],
+        "saved_persistent": [
+          81,
+          70.0,
+          92.0
+        ],
+        "better": 101,
+        "worse": 6
+      },
+      "b42": {
+        "errors": 922,
+        "all_errors": 997,
+        "first": 227,
+        "missing": 0,
+        "persistent": 218,
+        "same_wrong": 211,
+        "saved": [
+          -173,
+          -244.0,
+          -108.0
+        ],
+        "saved_first": [
+          -49,
+          -65.0,
+          -33.0
+        ],
+        "saved_persistent": [
+          -43,
+          -62.0,
+          -26.0
+        ],
+        "better": 50,
+        "worse": 93
+      },
+      "tuned": {
+        "errors": 1330,
+        "all_errors": 1461,
+        "first": 337,
+        "missing": 0,
+        "persistent": 316,
+        "same_wrong": 306,
+        "saved": [
+          235,
+          193.0,
+          277.0
+        ],
+        "saved_first": [
+          61,
+          49.0,
+          75.0
+        ],
+        "saved_persistent": [
+          55,
+          44.0,
+          66.0
+        ],
+        "better": 77,
+        "worse": 4
+      },
+      "cubic": {
+        "errors": 501,
+        "all_errors": 542,
+        "first": 124,
+        "missing": 0,
+        "persistent": 116,
+        "same_wrong": 114,
+        "saved": [
+          -594,
+          -756.0,
+          -410.9874999999993
+        ],
+        "saved_first": [
+          -152,
+          -194.0,
+          -106.0
+        ],
+        "saved_persistent": [
+          -145,
+          -187.0,
+          -99.0
+        ],
+        "better": 42,
+        "worse": 201
+      },
+      "smooth": {
+        "errors": 385,
+        "all_errors": 415,
+        "first": 97,
+        "missing": 0,
+        "persistent": 88,
+        "same_wrong": 88,
+        "saved": [
+          -710,
+          -871.0,
+          -529.0
+        ],
+        "saved_first": [
+          -179,
+          -219.0125,
+          -136.0
+        ],
+        "saved_persistent": [
+          -173,
+          -212.0,
+          -128.0
+        ],
+        "better": 33,
+        "worse": 224
+      },
+      "linear": {
+        "errors": 742,
+        "all_errors": 820,
+        "first": 183,
+        "missing": 0,
+        "persistent": 173,
+        "same_wrong": 166,
+        "saved": [
+          -353,
+          -487.0,
+          -206.0
+        ],
+        "saved_first": [
+          -93,
+          -130.0,
+          -56.0
+        ],
+        "saved_persistent": [
+          -88,
+          -120.0,
+          -53.0
+        ],
+        "better": 70,
+        "worse": 160
+      },
+      "phase": {
+        "errors": 1235,
+        "all_errors": 1378,
+        "first": 310,
+        "missing": 0,
+        "persistent": 296,
+        "same_wrong": 292,
+        "saved": [
+          140,
+          11.987500000000011,
+          242.0
+        ],
+        "saved_first": [
+          34,
+          1.0,
+          61.0
+        ],
+        "saved_persistent": [
+          35,
+          3.0,
+          61.0
+        ],
+        "better": 139,
+        "worse": 105
+      },
+      "bounded": {
+        "errors": 780,
+        "all_errors": 847,
+        "first": 194,
+        "missing": 0,
+        "persistent": 185,
+        "same_wrong": 182,
+        "saved": [
+          -315,
+          -436.0,
+          -189.0
+        ],
+        "saved_first": [
+          -82,
+          -114.0,
+          -48.0
+        ],
+        "saved_persistent": [
+          -76,
+          -107.0,
+          -45.98749999999927
+        ],
+        "better": 31,
+        "worse": 117
+      },
+      "no_phase": {
+        "errors": 934,
+        "all_errors": 1013,
+        "first": 229,
+        "missing": 0,
+        "persistent": 224,
+        "same_wrong": 218,
+        "saved": [
+          -161,
+          -245.0,
+          -87.98749999999927
+        ],
+        "saved_first": [
+          -47,
+          -68.0,
+          -29.0
+        ],
+        "saved_persistent": [
+          -37,
+          -60.0,
+          -19.0
+        ],
+        "better": 43,
+        "worse": 83
+      },
+      "dp": {
+        "errors": 1588,
+        "all_errors": 1747,
+        "first": 396,
+        "missing": 0,
+        "persistent": 382,
+        "same_wrong": 363,
+        "saved": [
+          493,
+          386.9875,
+          590.0
+        ],
+        "saved_first": [
+          120,
+          97.0,
+          143.0
+        ],
+        "saved_persistent": [
+          121,
+          93.0,
+          147.0
+        ],
+        "better": 166,
+        "worse": 29
+      },
+      "fitted": {
+        "errors": 1582,
+        "all_errors": 1741,
+        "first": 390,
+        "missing": 0,
+        "persistent": 383,
+        "same_wrong": 362,
+        "saved": [
+          487,
+          376.0,
+          589.0
+        ],
+        "saved_first": [
+          114,
+          89.0,
+          138.0
+        ],
+        "saved_persistent": [
+          122,
+          95.0,
+          150.0
+        ],
+        "better": 163,
+        "worse": 27
+      },
+      "b43": {
+        "errors": 1095,
+        "all_errors": 1180,
+        "first": 276,
+        "missing": 0,
+        "persistent": 261,
+        "same_wrong": 247,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0
+      }
+    },
+    "passed": false,
+    "routing_passed": true,
+    "routing": {
+      "disagree": 910,
+      "changed": 467,
+      "rescued": 349,
+      "harmed": 17,
+      "oracle": 362,
+      "random_net": 53.619064157214865,
+      "cleared": 85,
+      "created": 4
+    },
+    "risk": {
+      "events": 345,
+      "predicted": 326.832073839738,
+      "auc": 0.9294909385384379,
+      "brier": 0.0940381979633127,
+      "constant_brier": 0.2795833333333334,
+      "flagged": 331,
+      "hits": 285,
+      "bins": [
+        [
+          0,
+          443,
+          0.028001135066595385,
+          30
+        ],
+        [
+          0.1,
+          55,
+          0.160492824825951,
+          11
+        ],
+        [
+          0.25,
+          35,
+          0.37263203849415805,
+          19
+        ],
+        [
+          0.5,
+          61,
+          0.646119811715913,
+          39
+        ],
+        [
+          0.75,
+          270,
+          0.9375742065846027,
+          246
+        ]
+      ]
+    }
+  }
+}
