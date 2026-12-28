@@ -1,0 +1,380 @@
+{
+  "3_loss": {
+    "actions": [
+      436,
+      23,
+      141
+    ],
+    "cubic": {
+      "forced": 137,
+      "wrong": 112,
+      "released": 540
+    },
+    "memory": {
+      "forced": 25,
+      "wrong": 9,
+      "released": 540,
+      "sigma_rms": 0.06002598628401756,
+      "residual_rms": 0.06291046738624573
+    },
+    "velocity": {
+      "forced": 184,
+      "wrong": 154,
+      "released": 540
+    },
+    "cubic_active": {
+      "forced": 145,
+      "wrong": 114,
+      "released": 540
+    },
+    "memory_active": {
+      "forced": 24,
+      "wrong": 9,
+      "released": 540,
+      "sigma_rms": 0.06006383150815964,
+      "residual_rms": 0.06328104436397552
+    },
+    "velocity_active": {
+      "forced": 191,
+      "wrong": 160,
+      "released": 540
+    },
+    "saved": {
+      "velocity": [
+        145,
+        120.0,
+        170.0
+      ],
+      "cubic": [
+        103,
+        81.0,
+        125.0
+      ],
+      "memory": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "cubic_active": [
+        105,
+        83.0,
+        127.0
+      ]
+    }
+  },
+  "3_noise": {
+    "actions": [
+      436,
+      23,
+      141
+    ],
+    "cubic": {
+      "forced": 115,
+      "wrong": 94,
+      "released": 540
+    },
+    "memory": {
+      "forced": 19,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.057908814400434494,
+      "residual_rms": 0.06376978009939194
+    },
+    "velocity": {
+      "forced": 4,
+      "wrong": 1,
+      "released": 540
+    },
+    "cubic_active": {
+      "forced": 121,
+      "wrong": 96,
+      "released": 540
+    },
+    "memory_active": {
+      "forced": 18,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.057771168649196625,
+      "residual_rms": 0.06394161283969879
+    },
+    "velocity_active": {
+      "forced": 13,
+      "wrong": 3,
+      "released": 540
+    },
+    "saved": {
+      "velocity": [
+        -2,
+        -7.0,
+        2.0
+      ],
+      "cubic": [
+        91,
+        71.0,
+        111.0
+      ],
+      "memory": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "cubic_active": [
+        93,
+        73.0,
+        114.0
+      ]
+    }
+  },
+  "3_clean": {
+    "actions": [
+      448,
+      42,
+      110
+    ],
+    "cubic": {
+      "forced": 115,
+      "wrong": 88,
+      "released": 540
+    },
+    "memory": {
+      "forced": 18,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.05431809276342392,
+      "residual_rms": 0.06275250017642975
+    },
+    "velocity": {
+      "forced": 0,
+      "wrong": 0,
+      "released": 540
+    },
+    "cubic_active": {
+      "forced": 115,
+      "wrong": 92,
+      "released": 540
+    },
+    "memory_active": {
+      "forced": 18,
+      "wrong": 4,
+      "released": 540,
+      "sigma_rms": 0.05411206930875778,
+      "residual_rms": 0.06274550408124924
+    },
+    "velocity_active": {
+      "forced": 9,
+      "wrong": 2,
+      "released": 540
+    },
+    "saved": {
+      "velocity": [
+        -4,
+        -9.0,
+        0.0
+      ],
+      "cubic": [
+        84,
+        65.0,
+        104.0
+      ],
+      "memory": [
+        -1,
+        -4.0,
+        0.0
+      ],
+      "cubic_active": [
+        88,
+        69.0,
+        108.0
+      ]
+    }
+  },
+  "5_loss": {
+    "actions": [
+      340,
+      46,
+      214
+    ],
+    "cubic": {
+      "forced": 95,
+      "wrong": 64,
+      "released": 540
+    },
+    "memory": {
+      "forced": 28,
+      "wrong": 6,
+      "released": 540,
+      "sigma_rms": 0.046750955283641815,
+      "residual_rms": 0.04965885728597641
+    },
+    "velocity": {
+      "forced": 83,
+      "wrong": 59,
+      "released": 540
+    },
+    "cubic_active": {
+      "forced": 101,
+      "wrong": 68,
+      "released": 540
+    },
+    "memory_active": {
+      "forced": 31,
+      "wrong": 5,
+      "released": 540,
+      "sigma_rms": 0.04690694808959961,
+      "residual_rms": 0.049912892282009125
+    },
+    "velocity_active": {
+      "forced": 93,
+      "wrong": 63,
+      "released": 540
+    },
+    "saved": {
+      "velocity": [
+        54,
+        37.0,
+        72.0
+      ],
+      "cubic": [
+        59,
+        43.0,
+        76.0
+      ],
+      "memory": [
+        1,
+        0.0,
+        4.0
+      ],
+      "cubic_active": [
+        63,
+        46.0,
+        81.0
+      ]
+    }
+  },
+  "5_noise": {
+    "actions": [
+      340,
+      46,
+      214
+    ],
+    "cubic": {
+      "forced": 91,
+      "wrong": 65,
+      "released": 540
+    },
+    "memory": {
+      "forced": 22,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.046179309487342834,
+      "residual_rms": 0.05011572316288948
+    },
+    "velocity": {
+      "forced": 4,
+      "wrong": 0,
+      "released": 540
+    },
+    "cubic_active": {
+      "forced": 98,
+      "wrong": 67,
+      "released": 540
+    },
+    "memory_active": {
+      "forced": 23,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.04611349105834961,
+      "residual_rms": 0.0503939650952816
+    },
+    "velocity_active": {
+      "forced": 6,
+      "wrong": 0,
+      "released": 540
+    },
+    "saved": {
+      "velocity": [
+        -3,
+        -7.012499999999989,
+        0.0
+      ],
+      "cubic": [
+        62,
+        46.0,
+        79.01250000000073
+      ],
+      "memory": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "cubic_active": [
+        64,
+        47.0,
+        82.0
+      ]
+    }
+  },
+  "5_clean": {
+    "actions": [
+      375,
+      54,
+      171
+    ],
+    "cubic": {
+      "forced": 87,
+      "wrong": 56,
+      "released": 540
+    },
+    "memory": {
+      "forced": 18,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.0430607795715332,
+      "residual_rms": 0.048705440014600754
+    },
+    "velocity": {
+      "forced": 0,
+      "wrong": 0,
+      "released": 540
+    },
+    "cubic_active": {
+      "forced": 92,
+      "wrong": 62,
+      "released": 540
+    },
+    "memory_active": {
+      "forced": 16,
+      "wrong": 3,
+      "released": 540,
+      "sigma_rms": 0.043174125254154205,
+      "residual_rms": 0.04892709478735924
+    },
+    "velocity_active": {
+      "forced": 0,
+      "wrong": 0,
+      "released": 540
+    },
+    "saved": {
+      "velocity": [
+        -3,
+        -7.012499999999989,
+        0.0
+      ],
+      "cubic": [
+        53,
+        37.0,
+        69.0
+      ],
+      "memory": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "cubic_active": [
+        59,
+        43.0,
+        76.0
+      ]
+    }
+  }
+}
