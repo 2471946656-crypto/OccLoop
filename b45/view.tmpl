@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OccLoop · 观察同一入口的四种身份历史</title>
+<style>
+:root{color-scheme:light dark;--paper:#f6f6f0;--txt:#192d33;--note:#53656a;--a:#00766a;--b:#93531b;--err:#ac3430;--rule:#c8d1cc;--block:#fff}
+@media(prefers-color-scheme:dark){:root{--paper:#10191b;--txt:#f3f6ef;--note:#a3bbbd;--a:#60d9c3;--b:#efb574;--err:#ff978f;--rule:#364c50;--block:#17272c}}
+*{box-sizing:border-box}body{margin:0 auto;padding:24px clamp(14px,4vw,52px);max-width:1140px;background:var(--paper);color:var(--txt);font:15px/1.5 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(23px,3.2vw,36px);margin:6px 0}h2{margin:4px 0;font-size:18px}p{margin:5px 0}.eyebrow{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.12em;color:var(--a)}.light{font-size:13px;color:var(--note)}
+.flex,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.between{justify-content:space-between}
+header{padding-bottom:16px;border-bottom:1px solid var(--rule)}button,select{font:inherit;color:inherit;background:var(--block);border:1px solid var(--rule);border-radius:7px;min-height:40px;padding:6px 10px;cursor:pointer}button[aria-pressed=true]{background:var(--txt);color:var(--paper)}button:hover,select:hover{border-color:var(--a)}button:focus-visible,select:focus-visible{outline:3px solid var(--a)}
+nav{margin:17px 0 10px}label{display:flex;align-items:center;gap:7px}.film{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;max-width:720px}img{display:block;width:100%;aspect-ratio:4/3;image-rendering:pixelated}details{margin:12px 0}summary{cursor:pointer;color:var(--a)}
+.panes{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr));margin:18px 0}.pane{background:var(--block);padding:clamp(10px,2vw,20px);border-radius:12px}
+.rail{position:relative;background:var(--paper);height:35px;margin:8px 0 0;border-radius:4px}.rail span{position:absolute;top:5px;bottom:5px;border-radius:3px}.gate{background:var(--a);opacity:.55}.late{background:var(--b)}.rail .flash{top:0;bottom:0;background:var(--txt)}
+.ticks{font-size:12px;color:var(--note)}.head,.history{display:grid;grid-template-columns:1fr 1fr minmax(84px,.82fr);gap:5px;align-items:center}
+.head{padding:10px 0 3px;color:var(--note);font-size:13px}.history{border-top:1px solid var(--rule);padding:6px 0}.history span{display:block}.signature{margin-bottom:4px;font-size:12px;color:var(--note)}
+.err{color:var(--err)}.ok{color:var(--a)}.facts{margin:9px 0 0;font-size:16px}.tag{font-size:14px}
+@media(max-width:780px){.panes{grid-template-columns:1fr}.history{grid-template-columns:1fr 1fr minmax(82px,.75fr)}}
+</style>
+<header><div class="eyebrow">OCCLOOP　/　B45　/　70400016</div>
+<h1>相同的入口，哪两次快门能分清身份？</h1>
+<p>这组双相机仿真只改动交换时刻。四行代表四种真实出口排列，入口图像完全相同。</p>
+<p class="light">按放行顺序，取网络在 C 留下四种画面、在 D 少于四种且固定方案在 C 少于四种的首例。此例只解释机制，整体表现见主报告。</p></header>
+<nav aria-label="选择预设时刻" id="preset"></nav>
+<div class="flex"><label>取图时刻<select id="pair"></select></label>
+<label>解码<select id="decoder"><option value="spread">纵向判据</option><option value="dp">强化动态规划</option><option value="contract">横向收缩</option></select></label>
+<label>噪声<select id="draw"><option value="0">第一版</option><option value="1">第二版</option></select></label>
+<label>显示<select id="view"><option value="2">双目</option><option value="0">斜视</option><option value="1">俯视</option></select></label></div>
+<details><summary>查看共同的 5 对入口图像</summary><div class="film" id="pre"></div></details>
+<div class="flex between"><div class="light">色带为两段可能换位的时间，深浅随主题变化。竖线为实际曝光区间。</div><strong id="when"></strong></div>
+<main id="panes" class="panes" aria-live="polite"></main>
+<p>同一工况下，画面编号相同表示两次曝光的双目像素逐字节相同。编号按出现顺序分配。相同输入至多答对其中一种完整排列。</p>
+<p class="light">选择单路显示只改变预览。两路图像都参与原始推理与等价性检验。出口编号按从左到右读，例如 2 1 3 表示最左侧是入口的第二件工件。换一次噪声版本相当于一次独立判定，算法看不到另一版。</p>
+<script>
+const data=DATA_B45;
+const el=id=>document.getElementById(id), pair=el('pair'), decoder=el('decoder'), draw=el('draw'), view=el('view');
+const fmt=t=>(t*87.5)+' ms';
+const names={net:'网络',fixed_spread:'固定',nominal:'入口公式',linear:'线性回归'};
+data.pairs.forEach(([a,b],i)=>pair.add(new Option('第 '+a+'、'+b+' 格',i)));
+for(const [k,name] of Object.entries(names)){
+ const button=document.createElement('button'),idx=data.actions[k];
+ button.type='button';button.dataset.idx=idx;button.textContent=name+' · '+data.pairs[idx].join(' / ');
+ button.onclick=()=>{pair.value=idx;render()};el('preset').append(button);
+}
+function images(ids){
+ return '<div>'+ids.map((i,v)=>+view.value===2||+view.value===v?'<img alt="'+(v?'俯视':'斜视')+'原始灰度图" src="data:image/png;base64,'+data.pixels[i]+'">':'').join('')+'</div>';
+}
+const mark=(t,w,cls)=>'<span class="'+cls+'" style="left:'+((t-w/2)*100/1.4)+'%;width:'+w*100/1.4+'%"></span>';
+function render(){
+ const i=+pair.value,ticks=data.pairs[i],d=+draw.value;
+ document.querySelectorAll('#preset button').forEach(e=>e.setAttribute('aria-pressed',String(+e.dataset.idx===i)));
+ el('when').textContent=ticks.map(fmt).join('　/　');
+ el('pre').innerHTML=data.pre.map(images).join('');
+ let html='';
+ for(const [domain,name] of [['C','入口可预测'],['D','独立触发']]){
+  const z=data[domain],ids=new Map(),k=z.unique[d][i];
+  let rows='',err=0;
+  data.truth.forEach((truth,m)=>{
+   const parts=ticks.map(t=>z.images[m][d][t-2]),key=parts.flat().join('.');
+   if(!ids.has(key))ids.set(key,ids.size+1);
+   const p=z[decoder.value][m][d][i];
+   if(p!==truth)err++;
+   rows+='<div class="history">'+parts.map(images).join('')+'<div><span class="signature">画面 '+ids.get(key)+'</span><span>真 '+data.exits[truth].join(' ')+'</span><span class="'+(p===truth?'ok':'err')+'">判 '+(p<0?'缺失':data.exits[p].join(' '))+'</span><span class="tag '+(p===truth?'ok':'err')+'">'+(p===truth?'正确':'错误')+'</span></div></div>';
+  });
+  if(k!==ids.size||err<4-k)throw Error('Signature mismatch');
+  const rail=z.centers.map((t,j)=>mark(t,z.duration,j?'gate late':'gate')).join('')+ticks.map(t=>mark(t*.0875,z.width[d][t-2],'flash')).join('');
+  html+='<article class="pane"><h2>'+domain+'　'+name+'</h2><div class="rail">'+rail+'</div><div class="flex between ticks"><span>0</span><span>700</span><span>1400 ms</span></div><div class="flex between facts"><b>'+k+' 种不同画面</b><span>至少错 '+(4-k)+' 组</span><b class="'+(err?'err':'ok')+'">实错 '+err+'/4</b></div><div class="head"><span>'+fmt(ticks[0])+'</span><span>'+fmt(ticks[1])+'</span><span>出口排列</span></div>'+rows+'</article>';
+ }
+ el('panes').innerHTML=html;
+}
+pair.value=data.actions.net;
+for(const node of [pair,decoder,draw,view])node.onchange=render;
+render();
+</script>
+</html>

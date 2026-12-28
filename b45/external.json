@@ -1,0 +1,7960 @@
+{
+ "source": "https://motchallenge.net/data/3DZeF20Lables.zip",
+ "sha256": "63c8de6423862297069c2daa9f1629f07cd89ec0c0384b57c97dadf2f63bf6f3",
+ "60_xyz": {
+  "released": {
+   "windows": 161,
+   "occluded": 137,
+   "breached": 2,
+   "dp": {
+    "even": 4,
+    "middle": 7,
+    "approach": 11,
+    "random_expected": 8.76923076923077,
+    "best_fixed": 4,
+    "best_ticks": [
+     5,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 45,
+    "always_correct": 116,
+    "error_counts": [
+     15,
+     11,
+     12,
+     8,
+     8,
+     5,
+     8,
+     7,
+     6,
+     11,
+     11,
+     13,
+     16,
+     13,
+     11,
+     7,
+     6,
+     7,
+     8,
+     8,
+     8,
+     9,
+     12,
+     13,
+     9,
+     8,
+     6,
+     7,
+     9,
+     8,
+     7,
+     9,
+     11,
+     11,
+     9,
+     6,
+     7,
+     7,
+     4,
+     4,
+     6,
+     10,
+     7,
+     5,
+     9,
+     7,
+     5,
+     5,
+     8,
+     7,
+     8,
+     8,
+     7,
+     7,
+     7,
+     9,
+     9,
+     8,
+     5,
+     6,
+     9,
+     8,
+     8,
+     7,
+     5,
+     8,
+     7,
+     7,
+     6,
+     9,
+     10,
+     11,
+     11,
+     14,
+     13,
+     19,
+     16,
+     18
+    ],
+    "rescues": 3,
+    "harms": 10
+   },
+   "speed": {
+    "even": 19,
+    "middle": 21,
+    "approach": 29,
+    "random_expected": 29.53846153846154,
+    "best_fixed": 17,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 1,
+    "mixed": 61,
+    "always_correct": 99,
+    "error_counts": [
+     55,
+     46,
+     39,
+     30,
+     28,
+     26,
+     24,
+     31,
+     37,
+     37,
+     42,
+     48,
+     47,
+     38,
+     31,
+     25,
+     23,
+     20,
+     24,
+     27,
+     28,
+     32,
+     37,
+     39,
+     32,
+     26,
+     22,
+     17,
+     21,
+     23,
+     20,
+     26,
+     33,
+     32,
+     26,
+     22,
+     17,
+     20,
+     19,
+     17,
+     21,
+     28,
+     29,
+     25,
+     19,
+     21,
+     23,
+     20,
+     21,
+     26,
+     29,
+     23,
+     23,
+     23,
+     20,
+     22,
+     26,
+     27,
+     27,
+     26,
+     22,
+     23,
+     23,
+     36,
+     34,
+     31,
+     33,
+     32,
+     39,
+     35,
+     35,
+     36,
+     41,
+     40,
+     40,
+     44,
+     44,
+     50
+    ],
+    "rescues": 6,
+    "harms": 16
+   },
+   "bottle": {
+    "even": 32,
+    "middle": 26,
+    "approach": 36,
+    "random_expected": 36.06410256410256,
+    "best_fixed": 24,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 2,
+    "mixed": 73,
+    "always_correct": 86,
+    "error_counts": [
+     50,
+     47,
+     43,
+     38,
+     36,
+     37,
+     35,
+     38,
+     44,
+     41,
+     44,
+     46,
+     48,
+     43,
+     35,
+     30,
+     31,
+     29,
+     29,
+     38,
+     33,
+     37,
+     39,
+     42,
+     35,
+     30,
+     29,
+     24,
+     24,
+     33,
+     33,
+     33,
+     35,
+     38,
+     33,
+     32,
+     27,
+     27,
+     32,
+     30,
+     31,
+     32,
+     35,
+     34,
+     28,
+     26,
+     31,
+     28,
+     29,
+     33,
+     41,
+     35,
+     31,
+     33,
+     31,
+     30,
+     33,
+     36,
+     32,
+     33,
+     26,
+     28,
+     30,
+     41,
+     43,
+     37,
+     37,
+     38,
+     49,
+     42,
+     42,
+     44,
+     46,
+     44,
+     44,
+     49,
+     49,
+     54
+    ],
+    "rescues": 11,
+    "harms": 15
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 28,
+     "middle": 18,
+     "approach": 5
+    },
+    "available": {
+     "even": 116,
+     "middle": 114,
+     "approach": 73
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 12558,
+    "ceiling_certified": 749,
+    "ceiling_wrong": 0,
+    "any_ceiling": 37,
+    "mixed_ceiling": 36
+   }
+  },
+  "all": {
+   "windows": 179,
+   "occluded": 152,
+   "breached": 2,
+   "dp": {
+    "even": 5,
+    "middle": 8,
+    "approach": 13,
+    "random_expected": 10.192307692307692,
+    "best_fixed": 5,
+    "best_ticks": [
+     5,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 49,
+    "always_correct": 130,
+    "rescues": 4,
+    "harms": 12
+   },
+   "speed": {
+    "even": 22,
+    "middle": 27,
+    "approach": 32,
+    "random_expected": 34.32051282051282,
+    "best_fixed": 20,
+    "best_ticks": [
+     5,
+     12
+    ],
+    "oracle": 1,
+    "mixed": 69,
+    "always_correct": 109,
+    "rescues": 8,
+    "harms": 18
+   },
+   "bottle": {
+    "even": 38,
+    "middle": 31,
+    "approach": 42,
+    "random_expected": 41.782051282051285,
+    "best_fixed": 30,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 3,
+    "mixed": 81,
+    "always_correct": 95,
+    "rescues": 12,
+    "harms": 16
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 32,
+     "middle": 22,
+     "approach": 5
+    },
+    "available": {
+     "even": 128,
+     "middle": 126,
+     "approach": 81
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 13962,
+    "ceiling_certified": 888,
+    "ceiling_wrong": 0,
+    "any_ceiling": 42,
+    "mixed_ceiling": 41
+   }
+  },
+  "with_flags": {
+   "windows": 137,
+   "occluded": 137,
+   "breached": 1,
+   "dp": {
+    "even": 4,
+    "middle": 7,
+    "approach": 11,
+    "random_expected": 8.692307692307692,
+    "best_fixed": 4,
+    "best_ticks": [
+     5,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 44,
+    "always_correct": 93,
+    "rescues": 3,
+    "harms": 10
+   },
+   "speed": {
+    "even": 19,
+    "middle": 21,
+    "approach": 28,
+    "random_expected": 29.064102564102566,
+    "best_fixed": 17,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 1,
+    "mixed": 57,
+    "always_correct": 79,
+    "rescues": 6,
+    "harms": 15
+   },
+   "bottle": {
+    "even": 32,
+    "middle": 26,
+    "approach": 35,
+    "random_expected": 35.67948717948718,
+    "best_fixed": 24,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 2,
+    "mixed": 70,
+    "always_correct": 65,
+    "rescues": 11,
+    "harms": 14
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 17,
+     "middle": 10,
+     "approach": 2
+    },
+    "available": {
+     "even": 92,
+     "middle": 91,
+     "approach": 53
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 10686,
+    "ceiling_certified": 337,
+    "ceiling_wrong": 0,
+    "any_ceiling": 22,
+    "mixed_ceiling": 22
+   }
+  },
+  "without_flags": {
+   "windows": 24,
+   "occluded": 0,
+   "breached": 1,
+   "dp": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.07692307692307693,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 23,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 0,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.47435897435897434,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     7
+    ],
+    "oracle": 0,
+    "mixed": 4,
+    "always_correct": 20,
+    "rescues": 0,
+    "harms": 1
+   },
+   "bottle": {
+    "even": 0,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.38461538461538464,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     7
+    ],
+    "oracle": 0,
+    "mixed": 3,
+    "always_correct": 21,
+    "rescues": 0,
+    "harms": 1
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 11,
+     "middle": 8,
+     "approach": 3
+    },
+    "available": {
+     "even": 24,
+     "middle": 23,
+     "approach": 20
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 1872,
+    "ceiling_certified": 412,
+    "ceiling_wrong": 0,
+    "any_ceiling": 15,
+    "mixed_ceiling": 14
+   }
+  },
+  "sequences": [
+   {
+    "windows": 106,
+    "occluded": 97,
+    "breached": 2,
+    "dp": {
+     "even": 4,
+     "middle": 7,
+     "approach": 10,
+     "random_expected": 7.282051282051282,
+     "best_fixed": 3,
+     "best_ticks": [
+      8,
+      10
+     ],
+     "oracle": 0,
+     "mixed": 30,
+     "always_correct": 76,
+     "rescues": 3,
+     "harms": 9
+    },
+    "speed": {
+     "even": 18,
+     "middle": 17,
+     "approach": 24,
+     "random_expected": 22.91025641025641,
+     "best_fixed": 14,
+     "best_ticks": [
+      4,
+      9
+     ],
+     "oracle": 1,
+     "mixed": 43,
+     "always_correct": 62,
+     "rescues": 5,
+     "harms": 11
+    },
+    "bottle": {
+     "even": 25,
+     "middle": 17,
+     "approach": 27,
+     "random_expected": 25.525641025641026,
+     "best_fixed": 16,
+     "best_ticks": [
+      8,
+      12
+     ],
+     "oracle": 1,
+     "mixed": 50,
+     "always_correct": 55,
+     "rescues": 8,
+     "harms": 10
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 19,
+      "middle": 11,
+      "approach": 3
+     },
+     "available": {
+      "even": 73,
+      "middle": 73,
+      "approach": 46
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 8268,
+     "ceiling_certified": 437,
+     "ceiling_wrong": 0,
+     "any_ceiling": 25,
+     "mixed_ceiling": 24
+    }
+   },
+   {
+    "windows": 13,
+    "occluded": 13,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.2948717948717949,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 0,
+     "mixed": 4,
+     "always_correct": 9,
+     "rescues": 0,
+     "harms": 0
+    },
+    "speed": {
+     "even": 0,
+     "middle": 1,
+     "approach": 1,
+     "random_expected": 1.4230769230769231,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 6,
+     "always_correct": 7,
+     "rescues": 0,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 2,
+     "middle": 2,
+     "approach": 2,
+     "random_expected": 2.8205128205128207,
+     "best_fixed": 1,
+     "best_ticks": [
+      3,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 6,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 8,
+      "middle": 7,
+      "approach": 2
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1014,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 27,
+    "occluded": 12,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.10256410256410256,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 0,
+     "mixed": 2,
+     "always_correct": 25,
+     "rescues": 0,
+     "harms": 0
+    },
+    "speed": {
+     "even": 1,
+     "middle": 2,
+     "approach": 1,
+     "random_expected": 2.282051282051282,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      5
+     ],
+     "oracle": 0,
+     "mixed": 5,
+     "always_correct": 22,
+     "rescues": 1,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 1,
+     "middle": 2,
+     "approach": 1,
+     "random_expected": 2.0256410256410255,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      5
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 20,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 9,
+      "middle": 7,
+      "approach": 2
+     },
+     "available": {
+      "even": 26,
+      "middle": 25,
+      "approach": 21
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 2106,
+     "ceiling_certified": 312,
+     "ceiling_wrong": 0,
+     "any_ceiling": 12,
+     "mixed_ceiling": 12
+    }
+   },
+   {
+    "windows": 15,
+    "occluded": 15,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 1,
+     "random_expected": 1.0897435897435896,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 9,
+     "always_correct": 6,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 0,
+     "middle": 1,
+     "approach": 3,
+     "random_expected": 2.923076923076923,
+     "best_fixed": 0,
+     "best_ticks": [
+      5,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 8,
+     "rescues": 0,
+     "harms": 3
+    },
+    "bottle": {
+     "even": 4,
+     "middle": 5,
+     "approach": 6,
+     "random_expected": 5.6923076923076925,
+     "best_fixed": 2,
+     "best_ticks": [
+      3,
+      7
+     ],
+     "oracle": 1,
+     "mixed": 9,
+     "always_correct": 5,
+     "rescues": 1,
+     "harms": 3
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 9,
+      "middle": 9,
+      "approach": 4
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1170,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   }
+  ]
+ },
+ "60_top": {
+  "released": {
+   "windows": 161,
+   "occluded": 137,
+   "breached": 1,
+   "dp": {
+    "even": 13,
+    "middle": 11,
+    "approach": 20,
+    "random_expected": 16.794871794871796,
+    "best_fixed": 10,
+    "best_ticks": [
+     9,
+     11
+    ],
+    "oracle": 1,
+    "mixed": 59,
+    "always_correct": 101,
+    "error_counts": [
+     21,
+     22,
+     22,
+     19,
+     17,
+     18,
+     18,
+     18,
+     17,
+     19,
+     20,
+     20,
+     23,
+     25,
+     20,
+     17,
+     16,
+     17,
+     15,
+     15,
+     16,
+     17,
+     16,
+     25,
+     22,
+     17,
+     15,
+     15,
+     12,
+     17,
+     18,
+     18,
+     17,
+     20,
+     17,
+     14,
+     15,
+     14,
+     13,
+     16,
+     16,
+     17,
+     13,
+     14,
+     15,
+     11,
+     12,
+     13,
+     12,
+     13,
+     18,
+     16,
+     14,
+     13,
+     14,
+     12,
+     12,
+     16,
+     12,
+     12,
+     13,
+     11,
+     12,
+     13,
+     10,
+     15,
+     13,
+     15,
+     15,
+     20,
+     19,
+     19,
+     22,
+     22,
+     22,
+     28,
+     27,
+     26
+    ],
+    "rescues": 5,
+    "harms": 12
+   },
+   "speed": {
+    "even": 42,
+    "middle": 47,
+    "approach": 48,
+    "random_expected": 49.8974358974359,
+    "best_fixed": 40,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 11,
+    "mixed": 66,
+    "always_correct": 84,
+    "error_counts": [
+     64,
+     58,
+     55,
+     53,
+     50,
+     48,
+     49,
+     53,
+     55,
+     52,
+     58,
+     61,
+     57,
+     54,
+     51,
+     46,
+     44,
+     44,
+     47,
+     46,
+     45,
+     50,
+     50,
+     55,
+     52,
+     47,
+     43,
+     40,
+     47,
+     45,
+     44,
+     47,
+     50,
+     53,
+     48,
+     45,
+     45,
+     48,
+     42,
+     40,
+     47,
+     49,
+     50,
+     45,
+     45,
+     47,
+     44,
+     45,
+     47,
+     48,
+     49,
+     46,
+     48,
+     45,
+     43,
+     48,
+     49,
+     49,
+     48,
+     44,
+     42,
+     46,
+     47,
+     58,
+     54,
+     50,
+     53,
+     54,
+     58,
+     54,
+     53,
+     55,
+     55,
+     55,
+     53,
+     61,
+     60,
+     67
+    ],
+    "rescues": 6,
+    "harms": 12
+   },
+   "bottle": {
+    "even": 52,
+    "middle": 54,
+    "approach": 52,
+    "random_expected": 55.6025641025641,
+    "best_fixed": 45,
+    "best_ticks": [
+     4,
+     8
+    ],
+    "oracle": 12,
+    "mixed": 73,
+    "always_correct": 76,
+    "error_counts": [
+     66,
+     61,
+     57,
+     53,
+     52,
+     55,
+     54,
+     60,
+     58,
+     60,
+     63,
+     67,
+     61,
+     56,
+     54,
+     50,
+     50,
+     51,
+     50,
+     50,
+     50,
+     56,
+     59,
+     54,
+     51,
+     48,
+     45,
+     45,
+     49,
+     48,
+     48,
+     52,
+     56,
+     57,
+     53,
+     52,
+     52,
+     51,
+     52,
+     53,
+     55,
+     56,
+     53,
+     54,
+     49,
+     54,
+     54,
+     54,
+     54,
+     55,
+     57,
+     50,
+     55,
+     56,
+     56,
+     59,
+     55,
+     57,
+     57,
+     58,
+     53,
+     58,
+     60,
+     61,
+     59,
+     55,
+     58,
+     61,
+     62,
+     61,
+     58,
+     57,
+     62,
+     58,
+     57,
+     65,
+     66,
+     69
+    ],
+    "rescues": 9,
+    "harms": 9
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 17,
+     "middle": 9,
+     "approach": 2
+    },
+    "available": {
+     "even": 102,
+     "middle": 103,
+     "approach": 65
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 12558,
+    "ceiling_certified": 426,
+    "ceiling_wrong": 0,
+    "any_ceiling": 24,
+    "mixed_ceiling": 24
+   }
+  },
+  "all": {
+   "windows": 179,
+   "occluded": 152,
+   "breached": 1,
+   "dp": {
+    "even": 14,
+    "middle": 12,
+    "approach": 24,
+    "random_expected": 18.987179487179485,
+    "best_fixed": 12,
+    "best_ticks": [
+     6,
+     10
+    ],
+    "oracle": 1,
+    "mixed": 66,
+    "always_correct": 112,
+    "rescues": 5,
+    "harms": 15
+   },
+   "speed": {
+    "even": 49,
+    "middle": 54,
+    "approach": 52,
+    "random_expected": 55.48717948717949,
+    "best_fixed": 44,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 14,
+    "mixed": 72,
+    "always_correct": 93,
+    "rescues": 9,
+    "harms": 12
+   },
+   "bottle": {
+    "even": 60,
+    "middle": 61,
+    "approach": 59,
+    "random_expected": 62.282051282051285,
+    "best_fixed": 51,
+    "best_ticks": [
+     4,
+     8
+    ],
+    "oracle": 16,
+    "mixed": 77,
+    "always_correct": 86,
+    "rescues": 10,
+    "harms": 9
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 20,
+     "middle": 12,
+     "approach": 2
+    },
+    "available": {
+     "even": 113,
+     "middle": 115,
+     "approach": 73
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 13962,
+    "ceiling_certified": 504,
+    "ceiling_wrong": 0,
+    "any_ceiling": 28,
+    "mixed_ceiling": 28
+   }
+  },
+  "with_flags": {
+   "windows": 137,
+   "occluded": 137,
+   "breached": 0,
+   "dp": {
+    "even": 12,
+    "middle": 11,
+    "approach": 19,
+    "random_expected": 16.205128205128204,
+    "best_fixed": 10,
+    "best_ticks": [
+     9,
+     11
+    ],
+    "oracle": 1,
+    "mixed": 55,
+    "always_correct": 81,
+    "rescues": 5,
+    "harms": 12
+   },
+   "speed": {
+    "even": 40,
+    "middle": 45,
+    "approach": 46,
+    "random_expected": 47.76923076923077,
+    "best_fixed": 38,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 11,
+    "mixed": 60,
+    "always_correct": 66,
+    "rescues": 5,
+    "harms": 11
+   },
+   "bottle": {
+    "even": 50,
+    "middle": 51,
+    "approach": 51,
+    "random_expected": 52.94871794871795,
+    "best_fixed": 43,
+    "best_ticks": [
+     4,
+     8
+    ],
+    "oracle": 12,
+    "mixed": 67,
+    "always_correct": 58,
+    "rescues": 8,
+    "harms": 9
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 10,
+     "middle": 5,
+     "approach": 0
+    },
+    "available": {
+     "even": 78,
+     "middle": 81,
+     "approach": 48
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 10686,
+    "ceiling_certified": 148,
+    "ceiling_wrong": 0,
+    "any_ceiling": 14,
+    "mixed_ceiling": 14
+   }
+  },
+  "without_flags": {
+   "windows": 24,
+   "occluded": 0,
+   "breached": 1,
+   "dp": {
+    "even": 1,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.5897435897435898,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     6
+    ],
+    "oracle": 0,
+    "mixed": 4,
+    "always_correct": 20,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 2,
+    "middle": 2,
+    "approach": 2,
+    "random_expected": 2.128205128205128,
+    "best_fixed": 0,
+    "best_ticks": [
+     7,
+     13
+    ],
+    "oracle": 0,
+    "mixed": 6,
+    "always_correct": 18,
+    "rescues": 1,
+    "harms": 1
+   },
+   "bottle": {
+    "even": 2,
+    "middle": 3,
+    "approach": 1,
+    "random_expected": 2.6538461538461537,
+    "best_fixed": 1,
+    "best_ticks": [
+     2,
+     7
+    ],
+    "oracle": 0,
+    "mixed": 6,
+    "always_correct": 18,
+    "rescues": 1,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 7,
+     "middle": 4,
+     "approach": 2
+    },
+    "available": {
+     "even": 24,
+     "middle": 22,
+     "approach": 17
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 1872,
+    "ceiling_certified": 278,
+    "ceiling_wrong": 0,
+    "any_ceiling": 10,
+    "mixed_ceiling": 10
+   }
+  },
+  "sequences": [
+   {
+    "windows": 106,
+    "occluded": 97,
+    "breached": 1,
+    "dp": {
+     "even": 8,
+     "middle": 8,
+     "approach": 12,
+     "random_expected": 10.782051282051283,
+     "best_fixed": 7,
+     "best_ticks": [
+      6,
+      12
+     ],
+     "oracle": 1,
+     "mixed": 37,
+     "always_correct": 68,
+     "rescues": 5,
+     "harms": 9
+    },
+    "speed": {
+     "even": 28,
+     "middle": 31,
+     "approach": 32,
+     "random_expected": 32.756410256410255,
+     "best_fixed": 24,
+     "best_ticks": [
+      5,
+      12
+     ],
+     "oracle": 7,
+     "mixed": 43,
+     "always_correct": 56,
+     "rescues": 4,
+     "harms": 8
+    },
+    "bottle": {
+     "even": 35,
+     "middle": 36,
+     "approach": 36,
+     "random_expected": 36.67948717948718,
+     "best_fixed": 30,
+     "best_ticks": [
+      4,
+      9
+     ],
+     "oracle": 7,
+     "mixed": 46,
+     "always_correct": 53,
+     "rescues": 5,
+     "harms": 6
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 11,
+      "middle": 5,
+      "approach": 1
+     },
+     "available": {
+      "even": 69,
+      "middle": 71,
+      "approach": 42
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 8268,
+     "ceiling_certified": 204,
+     "ceiling_wrong": 0,
+     "any_ceiling": 16,
+     "mixed_ceiling": 16
+    }
+   },
+   {
+    "windows": 13,
+    "occluded": 13,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 0,
+     "approach": 3,
+     "random_expected": 1.9871794871794872,
+     "best_fixed": 0,
+     "best_ticks": [
+      6,
+      10
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 6,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 4,
+     "middle": 4,
+     "approach": 6,
+     "random_expected": 4.743589743589744,
+     "best_fixed": 3,
+     "best_ticks": [
+      2,
+      8
+     ],
+     "oracle": 1,
+     "mixed": 7,
+     "always_correct": 5,
+     "rescues": 0,
+     "harms": 2
+    },
+    "bottle": {
+     "even": 5,
+     "middle": 5,
+     "approach": 5,
+     "random_expected": 5.602564102564102,
+     "best_fixed": 5,
+     "best_ticks": [
+      2,
+      7
+     ],
+     "oracle": 3,
+     "mixed": 7,
+     "always_correct": 3,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 5,
+      "middle": 5,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1014,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 27,
+    "occluded": 12,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 1,
+     "random_expected": 0.6923076923076923,
+     "best_fixed": 0,
+     "best_ticks": [
+      3,
+      14
+     ],
+     "oracle": 0,
+     "mixed": 6,
+     "always_correct": 21,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 5,
+     "middle": 5,
+     "approach": 6,
+     "random_expected": 5.6923076923076925,
+     "best_fixed": 3,
+     "best_ticks": [
+      8,
+      14
+     ],
+     "oracle": 1,
+     "mixed": 8,
+     "always_correct": 18,
+     "rescues": 1,
+     "harms": 2
+    },
+    "bottle": {
+     "even": 5,
+     "middle": 5,
+     "approach": 4,
+     "random_expected": 5.67948717948718,
+     "best_fixed": 3,
+     "best_ticks": [
+      7,
+      14
+     ],
+     "oracle": 1,
+     "mixed": 9,
+     "always_correct": 17,
+     "rescues": 2,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 6,
+      "middle": 4,
+      "approach": 1
+     },
+     "available": {
+      "even": 23,
+      "middle": 21,
+      "approach": 19
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 2106,
+     "ceiling_certified": 222,
+     "ceiling_wrong": 0,
+     "any_ceiling": 8,
+     "mixed_ceiling": 8
+    }
+   },
+   {
+    "windows": 15,
+    "occluded": 15,
+    "breached": 0,
+    "dp": {
+     "even": 3,
+     "middle": 3,
+     "approach": 4,
+     "random_expected": 3.3333333333333335,
+     "best_fixed": 1,
+     "best_ticks": [
+      9,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 9,
+     "always_correct": 6,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 5,
+     "middle": 7,
+     "approach": 4,
+     "random_expected": 6.705128205128205,
+     "best_fixed": 4,
+     "best_ticks": [
+      4,
+      9
+     ],
+     "oracle": 2,
+     "mixed": 8,
+     "always_correct": 5,
+     "rescues": 1,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 7,
+     "middle": 8,
+     "approach": 7,
+     "random_expected": 7.641025641025641,
+     "best_fixed": 4,
+     "best_ticks": [
+      4,
+      8
+     ],
+     "oracle": 1,
+     "mixed": 11,
+     "always_correct": 3,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 5,
+      "middle": 6,
+      "approach": 4
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1170,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   }
+  ]
+ },
+ "60_front": {
+  "released": {
+   "windows": 161,
+   "occluded": 137,
+   "breached": 1,
+   "dp": {
+    "even": 16,
+    "middle": 17,
+    "approach": 19,
+    "random_expected": 19.166666666666668,
+    "best_fixed": 12,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 1,
+    "mixed": 63,
+    "always_correct": 97,
+    "error_counts": [
+     29,
+     26,
+     20,
+     20,
+     16,
+     15,
+     15,
+     19,
+     17,
+     20,
+     22,
+     29,
+     29,
+     22,
+     20,
+     17,
+     12,
+     15,
+     18,
+     18,
+     18,
+     21,
+     22,
+     22,
+     20,
+     17,
+     14,
+     16,
+     18,
+     18,
+     19,
+     22,
+     24,
+     21,
+     18,
+     18,
+     18,
+     20,
+     16,
+     21,
+     17,
+     22,
+     19,
+     15,
+     18,
+     17,
+     15,
+     19,
+     19,
+     22,
+     15,
+     17,
+     18,
+     15,
+     16,
+     18,
+     19,
+     18,
+     15,
+     12,
+     15,
+     17,
+     18,
+     18,
+     14,
+     16,
+     16,
+     15,
+     18,
+     21,
+     19,
+     17,
+     24,
+     22,
+     27,
+     27,
+     28,
+     35
+    ],
+    "rescues": 7,
+    "harms": 10
+   },
+   "speed": {
+    "even": 43,
+    "middle": 44,
+    "approach": 55,
+    "random_expected": 50.743589743589745,
+    "best_fixed": 39,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 16,
+    "mixed": 67,
+    "always_correct": 78,
+    "error_counts": [
+     68,
+     66,
+     58,
+     56,
+     50,
+     46,
+     46,
+     50,
+     57,
+     60,
+     60,
+     62,
+     67,
+     59,
+     57,
+     50,
+     43,
+     42,
+     47,
+     56,
+     59,
+     59,
+     61,
+     59,
+     56,
+     49,
+     41,
+     39,
+     43,
+     48,
+     52,
+     54,
+     59,
+     57,
+     48,
+     40,
+     39,
+     41,
+     43,
+     48,
+     49,
+     52,
+     51,
+     43,
+     41,
+     44,
+     44,
+     48,
+     48,
+     53,
+     45,
+     42,
+     41,
+     44,
+     47,
+     46,
+     49,
+     43,
+     42,
+     40,
+     42,
+     43,
+     42,
+     48,
+     46,
+     47,
+     45,
+     46,
+     56,
+     56,
+     54,
+     54,
+     61,
+     59,
+     60,
+     62,
+     62,
+     68
+    ],
+    "rescues": 5,
+    "harms": 17
+   },
+   "bottle": {
+    "even": 52,
+    "middle": 53,
+    "approach": 59,
+    "random_expected": 57.57692307692308,
+    "best_fixed": 47,
+    "best_ticks": [
+     5,
+     8
+    ],
+    "oracle": 19,
+    "mixed": 70,
+    "always_correct": 72,
+    "error_counts": [
+     70,
+     65,
+     61,
+     62,
+     60,
+     58,
+     57,
+     58,
+     61,
+     67,
+     65,
+     66,
+     66,
+     62,
+     62,
+     57,
+     55,
+     54,
+     54,
+     61,
+     63,
+     66,
+     65,
+     62,
+     61,
+     57,
+     50,
+     50,
+     50,
+     56,
+     54,
+     62,
+     62,
+     62,
+     56,
+     47,
+     49,
+     49,
+     52,
+     53,
+     57,
+     58,
+     60,
+     52,
+     52,
+     53,
+     51,
+     53,
+     60,
+     60,
+     53,
+     50,
+     52,
+     50,
+     52,
+     54,
+     54,
+     55,
+     53,
+     51,
+     52,
+     53,
+     53,
+     54,
+     52,
+     49,
+     50,
+     49,
+     61,
+     58,
+     59,
+     59,
+     66,
+     67,
+     66,
+     73,
+     72,
+     71
+    ],
+    "rescues": 9,
+    "harms": 16
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 12,
+     "middle": 10,
+     "approach": 4
+    },
+    "available": {
+     "even": 98,
+     "middle": 93,
+     "approach": 61
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 12558,
+    "ceiling_certified": 510,
+    "ceiling_wrong": 0,
+    "any_ceiling": 18,
+    "mixed_ceiling": 16
+   }
+  },
+  "all": {
+   "windows": 179,
+   "occluded": 152,
+   "breached": 2,
+   "dp": {
+    "even": 18,
+    "middle": 19,
+    "approach": 20,
+    "random_expected": 20.858974358974358,
+    "best_fixed": 13,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 1,
+    "mixed": 68,
+    "always_correct": 110,
+    "rescues": 8,
+    "harms": 10
+   },
+   "speed": {
+    "even": 50,
+    "middle": 49,
+    "approach": 60,
+    "random_expected": 57.97435897435897,
+    "best_fixed": 45,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 19,
+    "mixed": 73,
+    "always_correct": 87,
+    "rescues": 7,
+    "harms": 17
+   },
+   "bottle": {
+    "even": 59,
+    "middle": 59,
+    "approach": 65,
+    "random_expected": 65.1025641025641,
+    "best_fixed": 53,
+    "best_ticks": [
+     5,
+     8
+    ],
+    "oracle": 23,
+    "mixed": 75,
+    "always_correct": 81,
+    "rescues": 10,
+    "harms": 16
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 14,
+     "middle": 11,
+     "approach": 4
+    },
+    "available": {
+     "even": 108,
+     "middle": 103,
+     "approach": 70
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 13962,
+    "ceiling_certified": 585,
+    "ceiling_wrong": 0,
+    "any_ceiling": 20,
+    "mixed_ceiling": 18
+   }
+  },
+  "with_flags": {
+   "windows": 137,
+   "occluded": 137,
+   "breached": 1,
+   "dp": {
+    "even": 16,
+    "middle": 17,
+    "approach": 19,
+    "random_expected": 19.115384615384617,
+    "best_fixed": 12,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 1,
+    "mixed": 62,
+    "always_correct": 74,
+    "rescues": 7,
+    "harms": 10
+   },
+   "speed": {
+    "even": 43,
+    "middle": 44,
+    "approach": 54,
+    "random_expected": 49.67948717948718,
+    "best_fixed": 39,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 16,
+    "mixed": 62,
+    "always_correct": 59,
+    "rescues": 5,
+    "harms": 16
+   },
+   "bottle": {
+    "even": 51,
+    "middle": 53,
+    "approach": 57,
+    "random_expected": 55.84615384615385,
+    "best_fixed": 45,
+    "best_ticks": [
+     5,
+     8
+    ],
+    "oracle": 19,
+    "mixed": 65,
+    "always_correct": 53,
+    "rescues": 9,
+    "harms": 15
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 3,
+     "middle": 2,
+     "approach": 0
+    },
+    "available": {
+     "even": 76,
+     "middle": 72,
+     "approach": 40
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 10686,
+    "ceiling_certified": 69,
+    "ceiling_wrong": 0,
+    "any_ceiling": 7,
+    "mixed_ceiling": 7
+   }
+  },
+  "without_flags": {
+   "windows": 24,
+   "occluded": 0,
+   "breached": 0,
+   "dp": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.05128205128205128,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 23,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 0,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 1.064102564102564,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 5,
+    "always_correct": 19,
+    "rescues": 0,
+    "harms": 1
+   },
+   "bottle": {
+    "even": 1,
+    "middle": 0,
+    "approach": 2,
+    "random_expected": 1.7307692307692308,
+    "best_fixed": 0,
+    "best_ticks": [
+     5,
+     9
+    ],
+    "oracle": 0,
+    "mixed": 5,
+    "always_correct": 19,
+    "rescues": 0,
+    "harms": 1
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 9,
+     "middle": 8,
+     "approach": 4
+    },
+    "available": {
+     "even": 22,
+     "middle": 21,
+     "approach": 21
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 1872,
+    "ceiling_certified": 441,
+    "ceiling_wrong": 0,
+    "any_ceiling": 11,
+    "mixed_ceiling": 9
+   }
+  },
+  "sequences": [
+   {
+    "windows": 106,
+    "occluded": 97,
+    "breached": 1,
+    "dp": {
+     "even": 10,
+     "middle": 12,
+     "approach": 11,
+     "random_expected": 11.551282051282051,
+     "best_fixed": 7,
+     "best_ticks": [
+      3,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 43,
+     "always_correct": 63,
+     "rescues": 5,
+     "harms": 6
+    },
+    "speed": {
+     "even": 26,
+     "middle": 26,
+     "approach": 34,
+     "random_expected": 30.487179487179485,
+     "best_fixed": 22,
+     "best_ticks": [
+      5,
+      9
+     ],
+     "oracle": 7,
+     "mixed": 46,
+     "always_correct": 53,
+     "rescues": 5,
+     "harms": 13
+    },
+    "bottle": {
+     "even": 32,
+     "middle": 29,
+     "approach": 34,
+     "random_expected": 33.37179487179487,
+     "best_fixed": 24,
+     "best_ticks": [
+      9,
+      12
+     ],
+     "oracle": 8,
+     "mixed": 49,
+     "always_correct": 49,
+     "rescues": 6,
+     "harms": 8
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 5,
+      "middle": 3,
+      "approach": 1
+     },
+     "available": {
+      "even": 69,
+      "middle": 67,
+      "approach": 38
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 8268,
+     "ceiling_certified": 159,
+     "ceiling_wrong": 0,
+     "any_ceiling": 8,
+     "mixed_ceiling": 7
+    }
+   },
+   {
+    "windows": 13,
+    "occluded": 13,
+    "breached": 0,
+    "dp": {
+     "even": 1,
+     "middle": 1,
+     "approach": 2,
+     "random_expected": 1.5769230769230769,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      9
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 6,
+     "rescues": 1,
+     "harms": 2
+    },
+    "speed": {
+     "even": 7,
+     "middle": 7,
+     "approach": 7,
+     "random_expected": 6.615384615384615,
+     "best_fixed": 5,
+     "best_ticks": [
+      6,
+      12
+     ],
+     "oracle": 3,
+     "mixed": 5,
+     "always_correct": 5,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 6,
+     "middle": 9,
+     "approach": 9,
+     "random_expected": 8.423076923076923,
+     "best_fixed": 6,
+     "best_ticks": [
+      4,
+      10
+     ],
+     "oracle": 5,
+     "mixed": 6,
+     "always_correct": 2,
+     "rescues": 0,
+     "harms": 3
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 4,
+      "middle": 2,
+      "approach": 1
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1014,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 27,
+    "occluded": 12,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 1,
+     "random_expected": 0.41025641025641024,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 4,
+     "always_correct": 23,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 1,
+     "middle": 2,
+     "approach": 4,
+     "random_expected": 3.141025641025641,
+     "best_fixed": 1,
+     "best_ticks": [
+      4,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 8,
+     "always_correct": 19,
+     "rescues": 0,
+     "harms": 3
+    },
+    "bottle": {
+     "even": 3,
+     "middle": 3,
+     "approach": 5,
+     "random_expected": 4.115384615384615,
+     "best_fixed": 2,
+     "best_ticks": [
+      4,
+      9
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 20,
+     "rescues": 0,
+     "harms": 2
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 7,
+      "middle": 7,
+      "approach": 3
+     },
+     "available": {
+      "even": 23,
+      "middle": 22,
+      "approach": 22
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 2106,
+     "ceiling_certified": 351,
+     "ceiling_wrong": 0,
+     "any_ceiling": 10,
+     "mixed_ceiling": 9
+    }
+   },
+   {
+    "windows": 15,
+    "occluded": 15,
+    "breached": 0,
+    "dp": {
+     "even": 5,
+     "middle": 4,
+     "approach": 5,
+     "random_expected": 5.628205128205129,
+     "best_fixed": 4,
+     "best_ticks": [
+      2,
+      6
+     ],
+     "oracle": 1,
+     "mixed": 9,
+     "always_correct": 5,
+     "rescues": 1,
+     "harms": 1
+    },
+    "speed": {
+     "even": 9,
+     "middle": 9,
+     "approach": 10,
+     "random_expected": 10.5,
+     "best_fixed": 8,
+     "best_ticks": [
+      4,
+      8
+     ],
+     "oracle": 6,
+     "mixed": 8,
+     "always_correct": 1,
+     "rescues": 0,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 11,
+     "middle": 12,
+     "approach": 11,
+     "random_expected": 11.666666666666666,
+     "best_fixed": 9,
+     "best_ticks": [
+      4,
+      8
+     ],
+     "oracle": 6,
+     "mixed": 8,
+     "always_correct": 1,
+     "rescues": 3,
+     "harms": 3
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 2,
+      "middle": 2,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1170,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   }
+  ]
+ },
+ "36_xyz": {
+  "released": {
+   "windows": 269,
+   "occluded": 200,
+   "breached": 2,
+   "dp": {
+    "even": 0,
+    "middle": 2,
+    "approach": 6,
+    "random_expected": 3.358974358974359,
+    "best_fixed": 0,
+    "best_ticks": [
+     5,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 23,
+    "always_correct": 246,
+    "error_counts": [
+     8,
+     7,
+     7,
+     5,
+     6,
+     7,
+     5,
+     3,
+     1,
+     1,
+     1,
+     2,
+     7,
+     6,
+     5,
+     5,
+     5,
+     5,
+     2,
+     1,
+     1,
+     1,
+     2,
+     7,
+     5,
+     5,
+     5,
+     4,
+     3,
+     1,
+     1,
+     1,
+     2,
+     7,
+     4,
+     5,
+     4,
+     2,
+     0,
+     0,
+     0,
+     1,
+     5,
+     6,
+     3,
+     2,
+     1,
+     1,
+     1,
+     1,
+     6,
+     4,
+     3,
+     2,
+     1,
+     1,
+     1,
+     4,
+     3,
+     3,
+     3,
+     2,
+     2,
+     5,
+     3,
+     3,
+     2,
+     2,
+     3,
+     2,
+     3,
+     3,
+     8,
+     4,
+     5,
+     5,
+     4,
+     5
+    ],
+    "rescues": 0,
+    "harms": 6
+   },
+   "speed": {
+    "even": 3,
+    "middle": 3,
+    "approach": 5,
+    "random_expected": 7.282051282051282,
+    "best_fixed": 1,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 25,
+    "always_correct": 244,
+    "error_counts": [
+     14,
+     12,
+     8,
+     7,
+     3,
+     2,
+     2,
+     5,
+     6,
+     7,
+     9,
+     12,
+     12,
+     8,
+     7,
+     3,
+     1,
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     8,
+     4,
+     2,
+     2,
+     2,
+     4,
+     5,
+     8,
+     9,
+     9,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     4,
+     7,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     5,
+     8,
+     8,
+     8,
+     8,
+     8,
+     7,
+     8,
+     9,
+     9,
+     9,
+     9,
+     8,
+     9,
+     11,
+     11,
+     11,
+     10,
+     11,
+     11,
+     11,
+     10,
+     10,
+     17,
+     16,
+     16,
+     15,
+     15,
+     19
+    ],
+    "rescues": 2,
+    "harms": 4
+   },
+   "bottle": {
+    "even": 9,
+    "middle": 8,
+    "approach": 11,
+    "random_expected": 11.576923076923077,
+    "best_fixed": 6,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 39,
+    "always_correct": 230,
+    "error_counts": [
+     22,
+     20,
+     14,
+     11,
+     10,
+     8,
+     10,
+     9,
+     12,
+     12,
+     19,
+     21,
+     20,
+     14,
+     10,
+     8,
+     6,
+     6,
+     6,
+     7,
+     10,
+     14,
+     15,
+     15,
+     11,
+     9,
+     7,
+     6,
+     6,
+     7,
+     7,
+     13,
+     15,
+     15,
+     13,
+     11,
+     10,
+     9,
+     9,
+     8,
+     10,
+     12,
+     13,
+     11,
+     10,
+     8,
+     7,
+     7,
+     8,
+     9,
+     14,
+     13,
+     11,
+     10,
+     9,
+     10,
+     11,
+     13,
+     11,
+     9,
+     9,
+     10,
+     11,
+     14,
+     12,
+     11,
+     12,
+     12,
+     12,
+     11,
+     12,
+     12,
+     15,
+     15,
+     15,
+     16,
+     16,
+     27
+    ],
+    "rescues": 5,
+    "harms": 7
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 170,
+     "middle": 159,
+     "approach": 122
+    },
+    "available": {
+     "even": 243,
+     "middle": 238,
+     "approach": 237
+    },
+    "other_cert": {
+     "even": 1,
+     "middle": 1,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 20982,
+    "ceiling_certified": 10344,
+    "ceiling_wrong": 0,
+    "any_ceiling": 191,
+    "mixed_ceiling": 119
+   }
+  },
+  "all": {
+   "windows": 299,
+   "occluded": 223,
+   "breached": 2,
+   "dp": {
+    "even": 0,
+    "middle": 2,
+    "approach": 6,
+    "random_expected": 3.3846153846153846,
+    "best_fixed": 0,
+    "best_ticks": [
+     5,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 24,
+    "always_correct": 275,
+    "rescues": 0,
+    "harms": 6
+   },
+   "speed": {
+    "even": 3,
+    "middle": 3,
+    "approach": 5,
+    "random_expected": 7.858974358974359,
+    "best_fixed": 1,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 29,
+    "always_correct": 270,
+    "rescues": 2,
+    "harms": 4
+   },
+   "bottle": {
+    "even": 9,
+    "middle": 8,
+    "approach": 11,
+    "random_expected": 12.384615384615385,
+    "best_fixed": 6,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 43,
+    "always_correct": 256,
+    "rescues": 5,
+    "harms": 7
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 190,
+     "middle": 178,
+     "approach": 136
+    },
+    "available": {
+     "even": 272,
+     "middle": 265,
+     "approach": 267
+    },
+    "other_cert": {
+     "even": 1,
+     "middle": 1,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 23322,
+    "ceiling_certified": 11540,
+    "ceiling_wrong": 0,
+    "any_ceiling": 213,
+    "mixed_ceiling": 132
+   }
+  },
+  "with_flags": {
+   "windows": 200,
+   "occluded": 200,
+   "breached": 1,
+   "dp": {
+    "even": 0,
+    "middle": 2,
+    "approach": 6,
+    "random_expected": 3.358974358974359,
+    "best_fixed": 0,
+    "best_ticks": [
+     5,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 23,
+    "always_correct": 177,
+    "rescues": 0,
+    "harms": 6
+   },
+   "speed": {
+    "even": 3,
+    "middle": 3,
+    "approach": 5,
+    "random_expected": 7.205128205128205,
+    "best_fixed": 1,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 24,
+    "always_correct": 176,
+    "rescues": 2,
+    "harms": 4
+   },
+   "bottle": {
+    "even": 9,
+    "middle": 8,
+    "approach": 11,
+    "random_expected": 11.551282051282051,
+    "best_fixed": 6,
+    "best_ticks": [
+     3,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 37,
+    "always_correct": 163,
+    "rescues": 5,
+    "harms": 7
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 104,
+     "middle": 99,
+     "approach": 70
+    },
+    "available": {
+     "even": 174,
+     "middle": 169,
+     "approach": 171
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 15600,
+    "ceiling_certified": 6084,
+    "ceiling_wrong": 0,
+    "any_ceiling": 123,
+    "mixed_ceiling": 87
+   }
+  },
+  "without_flags": {
+   "windows": 69,
+   "occluded": 0,
+   "breached": 1,
+   "dp": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.0,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 0,
+    "always_correct": 69,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.07692307692307693,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 68,
+    "rescues": 0,
+    "harms": 0
+   },
+   "bottle": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.02564102564102564,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     4
+    ],
+    "oracle": 0,
+    "mixed": 2,
+    "always_correct": 67,
+    "rescues": 0,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 66,
+     "middle": 60,
+     "approach": 52
+    },
+    "available": {
+     "even": 69,
+     "middle": 69,
+     "approach": 66
+    },
+    "other_cert": {
+     "even": 1,
+     "middle": 1,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 5382,
+    "ceiling_certified": 4260,
+    "ceiling_wrong": 0,
+    "any_ceiling": 68,
+    "mixed_ceiling": 32
+   }
+  },
+  "sequences": [
+   {
+    "windows": 180,
+    "occluded": 136,
+    "breached": 2,
+    "dp": {
+     "even": 0,
+     "middle": 2,
+     "approach": 4,
+     "random_expected": 2.6794871794871793,
+     "best_fixed": 0,
+     "best_ticks": [
+      5,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 19,
+     "always_correct": 161,
+     "rescues": 0,
+     "harms": 4
+    },
+    "speed": {
+     "even": 3,
+     "middle": 3,
+     "approach": 5,
+     "random_expected": 6.782051282051282,
+     "best_fixed": 1,
+     "best_ticks": [
+      3,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 22,
+     "always_correct": 158,
+     "rescues": 2,
+     "harms": 4
+    },
+    "bottle": {
+     "even": 7,
+     "middle": 7,
+     "approach": 9,
+     "random_expected": 9.41025641025641,
+     "best_fixed": 4,
+     "best_ticks": [
+      3,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 29,
+     "always_correct": 151,
+     "rescues": 4,
+     "harms": 6
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 111,
+      "middle": 102,
+      "approach": 82
+     },
+     "available": {
+      "even": 162,
+      "middle": 158,
+      "approach": 159
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 14040,
+     "ceiling_certified": 6835,
+     "ceiling_wrong": 0,
+     "any_ceiling": 126,
+     "mixed_ceiling": 76
+    }
+   },
+   {
+    "windows": 23,
+    "occluded": 23,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.02564102564102564,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 0,
+     "mixed": 1,
+     "always_correct": 22,
+     "rescues": 0,
+     "harms": 0
+    },
+    "speed": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.0,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 0,
+     "mixed": 0,
+     "always_correct": 23,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.28205128205128205,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      5
+     ],
+     "oracle": 0,
+     "mixed": 3,
+     "always_correct": 20,
+     "rescues": 0,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 12,
+      "middle": 12,
+      "approach": 6
+     },
+     "available": {
+      "even": 21,
+      "middle": 19,
+      "approach": 19
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1794,
+     "ceiling_certified": 527,
+     "ceiling_wrong": 0,
+     "any_ceiling": 15,
+     "mixed_ceiling": 15
+    }
+   },
+   {
+    "windows": 45,
+    "occluded": 20,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 1,
+     "random_expected": 0.38461538461538464,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      10
+     ],
+     "oracle": 0,
+     "mixed": 1,
+     "always_correct": 44,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.46153846153846156,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 0,
+     "mixed": 2,
+     "always_correct": 43,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 1,
+     "middle": 1,
+     "approach": 0,
+     "random_expected": 0.7435897435897436,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      6
+     ],
+     "oracle": 0,
+     "mixed": 3,
+     "always_correct": 42,
+     "rescues": 1,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 37,
+      "middle": 36,
+      "approach": 32
+     },
+     "available": {
+      "even": 43,
+      "middle": 43,
+      "approach": 44
+     },
+     "other_cert": {
+      "even": 1,
+      "middle": 1,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 3510,
+     "ceiling_certified": 2566,
+     "ceiling_wrong": 0,
+     "any_ceiling": 40,
+     "mixed_ceiling": 18
+    }
+   },
+   {
+    "windows": 21,
+    "occluded": 21,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 1,
+     "random_expected": 0.2692307692307692,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      9
+     ],
+     "oracle": 0,
+     "mixed": 2,
+     "always_correct": 19,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.038461538461538464,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      5
+     ],
+     "oracle": 0,
+     "mixed": 1,
+     "always_correct": 20,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 1,
+     "middle": 0,
+     "approach": 2,
+     "random_expected": 1.141025641025641,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      10
+     ],
+     "oracle": 0,
+     "mixed": 4,
+     "always_correct": 17,
+     "rescues": 0,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 10,
+      "middle": 9,
+      "approach": 2
+     },
+     "available": {
+      "even": 17,
+      "middle": 18,
+      "approach": 15
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1638,
+     "ceiling_certified": 416,
+     "ceiling_wrong": 0,
+     "any_ceiling": 10,
+     "mixed_ceiling": 10
+    }
+   }
+  ]
+ },
+ "36_top": {
+  "released": {
+   "windows": 269,
+   "occluded": 200,
+   "breached": 1,
+   "dp": {
+    "even": 10,
+    "middle": 13,
+    "approach": 14,
+    "random_expected": 13.91025641025641,
+    "best_fixed": 9,
+    "best_ticks": [
+     4,
+     14
+    ],
+    "oracle": 2,
+    "mixed": 42,
+    "always_correct": 225,
+    "error_counts": [
+     19,
+     19,
+     18,
+     18,
+     16,
+     18,
+     20,
+     19,
+     12,
+     15,
+     10,
+     12,
+     20,
+     16,
+     16,
+     12,
+     14,
+     16,
+     16,
+     11,
+     13,
+     11,
+     11,
+     16,
+     16,
+     14,
+     15,
+     13,
+     14,
+     11,
+     12,
+     10,
+     9,
+     17,
+     14,
+     15,
+     13,
+     13,
+     10,
+     11,
+     11,
+     10,
+     15,
+     13,
+     11,
+     13,
+     9,
+     11,
+     10,
+     9,
+     18,
+     15,
+     15,
+     11,
+     11,
+     9,
+     11,
+     15,
+     17,
+     12,
+     13,
+     13,
+     14,
+     15,
+     12,
+     13,
+     13,
+     15,
+     16,
+     14,
+     16,
+     17,
+     18,
+     15,
+     14,
+     15,
+     15,
+     16
+    ],
+    "rescues": 5,
+    "harms": 9
+   },
+   "speed": {
+    "even": 27,
+    "middle": 27,
+    "approach": 28,
+    "random_expected": 32.58974358974359,
+    "best_fixed": 26,
+    "best_ticks": [
+     3,
+     9
+    ],
+    "oracle": 5,
+    "mixed": 54,
+    "always_correct": 210,
+    "error_counts": [
+     44,
+     41,
+     39,
+     36,
+     32,
+     30,
+     29,
+     31,
+     33,
+     34,
+     39,
+     39,
+     41,
+     39,
+     33,
+     30,
+     29,
+     26,
+     29,
+     31,
+     31,
+     34,
+     36,
+     41,
+     36,
+     30,
+     28,
+     28,
+     29,
+     32,
+     32,
+     37,
+     38,
+     38,
+     32,
+     30,
+     27,
+     28,
+     27,
+     28,
+     31,
+     35,
+     31,
+     29,
+     27,
+     27,
+     26,
+     26,
+     29,
+     30,
+     34,
+     31,
+     31,
+     29,
+     27,
+     29,
+     32,
+     33,
+     32,
+     30,
+     29,
+     31,
+     33,
+     34,
+     30,
+     31,
+     31,
+     34,
+     33,
+     31,
+     31,
+     36,
+     39,
+     37,
+     37,
+     37,
+     36,
+     46
+    ],
+    "rescues": 5,
+    "harms": 6
+   },
+   "bottle": {
+    "even": 38,
+    "middle": 35,
+    "approach": 36,
+    "random_expected": 39.43589743589744,
+    "best_fixed": 33,
+    "best_ticks": [
+     3,
+     10
+    ],
+    "oracle": 8,
+    "mixed": 57,
+    "always_correct": 204,
+    "error_counts": [
+     51,
+     46,
+     44,
+     43,
+     38,
+     38,
+     40,
+     42,
+     45,
+     44,
+     45,
+     49,
+     45,
+     41,
+     38,
+     36,
+     37,
+     35,
+     33,
+     39,
+     41,
+     42,
+     41,
+     43,
+     40,
+     36,
+     38,
+     36,
+     34,
+     38,
+     39,
+     40,
+     39,
+     43,
+     38,
+     37,
+     34,
+     35,
+     38,
+     40,
+     42,
+     40,
+     41,
+     40,
+     36,
+     35,
+     39,
+     39,
+     40,
+     40,
+     39,
+     35,
+     36,
+     35,
+     35,
+     34,
+     34,
+     37,
+     36,
+     35,
+     36,
+     35,
+     37,
+     40,
+     37,
+     38,
+     40,
+     38,
+     40,
+     39,
+     40,
+     39,
+     47,
+     43,
+     41,
+     45,
+     43,
+     49
+    ],
+    "rescues": 7,
+    "harms": 5
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 139,
+     "middle": 129,
+     "approach": 105
+    },
+    "available": {
+     "even": 224,
+     "middle": 221,
+     "approach": 213
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 20982,
+    "ceiling_certified": 8495,
+    "ceiling_wrong": 0,
+    "any_ceiling": 162,
+    "mixed_ceiling": 113
+   }
+  },
+  "all": {
+   "windows": 299,
+   "occluded": 223,
+   "breached": 1,
+   "dp": {
+    "even": 10,
+    "middle": 14,
+    "approach": 15,
+    "random_expected": 14.833333333333334,
+    "best_fixed": 9,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 2,
+    "mixed": 46,
+    "always_correct": 251,
+    "rescues": 5,
+    "harms": 10
+   },
+   "speed": {
+    "even": 28,
+    "middle": 29,
+    "approach": 30,
+    "random_expected": 34.57692307692308,
+    "best_fixed": 28,
+    "best_ticks": [
+     3,
+     9
+    ],
+    "oracle": 5,
+    "mixed": 60,
+    "always_correct": 234,
+    "rescues": 5,
+    "harms": 7
+   },
+   "bottle": {
+    "even": 39,
+    "middle": 38,
+    "approach": 38,
+    "random_expected": 41.91025641025641,
+    "best_fixed": 35,
+    "best_ticks": [
+     3,
+     10
+    ],
+    "oracle": 8,
+    "mixed": 64,
+    "always_correct": 227,
+    "rescues": 7,
+    "harms": 6
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 158,
+     "middle": 145,
+     "approach": 118
+    },
+    "available": {
+     "even": 247,
+     "middle": 245,
+     "approach": 238
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 23322,
+    "ceiling_certified": 9587,
+    "ceiling_wrong": 0,
+    "any_ceiling": 181,
+    "mixed_ceiling": 122
+   }
+  },
+  "with_flags": {
+   "windows": 200,
+   "occluded": 200,
+   "breached": 0,
+   "dp": {
+    "even": 10,
+    "middle": 13,
+    "approach": 14,
+    "random_expected": 13.73076923076923,
+    "best_fixed": 9,
+    "best_ticks": [
+     2,
+     13
+    ],
+    "oracle": 2,
+    "mixed": 40,
+    "always_correct": 158,
+    "rescues": 5,
+    "harms": 9
+   },
+   "speed": {
+    "even": 27,
+    "middle": 27,
+    "approach": 27,
+    "random_expected": 31.858974358974358,
+    "best_fixed": 25,
+    "best_ticks": [
+     3,
+     9
+    ],
+    "oracle": 5,
+    "mixed": 53,
+    "always_correct": 142,
+    "rescues": 5,
+    "harms": 5
+   },
+   "bottle": {
+    "even": 37,
+    "middle": 35,
+    "approach": 35,
+    "random_expected": 38.58974358974359,
+    "best_fixed": 32,
+    "best_ticks": [
+     3,
+     10
+    ],
+    "oracle": 8,
+    "mixed": 56,
+    "always_correct": 136,
+    "rescues": 7,
+    "harms": 5
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 79,
+     "middle": 71,
+     "approach": 57
+    },
+    "available": {
+     "even": 156,
+     "middle": 152,
+     "approach": 146
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 15600,
+    "ceiling_certified": 4515,
+    "ceiling_wrong": 0,
+    "any_ceiling": 99,
+    "mixed_ceiling": 76
+   }
+  },
+  "without_flags": {
+   "windows": 69,
+   "occluded": 0,
+   "breached": 1,
+   "dp": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.1794871794871795,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     4
+    ],
+    "oracle": 0,
+    "mixed": 2,
+    "always_correct": 67,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 0,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.7307692307692307,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     6
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 68,
+    "rescues": 0,
+    "harms": 1
+   },
+   "bottle": {
+    "even": 1,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.8461538461538461,
+    "best_fixed": 0,
+    "best_ticks": [
+     4,
+     7
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 68,
+    "rescues": 0,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 60,
+     "middle": 58,
+     "approach": 48
+    },
+    "available": {
+     "even": 68,
+     "middle": 69,
+     "approach": 67
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 5382,
+    "ceiling_certified": 3980,
+    "ceiling_wrong": 0,
+    "any_ceiling": 63,
+    "mixed_ceiling": 37
+   }
+  },
+  "sequences": [
+   {
+    "windows": 180,
+    "occluded": 136,
+    "breached": 1,
+    "dp": {
+     "even": 6,
+     "middle": 9,
+     "approach": 10,
+     "random_expected": 9.256410256410257,
+     "best_fixed": 6,
+     "best_ticks": [
+      3,
+      11
+     ],
+     "oracle": 1,
+     "mixed": 30,
+     "always_correct": 149,
+     "rescues": 3,
+     "harms": 7
+    },
+    "speed": {
+     "even": 16,
+     "middle": 15,
+     "approach": 18,
+     "random_expected": 19.923076923076923,
+     "best_fixed": 15,
+     "best_ticks": [
+      3,
+      9
+     ],
+     "oracle": 3,
+     "mixed": 33,
+     "always_correct": 144,
+     "rescues": 2,
+     "harms": 4
+    },
+    "bottle": {
+     "even": 22,
+     "middle": 21,
+     "approach": 21,
+     "random_expected": 23.487179487179485,
+     "best_fixed": 18,
+     "best_ticks": [
+      7,
+      12
+     ],
+     "oracle": 5,
+     "mixed": 34,
+     "always_correct": 141,
+     "rescues": 4,
+     "harms": 3
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 92,
+      "middle": 88,
+      "approach": 71
+     },
+     "available": {
+      "even": 155,
+      "middle": 151,
+      "approach": 146
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 14040,
+     "ceiling_certified": 5823,
+     "ceiling_wrong": 0,
+     "any_ceiling": 111,
+     "mixed_ceiling": 78
+    }
+   },
+   {
+    "windows": 23,
+    "occluded": 23,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 1,
+     "random_expected": 2.1025641025641026,
+     "best_fixed": 1,
+     "best_ticks": [
+      3,
+      13
+     ],
+     "oracle": 1,
+     "mixed": 5,
+     "always_correct": 17,
+     "rescues": 1,
+     "harms": 0
+    },
+    "speed": {
+     "even": 4,
+     "middle": 5,
+     "approach": 4,
+     "random_expected": 5.448717948717949,
+     "best_fixed": 3,
+     "best_ticks": [
+      9,
+      11
+     ],
+     "oracle": 1,
+     "mixed": 9,
+     "always_correct": 13,
+     "rescues": 1,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 7,
+     "middle": 6,
+     "approach": 8,
+     "random_expected": 7.628205128205129,
+     "best_fixed": 6,
+     "best_ticks": [
+      2,
+      8
+     ],
+     "oracle": 2,
+     "mixed": 10,
+     "always_correct": 11,
+     "rescues": 1,
+     "harms": 2
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 7,
+      "middle": 4,
+      "approach": 3
+     },
+     "available": {
+      "even": 13,
+      "middle": 13,
+      "approach": 13
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1794,
+     "ceiling_certified": 228,
+     "ceiling_wrong": 0,
+     "any_ceiling": 7,
+     "mixed_ceiling": 7
+    }
+   },
+   {
+    "windows": 45,
+    "occluded": 20,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 1,
+     "random_expected": 1.5,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      13
+     ],
+     "oracle": 0,
+     "mixed": 3,
+     "always_correct": 42,
+     "rescues": 1,
+     "harms": 0
+    },
+    "speed": {
+     "even": 4,
+     "middle": 5,
+     "approach": 3,
+     "random_expected": 4.243589743589744,
+     "best_fixed": 2,
+     "best_ticks": [
+      2,
+      12
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 38,
+     "rescues": 2,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 5,
+     "middle": 6,
+     "approach": 4,
+     "random_expected": 4.9743589743589745,
+     "best_fixed": 3,
+     "best_ticks": [
+      3,
+      5
+     ],
+     "oracle": 1,
+     "mixed": 6,
+     "always_correct": 38,
+     "rescues": 1,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 34,
+      "middle": 33,
+      "approach": 29
+     },
+     "available": {
+      "even": 40,
+      "middle": 40,
+      "approach": 41
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 3510,
+     "ceiling_certified": 2243,
+     "ceiling_wrong": 0,
+     "any_ceiling": 36,
+     "mixed_ceiling": 21
+    }
+   },
+   {
+    "windows": 21,
+    "occluded": 21,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 2,
+     "random_expected": 1.0512820512820513,
+     "best_fixed": 0,
+     "best_ticks": [
+      5,
+      10
+     ],
+     "oracle": 0,
+     "mixed": 4,
+     "always_correct": 17,
+     "rescues": 0,
+     "harms": 2
+    },
+    "speed": {
+     "even": 3,
+     "middle": 2,
+     "approach": 3,
+     "random_expected": 2.9743589743589745,
+     "best_fixed": 2,
+     "best_ticks": [
+      2,
+      7
+     ],
+     "oracle": 1,
+     "mixed": 5,
+     "always_correct": 15,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 4,
+     "middle": 2,
+     "approach": 3,
+     "random_expected": 3.3461538461538463,
+     "best_fixed": 2,
+     "best_ticks": [
+      2,
+      10
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 14,
+     "rescues": 1,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 6,
+      "middle": 4,
+      "approach": 2
+     },
+     "available": {
+      "even": 16,
+      "middle": 17,
+      "approach": 13
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1638,
+     "ceiling_certified": 201,
+     "ceiling_wrong": 0,
+     "any_ceiling": 8,
+     "mixed_ceiling": 7
+    }
+   }
+  ]
+ },
+ "36_front": {
+  "released": {
+   "windows": 269,
+   "occluded": 200,
+   "breached": 2,
+   "dp": {
+    "even": 10,
+    "middle": 11,
+    "approach": 12,
+    "random_expected": 10.307692307692308,
+    "best_fixed": 5,
+    "best_ticks": [
+     8,
+     12
+    ],
+    "oracle": 1,
+    "mixed": 37,
+    "always_correct": 231,
+    "error_counts": [
+     16,
+     15,
+     12,
+     12,
+     15,
+     13,
+     12,
+     12,
+     11,
+     12,
+     13,
+     13,
+     14,
+     12,
+     12,
+     12,
+     10,
+     11,
+     11,
+     7,
+     10,
+     12,
+     12,
+     16,
+     14,
+     11,
+     8,
+     9,
+     7,
+     6,
+     7,
+     9,
+     7,
+     11,
+     11,
+     11,
+     12,
+     10,
+     10,
+     10,
+     11,
+     11,
+     12,
+     11,
+     11,
+     11,
+     9,
+     9,
+     8,
+     9,
+     16,
+     9,
+     8,
+     6,
+     6,
+     6,
+     8,
+     7,
+     7,
+     6,
+     5,
+     7,
+     6,
+     11,
+     8,
+     7,
+     8,
+     7,
+     12,
+     8,
+     10,
+     10,
+     15,
+     11,
+     10,
+     12,
+     10,
+     18
+    ],
+    "rescues": 2,
+    "harms": 4
+   },
+   "speed": {
+    "even": 27,
+    "middle": 27,
+    "approach": 30,
+    "random_expected": 31.73076923076923,
+    "best_fixed": 24,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 8,
+    "mixed": 43,
+    "always_correct": 218,
+    "error_counts": [
+     40,
+     37,
+     33,
+     34,
+     31,
+     31,
+     33,
+     30,
+     30,
+     30,
+     37,
+     38,
+     38,
+     33,
+     33,
+     29,
+     30,
+     30,
+     28,
+     27,
+     27,
+     31,
+     32,
+     32,
+     32,
+     28,
+     28,
+     27,
+     25,
+     25,
+     24,
+     28,
+     31,
+     37,
+     32,
+     32,
+     28,
+     26,
+     27,
+     28,
+     32,
+     33,
+     32,
+     32,
+     30,
+     27,
+     26,
+     26,
+     31,
+     31,
+     36,
+     33,
+     30,
+     28,
+     29,
+     30,
+     32,
+     35,
+     32,
+     28,
+     29,
+     31,
+     31,
+     38,
+     32,
+     33,
+     35,
+     37,
+     32,
+     34,
+     34,
+     35,
+     38,
+     37,
+     37,
+     37,
+     36,
+     44
+    ],
+    "rescues": 6,
+    "harms": 9
+   },
+   "bottle": {
+    "even": 36,
+    "middle": 37,
+    "approach": 36,
+    "random_expected": 37.743589743589745,
+    "best_fixed": 29,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 9,
+    "mixed": 56,
+    "always_correct": 204,
+    "error_counts": [
+     49,
+     46,
+     43,
+     40,
+     36,
+     36,
+     36,
+     35,
+     36,
+     35,
+     41,
+     44,
+     48,
+     43,
+     39,
+     34,
+     34,
+     35,
+     37,
+     36,
+     33,
+     40,
+     42,
+     41,
+     38,
+     32,
+     32,
+     31,
+     31,
+     32,
+     29,
+     37,
+     37,
+     44,
+     38,
+     39,
+     37,
+     37,
+     36,
+     31,
+     38,
+     39,
+     39,
+     40,
+     38,
+     37,
+     37,
+     34,
+     39,
+     38,
+     42,
+     40,
+     38,
+     39,
+     36,
+     39,
+     38,
+     39,
+     38,
+     37,
+     35,
+     37,
+     37,
+     39,
+     36,
+     34,
+     36,
+     38,
+     37,
+     35,
+     37,
+     38,
+     36,
+     38,
+     39,
+     41,
+     40,
+     46
+    ],
+    "rescues": 8,
+    "harms": 8
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 134,
+     "middle": 119,
+     "approach": 89
+    },
+    "available": {
+     "even": 221,
+     "middle": 218,
+     "approach": 210
+    },
+    "other_cert": {
+     "even": 1,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 20982,
+    "ceiling_certified": 7713,
+    "ceiling_wrong": 0,
+    "any_ceiling": 155,
+    "mixed_ceiling": 104
+   }
+  },
+  "all": {
+   "windows": 299,
+   "occluded": 223,
+   "breached": 2,
+   "dp": {
+    "even": 11,
+    "middle": 12,
+    "approach": 12,
+    "random_expected": 11.153846153846153,
+    "best_fixed": 5,
+    "best_ticks": [
+     8,
+     12
+    ],
+    "oracle": 1,
+    "mixed": 40,
+    "always_correct": 258,
+    "rescues": 3,
+    "harms": 4
+   },
+   "speed": {
+    "even": 29,
+    "middle": 28,
+    "approach": 32,
+    "random_expected": 34.06410256410256,
+    "best_fixed": 26,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 9,
+    "mixed": 48,
+    "always_correct": 242,
+    "rescues": 6,
+    "harms": 9
+   },
+   "bottle": {
+    "even": 40,
+    "middle": 40,
+    "approach": 40,
+    "random_expected": 41.8974358974359,
+    "best_fixed": 33,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 10,
+    "mixed": 63,
+    "always_correct": 226,
+    "rescues": 8,
+    "harms": 8
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 146,
+     "middle": 130,
+     "approach": 98
+    },
+    "available": {
+     "even": 245,
+     "middle": 241,
+     "approach": 233
+    },
+    "other_cert": {
+     "even": 1,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 23322,
+    "ceiling_certified": 8464,
+    "ceiling_wrong": 0,
+    "any_ceiling": 168,
+    "mixed_ceiling": 109
+   }
+  },
+  "with_flags": {
+   "windows": 200,
+   "occluded": 200,
+   "breached": 2,
+   "dp": {
+    "even": 10,
+    "middle": 11,
+    "approach": 12,
+    "random_expected": 10.294871794871796,
+    "best_fixed": 5,
+    "best_ticks": [
+     8,
+     12
+    ],
+    "oracle": 1,
+    "mixed": 36,
+    "always_correct": 163,
+    "rescues": 2,
+    "harms": 4
+   },
+   "speed": {
+    "even": 27,
+    "middle": 27,
+    "approach": 30,
+    "random_expected": 31.73076923076923,
+    "best_fixed": 24,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 8,
+    "mixed": 43,
+    "always_correct": 149,
+    "rescues": 6,
+    "harms": 9
+   },
+   "bottle": {
+    "even": 36,
+    "middle": 37,
+    "approach": 36,
+    "random_expected": 37.73076923076923,
+    "best_fixed": 29,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 9,
+    "mixed": 55,
+    "always_correct": 136,
+    "rescues": 8,
+    "harms": 8
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 76,
+     "middle": 68,
+     "approach": 48
+    },
+    "available": {
+     "even": 152,
+     "middle": 149,
+     "approach": 142
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 15600,
+    "ceiling_certified": 4117,
+    "ceiling_wrong": 0,
+    "any_ceiling": 92,
+    "mixed_ceiling": 70
+   }
+  },
+  "without_flags": {
+   "windows": 69,
+   "occluded": 0,
+   "breached": 0,
+   "dp": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.01282051282051282,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 68,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.0,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 0,
+    "always_correct": 69,
+    "rescues": 0,
+    "harms": 0
+   },
+   "bottle": {
+    "even": 0,
+    "middle": 0,
+    "approach": 0,
+    "random_expected": 0.01282051282051282,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     3
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 68,
+    "rescues": 0,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 58,
+     "middle": 51,
+     "approach": 41
+    },
+    "available": {
+     "even": 69,
+     "middle": 69,
+     "approach": 68
+    },
+    "other_cert": {
+     "even": 1,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 5382,
+    "ceiling_certified": 3596,
+    "ceiling_wrong": 0,
+    "any_ceiling": 63,
+    "mixed_ceiling": 34
+   }
+  },
+  "sequences": [
+   {
+    "windows": 180,
+    "occluded": 136,
+    "breached": 2,
+    "dp": {
+     "even": 7,
+     "middle": 7,
+     "approach": 7,
+     "random_expected": 6.0256410256410255,
+     "best_fixed": 1,
+     "best_ticks": [
+      8,
+      14
+     ],
+     "oracle": 0,
+     "mixed": 23,
+     "always_correct": 157,
+     "rescues": 2,
+     "harms": 2
+    },
+    "speed": {
+     "even": 13,
+     "middle": 12,
+     "approach": 14,
+     "random_expected": 16.115384615384617,
+     "best_fixed": 11,
+     "best_ticks": [
+      4,
+      10
+     ],
+     "oracle": 2,
+     "mixed": 26,
+     "always_correct": 152,
+     "rescues": 5,
+     "harms": 6
+    },
+    "bottle": {
+     "even": 17,
+     "middle": 16,
+     "approach": 16,
+     "random_expected": 18.153846153846153,
+     "best_fixed": 12,
+     "best_ticks": [
+      4,
+      8
+     ],
+     "oracle": 2,
+     "mixed": 31,
+     "always_correct": 147,
+     "rescues": 6,
+     "harms": 5
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 92,
+      "middle": 79,
+      "approach": 58
+     },
+     "available": {
+      "even": 159,
+      "middle": 157,
+      "approach": 146
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 14040,
+     "ceiling_certified": 5026,
+     "ceiling_wrong": 0,
+     "any_ceiling": 110,
+     "mixed_ceiling": 80
+    }
+   },
+   {
+    "windows": 23,
+    "occluded": 23,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0,
+     "random_expected": 0.28205128205128205,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      4
+     ],
+     "oracle": 0,
+     "mixed": 2,
+     "always_correct": 21,
+     "rescues": 0,
+     "harms": 0
+    },
+    "speed": {
+     "even": 4,
+     "middle": 6,
+     "approach": 5,
+     "random_expected": 5.666666666666667,
+     "best_fixed": 3,
+     "best_ticks": [
+      4,
+      11
+     ],
+     "oracle": 1,
+     "mixed": 8,
+     "always_correct": 14,
+     "rescues": 0,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 7,
+     "middle": 9,
+     "approach": 6,
+     "random_expected": 7.448717948717949,
+     "best_fixed": 4,
+     "best_ticks": [
+      4,
+      12
+     ],
+     "oracle": 1,
+     "mixed": 12,
+     "always_correct": 10,
+     "rescues": 1,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 6,
+      "middle": 4,
+      "approach": 2
+     },
+     "available": {
+      "even": 12,
+      "middle": 12,
+      "approach": 11
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1794,
+     "ceiling_certified": 202,
+     "ceiling_wrong": 0,
+     "any_ceiling": 6,
+     "mixed_ceiling": 6
+    }
+   },
+   {
+    "windows": 45,
+    "occluded": 20,
+    "breached": 0,
+    "dp": {
+     "even": 0,
+     "middle": 1,
+     "approach": 1,
+     "random_expected": 0.6538461538461539,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 2,
+     "always_correct": 43,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 4,
+     "middle": 4,
+     "approach": 4,
+     "random_expected": 4.076923076923077,
+     "best_fixed": 4,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 4,
+     "mixed": 1,
+     "always_correct": 40,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 3,
+     "middle": 3,
+     "approach": 4,
+     "random_expected": 3.6794871794871793,
+     "best_fixed": 3,
+     "best_ticks": [
+      2,
+      7
+     ],
+     "oracle": 3,
+     "mixed": 4,
+     "always_correct": 38,
+     "rescues": 0,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 32,
+      "middle": 32,
+      "approach": 26
+     },
+     "available": {
+      "even": 41,
+      "middle": 41,
+      "approach": 43
+     },
+     "other_cert": {
+      "even": 1,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 3510,
+     "ceiling_certified": 2262,
+     "ceiling_wrong": 0,
+     "any_ceiling": 35,
+     "mixed_ceiling": 14
+    }
+   },
+   {
+    "windows": 21,
+    "occluded": 21,
+    "breached": 0,
+    "dp": {
+     "even": 3,
+     "middle": 3,
+     "approach": 4,
+     "random_expected": 3.3461538461538463,
+     "best_fixed": 1,
+     "best_ticks": [
+      3,
+      11
+     ],
+     "oracle": 1,
+     "mixed": 10,
+     "always_correct": 10,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 6,
+     "middle": 5,
+     "approach": 7,
+     "random_expected": 5.871794871794871,
+     "best_fixed": 4,
+     "best_ticks": [
+      8,
+      11
+     ],
+     "oracle": 1,
+     "mixed": 8,
+     "always_correct": 12,
+     "rescues": 1,
+     "harms": 2
+    },
+    "bottle": {
+     "even": 9,
+     "middle": 9,
+     "approach": 10,
+     "random_expected": 8.461538461538462,
+     "best_fixed": 6,
+     "best_ticks": [
+      3,
+      13
+     ],
+     "oracle": 3,
+     "mixed": 9,
+     "always_correct": 9,
+     "rescues": 1,
+     "harms": 2
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 4,
+      "middle": 4,
+      "approach": 3
+     },
+     "available": {
+      "even": 9,
+      "middle": 8,
+      "approach": 10
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1638,
+     "ceiling_certified": 223,
+     "ceiling_wrong": 0,
+     "any_ceiling": 4,
+     "mixed_ceiling": 4
+    }
+   }
+  ]
+ },
+ "108_xyz": {
+  "released": {
+   "windows": 88,
+   "occluded": 82,
+   "breached": 2,
+   "dp": {
+    "even": 23,
+    "middle": 19,
+    "approach": 35,
+    "random_expected": 27.41025641025641,
+    "best_fixed": 16,
+    "best_ticks": [
+     7,
+     11
+    ],
+    "oracle": 1,
+    "mixed": 70,
+    "always_correct": 17,
+    "error_counts": [
+     44,
+     42,
+     37,
+     32,
+     31,
+     30,
+     26,
+     31,
+     33,
+     35,
+     39,
+     42,
+     39,
+     35,
+     30,
+     29,
+     25,
+     20,
+     23,
+     27,
+     30,
+     34,
+     40,
+     33,
+     28,
+     28,
+     24,
+     21,
+     21,
+     24,
+     26,
+     34,
+     37,
+     24,
+     24,
+     19,
+     18,
+     19,
+     23,
+     27,
+     27,
+     35,
+     25,
+     22,
+     19,
+     19,
+     17,
+     21,
+     25,
+     32,
+     21,
+     19,
+     19,
+     16,
+     16,
+     21,
+     30,
+     20,
+     20,
+     16,
+     16,
+     22,
+     28,
+     23,
+     21,
+     21,
+     23,
+     28,
+     29,
+     29,
+     32,
+     29,
+     29,
+     32,
+     31,
+     34,
+     39,
+     48
+    ],
+    "rescues": 6,
+    "harms": 18
+   },
+   "speed": {
+    "even": 32,
+    "middle": 34,
+    "approach": 45,
+    "random_expected": 40.88461538461539,
+    "best_fixed": 31,
+    "best_ticks": [
+     5,
+     12
+    ],
+    "oracle": 5,
+    "mixed": 66,
+    "always_correct": 17,
+    "error_counts": [
+     50,
+     50,
+     44,
+     44,
+     49,
+     40,
+     40,
+     41,
+     42,
+     39,
+     47,
+     43,
+     49,
+     45,
+     44,
+     47,
+     39,
+     34,
+     37,
+     39,
+     37,
+     44,
+     43,
+     44,
+     44,
+     44,
+     40,
+     33,
+     34,
+     36,
+     33,
+     42,
+     42,
+     43,
+     45,
+     38,
+     32,
+     33,
+     32,
+     31,
+     39,
+     38,
+     52,
+     46,
+     35,
+     34,
+     37,
+     35,
+     41,
+     42,
+     44,
+     38,
+     37,
+     38,
+     33,
+     40,
+     40,
+     40,
+     37,
+     36,
+     33,
+     39,
+     42,
+     42,
+     42,
+     38,
+     41,
+     44,
+     46,
+     42,
+     46,
+     47,
+     43,
+     43,
+     45,
+     46,
+     44,
+     51
+    ],
+    "rescues": 5,
+    "harms": 18
+   },
+   "bottle": {
+    "even": 42,
+    "middle": 41,
+    "approach": 48,
+    "random_expected": 44.61538461538461,
+    "best_fixed": 37,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 6,
+    "mixed": 66,
+    "always_correct": 16,
+    "error_counts": [
+     52,
+     53,
+     51,
+     51,
+     50,
+     46,
+     41,
+     48,
+     50,
+     47,
+     47,
+     48,
+     50,
+     50,
+     47,
+     48,
+     43,
+     38,
+     41,
+     44,
+     42,
+     45,
+     43,
+     45,
+     46,
+     47,
+     42,
+     37,
+     40,
+     41,
+     38,
+     42,
+     43,
+     47,
+     51,
+     46,
+     38,
+     40,
+     42,
+     41,
+     42,
+     42,
+     51,
+     45,
+     40,
+     41,
+     42,
+     42,
+     43,
+     44,
+     49,
+     42,
+     44,
+     47,
+     45,
+     46,
+     47,
+     42,
+     42,
+     48,
+     46,
+     43,
+     43,
+     43,
+     48,
+     42,
+     42,
+     43,
+     48,
+     43,
+     45,
+     45,
+     48,
+     44,
+     49,
+     39,
+     40,
+     44
+    ],
+    "rescues": 7,
+    "harms": 13
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 37,
+     "middle": 26,
+     "approach": 17
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 6864,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "all": {
+   "windows": 98,
+   "occluded": 92,
+   "breached": 2,
+   "dp": {
+    "even": 23,
+    "middle": 21,
+    "approach": 38,
+    "random_expected": 29.884615384615383,
+    "best_fixed": 17,
+    "best_ticks": [
+     7,
+     11
+    ],
+    "oracle": 1,
+    "mixed": 77,
+    "always_correct": 20,
+    "rescues": 6,
+    "harms": 21
+   },
+   "speed": {
+    "even": 35,
+    "middle": 37,
+    "approach": 48,
+    "random_expected": 43.92307692307692,
+    "best_fixed": 33,
+    "best_ticks": [
+     5,
+     12
+    ],
+    "oracle": 6,
+    "mixed": 71,
+    "always_correct": 21,
+    "rescues": 5,
+    "harms": 18
+   },
+   "bottle": {
+    "even": 45,
+    "middle": 44,
+    "approach": 51,
+    "random_expected": 47.47435897435897,
+    "best_fixed": 40,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 7,
+    "mixed": 71,
+    "always_correct": 20,
+    "rescues": 7,
+    "harms": 13
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 40,
+     "middle": 28,
+     "approach": 18
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 7644,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "with_flags": {
+   "windows": 82,
+   "occluded": 82,
+   "breached": 1,
+   "dp": {
+    "even": 23,
+    "middle": 19,
+    "approach": 34,
+    "random_expected": 26.884615384615383,
+    "best_fixed": 16,
+    "best_ticks": [
+     7,
+     11
+    ],
+    "oracle": 1,
+    "mixed": 68,
+    "always_correct": 13,
+    "rescues": 6,
+    "harms": 17
+   },
+   "speed": {
+    "even": 31,
+    "middle": 34,
+    "approach": 44,
+    "random_expected": 40.166666666666664,
+    "best_fixed": 30,
+    "best_ticks": [
+     5,
+     12
+    ],
+    "oracle": 5,
+    "mixed": 65,
+    "always_correct": 12,
+    "rescues": 5,
+    "harms": 18
+   },
+   "bottle": {
+    "even": 41,
+    "middle": 40,
+    "approach": 47,
+    "random_expected": 43.92307692307692,
+    "best_fixed": 37,
+    "best_ticks": [
+     4,
+     9
+    ],
+    "oracle": 6,
+    "mixed": 65,
+    "always_correct": 11,
+    "rescues": 7,
+    "harms": 13
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 31,
+     "middle": 22,
+     "approach": 14
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 6396,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "without_flags": {
+   "windows": 6,
+   "occluded": 0,
+   "breached": 1,
+   "dp": {
+    "even": 0,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.5256410256410257,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     9
+    ],
+    "oracle": 0,
+    "mixed": 2,
+    "always_correct": 4,
+    "rescues": 0,
+    "harms": 1
+   },
+   "speed": {
+    "even": 1,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.717948717948718,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 5,
+    "rescues": 0,
+    "harms": 0
+   },
+   "bottle": {
+    "even": 1,
+    "middle": 1,
+    "approach": 1,
+    "random_expected": 0.6923076923076923,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     9
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 5,
+    "rescues": 0,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 6,
+     "middle": 4,
+     "approach": 3
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 468,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "sequences": [
+   {
+    "windows": 60,
+    "occluded": 57,
+    "breached": 2,
+    "dp": {
+     "even": 17,
+     "middle": 13,
+     "approach": 27,
+     "random_expected": 20.423076923076923,
+     "best_fixed": 11,
+     "best_ticks": [
+      7,
+      11
+     ],
+     "oracle": 1,
+     "mixed": 50,
+     "always_correct": 9,
+     "rescues": 4,
+     "harms": 14
+    },
+    "speed": {
+     "even": 21,
+     "middle": 23,
+     "approach": 30,
+     "random_expected": 27.615384615384617,
+     "best_fixed": 19,
+     "best_ticks": [
+      5,
+      9
+     ],
+     "oracle": 2,
+     "mixed": 47,
+     "always_correct": 11,
+     "rescues": 3,
+     "harms": 12
+    },
+    "bottle": {
+     "even": 28,
+     "middle": 29,
+     "approach": 33,
+     "random_expected": 29.564102564102566,
+     "best_fixed": 21,
+     "best_ticks": [
+      4,
+      9
+     ],
+     "oracle": 1,
+     "mixed": 49,
+     "always_correct": 10,
+     "rescues": 6,
+     "harms": 11
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 28,
+      "middle": 19,
+      "approach": 12
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 4680,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 8,
+    "occluded": 8,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 3,
+     "random_expected": 2.5384615384615383,
+     "best_fixed": 0,
+     "best_ticks": [
+      5,
+      13
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 1,
+     "rescues": 1,
+     "harms": 2
+    },
+    "speed": {
+     "even": 4,
+     "middle": 3,
+     "approach": 5,
+     "random_expected": 4.230769230769231,
+     "best_fixed": 3,
+     "best_ticks": [
+      2,
+      10
+     ],
+     "oracle": 2,
+     "mixed": 5,
+     "always_correct": 1,
+     "rescues": 0,
+     "harms": 1
+    },
+    "bottle": {
+     "even": 6,
+     "middle": 5,
+     "approach": 7,
+     "random_expected": 6.269230769230769,
+     "best_fixed": 4,
+     "best_ticks": [
+      8,
+      13
+     ],
+     "oracle": 2,
+     "mixed": 6,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 624,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 13,
+    "occluded": 10,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 3,
+     "random_expected": 1.7820512820512822,
+     "best_fixed": 0,
+     "best_ticks": [
+      2,
+      13
+     ],
+     "oracle": 0,
+     "mixed": 6,
+     "always_correct": 7,
+     "rescues": 0,
+     "harms": 1
+    },
+    "speed": {
+     "even": 3,
+     "middle": 4,
+     "approach": 5,
+     "random_expected": 4.166666666666667,
+     "best_fixed": 2,
+     "best_ticks": [
+      6,
+      12
+     ],
+     "oracle": 0,
+     "mixed": 8,
+     "always_correct": 5,
+     "rescues": 1,
+     "harms": 3
+    },
+    "bottle": {
+     "even": 5,
+     "middle": 4,
+     "approach": 5,
+     "random_expected": 4.294871794871795,
+     "best_fixed": 2,
+     "best_ticks": [
+      8,
+      14
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 6,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 9,
+      "middle": 7,
+      "approach": 5
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1014,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 7,
+    "occluded": 7,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 2,
+     "random_expected": 2.6666666666666665,
+     "best_fixed": 1,
+     "best_ticks": [
+      2,
+      9
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 0,
+     "rescues": 1,
+     "harms": 1
+    },
+    "speed": {
+     "even": 4,
+     "middle": 4,
+     "approach": 5,
+     "random_expected": 4.871794871794871,
+     "best_fixed": 3,
+     "best_ticks": [
+      3,
+      8
+     ],
+     "oracle": 1,
+     "mixed": 6,
+     "always_correct": 0,
+     "rescues": 1,
+     "harms": 2
+    },
+    "bottle": {
+     "even": 3,
+     "middle": 3,
+     "approach": 3,
+     "random_expected": 4.487179487179487,
+     "best_fixed": 3,
+     "best_ticks": [
+      5,
+      9
+     ],
+     "oracle": 3,
+     "mixed": 4,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 546,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   }
+  ]
+ },
+ "108_top": {
+  "released": {
+   "windows": 88,
+   "occluded": 82,
+   "breached": 1,
+   "dp": {
+    "even": 23,
+    "middle": 24,
+    "approach": 36,
+    "random_expected": 30.025641025641026,
+    "best_fixed": 19,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 73,
+    "always_correct": 15,
+    "error_counts": [
+     46,
+     44,
+     33,
+     30,
+     29,
+     28,
+     31,
+     35,
+     35,
+     36,
+     44,
+     43,
+     42,
+     33,
+     33,
+     31,
+     27,
+     28,
+     31,
+     32,
+     32,
+     38,
+     39,
+     32,
+     33,
+     29,
+     24,
+     23,
+     25,
+     28,
+     30,
+     37,
+     39,
+     27,
+     25,
+     21,
+     22,
+     22,
+     23,
+     28,
+     36,
+     36,
+     28,
+     20,
+     23,
+     24,
+     19,
+     26,
+     29,
+     33,
+     22,
+     23,
+     22,
+     22,
+     22,
+     25,
+     34,
+     23,
+     24,
+     23,
+     24,
+     31,
+     32,
+     23,
+     26,
+     24,
+     27,
+     32,
+     29,
+     31,
+     34,
+     34,
+     32,
+     29,
+     36,
+     33,
+     37,
+     46
+    ],
+    "rescues": 7,
+    "harms": 20
+   },
+   "speed": {
+    "even": 49,
+    "middle": 47,
+    "approach": 52,
+    "random_expected": 52.15384615384615,
+    "best_fixed": 45,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 15,
+    "mixed": 57,
+    "always_correct": 16,
+    "error_counts": [
+     55,
+     53,
+     51,
+     51,
+     56,
+     50,
+     53,
+     51,
+     53,
+     53,
+     54,
+     54,
+     55,
+     52,
+     51,
+     55,
+     51,
+     52,
+     49,
+     50,
+     48,
+     53,
+     54,
+     54,
+     52,
+     51,
+     51,
+     49,
+     48,
+     48,
+     45,
+     54,
+     54,
+     54,
+     57,
+     54,
+     51,
+     48,
+     49,
+     48,
+     57,
+     53,
+     58,
+     55,
+     53,
+     47,
+     49,
+     45,
+     52,
+     54,
+     52,
+     53,
+     51,
+     52,
+     49,
+     54,
+     52,
+     53,
+     49,
+     49,
+     50,
+     53,
+     50,
+     49,
+     54,
+     51,
+     54,
+     53,
+     55,
+     54,
+     54,
+     53,
+     56,
+     53,
+     57,
+     54,
+     54,
+     56
+    ],
+    "rescues": 10,
+    "harms": 13
+   },
+   "bottle": {
+    "even": 48,
+    "middle": 50,
+    "approach": 56,
+    "random_expected": 52.88461538461539,
+    "best_fixed": 46,
+    "best_ticks": [
+     5,
+     10
+    ],
+    "oracle": 16,
+    "mixed": 55,
+    "always_correct": 17,
+    "error_counts": [
+     55,
+     55,
+     59,
+     62,
+     60,
+     54,
+     54,
+     55,
+     57,
+     51,
+     58,
+     58,
+     55,
+     57,
+     56,
+     58,
+     51,
+     51,
+     52,
+     54,
+     49,
+     57,
+     55,
+     56,
+     56,
+     53,
+     47,
+     47,
+     48,
+     49,
+     48,
+     53,
+     53,
+     57,
+     55,
+     51,
+     47,
+     46,
+     48,
+     47,
+     54,
+     54,
+     58,
+     53,
+     50,
+     50,
+     50,
+     49,
+     54,
+     56,
+     51,
+     51,
+     53,
+     54,
+     54,
+     55,
+     57,
+     50,
+     51,
+     53,
+     49,
+     52,
+     54,
+     53,
+     55,
+     54,
+     54,
+     51,
+     51,
+     52,
+     54,
+     54,
+     49,
+     48,
+     54,
+     48,
+     50,
+     52
+    ],
+    "rescues": 6,
+    "harms": 14
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 32,
+     "middle": 24,
+     "approach": 20
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 6864,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "all": {
+   "windows": 98,
+   "occluded": 92,
+   "breached": 1,
+   "dp": {
+    "even": 25,
+    "middle": 26,
+    "approach": 41,
+    "random_expected": 32.98717948717949,
+    "best_fixed": 21,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 80,
+    "always_correct": 18,
+    "rescues": 7,
+    "harms": 23
+   },
+   "speed": {
+    "even": 54,
+    "middle": 52,
+    "approach": 56,
+    "random_expected": 56.73076923076923,
+    "best_fixed": 50,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 17,
+    "mixed": 62,
+    "always_correct": 19,
+    "rescues": 11,
+    "harms": 13
+   },
+   "bottle": {
+    "even": 53,
+    "middle": 56,
+    "approach": 60,
+    "random_expected": 57.51282051282051,
+    "best_fixed": 51,
+    "best_ticks": [
+     4,
+     8
+    ],
+    "oracle": 18,
+    "mixed": 61,
+    "always_correct": 19,
+    "rescues": 7,
+    "harms": 14
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 35,
+     "middle": 26,
+     "approach": 21
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 7644,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "with_flags": {
+   "windows": 82,
+   "occluded": 82,
+   "breached": 0,
+   "dp": {
+    "even": 22,
+    "middle": 23,
+    "approach": 35,
+    "random_expected": 29.205128205128204,
+    "best_fixed": 18,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 0,
+    "mixed": 71,
+    "always_correct": 11,
+    "rescues": 7,
+    "harms": 20
+   },
+   "speed": {
+    "even": 48,
+    "middle": 46,
+    "approach": 51,
+    "random_expected": 51.166666666666664,
+    "best_fixed": 44,
+    "best_ticks": [
+     4,
+     12
+    ],
+    "oracle": 15,
+    "mixed": 56,
+    "always_correct": 11,
+    "rescues": 10,
+    "harms": 13
+   },
+   "bottle": {
+    "even": 47,
+    "middle": 49,
+    "approach": 55,
+    "random_expected": 51.8974358974359,
+    "best_fixed": 45,
+    "best_ticks": [
+     5,
+     10
+    ],
+    "oracle": 16,
+    "mixed": 54,
+    "always_correct": 12,
+    "rescues": 6,
+    "harms": 14
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 27,
+     "middle": 20,
+     "approach": 17
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 6396,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "without_flags": {
+   "windows": 6,
+   "occluded": 0,
+   "breached": 1,
+   "dp": {
+    "even": 1,
+    "middle": 1,
+    "approach": 1,
+    "random_expected": 0.8205128205128205,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 2,
+    "always_correct": 4,
+    "rescues": 0,
+    "harms": 0
+   },
+   "speed": {
+    "even": 1,
+    "middle": 1,
+    "approach": 1,
+    "random_expected": 0.9871794871794872,
+    "best_fixed": 0,
+    "best_ticks": [
+     7,
+     8
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 5,
+    "rescues": 0,
+    "harms": 0
+   },
+   "bottle": {
+    "even": 1,
+    "middle": 1,
+    "approach": 1,
+    "random_expected": 0.9871794871794872,
+    "best_fixed": 0,
+    "best_ticks": [
+     8,
+     14
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 5,
+    "rescues": 0,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 5,
+     "middle": 4,
+     "approach": 3
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 468,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "sequences": [
+   {
+    "windows": 60,
+    "occluded": 57,
+    "breached": 1,
+    "dp": {
+     "even": 17,
+     "middle": 16,
+     "approach": 25,
+     "random_expected": 20.858974358974358,
+     "best_fixed": 12,
+     "best_ticks": [
+      5,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 52,
+     "always_correct": 8,
+     "rescues": 6,
+     "harms": 14
+    },
+    "speed": {
+     "even": 30,
+     "middle": 28,
+     "approach": 33,
+     "random_expected": 33.256410256410255,
+     "best_fixed": 26,
+     "best_ticks": [
+      6,
+      12
+     ],
+     "oracle": 6,
+     "mixed": 43,
+     "always_correct": 11,
+     "rescues": 8,
+     "harms": 11
+    },
+    "bottle": {
+     "even": 31,
+     "middle": 33,
+     "approach": 37,
+     "random_expected": 34.65384615384615,
+     "best_fixed": 29,
+     "best_ticks": [
+      5,
+      9
+     ],
+     "oracle": 7,
+     "mixed": 42,
+     "always_correct": 11,
+     "rescues": 5,
+     "harms": 11
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 24,
+      "middle": 20,
+      "approach": 14
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 4680,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 8,
+    "occluded": 8,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 4,
+     "approach": 5,
+     "random_expected": 4.461538461538462,
+     "best_fixed": 2,
+     "best_ticks": [
+      5,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 8,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 3
+    },
+    "speed": {
+     "even": 7,
+     "middle": 7,
+     "approach": 7,
+     "random_expected": 6.67948717948718,
+     "best_fixed": 5,
+     "best_ticks": [
+      2,
+      14
+     ],
+     "oracle": 4,
+     "mixed": 4,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 7,
+     "middle": 7,
+     "approach": 7,
+     "random_expected": 7.205128205128205,
+     "best_fixed": 5,
+     "best_ticks": [
+      9,
+      14
+     ],
+     "oracle": 4,
+     "mixed": 4,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 624,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 13,
+    "occluded": 10,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 2,
+     "random_expected": 1.8205128205128205,
+     "best_fixed": 0,
+     "best_ticks": [
+      3,
+      13
+     ],
+     "oracle": 0,
+     "mixed": 6,
+     "always_correct": 7,
+     "rescues": 1,
+     "harms": 1
+    },
+    "speed": {
+     "even": 5,
+     "middle": 5,
+     "approach": 6,
+     "random_expected": 5.756410256410256,
+     "best_fixed": 5,
+     "best_ticks": [
+      2,
+      10
+     ],
+     "oracle": 2,
+     "mixed": 6,
+     "always_correct": 5,
+     "rescues": 1,
+     "harms": 2
+    },
+    "bottle": {
+     "even": 6,
+     "middle": 6,
+     "approach": 6,
+     "random_expected": 5.67948717948718,
+     "best_fixed": 4,
+     "best_ticks": [
+      2,
+      12
+     ],
+     "oracle": 2,
+     "mixed": 5,
+     "always_correct": 6,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 8,
+      "middle": 4,
+      "approach": 6
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1014,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 7,
+    "occluded": 7,
+    "breached": 0,
+    "dp": {
+     "even": 2,
+     "middle": 2,
+     "approach": 4,
+     "random_expected": 2.8846153846153846,
+     "best_fixed": 1,
+     "best_ticks": [
+      4,
+      9
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 2
+    },
+    "speed": {
+     "even": 7,
+     "middle": 7,
+     "approach": 6,
+     "random_expected": 6.461538461538462,
+     "best_fixed": 5,
+     "best_ticks": [
+      2,
+      4
+     ],
+     "oracle": 3,
+     "mixed": 4,
+     "always_correct": 0,
+     "rescues": 1,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 4,
+     "middle": 4,
+     "approach": 6,
+     "random_expected": 5.346153846153846,
+     "best_fixed": 4,
+     "best_ticks": [
+      3,
+      12
+     ],
+     "oracle": 3,
+     "mixed": 4,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 2
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 546,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   }
+  ]
+ },
+ "108_front": {
+  "released": {
+   "windows": 88,
+   "occluded": 82,
+   "breached": 2,
+   "dp": {
+    "even": 28,
+    "middle": 25,
+    "approach": 39,
+    "random_expected": 33.243589743589745,
+    "best_fixed": 19,
+    "best_ticks": [
+     9,
+     11
+    ],
+    "oracle": 2,
+    "mixed": 70,
+    "always_correct": 16,
+    "error_counts": [
+     44,
+     44,
+     41,
+     40,
+     39,
+     37,
+     34,
+     34,
+     39,
+     39,
+     45,
+     45,
+     43,
+     39,
+     39,
+     36,
+     33,
+     31,
+     33,
+     35,
+     40,
+     43,
+     48,
+     41,
+     35,
+     32,
+     26,
+     28,
+     34,
+     34,
+     41,
+     46,
+     48,
+     34,
+     28,
+     22,
+     25,
+     27,
+     28,
+     37,
+     40,
+     38,
+     30,
+     25,
+     26,
+     25,
+     26,
+     30,
+     34,
+     36,
+     21,
+     21,
+     22,
+     22,
+     27,
+     28,
+     30,
+     25,
+     22,
+     21,
+     25,
+     27,
+     30,
+     23,
+     19,
+     27,
+     31,
+     36,
+     32,
+     33,
+     33,
+     34,
+     34,
+     31,
+     34,
+     37,
+     42,
+     49
+    ],
+    "rescues": 9,
+    "harms": 20
+   },
+   "speed": {
+    "even": 43,
+    "middle": 47,
+    "approach": 51,
+    "random_expected": 50.12820512820513,
+    "best_fixed": 42,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 16,
+    "mixed": 56,
+    "always_correct": 16,
+    "error_counts": [
+     56,
+     56,
+     49,
+     51,
+     58,
+     52,
+     48,
+     51,
+     50,
+     48,
+     52,
+     55,
+     56,
+     52,
+     53,
+     56,
+     53,
+     49,
+     50,
+     49,
+     52,
+     55,
+     55,
+     52,
+     53,
+     55,
+     55,
+     53,
+     47,
+     47,
+     51,
+     54,
+     55,
+     52,
+     54,
+     55,
+     49,
+     48,
+     43,
+     47,
+     47,
+     48,
+     54,
+     52,
+     48,
+     47,
+     42,
+     46,
+     47,
+     50,
+     53,
+     50,
+     47,
+     46,
+     48,
+     50,
+     51,
+     48,
+     46,
+     44,
+     47,
+     47,
+     50,
+     48,
+     45,
+     50,
+     47,
+     49,
+     49,
+     49,
+     49,
+     48,
+     50,
+     49,
+     47,
+     48,
+     48,
+     50
+    ],
+    "rescues": 6,
+    "harms": 14
+   },
+   "bottle": {
+    "even": 56,
+    "middle": 53,
+    "approach": 54,
+    "random_expected": 51.666666666666664,
+    "best_fixed": 44,
+    "best_ticks": [
+     9,
+     10
+    ],
+    "oracle": 17,
+    "mixed": 57,
+    "always_correct": 14,
+    "error_counts": [
+     58,
+     55,
+     54,
+     54,
+     56,
+     55,
+     48,
+     53,
+     51,
+     54,
+     54,
+     54,
+     56,
+     56,
+     55,
+     59,
+     56,
+     49,
+     52,
+     52,
+     56,
+     56,
+     53,
+     52,
+     52,
+     56,
+     53,
+     48,
+     53,
+     52,
+     49,
+     53,
+     50,
+     50,
+     53,
+     53,
+     51,
+     54,
+     56,
+     50,
+     53,
+     50,
+     56,
+     55,
+     50,
+     53,
+     53,
+     53,
+     53,
+     54,
+     54,
+     50,
+     53,
+     52,
+     50,
+     51,
+     53,
+     48,
+     48,
+     52,
+     53,
+     51,
+     52,
+     44,
+     45,
+     46,
+     47,
+     45,
+     45,
+     47,
+     46,
+     45,
+     49,
+     48,
+     48,
+     49,
+     49,
+     49
+    ],
+    "rescues": 7,
+    "harms": 5
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 30,
+     "middle": 22,
+     "approach": 18
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 6864,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "all": {
+   "windows": 98,
+   "occluded": 92,
+   "breached": 2,
+   "dp": {
+    "even": 31,
+    "middle": 29,
+    "approach": 44,
+    "random_expected": 37.166666666666664,
+    "best_fixed": 22,
+    "best_ticks": [
+     9,
+     11
+    ],
+    "oracle": 3,
+    "mixed": 78,
+    "always_correct": 17,
+    "rescues": 9,
+    "harms": 22
+   },
+   "speed": {
+    "even": 48,
+    "middle": 52,
+    "approach": 56,
+    "random_expected": 55.743589743589745,
+    "best_fixed": 47,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 19,
+    "mixed": 61,
+    "always_correct": 18,
+    "rescues": 6,
+    "harms": 14
+   },
+   "bottle": {
+    "even": 61,
+    "middle": 60,
+    "approach": 59,
+    "random_expected": 57.15384615384615,
+    "best_fixed": 49,
+    "best_ticks": [
+     10,
+     11
+    ],
+    "oracle": 20,
+    "mixed": 63,
+    "always_correct": 15,
+    "rescues": 7,
+    "harms": 5
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 32,
+     "middle": 25,
+     "approach": 19
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 7644,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "with_flags": {
+   "windows": 82,
+   "occluded": 82,
+   "breached": 2,
+   "dp": {
+    "even": 27,
+    "middle": 25,
+    "approach": 38,
+    "random_expected": 32.243589743589745,
+    "best_fixed": 19,
+    "best_ticks": [
+     9,
+     11
+    ],
+    "oracle": 2,
+    "mixed": 68,
+    "always_correct": 12,
+    "rescues": 8,
+    "harms": 19
+   },
+   "speed": {
+    "even": 43,
+    "middle": 47,
+    "approach": 50,
+    "random_expected": 49.34615384615385,
+    "best_fixed": 42,
+    "best_ticks": [
+     6,
+     11
+    ],
+    "oracle": 16,
+    "mixed": 55,
+    "always_correct": 11,
+    "rescues": 6,
+    "harms": 13
+   },
+   "bottle": {
+    "even": 55,
+    "middle": 53,
+    "approach": 53,
+    "random_expected": 51.0,
+    "best_fixed": 44,
+    "best_ticks": [
+     9,
+     10
+    ],
+    "oracle": 17,
+    "mixed": 56,
+    "always_correct": 9,
+    "rescues": 7,
+    "harms": 5
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 25,
+     "middle": 17,
+     "approach": 14
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 6396,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "without_flags": {
+   "windows": 6,
+   "occluded": 0,
+   "breached": 0,
+   "dp": {
+    "even": 1,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 1.0,
+    "best_fixed": 0,
+    "best_ticks": [
+     6,
+     9
+    ],
+    "oracle": 0,
+    "mixed": 2,
+    "always_correct": 4,
+    "rescues": 1,
+    "harms": 1
+   },
+   "speed": {
+    "even": 0,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.782051282051282,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     10
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 5,
+    "rescues": 0,
+    "harms": 1
+   },
+   "bottle": {
+    "even": 1,
+    "middle": 0,
+    "approach": 1,
+    "random_expected": 0.6666666666666666,
+    "best_fixed": 0,
+    "best_ticks": [
+     2,
+     9
+    ],
+    "oracle": 0,
+    "mixed": 1,
+    "always_correct": 5,
+    "rescues": 0,
+    "harms": 0
+   },
+   "diagnostic": {
+    "unique": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "available": {
+     "even": 5,
+     "middle": 5,
+     "approach": 4
+    },
+    "other_cert": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "other_error": {
+     "even": 0,
+     "middle": 0,
+     "approach": 0
+    },
+    "audited_pairs": 468,
+    "ceiling_certified": 0,
+    "ceiling_wrong": 0,
+    "any_ceiling": 0,
+    "mixed_ceiling": 0
+   }
+  },
+  "sequences": [
+   {
+    "windows": 60,
+    "occluded": 57,
+    "breached": 2,
+    "dp": {
+     "even": 19,
+     "middle": 18,
+     "approach": 25,
+     "random_expected": 23.141025641025642,
+     "best_fixed": 12,
+     "best_ticks": [
+      9,
+      11
+     ],
+     "oracle": 0,
+     "mixed": 52,
+     "always_correct": 8,
+     "rescues": 7,
+     "harms": 13
+    },
+    "speed": {
+     "even": 26,
+     "middle": 29,
+     "approach": 32,
+     "random_expected": 32.743589743589745,
+     "best_fixed": 25,
+     "best_ticks": [
+      6,
+      11
+     ],
+     "oracle": 5,
+     "mixed": 45,
+     "always_correct": 10,
+     "rescues": 6,
+     "harms": 12
+    },
+    "bottle": {
+     "even": 36,
+     "middle": 35,
+     "approach": 35,
+     "random_expected": 33.48717948717949,
+     "best_fixed": 26,
+     "best_ticks": [
+      9,
+      10
+     ],
+     "oracle": 6,
+     "mixed": 45,
+     "always_correct": 9,
+     "rescues": 5,
+     "harms": 4
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 20,
+      "middle": 16,
+      "approach": 12
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 4680,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 8,
+    "occluded": 8,
+    "breached": 0,
+    "dp": {
+     "even": 4,
+     "middle": 3,
+     "approach": 6,
+     "random_expected": 4.384615384615385,
+     "best_fixed": 3,
+     "best_ticks": [
+      3,
+      8
+     ],
+     "oracle": 0,
+     "mixed": 7,
+     "always_correct": 1,
+     "rescues": 1,
+     "harms": 3
+    },
+    "speed": {
+     "even": 7,
+     "middle": 7,
+     "approach": 7,
+     "random_expected": 6.987179487179487,
+     "best_fixed": 6,
+     "best_ticks": [
+      7,
+      10
+     ],
+     "oracle": 6,
+     "mixed": 1,
+     "always_correct": 1,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 8,
+     "middle": 7,
+     "approach": 7,
+     "random_expected": 7.358974358974359,
+     "best_fixed": 7,
+     "best_ticks": [
+      2,
+      3
+     ],
+     "oracle": 6,
+     "mixed": 2,
+     "always_correct": 0,
+     "rescues": 1,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 1,
+      "middle": 0,
+      "approach": 1
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 624,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 13,
+    "occluded": 10,
+    "breached": 0,
+    "dp": {
+     "even": 1,
+     "middle": 1,
+     "approach": 4,
+     "random_expected": 1.8076923076923077,
+     "best_fixed": 0,
+     "best_ticks": [
+      4,
+      13
+     ],
+     "oracle": 0,
+     "mixed": 6,
+     "always_correct": 7,
+     "rescues": 0,
+     "harms": 3
+    },
+    "speed": {
+     "even": 5,
+     "middle": 6,
+     "approach": 7,
+     "random_expected": 5.153846153846154,
+     "best_fixed": 2,
+     "best_ticks": [
+      12,
+      13
+     ],
+     "oracle": 1,
+     "mixed": 7,
+     "always_correct": 5,
+     "rescues": 0,
+     "harms": 2
+    },
+    "bottle": {
+     "even": 6,
+     "middle": 6,
+     "approach": 6,
+     "random_expected": 5.371794871794871,
+     "best_fixed": 4,
+     "best_ticks": [
+      6,
+      12
+     ],
+     "oracle": 1,
+     "mixed": 7,
+     "always_correct": 5,
+     "rescues": 1,
+     "harms": 1
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 9,
+      "middle": 6,
+      "approach": 5
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 1014,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   },
+   {
+    "windows": 7,
+    "occluded": 7,
+    "breached": 0,
+    "dp": {
+     "even": 4,
+     "middle": 3,
+     "approach": 4,
+     "random_expected": 3.91025641025641,
+     "best_fixed": 3,
+     "best_ticks": [
+      2,
+      7
+     ],
+     "oracle": 2,
+     "mixed": 5,
+     "always_correct": 0,
+     "rescues": 1,
+     "harms": 1
+    },
+    "speed": {
+     "even": 5,
+     "middle": 5,
+     "approach": 5,
+     "random_expected": 5.243589743589744,
+     "best_fixed": 4,
+     "best_ticks": [
+      6,
+      12
+     ],
+     "oracle": 4,
+     "mixed": 3,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 0
+    },
+    "bottle": {
+     "even": 6,
+     "middle": 5,
+     "approach": 6,
+     "random_expected": 5.448717948717949,
+     "best_fixed": 5,
+     "best_ticks": [
+      2,
+      5
+     ],
+     "oracle": 4,
+     "mixed": 3,
+     "always_correct": 0,
+     "rescues": 0,
+     "harms": 0
+    },
+    "diagnostic": {
+     "unique": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "available": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_cert": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "other_error": {
+      "even": 0,
+      "middle": 0,
+      "approach": 0
+     },
+     "audited_pairs": 546,
+     "ceiling_certified": 0,
+     "ceiling_wrong": 0,
+     "any_ceiling": 0,
+     "mixed_ceiling": 0
+    }
+   }
+  ]
+ }
+}
