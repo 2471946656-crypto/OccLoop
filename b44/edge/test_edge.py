@@ -4,6 +4,7 @@ import unittest
 import numpy as np
 from occ_edge import OccLoop, ROOT, extract_centers
 from occ_stream import OccLoopStream
+from occ_axis import OccLoopAxis, only_dp
 
 
 class Edge(unittest.TestCase):
@@ -83,6 +84,35 @@ class Edge(unittest.TestCase):
             np.testing.assert_array_equal(expected,actual)
         self.assertEqual(sum(v.size for v in before),321*2)
         np.testing.assert_array_equal(model.step(np.stack([c,c]))['class_id'],[4,4])
+
+    def test_axis_and_baseline(self):
+        m = OccLoopAxis()
+        c = extract_centers(self.frames,self.hom)
+        d = m.predict(c)
+        self.assertEqual(only_dp(c)['class_id'],d['initial_class'])
+        self.assertEqual(d['exit_to_entry'],[3,1,2])
+        self.assertEqual(len(d['votes']),17)
+        self.assertIn(d['class_id'],d['votes'].values())
+        self.assertEqual(d['changed'],any(a['gain']>0 for a in d['alternatives']))
+        for a in d['alternatives']:
+            self.assertAlmostEqual(a['rescue']+a['harm']+a['both_wrong'],1.,places=6)
+        state = m.state.copy()
+        self.assertFalse(m.predict(c*np.nan)['valid'])
+        np.testing.assert_array_equal(state,m.state)
+        m.reset()
+        self.assertEqual(m.frames(self.frames,self.hom),d)
+
+    def test_axis_lanes(self):
+        a,b = OccLoopAxis(),OccLoopAxis(2)
+        rng = np.random.default_rng(6)
+        for i in range(33):
+            z = rng.normal(size=(2,6,17))
+            m = rng.normal(size=(2,16))
+            ok = np.array([i%5!=3,i%4!=2])
+            x = a.step_scores(z[:1],m[:1],ok[:1])
+            y = b.step_scores(z,m,ok)
+            for k in x:
+                np.testing.assert_allclose(x[k],y[k][:1],atol=1.e-6,equal_nan=True)
 
     def test_missing(self):
         blank = np.zeros_like(self.frames)

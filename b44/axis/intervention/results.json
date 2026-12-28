@@ -1,0 +1,340 @@
+{
+  "spread": {
+    "scenes": 1704,
+    "released": 1728,
+    "trials": 6816,
+    "failed": [
+      0,
+      6,
+      24
+    ],
+    "1.0": {
+      "missing": 0,
+      "missed": 29,
+      "anisodp": {
+        "errors": 149,
+        "persistent": 30,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "current": {
+        "errors": 508,
+        "persistent": 109,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "past": {
+        "errors": 508,
+        "persistent": 109,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "both": {
+        "errors": 508,
+        "persistent": 109,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "additional_history_saving": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "0.5": {
+      "missing": 0,
+      "missed": 0,
+      "anisodp": {
+        "errors": 22,
+        "persistent": 4,
+        "rescued": 128,
+        "harmed": 1,
+        "saved": [
+          127,
+          81.0,
+          176.0
+        ]
+      },
+      "current": {
+        "errors": 24,
+        "persistent": 3,
+        "rescued": 484,
+        "harmed": 0,
+        "saved": [
+          484,
+          403.9875,
+          568.0
+        ]
+      },
+      "past": {
+        "errors": 443,
+        "persistent": 96,
+        "rescued": 84,
+        "harmed": 19,
+        "saved": [
+          65,
+          30.0,
+          102.0
+        ]
+      },
+      "both": {
+        "errors": 15,
+        "persistent": 2,
+        "rescued": 494,
+        "harmed": 1,
+        "saved": [
+          493,
+          414.0,
+          575.0125000000007
+        ]
+      },
+      "additional_history_saving": [
+        9,
+        0.0,
+        21.0
+      ]
+    },
+    "0.0": {
+      "missing": 0,
+      "missed": 0,
+      "anisodp": {
+        "errors": 11,
+        "persistent": 0,
+        "rescued": 144,
+        "harmed": 6,
+        "saved": [
+          138,
+          91.0,
+          185.0
+        ]
+      },
+      "current": {
+        "errors": 4,
+        "persistent": 1,
+        "rescued": 508,
+        "harmed": 4,
+        "saved": [
+          504,
+          430.0,
+          584.0
+        ]
+      },
+      "past": {
+        "errors": 454,
+        "persistent": 98,
+        "rescued": 121,
+        "harmed": 67,
+        "saved": [
+          54,
+          -5.0,
+          113.0
+        ]
+      },
+      "both": {
+        "errors": 0,
+        "persistent": 0,
+        "rescued": 508,
+        "harmed": 0,
+        "saved": [
+          508,
+          436.0,
+          585.0125000000007
+        ]
+      },
+      "additional_history_saving": [
+        4,
+        0.0,
+        16.0
+      ]
+    }
+  },
+  "fork": {
+    "scenes": 1471,
+    "released": 1728,
+    "trials": 5884,
+    "failed": [
+      0,
+      127,
+      257
+    ],
+    "1.0": {
+      "missing": 0,
+      "missed": 584,
+      "anisodp": {
+        "errors": 2068,
+        "persistent": 492,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "current": {
+        "errors": 2807,
+        "persistent": 682,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "past": {
+        "errors": 2807,
+        "persistent": 682,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "both": {
+        "errors": 2807,
+        "persistent": 682,
+        "rescued": 0,
+        "harmed": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "additional_history_saving": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "0.5": {
+      "missing": 0,
+      "missed": 58,
+      "anisodp": {
+        "errors": 324,
+        "persistent": 71,
+        "rescued": 1780,
+        "harmed": 36,
+        "saved": [
+          1744,
+          1560.9875,
+          1916.0125000000007
+        ]
+      },
+      "current": {
+        "errors": 801,
+        "persistent": 177,
+        "rescued": 2052,
+        "harmed": 46,
+        "saved": [
+          2006,
+          1829.0,
+          2176.0125000000007
+        ]
+      },
+      "past": {
+        "errors": 2740,
+        "persistent": 662,
+        "rescued": 103,
+        "harmed": 36,
+        "saved": [
+          67,
+          27.0,
+          107.0
+        ]
+      },
+      "both": {
+        "errors": 775,
+        "persistent": 173,
+        "rescued": 2078,
+        "harmed": 46,
+        "saved": [
+          2032,
+          1853.0,
+          2202.0
+        ]
+      },
+      "additional_history_saving": [
+        26,
+        -8.0,
+        65.0
+      ]
+    },
+    "0.0": {
+      "missing": 0,
+      "missed": 0,
+      "anisodp": {
+        "errors": 8,
+        "persistent": 2,
+        "rescued": 2060,
+        "harmed": 0,
+        "saved": [
+          2060,
+          1855.9875,
+          2253.0
+        ]
+      },
+      "current": {
+        "errors": 2,
+        "persistent": 0,
+        "rescued": 2807,
+        "harmed": 2,
+        "saved": [
+          2805,
+          2585.0,
+          3005.0
+        ]
+      },
+      "past": {
+        "errors": 2705,
+        "persistent": 655,
+        "rescued": 160,
+        "harmed": 58,
+        "saved": [
+          102,
+          43.0,
+          160.0
+        ]
+      },
+      "both": {
+        "errors": 0,
+        "persistent": 0,
+        "rescued": 2807,
+        "harmed": 0,
+        "saved": [
+          2807,
+          2588.0,
+          3006.0
+        ]
+      },
+      "additional_history_saving": [
+        2,
+        0.0,
+        8.0
+      ]
+    }
+  }
+}

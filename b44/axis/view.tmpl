@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OccLoop B44 · 双相机身份恢复</title>
+<style>
+:root{--bg:light-dark(#f5f5f0,#131816);--ink:light-dark(#172f2d,#eef5ed);--card:light-dark(#fff,#1c2624);--muted:light-dark(#52655f,#a8bcb6);--line:light-dark(#d6dfd8,#344340);--good:light-dark(#006856,#63dbc5);--bad:light-dark(#ab3a18,#ff9f77);--dp:light-dark(#405bb0,#98aef9);--track:color-mix(in srgb,var(--muted) 12%,transparent)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1060px;margin:auto;padding:30px 24px 46px}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,4vw,36px);letter-spacing:-.03em;font-weight:640}
+h2{font-size:20px;font-weight:625}h1+div,p,footer,small{color:var(--muted)}small,footer{font-size:13px}
+.brand{color:var(--good);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+header,.pair,.track,.pair-grid,.strip,.facts,.labels{display:flex;gap:14px}
+header,.pair{align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{margin-bottom:23px}.stamp{padding:4px 11px;color:var(--muted);border:1px solid var(--line);border-radius:22px;font-size:13px}
+section{padding:22px 26px;border:1px solid var(--line);background:var(--card);border-radius:18px;margin:15px 0}
+select{min-height:43px;display:block;color:inherit;background:var(--bg);font:inherit;width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:8px;margin:4px 0 0;max-width:100%}
+label{display:block;flex:1;min-width:0;color:var(--muted);font-size:14px}select{color:var(--ink)}
+.pair-grid{margin:14px 0}.track{align-items:center;margin:13px 0}.track>span{flex:0 0 8.7em;overflow-wrap:anywhere;line-height:1.25}.track>strong{width:8.9em;text-align:right;line-height:1.3}
+.track>div{flex:1;background:var(--track);border-radius:4px}.track b{display:block;height:15px;border-radius:4px;transition:width 180ms ease}
+#model{background:var(--good)}#ref{background:var(--dp)}
+.facts{align-items:baseline;padding:14px 0 10px;flex-wrap:wrap;gap:9px 22px;border-top:1px solid var(--line)}
+#net{font-size:24px;font-weight:630}.favorable{color:var(--good)}.adverse{color:var(--bad)}
+#scope{font-size:14px;color:var(--muted)}#marks{margin:20px 0}
+.strip{align-items:stretch;flex-wrap:wrap;margin:15px 0 6px;gap:8px}.strip button{flex:1;min-width:130px;background:var(--bg);color:inherit;border-radius:8px;border:1px solid var(--line);padding:9px 6px;font:inherit}
+.strip button[aria-pressed=true]{border-color:var(--good);background:color-mix(in srgb,var(--good) 9%,var(--card))}
+.strip strong{display:block;font-size:19px}
+.fine{font-size:13px;margin:6px 0 2px}.pair-grid figure{flex:1;margin:0;min-width:0}figcaption{margin:0 0 6px;color:var(--muted)}
+img{width:100%;display:block;aspect-ratio:4/3;image-rendering:pixelated;border-radius:6px}
+#time{width:100%;accent-color:var(--good);margin:8px 0}output{color:var(--ink);font-weight:600}
+.tick{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+.labels{border-top:1px solid var(--line);padding:15px 0;flex-wrap:wrap;gap:13px 28px}
+.labels b{margin-left:8px;letter-spacing:.05em}#detail{font-size:14px}footer{margin-top:22px}
+@media(max-width:650px){main{padding:16px 10px}section{padding:16px 13px}.pair-grid.fields{flex-direction:column;gap:7px}.pair-grid{gap:7px}
+.track{font-size:13px;gap:8px}.track>span{flex-basis:6em}.track>strong{width:6.6em}.track b{height:12px}.facts{gap:5px 15px}.strip button{font-size:14px;min-width:110px;min-height:58px}.labels{gap:6px 19px}
+.stamp{display:none}h2{font-size:18px}.pair{gap:6px}}
+@media(prefers-reduced-motion:reduce){.track b{transition:none}}
+</style>
+<main>
+<header><div><div class="brand">OccLoop　/　B44 – DP</div><h1>遮挡后，哪些改判有效？</h1><div>三件同形工件 · 双相机仿真 · 每次判定只用两对遮挡内图像</div></div><span class="stamp">预先锁定同一份 90% 放行名单</span></header>
+<section>
+<div class="pair"><h2>完整身份排列的错误数</h2><div id="scope"></div></div>
+<div class="pair-grid fields"><label>运动规律与顺序<select id="setting"></select></label><label>对照策略<select id="method"></select></label></div>
+<div id="marks" aria-live="polite">
+<div class="track"><span id="refname">对照</span><div><b id="ref"></b></div><strong id="reflabel"></strong></div>
+<div class="track"><span>纠错网络</span><div><b id="model"></b></div><strong id="modellabel"></strong></div>
+</div>
+<div class="facts"><span id="net"></span><span id="interval"></span><span id="persistent"></span></div>
+<p id="changes"></p><p class="fine" id="test"></p>
+<div class="strip" id="families"></div><small>分项为纠错网络相对当前对照的净救回次数。正值为少错，负值为多错。每个工件组的四版成像分别推理。切换试验重排全部新规律中的同一批工件组。</small>
+</section>
+<section>
+<div class="pair"><h2>回看同一工件组的双视角图像</h2><span class="stamp">固定对照为纵向权重 3 的 DP</span></div>
+<div class="pair-grid fields"><label>新规律的原始案例<select id="example"></select></label>
+<label>取图时刻　<output id="clock" for="time"></output>
+<input id="time" type="range" min="0" max="11" step="1" value="5">
+<span class="tick"><span>入口 5 对</span><span>遮挡内 2 对</span><span>出口 5 对</span></span></label></div>
+<div class="pair-grid"><figure><figcaption>相机 A</figcaption><img id="cam0" alt="相机 A 原始灰度帧"></figure><figure><figcaption>相机 B</figcaption><img id="cam1" alt="相机 B 原始灰度帧"></figure></div>
+<div id="inspect" aria-live="polite"><div class="labels"><span>DP 初判<b id="initial"></b></span><span>网络判定<b id="final"></b></span><span>真实排列<b id="truth"></b></span></div>
+<div id="detail"></div><p class="fine" id="source"></p></div>
+<small>排列按出口从左到右列出对应的入口工件编号，编号从 1 开始。六个案例按各条件下最早出现的流、行、成像版本取样。来源行与成像版本从 0 开始。图像按时间排列，未添加身份标记。以上分数为模型估计。</small>
+</section>
+<footer>数据来自 b44/axis/results.json、stable.npz 与各 run 分片。固定模型 e9fb4b4 · 单项 97.5% 区间按整流配对重采样，切换时按四流块抽样。旧规律曾参与模型开发。结果不代表实际产线放行风险。</footer>
+</main>
+<script id="results" type="application/json">__RESULTS__</script>
+<script>
+'use strict'
+const data=JSON.parse(document.getElementById('results').textContent)
+const $=id=>document.getElementById(id)
+const names={new:'全新规律 · 稳定顺序',repeat:'已见规律 · 新工件组',switched:'全新规律 · 逐组切换',field:'位置相关偏移',spread:'工件组开合',fork:'倾斜分流合流',relay:'变速接力',saturation:'非线性饱和',asymmetric:'非对称偏移',yaw:'小角度旋转',harmonic:'带限横向扰动'}
+const labels={anisodp:'强 DP · 纵向权重 3',beta10:'强 DP · 纵向权重 10',b445:'B44.5 历史模型',prior_pool:'物理组合 16 路',physical17:'物理组合 17 路',inserted:'B44.5 直接加策略',dp:'原始 DP',fitted:'五帧拟合 DP',cubic:'三次插值',current:'去历史重训',zero_past:'同权重清空历史',direct:'直接六分类',no_axis:'去强 DP 重训',linear_pair:'线性比较',votes_only:'只看策略证据',mask_axis:'屏蔽强 DP 建议',again:'第二次初始化',third:'第三次初始化'}
+const newer=['field','spread','fork','relay'],earlier=['saturation','asymmetric','yaw','harmonic']
+const parts=['1 2 3','1 3 2','2 1 3','2 3 1','3 1 2','3 2 1']
+const count=n=>n.toLocaleString('zh-CN')
+const signed=n=>n===0?'0':(n>0?'+':'−')+count(Math.abs(n))
+const pct=n=>(100*n).toFixed(2)+'%'
+const msg=(id,s)=>{$(id).textContent=s}
+function option(host,value,text){
+  const node=document.createElement('option')
+  node.textContent=text
+  node.value=value
+  host.append(node)
+}
+Object.entries(names).forEach(([k,v])=>option($('setting'),k,v))
+let list
+data.methods.forEach((method,i)=>{
+  if([0,data.main,data.main+7].includes(i)){
+    list=document.createElement('optgroup')
+    list.label=i===0?'主要对照':i===data.main?'机制消融':'其他初始化'
+    $('method').append(list)
+  }
+  option(list,i,labels[method]||method)
+})
+data.cases.forEach((d,i)=>option($('example'),i,d.name))
+function compare(){
+  const key=$('setting').value,d=data.groups[key],i=Number($('method').value)
+  const [errors,pers,rescue,harm,both,gain,lo,hi,p]=d.pool[i]
+  const [model,persist]=d.axis
+  const max=Math.max(errors,model,1)
+  const method=data.methods[i]
+  msg('scope',count(d.n/4)+' 组 × 4 版  ·  '+count(d.n)+' 次判定')
+  msg('refname',labels[method]||method)
+  for(const [id,v] of [['ref',errors],['model',model]]){
+    $(id).style.width=(100*v/max)+'%'
+    msg(id+'label',count(v)+' · '+pct(v/d.n))
+  }
+  $('net').className=gain>0?'favorable':gain<0?'adverse':''
+  msg('net','净救回 '+signed(gain))
+  msg('interval','97.5% 区间 ['+signed(Math.round(lo))+', '+signed(Math.round(hi))+']')
+  msg('persistent','四版全错组数　'+count(pers)+' → '+count(persist))
+  msg('changes','相对选中对照，模型救回 '+count(rescue)+' 次，误伤 '+count(harm)+' 次，换成另一个错误排列 '+count(both)+' 次。')
+  msg('test',p===null?'其他初始化只作稳定性复核。':(i<data.main?'144 项主比较':'7 项机制比较')+' · 单侧 Holm 校正后 p = '+p+'。此处为单个范围和单一对照的比较。')
+  const old=key==='repeat'||earlier.includes(key)
+  $('families').replaceChildren()
+  for(const k of (key==='switched'?['new','switched']:old?['repeat',...earlier]:['new',...newer])){
+    const n=data.groups[k].pool[i][5]
+    const el=document.createElement('button')
+    el.type='button'
+    el.textContent=k==='new'?'新规律总体':k==='repeat'?'旧规律总体':names[k]
+    const a=document.createElement('strong')
+    a.textContent=signed(n)
+    a.className=n>0?'favorable':n<0?'adverse':''
+    el.append(a)
+    el.setAttribute('aria-pressed',String(key===k))
+    el.addEventListener('click',()=>{
+      $('setting').value=k
+      compare()
+      $('families').querySelector('[aria-pressed=true]').focus({preventScroll:true})
+    })
+    $('families').append(el)
+  }
+}
+function show(){
+  const d=data.cases[Number($('example').value)],t=Number($('time').value)
+  const times=[-.6,-.5,-.4,-.3,-.2,.375,.625,1.2,1.3,1.4,1.5,1.6]
+  msg('clock',(t<5?'入口':t<7?'遮挡内':'出口')+'　t = '+times[t])
+  for(let j=0;j<2;j++)$('cam'+j).src=d.frames[t][j]
+  for(const [id,v] of [['initial',d.initial],['final',d.exit],['truth',d.label]]){
+    msg(id,parts[v])
+    $(id).className=v===d.label?'favorable':'adverse'
+  }
+  msg('source',names[d.domain]+'　run'+String(d.flow).padStart(3,'0')+' · 原始行 '+d.row+' · 成像版本 '+d.draw+' · 种子 '+d.seed)
+  const alts=d.choices.map(([k,h,w,r])=>'备选 '+parts[k]+'，预计救回 '+pct(r)+'，误伤 '+pct(h)+'，两者同错 '+pct(w)+'。')
+  msg('detail',alts.length?alts.join(' '):'全部策略支持同一排列，没有其他可选建议。')
+}
+$('setting').addEventListener('change',compare)
+$('method').addEventListener('change',compare)
+$('example').addEventListener('change',show)
+$('time').addEventListener('input',show)
+compare()
+show()
+</script>
+</html>

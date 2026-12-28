@@ -14,14 +14,20 @@ def stats(x):
     return dict(zip(('p50','p90','p95','p99'),np.percentile(x,[50,90,95,99]).tolist()))
 
 
-def benchmark(history=False):
+def benchmark(history=False,axis=False,anisodp=False):
     cv2.setNumThreads(1)
-    if history:
+    if axis or anisodp:
+        from occ_axis import OccLoopAxis, only_dp
+        model = OccLoopAxis() if axis else None
+        stem = 'axis_latency' if axis else 'dp_latency'
+    elif history:
         from occ_stream import OccLoopStream
         model = OccLoopStream()
+        stem = 'history_latency'
     else:
         model = OccLoop()
-    stem = 'history_latency' if history else 'latency'
+        stem = 'latency'
+    predict = model.predict if model else only_dp
     inputs = []
     for j in (0,24,48,72):
         with np.load(ROOT.parent/'check'/f'run{j:03d}.npz') as f:
@@ -29,8 +35,8 @@ def benchmark(history=False):
             inputs.extend(zip(f['seed'],images,f['hom']))
     rng = np.random.default_rng(444456)
     for j in rng.permutation(len(inputs))[:32]:
-        model.frames(*inputs[j][1:])
-    if history:
+        predict(extract_centers(*inputs[j][1:]))
+    if history or axis:
         model.reset()
     rows = []
     for i in rng.permutation(len(inputs)):
@@ -38,7 +44,7 @@ def benchmark(history=False):
         t0 = perf_counter_ns()
         c = extract_centers(images,h)
         t1 = perf_counter_ns()
-        result = model.predict(c)
+        result = predict(c)
         t2 = perf_counter_ns()
         rows.append((int(seed),int(result['valid']),(t1-t0)*1.e-6,(t2-t1)*1.e-6,(t2-t0)*1.e-6))
     with (ROOT/(stem+'.csv')).open('w',newline='') as f:
@@ -56,5 +62,7 @@ def benchmark(history=False):
 
 if __name__=='__main__':
     cli = argparse.ArgumentParser()
-    cli.add_argument('--history',action='store_true')
-    benchmark(cli.parse_args().history)
+    group = cli.add_mutually_exclusive_group()
+    for name in ['history','axis','anisodp']:
+        group.add_argument('--'+name,action='store_true')
+    benchmark(**vars(cli.parse_args()))

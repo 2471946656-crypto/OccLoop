@@ -1,0 +1,101 @@
+{
+  "B44.1": {
+    "methods": 26,
+    "main": "b44",
+    "decisions": 23040,
+    "errors": 4637,
+    "persistent": 1115,
+    "released": 5760,
+    "missing": 0,
+    "shards": 116
+  },
+  "B44.2": {
+    "methods": 46,
+    "main": "joint",
+    "decisions": 27648,
+    "errors": 8032,
+    "persistent": 1927,
+    "released": 6912,
+    "missing": 4,
+    "shards": 128
+  },
+  "B44.3": {
+    "methods": 72,
+    "main": "capped",
+    "decisions": 27648,
+    "errors": 1585,
+    "persistent": 344,
+    "released": 6912,
+    "missing": 1,
+    "shards": 160
+  },
+  "B44.4": {
+    "methods": 97,
+    "main": "gate",
+    "decisions": 27648,
+    "errors": 2087,
+    "persistent": 470,
+    "released": 6912,
+    "missing": 0,
+    "shards": 192
+  },
+  "B44.5": {
+    "methods": 127,
+    "main": "memory",
+    "decisions": 36864,
+    "errors": 1353,
+    "persistent": 303,
+    "released": 9216,
+    "missing": 0,
+    "shards": 256
+  },
+  "switch16": {
+    "methods": 127,
+    "main": "memory",
+    "decisions": 36864,
+    "errors": 1361,
+    "persistent": 304,
+    "released": 9216,
+    "missing": 0
+  },
+  "switch1": {
+    "methods": 127,
+    "main": "memory",
+    "decisions": 36864,
+    "errors": 1243,
+    "persistent": 289,
+    "released": 9216,
+    "missing": 0
+  },
+  "B44-DP": {
+    "methods": 154,
+    "main": "axis",
+    "decisions": 27648,
+    "errors": 4135,
+    "persistent": 975,
+    "released": 6912,
+    "missing": 0,
+    "shards": 128
+  },
+  "axis_repeat": {
+    "methods": 154,
+    "main": "axis",
+    "decisions": 9216,
+    "errors": 143,
+    "persistent": 28,
+    "released": 2304,
+    "missing": 0
+  },
+  "switched": {
+    "methods": 154,
+    "main": "axis",
+    "decisions": 27648,
+    "errors": 4113,
+    "persistent": 974,
+    "released": 6912,
+    "missing": 0
+  },
+  "unique_source_jobs": 78400,
+  "source_frame_count": 2352000,
+  "released_new_jobs": 42624
+}

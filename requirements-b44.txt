@@ -1,0 +1,7 @@
+# Direct imports on the measured Windows x64 Python 3.12.14 research environment.
+# The local PyTorch build was 2.7.1+cpu. A hardware-specific wheel is not required by the models.
+numpy==2.5.5
+opencv-python-headless==4.11.0.86
+Pillow==13.0.0
+mujoco==4.2.0
+torch==2.7.1

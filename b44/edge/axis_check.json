@@ -1,0 +1,21 @@
+{
+  "jobs": 10240,
+  "raw_frames": 307200,
+  "center_difference": 0.0,
+  "stable": {
+    "decisions": 40960,
+    "missing": 0,
+    "axis_changes": 0,
+    "anisodp_changes": 0,
+    "offers_changes": 0,
+    "max_outcome_delta": 2.0265579223632812e-06
+  },
+  "switched": {
+    "decisions": 30720,
+    "missing": 0,
+    "axis_changes": 0,
+    "anisodp_changes": 0,
+    "offers_changes": 0,
+    "max_outcome_delta": 2.0265579223632812e-06
+  }
+}
