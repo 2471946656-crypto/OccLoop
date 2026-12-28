@@ -1,0 +1,24 @@
+{
+ "recordings": 10,
+ "windows": 36000,
+ "reference_intervals": 216000,
+ "shots_per_window": 3,
+ "decisions_per_method": 144000,
+ "paths_per_case": 40,
+ "total_enumerated": 5760000,
+ "floating_tied_prediction_differences": [
+  0,
+  2,
+  0,
+  2,
+  0
+ ],
+ "max_score_difference": [
+  1.4432899320127035e-15,
+  1.5543122344752192e-15
+ ],
+ "auc_difference_on_recomputed_floats": [
+  7.574403363408422e-07,
+  0.0
+ ]
+}

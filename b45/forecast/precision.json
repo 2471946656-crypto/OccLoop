@@ -1,0 +1,186 @@
+{
+ "methods": [
+  "sequential",
+  "dp",
+  "trim_speed",
+  "trim_dp",
+  "vote"
+ ],
+ "tie_columns": [
+  "dp",
+  "trim_speed",
+  "trim_dp"
+ ],
+ "released": {
+  "windows": 32400,
+  "changed_prefix_orders": 9,
+  "decisions_changed": [
+   34,
+   3,
+   9,
+   3,
+   19
+  ],
+  "exact_exit_cost_ties": [
+   97,
+   178,
+   70
+  ],
+  "group_errors": [
+   1232,
+   2757,
+   1353,
+   1066,
+   1666
+  ],
+  "group_errors_qualified": [
+   0,
+   23,
+   0,
+   0,
+   0
+  ],
+  "by_case": [
+   [
+    732,
+    973,
+    786,
+    946
+   ],
+   [
+    521,
+    1974,
+    785,
+    865
+   ],
+   [
+    1091,
+    978,
+    1071,
+    1041
+   ],
+   [
+    533,
+    575,
+    644,
+    628
+   ],
+   [
+    1251,
+    1421,
+    1261,
+    1165
+   ]
+  ],
+  "score_ties_only": {
+   "mean_auc_logistic": 0.9344738186720895,
+   "mean_auc_geometry": 0.9275606010922935,
+   "mean_difference": 0.006913217579795838,
+   "positive_trials": 9,
+   "paired_recording_interval": [
+    0.00303296956107619,
+    0.011650978042606855
+   ],
+   "sign_flip_p": 0.0078125,
+   "passed": true
+  },
+  "score_and_prefix_ties": {
+   "mean_auc_logistic": 0.9344774782630386,
+   "mean_auc_geometry": 0.9275772583629269,
+   "mean_difference": 0.006900219900111693,
+   "positive_trials": 9,
+   "paired_recording_interval": [
+    0.003025115766279461,
+    0.011633416967787115
+   ],
+   "sign_flip_p": 0.0078125,
+   "passed": true
+  }
+ },
+ "all": {
+  "windows": 36000,
+  "changed_prefix_orders": 10,
+  "decisions_changed": [
+   41,
+   3,
+   10,
+   3,
+   26
+  ],
+  "exact_exit_cost_ties": [
+   100,
+   195,
+   71
+  ],
+  "group_errors": [
+   1366,
+   3025,
+   1496,
+   1180,
+   1842
+  ],
+  "group_errors_qualified": [
+   0,
+   24,
+   0,
+   0,
+   0
+  ],
+  "by_case": [
+   [
+    812,
+    1080,
+    870,
+    1050
+   ],
+   [
+    570,
+    2171,
+    859,
+    950
+   ],
+   [
+    1214,
+    1088,
+    1183,
+    1154
+   ],
+   [
+    582,
+    634,
+    707,
+    695
+   ],
+   [
+    1388,
+    1576,
+    1391,
+    1296
+   ]
+  ],
+  "score_ties_only": {
+   "mean_auc_logistic": 0.9342484770920066,
+   "mean_auc_geometry": 0.9275575598560637,
+   "mean_difference": 0.006690917235942862,
+   "positive_trials": 9,
+   "paired_recording_interval": [
+    0.002769118102769873,
+    0.011437649113028154
+   ],
+   "sign_flip_p": 0.009765625,
+   "passed": true
+  },
+  "score_and_prefix_ties": {
+   "mean_auc_logistic": 0.9342518735123031,
+   "mean_auc_geometry": 0.9275728452947645,
+   "mean_difference": 0.0066790282175386625,
+   "positive_trials": 9,
+   "paired_recording_interval": [
+    0.0027523421176128895,
+    0.01142439015968163
+   ],
+   "sign_flip_p": 0.009765625,
+   "passed": true
+  }
+ }
+}
