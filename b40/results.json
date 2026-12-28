@@ -1,0 +1,234 @@
+{
+  "A": {
+    "fixed": {
+      "errors": 6338,
+      "all_errors": 7078,
+      "switched": 0,
+      "help": 0,
+      "harm": 0,
+      "estimated": null
+    },
+    "late": {
+      "errors": 12470,
+      "all_errors": 13994,
+      "switched": 6912,
+      "help": 4376,
+      "harm": 10508,
+      "estimated": -7265.62353515625
+    },
+    "geometry": {
+      "errors": 6125,
+      "all_errors": 6833,
+      "switched": 1461,
+      "help": 829,
+      "harm": 616,
+      "estimated": null
+    },
+    "raw": {
+      "errors": 5516,
+      "all_errors": 6095,
+      "switched": 2214,
+      "help": 1348,
+      "harm": 526,
+      "estimated": 1145.90087890625
+    },
+    "calibrated": {
+      "errors": 5517,
+      "all_errors": 6098,
+      "switched": 2199,
+      "help": 1337,
+      "harm": 516,
+      "estimated": 1063.942138671875
+    },
+    "selective": {
+      "errors": 6338,
+      "all_errors": 7078,
+      "switched": 0,
+      "help": 0,
+      "harm": 0,
+      "estimated": 0.0
+    },
+    "b392": {
+      "errors": 6131,
+      "all_errors": 6870,
+      "switched": 620,
+      "help": 344,
+      "harm": 137,
+      "estimated": null
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        6132,
+        5385.0,
+        6935.012500000001
+      ],
+      "geometry": [
+        -213,
+        -458.0,
+        10.012500000000728
+      ],
+      "raw": [
+        -822,
+        -967.0,
+        -704.0
+      ],
+      "calibrated": [
+        -821,
+        -954.0,
+        -711.0
+      ],
+      "b392": [
+        -207,
+        -313.0,
+        -122.0
+      ]
+    },
+    "passed": false,
+    "released_jobs": 1728,
+    "released_trials": 110592,
+    "repeat": {
+      "half_correlation": 0.8244151792849881,
+      "positive_first": 758,
+      "positive_again": 474,
+      "single_again": 0.3346153846153846,
+      "cross_half_net": 1256,
+      "first_draw_net_on_rest": 968,
+      "opposite": 113
+    },
+    "scores": {
+      "prior": [
+        0.24076542999558795,
+        0.10192952528742347
+      ],
+      "raw": [
+        0.2205877499103771,
+        0.10167392278196143
+      ],
+      "calibrated": [
+        0.219530087553634,
+        0.10092146537288128
+      ]
+    }
+  },
+  "B": {
+    "fixed": {
+      "errors": 9591,
+      "all_errors": 10626,
+      "switched": 0,
+      "help": 0,
+      "harm": 0,
+      "estimated": null
+    },
+    "late": {
+      "errors": 17102,
+      "all_errors": 18927,
+      "switched": 6912,
+      "help": 4964,
+      "harm": 12475,
+      "estimated": -5662.78515625
+    },
+    "geometry": {
+      "errors": 9139,
+      "all_errors": 10137,
+      "switched": 1411,
+      "help": 1626,
+      "harm": 1174,
+      "estimated": null
+    },
+    "raw": {
+      "errors": 8158,
+      "all_errors": 9007,
+      "switched": 2513,
+      "help": 2571,
+      "harm": 1138,
+      "estimated": 1466.290283203125
+    },
+    "calibrated": {
+      "errors": 8158,
+      "all_errors": 9008,
+      "switched": 2482,
+      "help": 2541,
+      "harm": 1108,
+      "estimated": 1337.32666015625
+    },
+    "selective": {
+      "errors": 9591,
+      "all_errors": 10626,
+      "switched": 0,
+      "help": 0,
+      "harm": 0,
+      "estimated": 0.0
+    },
+    "b392": {
+      "errors": 8919,
+      "all_errors": 9894,
+      "switched": 681,
+      "help": 886,
+      "harm": 214,
+      "estimated": null
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        7511,
+        6309.9875,
+        8557.0125
+      ],
+      "geometry": [
+        -452,
+        -882.0125,
+        -16.987499999999272
+      ],
+      "raw": [
+        -1433,
+        -1880.0125,
+        -1008.9874999999993
+      ],
+      "calibrated": [
+        -1433,
+        -1869.0,
+        -1017.9874999999993
+      ],
+      "b392": [
+        -672,
+        -951.0,
+        -434.0
+      ]
+    },
+    "passed": false,
+    "released_jobs": 1728,
+    "released_trials": 110592,
+    "repeat": {
+      "half_correlation": 0.8253909233373539,
+      "positive_first": 908,
+      "positive_again": 566,
+      "single_again": 0.3241590214067278,
+      "cross_half_net": 1386,
+      "first_draw_net_on_rest": 1057,
+      "opposite": 131
+    },
+    "scores": {
+      "prior": [
+        0.2759234540064228,
+        0.11274231092549597
+      ],
+      "raw": [
+        0.2605530390490027,
+        0.10879458646701796
+      ],
+      "calibrated": [
+        0.2602002069396285,
+        0.10857455690265178
+      ]
+    }
+  }
+}
