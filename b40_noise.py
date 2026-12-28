@@ -32,7 +32,7 @@ def two(z,a,b,i,j):
 
 
 def read(j):
-    path = ROOT if j in TEST else Path('b39')
+    path = ROOT if j>=104 else Path('b39')
     with np.load(path/f'run{j}.npz') as f:
         return f['observed'][...,:2].mean(2).astype(float),f['centers'],f['label'],f['seed']
 

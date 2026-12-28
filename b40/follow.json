@@ -1,0 +1,340 @@
+{
+  "A": {
+    "fixed": {
+      "errors": 5524,
+      "all_errors": 6051,
+      "switches": 0,
+      "help": 0,
+      "harm": 0,
+      "estimated": null,
+      "better_jobs": 0,
+      "worse_jobs": 0
+    },
+    "late": {
+      "errors": 11410,
+      "all_errors": 13032,
+      "switches": 6912,
+      "help": 3692,
+      "harm": 9578,
+      "estimated": null,
+      "better_jobs": 419,
+      "worse_jobs": 726
+    },
+    "geometry": {
+      "errors": 5394,
+      "all_errors": 5989,
+      "switches": 1426,
+      "help": 784,
+      "harm": 654,
+      "estimated": null,
+      "better_jobs": 151,
+      "worse_jobs": 98
+    },
+    "raw": {
+      "errors": 4816,
+      "all_errors": 5308,
+      "switches": 2314,
+      "help": 1219,
+      "harm": 511,
+      "estimated": 1257.73291015625,
+      "better_jobs": 258,
+      "worse_jobs": 95
+    },
+    "calibrated": {
+      "errors": 4828,
+      "all_errors": 5320,
+      "switches": 2294,
+      "help": 1202,
+      "harm": 506,
+      "estimated": 1161.3841552734375,
+      "better_jobs": 255,
+      "worse_jobs": 95
+    },
+    "selective": {
+      "errors": 5516,
+      "all_errors": 6043,
+      "switches": 5,
+      "help": 15,
+      "harm": 7,
+      "estimated": 21.072891235351562,
+      "better_jobs": 1,
+      "worse_jobs": 1
+    },
+    "tree": {
+      "errors": 5070,
+      "all_errors": 5554,
+      "switches": 1408,
+      "help": 618,
+      "harm": 164,
+      "estimated": null,
+      "better_jobs": 158,
+      "worse_jobs": 32
+    },
+    "single": {
+      "errors": 4904,
+      "all_errors": 5404,
+      "switches": 2192,
+      "help": 1123,
+      "harm": 503,
+      "estimated": 1340.162841796875,
+      "better_jobs": 239,
+      "worse_jobs": 92
+    },
+    "b402": {
+      "errors": 4828,
+      "all_errors": 5320,
+      "switches": 2285,
+      "help": 1202,
+      "harm": 506,
+      "estimated": 1161.05615234375,
+      "better_jobs": 255,
+      "worse_jobs": 95
+    },
+    "b392": {
+      "errors": 5200,
+      "all_errors": 5707,
+      "switches": 631,
+      "help": 418,
+      "harm": 94,
+      "estimated": null,
+      "better_jobs": 93,
+      "worse_jobs": 15
+    },
+    "saved": {
+      "fixed": [
+        696,
+        420.0,
+        980.0125000000007
+      ],
+      "late": [
+        6582,
+        6014.0,
+        7152.0
+      ],
+      "geometry": [
+        566,
+        304.0,
+        806.0
+      ],
+      "raw": [
+        -12,
+        -36.0,
+        10.0
+      ],
+      "calibrated": [
+        0,
+        0.0,
+        0.0
+      ],
+      "selective": [
+        688,
+        420.0,
+        957.0250000000015
+      ],
+      "tree": [
+        242,
+        38.0,
+        482.0
+      ],
+      "single": [
+        76,
+        -30.0,
+        191.0
+      ],
+      "b392": [
+        372,
+        91.98750000000001,
+        677.0
+      ]
+    },
+    "passed": true,
+    "repeat": {
+      "half_corr": 0.8060699192716615,
+      "positive": 706,
+      "repeated": 427,
+      "single_repeat": 0.25,
+      "half2_net": 925,
+      "scores": {
+        "raw": [
+          0.20266432629448602,
+          0.09484713524580002
+        ],
+        "cal": [
+          0.200967985821727,
+          0.09411896765232086
+        ]
+      }
+    },
+    "released_jobs": 1728,
+    "released_trials": 110592
+  },
+  "B": {
+    "fixed": {
+      "errors": 8934,
+      "all_errors": 10159,
+      "switches": 0,
+      "help": 0,
+      "harm": 0,
+      "estimated": null,
+      "better_jobs": 0,
+      "worse_jobs": 0
+    },
+    "late": {
+      "errors": 17069,
+      "all_errors": 19108,
+      "switches": 6912,
+      "help": 5027,
+      "harm": 13162,
+      "estimated": null,
+      "better_jobs": 508,
+      "worse_jobs": 760
+    },
+    "geometry": {
+      "errors": 8589,
+      "all_errors": 9767,
+      "switches": 1372,
+      "help": 1516,
+      "harm": 1171,
+      "estimated": null,
+      "better_jobs": 196,
+      "worse_jobs": 118
+    },
+    "raw": {
+      "errors": 7323,
+      "all_errors": 8392,
+      "switches": 2475,
+      "help": 2689,
+      "harm": 1078,
+      "estimated": 1551.732421875,
+      "better_jobs": 348,
+      "worse_jobs": 134
+    },
+    "calibrated": {
+      "errors": 7332,
+      "all_errors": 8401,
+      "switches": 2452,
+      "help": 2662,
+      "harm": 1060,
+      "estimated": 1416.727783203125,
+      "better_jobs": 344,
+      "worse_jobs": 132
+    },
+    "selective": {
+      "errors": 8934,
+      "all_errors": 10159,
+      "switches": 2,
+      "help": 0,
+      "harm": 0,
+      "estimated": 10.314960479736328,
+      "better_jobs": 0,
+      "worse_jobs": 0
+    },
+    "tree": {
+      "errors": 7655,
+      "all_errors": 8859,
+      "switches": 1592,
+      "help": 1679,
+      "harm": 400,
+      "estimated": null,
+      "better_jobs": 223,
+      "worse_jobs": 53
+    },
+    "single": {
+      "errors": 7670,
+      "all_errors": 8724,
+      "switches": 2231,
+      "help": 2290,
+      "harm": 1026,
+      "estimated": 1437.9102783203125,
+      "better_jobs": 308,
+      "worse_jobs": 128
+    },
+    "b402": {
+      "errors": 7333,
+      "all_errors": 8402,
+      "switches": 2449,
+      "help": 2661,
+      "harm": 1060,
+      "estimated": 1416.6502685546875,
+      "better_jobs": 343,
+      "worse_jobs": 132
+    },
+    "b392": {
+      "errors": 8218,
+      "all_errors": 9373,
+      "switches": 794,
+      "help": 874,
+      "harm": 158,
+      "estimated": null,
+      "better_jobs": 149,
+      "worse_jobs": 27
+    },
+    "saved": {
+      "fixed": [
+        1601,
+        1243.0,
+        2022.0
+      ],
+      "late": [
+        9736,
+        8645.95,
+        10939.0125
+      ],
+      "geometry": [
+        1256,
+        853.0,
+        1680.0250000000015
+      ],
+      "raw": [
+        -10,
+        -38.0,
+        15.0
+      ],
+      "calibrated": [
+        -1,
+        -4.0,
+        0.0
+      ],
+      "selective": [
+        1601,
+        1243.0,
+        2022.0
+      ],
+      "tree": [
+        322,
+        123.0,
+        569.0
+      ],
+      "single": [
+        337,
+        175.0,
+        496.0125000000007
+      ],
+      "b392": [
+        885,
+        612.0,
+        1150.0
+      ]
+    },
+    "passed": true,
+    "repeat": {
+      "half_corr": 0.8434381889051559,
+      "positive": 903,
+      "repeated": 588,
+      "single_repeat": 0.31044776119402984,
+      "half2_net": 1496,
+      "scores": {
+        "raw": [
+          0.26687123698352433,
+          0.10975451022386551
+        ],
+        "cal": [
+          0.26744012160231506,
+          0.1093754693865776
+        ]
+      }
+    },
+    "released_jobs": 1728,
+    "released_trials": 110592
+  }
+}
