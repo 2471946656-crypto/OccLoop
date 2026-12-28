@@ -1,0 +1,2308 @@
+{
+ "trios": {
+  "n": 11664,
+  "nested": {
+   "0": {
+    "unique": 7,
+    "disagreement": 7486,
+    "disagreement_despite_unique": 0
+   },
+   "1": {
+    "unique": 19,
+    "disagreement": 7410,
+    "disagreement_despite_unique": 0
+   },
+   "2": {
+    "unique": 63,
+    "disagreement": 6926,
+    "disagreement_despite_unique": 0
+   },
+   "4": {
+    "unique": 149,
+    "disagreement": 6304,
+    "disagreement_despite_unique": 0
+   },
+   "8": {
+    "unique": 634,
+    "disagreement": 5018,
+    "disagreement_despite_unique": 0
+   },
+   "16": {
+    "unique": 2036,
+    "disagreement": 3448,
+    "disagreement_despite_unique": 0
+   },
+   "36": {
+    "unique": 5787,
+    "disagreement": 1968,
+    "disagreement_despite_unique": 0
+   }
+  },
+  "cap_violations": 403,
+  "reference": {
+   "fixed": 63,
+   "fixed_wrong": 0,
+   "two_retimed": 39,
+   "more": 5685,
+   "impossible": 5877,
+   "causal_two": 7,
+   "causal_finite": 1447,
+   "histogram": [
+    7,
+    27,
+    68,
+    173,
+    231,
+    379,
+    378,
+    391,
+    441,
+    435,
+    430,
+    405,
+    355,
+    330,
+    295,
+    264,
+    208,
+    176,
+    160,
+    120,
+    123,
+    79,
+    69,
+    75,
+    41,
+    32,
+    26,
+    16,
+    15,
+    10,
+    12,
+    5,
+    4,
+    3,
+    3,
+    1
+   ]
+  },
+  "anonymous": {
+   "fixed": 63,
+   "fixed_wrong": 0,
+   "two_retimed": 39,
+   "more": 5709,
+   "impossible": 5853,
+   "causal_two": 7,
+   "causal_finite": 1447,
+   "histogram": [
+    7,
+    27,
+    68,
+    173,
+    231,
+    379,
+    378,
+    391,
+    441,
+    437,
+    431,
+    406,
+    356,
+    332,
+    298,
+    266,
+    210,
+    178,
+    160,
+    120,
+    124,
+    82,
+    69,
+    75,
+    42,
+    32,
+    27,
+    16,
+    16,
+    10,
+    12,
+    5,
+    4,
+    3,
+    3,
+    2
+   ]
+  },
+  "proxy": {
+   "cap_exceeded": 695,
+   "invalid": 1,
+   "ambiguous": 11654,
+   "unique": 9,
+   "false_unique": 0,
+   "unique_and_cap_met": 9
+  },
+  "trials": [
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 6,
+      "disagreement": 559,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 13,
+      "disagreement": 536,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 23,
+      "disagreement": 489,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 41,
+      "disagreement": 413,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 116,
+      "disagreement": 275,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 320,
+      "disagreement": 144,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 706,
+      "disagreement": 55,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 6,
+    "reference": {
+     "fixed": 23,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 677,
+     "impossible": 266,
+     "causal_two": 5,
+     "causal_finite": 263,
+     "histogram": [
+      6,
+      8,
+      15,
+      32,
+      41,
+      73,
+      59,
+      60,
+      64,
+      51,
+      43,
+      41,
+      38,
+      32,
+      18,
+      23,
+      14,
+      16,
+      17,
+      13,
+      10,
+      12,
+      6,
+      3,
+      0,
+      2,
+      3,
+      3,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 23,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 677,
+     "impossible": 266,
+     "causal_two": 5,
+     "causal_finite": 263,
+     "histogram": [
+      6,
+      8,
+      15,
+      32,
+      41,
+      73,
+      59,
+      60,
+      64,
+      51,
+      43,
+      41,
+      38,
+      32,
+      18,
+      23,
+      14,
+      16,
+      17,
+      13,
+      10,
+      12,
+      6,
+      3,
+      0,
+      2,
+      3,
+      3,
+      0,
+      0,
+      1,
+      1,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 19,
+     "invalid": 0,
+     "ambiguous": 966,
+     "unique": 6,
+     "false_unique": 0,
+     "unique_and_cap_met": 6
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 1,
+      "disagreement": 619,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 5,
+      "disagreement": 604,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 18,
+      "disagreement": 552,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 36,
+      "disagreement": 504,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 92,
+      "disagreement": 369,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 226,
+      "disagreement": 245,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 539,
+      "disagreement": 133,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 22,
+    "reference": {
+     "fixed": 18,
+     "fixed_wrong": 0,
+     "two_retimed": 12,
+     "more": 509,
+     "impossible": 433,
+     "causal_two": 1,
+     "causal_finite": 190,
+     "histogram": [
+      1,
+      10,
+      19,
+      31,
+      27,
+      49,
+      40,
+      34,
+      41,
+      37,
+      36,
+      32,
+      27,
+      38,
+      22,
+      19,
+      12,
+      8,
+      13,
+      13,
+      5,
+      7,
+      7,
+      2,
+      3,
+      0,
+      3,
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 18,
+     "fixed_wrong": 0,
+     "two_retimed": 12,
+     "more": 509,
+     "impossible": 433,
+     "causal_two": 1,
+     "causal_finite": 190,
+     "histogram": [
+      1,
+      10,
+      19,
+      31,
+      27,
+      49,
+      40,
+      34,
+      41,
+      37,
+      36,
+      32,
+      27,
+      38,
+      22,
+      19,
+      12,
+      8,
+      13,
+      13,
+      5,
+      7,
+      7,
+      2,
+      3,
+      0,
+      3,
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 48,
+     "invalid": 0,
+     "ambiguous": 970,
+     "unique": 2,
+     "false_unique": 0,
+     "unique_and_cap_met": 2
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 613,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 611,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 0,
+      "disagreement": 578,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 0,
+      "disagreement": 540,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 28,
+      "disagreement": 402,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 134,
+      "disagreement": 261,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 496,
+      "disagreement": 149,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 40,
+    "reference": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 496,
+     "impossible": 476,
+     "causal_two": 0,
+     "causal_finite": 75,
+     "histogram": [
+      0,
+      0,
+      0,
+      3,
+      12,
+      21,
+      17,
+      22,
+      34,
+      40,
+      43,
+      39,
+      39,
+      43,
+      31,
+      25,
+      24,
+      13,
+      16,
+      11,
+      15,
+      6,
+      13,
+      11,
+      6,
+      4,
+      1,
+      1,
+      1,
+      2,
+      1,
+      0,
+      0,
+      2
+     ]
+    },
+    "anonymous": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 500,
+     "impossible": 472,
+     "causal_two": 0,
+     "causal_finite": 75,
+     "histogram": [
+      0,
+      0,
+      0,
+      3,
+      12,
+      21,
+      17,
+      22,
+      34,
+      40,
+      44,
+      39,
+      39,
+      43,
+      32,
+      25,
+      24,
+      13,
+      16,
+      11,
+      15,
+      6,
+      13,
+      11,
+      6,
+      4,
+      2,
+      1,
+      1,
+      2,
+      1,
+      0,
+      0,
+      2,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 34,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 586,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 576,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 2,
+      "disagreement": 537,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 3,
+      "disagreement": 488,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 33,
+      "disagreement": 378,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 153,
+      "disagreement": 273,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 499,
+      "disagreement": 140,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 33,
+    "reference": {
+     "fixed": 2,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 497,
+     "impossible": 473,
+     "causal_two": 0,
+     "causal_finite": 85,
+     "histogram": [
+      0,
+      0,
+      2,
+      3,
+      12,
+      28,
+      21,
+      31,
+      49,
+      62,
+      38,
+      44,
+      33,
+      24,
+      28,
+      27,
+      20,
+      12,
+      10,
+      12,
+      11,
+      5,
+      6,
+      6,
+      3,
+      3,
+      1,
+      3,
+      1,
+      1,
+      0,
+      2,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 2,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 498,
+     "impossible": 472,
+     "causal_two": 0,
+     "causal_finite": 85,
+     "histogram": [
+      0,
+      0,
+      2,
+      3,
+      12,
+      28,
+      21,
+      31,
+      49,
+      62,
+      38,
+      44,
+      33,
+      24,
+      28,
+      27,
+      20,
+      12,
+      10,
+      12,
+      11,
+      5,
+      6,
+      6,
+      3,
+      3,
+      1,
+      3,
+      2,
+      1,
+      0,
+      2,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 34,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 617,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 622,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 4,
+      "disagreement": 565,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 13,
+      "disagreement": 493,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 59,
+      "disagreement": 370,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 193,
+      "disagreement": 210,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 548,
+      "disagreement": 113,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 29,
+    "reference": {
+     "fixed": 4,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 538,
+     "impossible": 424,
+     "causal_two": 0,
+     "causal_finite": 141,
+     "histogram": [
+      0,
+      3,
+      7,
+      14,
+      20,
+      21,
+      41,
+      36,
+      50,
+      43,
+      42,
+      43,
+      38,
+      28,
+      24,
+      26,
+      22,
+      20,
+      16,
+      8,
+      13,
+      5,
+      4,
+      8,
+      3,
+      3,
+      3,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 4,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 542,
+     "impossible": 420,
+     "causal_two": 0,
+     "causal_finite": 141,
+     "histogram": [
+      0,
+      3,
+      7,
+      14,
+      20,
+      21,
+      41,
+      36,
+      50,
+      44,
+      42,
+      43,
+      39,
+      28,
+      24,
+      26,
+      22,
+      21,
+      16,
+      8,
+      13,
+      6,
+      4,
+      8,
+      3,
+      3,
+      3,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 30,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 626,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 611,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 7,
+      "disagreement": 565,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 19,
+      "disagreement": 502,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 91,
+      "disagreement": 393,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 211,
+      "disagreement": 263,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 510,
+      "disagreement": 124,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 12,
+    "reference": {
+     "fixed": 7,
+     "fixed_wrong": 0,
+     "two_retimed": 5,
+     "more": 498,
+     "impossible": 462,
+     "causal_two": 0,
+     "causal_finite": 172,
+     "histogram": [
+      0,
+      2,
+      10,
+      21,
+      28,
+      41,
+      47,
+      24,
+      36,
+      39,
+      30,
+      35,
+      26,
+      34,
+      28,
+      19,
+      12,
+      16,
+      16,
+      5,
+      12,
+      7,
+      5,
+      5,
+      5,
+      1,
+      2,
+      1,
+      1,
+      0,
+      2
+     ]
+    },
+    "anonymous": {
+     "fixed": 7,
+     "fixed_wrong": 0,
+     "two_retimed": 5,
+     "more": 498,
+     "impossible": 462,
+     "causal_two": 0,
+     "causal_finite": 172,
+     "histogram": [
+      0,
+      2,
+      10,
+      21,
+      28,
+      41,
+      47,
+      24,
+      36,
+      39,
+      30,
+      35,
+      26,
+      34,
+      28,
+      19,
+      12,
+      16,
+      16,
+      5,
+      12,
+      7,
+      5,
+      5,
+      5,
+      1,
+      2,
+      1,
+      1,
+      0,
+      2
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 46,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 648,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 631,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 3,
+      "disagreement": 590,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 8,
+      "disagreement": 513,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 39,
+      "disagreement": 385,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 183,
+      "disagreement": 226,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 552,
+      "disagreement": 119,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 20,
+    "reference": {
+     "fixed": 3,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 549,
+     "impossible": 420,
+     "causal_two": 0,
+     "causal_finite": 134,
+     "histogram": [
+      0,
+      0,
+      3,
+      14,
+      15,
+      33,
+      42,
+      45,
+      39,
+      43,
+      55,
+      44,
+      29,
+      32,
+      34,
+      26,
+      25,
+      16,
+      15,
+      9,
+      9,
+      4,
+      5,
+      4,
+      4,
+      3,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 3,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 554,
+     "impossible": 415,
+     "causal_two": 0,
+     "causal_finite": 134,
+     "histogram": [
+      0,
+      0,
+      3,
+      14,
+      15,
+      33,
+      42,
+      45,
+      39,
+      44,
+      55,
+      44,
+      29,
+      32,
+      35,
+      27,
+      25,
+      17,
+      15,
+      9,
+      9,
+      5,
+      5,
+      4,
+      4,
+      3,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 40,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 685,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 682,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 0,
+      "disagreement": 657,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 3,
+      "disagreement": 637,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 23,
+      "disagreement": 572,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 91,
+      "disagreement": 436,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 311,
+      "disagreement": 263,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 44,
+    "reference": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 311,
+     "impossible": 661,
+     "causal_two": 0,
+     "causal_finite": 37,
+     "histogram": [
+      0,
+      0,
+      0,
+      8,
+      10,
+      13,
+      22,
+      17,
+      16,
+      24,
+      14,
+      20,
+      18,
+      20,
+      19,
+      17,
+      12,
+      12,
+      3,
+      15,
+      10,
+      3,
+      9,
+      11,
+      5,
+      1,
+      4,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 311,
+     "impossible": 661,
+     "causal_two": 0,
+     "causal_finite": 37,
+     "histogram": [
+      0,
+      0,
+      0,
+      8,
+      10,
+      13,
+      22,
+      17,
+      16,
+      24,
+      14,
+      20,
+      18,
+      20,
+      19,
+      17,
+      12,
+      12,
+      3,
+      15,
+      10,
+      3,
+      9,
+      11,
+      5,
+      1,
+      4,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 63,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 615,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 592,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 1,
+      "disagreement": 517,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 8,
+      "disagreement": 433,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 54,
+      "disagreement": 322,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 196,
+      "disagreement": 207,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 618,
+      "disagreement": 101,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 20,
+    "reference": {
+     "fixed": 1,
+     "fixed_wrong": 0,
+     "two_retimed": 4,
+     "more": 613,
+     "impossible": 354,
+     "causal_two": 1,
+     "causal_finite": 151,
+     "histogram": [
+      0,
+      1,
+      4,
+      16,
+      19,
+      36,
+      29,
+      54,
+      40,
+      49,
+      69,
+      37,
+      50,
+      36,
+      32,
+      38,
+      25,
+      21,
+      12,
+      10,
+      7,
+      8,
+      5,
+      4,
+      4,
+      3,
+      2,
+      2,
+      1,
+      1,
+      3
+     ]
+    },
+    "anonymous": {
+     "fixed": 1,
+     "fixed_wrong": 0,
+     "two_retimed": 4,
+     "more": 616,
+     "impossible": 351,
+     "causal_two": 1,
+     "causal_finite": 151,
+     "histogram": [
+      0,
+      1,
+      4,
+      16,
+      19,
+      36,
+      29,
+      54,
+      40,
+      49,
+      69,
+      38,
+      50,
+      36,
+      32,
+      39,
+      25,
+      21,
+      12,
+      10,
+      8,
+      8,
+      5,
+      4,
+      4,
+      3,
+      2,
+      2,
+      1,
+      1,
+      3
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 24,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 686,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 702,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 1,
+      "disagreement": 688,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 4,
+      "disagreement": 679,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 23,
+      "disagreement": 625,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 59,
+      "disagreement": 496,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 202,
+      "disagreement": 350,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 81,
+    "reference": {
+     "fixed": 1,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 201,
+     "impossible": 770,
+     "causal_two": 0,
+     "causal_finite": 28,
+     "histogram": [
+      0,
+      0,
+      1,
+      7,
+      9,
+      14,
+      7,
+      11,
+      11,
+      7,
+      12,
+      17,
+      10,
+      7,
+      14,
+      9,
+      8,
+      6,
+      11,
+      8,
+      6,
+      5,
+      6,
+      7,
+      1,
+      2,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 1,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 203,
+     "impossible": 768,
+     "causal_two": 0,
+     "causal_finite": 28,
+     "histogram": [
+      0,
+      0,
+      1,
+      7,
+      9,
+      14,
+      7,
+      11,
+      11,
+      7,
+      12,
+      17,
+      10,
+      8,
+      14,
+      9,
+      8,
+      6,
+      11,
+      8,
+      6,
+      6,
+      6,
+      7,
+      1,
+      2,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 116,
+     "invalid": 0,
+     "ambiguous": 972,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 590,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 1,
+      "disagreement": 580,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 4,
+      "disagreement": 557,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 14,
+      "disagreement": 507,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 64,
+      "disagreement": 398,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 180,
+      "disagreement": 263,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 492,
+      "disagreement": 128,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 19,
+    "reference": {
+     "fixed": 4,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 482,
+     "impossible": 480,
+     "causal_two": 0,
+     "causal_finite": 138,
+     "histogram": [
+      0,
+      3,
+      7,
+      24,
+      32,
+      36,
+      31,
+      37,
+      30,
+      23,
+      30,
+      32,
+      29,
+      21,
+      29,
+      20,
+      19,
+      19,
+      16,
+      6,
+      13,
+      6,
+      2,
+      11,
+      3,
+      6,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 4,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 484,
+     "impossible": 478,
+     "causal_two": 0,
+     "causal_finite": 138,
+     "histogram": [
+      0,
+      3,
+      7,
+      24,
+      32,
+      36,
+      31,
+      37,
+      30,
+      23,
+      30,
+      32,
+      29,
+      22,
+      29,
+      20,
+      20,
+      19,
+      16,
+      6,
+      13,
+      6,
+      2,
+      11,
+      3,
+      6,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 43,
+     "invalid": 0,
+     "ambiguous": 971,
+     "unique": 1,
+     "false_unique": 0,
+     "unique_and_cap_met": 1
+    }
+   },
+   {
+    "n": 972,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 642,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 663,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 0,
+      "disagreement": 631,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 0,
+      "disagreement": 595,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 12,
+      "disagreement": 529,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 90,
+      "disagreement": 424,
+      "disagreement_despite_unique": 0
+     },
+     "36": {
+      "unique": 314,
+      "disagreement": 293,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 77,
+    "reference": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 314,
+     "impossible": 658,
+     "causal_two": 0,
+     "causal_finite": 33,
+     "histogram": [
+      0,
+      0,
+      0,
+      0,
+      6,
+      14,
+      22,
+      20,
+      31,
+      17,
+      18,
+      21,
+      18,
+      15,
+      16,
+      15,
+      15,
+      17,
+      15,
+      10,
+      12,
+      11,
+      1,
+      3,
+      4,
+      4,
+      1,
+      1,
+      4,
+      2,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 317,
+     "impossible": 655,
+     "causal_two": 0,
+     "causal_finite": 33,
+     "histogram": [
+      0,
+      0,
+      0,
+      0,
+      6,
+      14,
+      22,
+      20,
+      31,
+      17,
+      18,
+      21,
+      18,
+      15,
+      17,
+      15,
+      16,
+      17,
+      15,
+      10,
+      12,
+      11,
+      1,
+      3,
+      5,
+      4,
+      1,
+      1,
+      4,
+      2,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 198,
+     "invalid": 1,
+     "ambiguous": 971,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   }
+  ]
+ },
+ "zef": {
+  "n": 161,
+  "nested": {
+   "0": {
+    "unique": 0,
+    "disagreement": 67,
+    "disagreement_despite_unique": 0
+   },
+   "1": {
+    "unique": 2,
+    "disagreement": 39,
+    "disagreement_despite_unique": 0
+   },
+   "2": {
+    "unique": 28,
+    "disagreement": 19,
+    "disagreement_despite_unique": 0
+   },
+   "4": {
+    "unique": 47,
+    "disagreement": 10,
+    "disagreement_despite_unique": 0
+   },
+   "8": {
+    "unique": 82,
+    "disagreement": 2,
+    "disagreement_despite_unique": 0
+   },
+   "16": {
+    "unique": 133,
+    "disagreement": 0,
+    "disagreement_despite_unique": 0
+   },
+   "47": {
+    "unique": 161,
+    "disagreement": 0,
+    "disagreement_despite_unique": 0
+   }
+  },
+  "cap_violations": 0,
+  "reference": {
+   "fixed": 28,
+   "fixed_wrong": 0,
+   "two_retimed": 9,
+   "more": 124,
+   "impossible": 0,
+   "causal_two": 0,
+   "causal_finite": 154,
+   "histogram": [
+    0,
+    9,
+    28,
+    25,
+    20,
+    17,
+    13,
+    12,
+    11,
+    9,
+    4,
+    4,
+    3,
+    3,
+    0,
+    2,
+    1
+   ]
+  },
+  "anonymous": {
+   "fixed": 28,
+   "fixed_wrong": 0,
+   "two_retimed": 9,
+   "more": 124,
+   "impossible": 0,
+   "causal_two": 0,
+   "causal_finite": 154,
+   "histogram": [
+    0,
+    9,
+    28,
+    25,
+    20,
+    17,
+    13,
+    12,
+    11,
+    9,
+    4,
+    4,
+    3,
+    3,
+    0,
+    2,
+    1
+   ]
+  },
+  "proxy": {
+   "cap_exceeded": 8,
+   "invalid": 0,
+   "ambiguous": 158,
+   "unique": 3,
+   "false_unique": 0,
+   "unique_and_cap_met": 3
+  },
+  "trials": [
+   {
+    "n": 106,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 46,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 1,
+      "disagreement": 31,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 19,
+      "disagreement": 18,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 32,
+      "disagreement": 10,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 48,
+      "disagreement": 2,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 82,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "47": {
+      "unique": 106,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 0,
+    "reference": {
+     "fixed": 19,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 81,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 100,
+     "histogram": [
+      0,
+      5,
+      20,
+      17,
+      9,
+      9,
+      9,
+      9,
+      9,
+      7,
+      3,
+      2,
+      3,
+      3,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 19,
+     "fixed_wrong": 0,
+     "two_retimed": 6,
+     "more": 81,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 100,
+     "histogram": [
+      0,
+      5,
+      20,
+      17,
+      9,
+      9,
+      9,
+      9,
+      9,
+      7,
+      3,
+      2,
+      3,
+      3,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 2,
+     "invalid": 0,
+     "ambiguous": 106,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 13,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 6,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 2,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 0,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 1,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 5,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 12,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "47": {
+      "unique": 13,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 0,
+    "reference": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 13,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 13,
+     "histogram": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 13,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 13,
+     "histogram": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 2,
+     "invalid": 0,
+     "ambiguous": 13,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   },
+   {
+    "n": 27,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 6,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 1,
+      "disagreement": 1,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 9,
+      "disagreement": 1,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 14,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 23,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 25,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "47": {
+      "unique": 27,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 0,
+    "reference": {
+     "fixed": 9,
+     "fixed_wrong": 0,
+     "two_retimed": 3,
+     "more": 15,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 26,
+     "histogram": [
+      0,
+      4,
+      8,
+      5,
+      5,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 9,
+     "fixed_wrong": 0,
+     "two_retimed": 3,
+     "more": 15,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 26,
+     "histogram": [
+      0,
+      4,
+      8,
+      5,
+      5,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 3,
+     "invalid": 0,
+     "ambiguous": 24,
+     "unique": 3,
+     "false_unique": 0,
+     "unique_and_cap_met": 3
+    }
+   },
+   {
+    "n": 15,
+    "nested": {
+     "0": {
+      "unique": 0,
+      "disagreement": 9,
+      "disagreement_despite_unique": 0
+     },
+     "1": {
+      "unique": 0,
+      "disagreement": 5,
+      "disagreement_despite_unique": 0
+     },
+     "2": {
+      "unique": 0,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "4": {
+      "unique": 0,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "8": {
+      "unique": 6,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "16": {
+      "unique": 14,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     },
+     "47": {
+      "unique": 15,
+      "disagreement": 0,
+      "disagreement_despite_unique": 0
+     }
+    },
+    "cap_violations": 0,
+    "reference": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 15,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 15,
+     "histogram": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      5,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "anonymous": {
+     "fixed": 0,
+     "fixed_wrong": 0,
+     "two_retimed": 0,
+     "more": 15,
+     "impossible": 0,
+     "causal_two": 0,
+     "causal_finite": 15,
+     "histogram": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      5,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "proxy": {
+     "cap_exceeded": 1,
+     "invalid": 0,
+     "ambiguous": 15,
+     "unique": 0,
+     "false_unique": 0,
+     "unique_and_cap_met": 0
+    }
+   }
+  ]
+ }
+}
