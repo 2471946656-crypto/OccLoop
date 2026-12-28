@@ -31,7 +31,7 @@ def effect(n,a,b):
 
 def train():
     scenes = [observations(s) for s in EARLY+TRAIN]
-    n = torch.cat([(out.argmax(-1)==d['y']).sum(0) for d,out in scenes])
+    n = torch.cat([(out.argmax(-1)==d['y'][:,None]).sum(0) for d,out in scenes])
     y = state(n)
     for seed in SEEDS:
         base = initial(seed)
