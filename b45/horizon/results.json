@@ -1,0 +1,1377 @@
+{
+ "C": {
+  "missing_reference": 0,
+  "new": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "premise": 864,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 216,
+     "failures": 311,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      122,
+      46,
+      143
+     ],
+     "abstain": 0,
+     "wrong_returned": 311,
+     "wrong_premise": 311,
+     "failures_premise": 311
+    },
+    "dp": {
+     "any_failure": 216,
+     "failures": 311,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      107,
+      75,
+      129
+     ],
+     "abstain": 0,
+     "wrong_returned": 311,
+     "wrong_premise": 311,
+     "failures_premise": 311
+    },
+    "trim_speed": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "premise": 960,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 240,
+     "failures": 341,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      134,
+      49,
+      158
+     ],
+     "abstain": 0,
+     "wrong_returned": 341,
+     "wrong_premise": 341,
+     "failures_premise": 341
+    },
+    "dp": {
+     "any_failure": 240,
+     "failures": 346,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      117,
+      86,
+      143
+     ],
+     "abstain": 0,
+     "wrong_returned": 346,
+     "wrong_premise": 346,
+     "failures_premise": 346
+    },
+    "trim_speed": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "spread": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "premise": 864,
+    "timing_rejected": 864,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 216,
+     "failures": 648,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      216,
+      216,
+      216
+     ],
+     "abstain": 0,
+     "wrong_returned": 648,
+     "wrong_premise": 648,
+     "failures_premise": 648
+    },
+    "dp": {
+     "any_failure": 216,
+     "failures": 648,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      216,
+      216,
+      216
+     ],
+     "abstain": 0,
+     "wrong_returned": 648,
+     "wrong_premise": 648,
+     "failures_premise": 648
+    },
+    "trim_speed": {
+     "any_failure": 116,
+     "failures": 219,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      65,
+      107,
+      47
+     ],
+     "abstain": 0,
+     "wrong_returned": 219,
+     "wrong_premise": 219,
+     "failures_premise": 219
+    },
+    "trim_dp": {
+     "any_failure": 37,
+     "failures": 37,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      19,
+      0,
+      18
+     ],
+     "abstain": 0,
+     "wrong_returned": 37,
+     "wrong_premise": 37,
+     "failures_premise": 37
+    },
+    "vote": {
+     "any_failure": 216,
+     "failures": 864,
+     "clean_failure": 216,
+     "failures_per_position": [
+      216,
+      216,
+      216,
+      216
+     ],
+     "abstain": 0,
+     "wrong_returned": 864,
+     "wrong_premise": 864,
+     "failures_premise": 864
+    },
+    "conditional": {
+     "any_failure": 216,
+     "failures": 864,
+     "clean_failure": 216,
+     "failures_per_position": [
+      216,
+      216,
+      216,
+      216
+     ],
+     "abstain": 864,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 864
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "premise": 960,
+    "timing_rejected": 960,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 240,
+     "failures": 720,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      240,
+      240,
+      240
+     ],
+     "abstain": 0,
+     "wrong_returned": 720,
+     "wrong_premise": 720,
+     "failures_premise": 720
+    },
+    "dp": {
+     "any_failure": 240,
+     "failures": 720,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      240,
+      240,
+      240
+     ],
+     "abstain": 0,
+     "wrong_returned": 720,
+     "wrong_premise": 720,
+     "failures_premise": 720
+    },
+    "trim_speed": {
+     "any_failure": 130,
+     "failures": 246,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      70,
+      121,
+      55
+     ],
+     "abstain": 0,
+     "wrong_returned": 246,
+     "wrong_premise": 246,
+     "failures_premise": 246
+    },
+    "trim_dp": {
+     "any_failure": 44,
+     "failures": 44,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      24,
+      0,
+      20
+     ],
+     "abstain": 0,
+     "wrong_returned": 44,
+     "wrong_premise": 44,
+     "failures_premise": 44
+    },
+    "vote": {
+     "any_failure": 240,
+     "failures": 960,
+     "clean_failure": 240,
+     "failures_per_position": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "abstain": 0,
+     "wrong_returned": 960,
+     "wrong_premise": 960,
+     "failures_premise": 960
+    },
+    "conditional": {
+     "any_failure": 240,
+     "failures": 960,
+     "clean_failure": 240,
+     "failures_per_position": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "abstain": 960,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 960
+    }
+   }
+  },
+  "old": {
+   "released": {
+    "carriers": 216,
+    "events": 1296,
+    "premise": 1296,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1440,
+    "premise": 1440,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "conditional_only_old_failed": 0,
+  "conditional_only_new_failed": 0
+ },
+ "E": {
+  "missing_reference": 0,
+  "new": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "premise": 864,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 216,
+     "failures": 252,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      118,
+      18,
+      116
+     ],
+     "abstain": 0,
+     "wrong_returned": 252,
+     "wrong_premise": 252,
+     "failures_premise": 252
+    },
+    "dp": {
+     "any_failure": 216,
+     "failures": 439,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      114,
+      216,
+      109
+     ],
+     "abstain": 0,
+     "wrong_returned": 439,
+     "wrong_premise": 439,
+     "failures_premise": 439
+    },
+    "trim_speed": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "premise": 960,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 240,
+     "failures": 287,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      134,
+      24,
+      129
+     ],
+     "abstain": 0,
+     "wrong_returned": 287,
+     "wrong_premise": 287,
+     "failures_premise": 287
+    },
+    "dp": {
+     "any_failure": 240,
+     "failures": 488,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      130,
+      240,
+      118
+     ],
+     "abstain": 0,
+     "wrong_returned": 488,
+     "wrong_premise": 488,
+     "failures_premise": 488
+    },
+    "trim_speed": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "spread": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "premise": 864,
+    "timing_rejected": 864,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 198,
+     "failures": 576,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      193,
+      191,
+      192
+     ],
+     "abstain": 0,
+     "wrong_returned": 576,
+     "wrong_premise": 576,
+     "failures_premise": 576
+    },
+    "dp": {
+     "any_failure": 216,
+     "failures": 622,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      210,
+      204,
+      208
+     ],
+     "abstain": 0,
+     "wrong_returned": 622,
+     "wrong_premise": 622,
+     "failures_premise": 622
+    },
+    "trim_speed": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 216,
+     "failures": 864,
+     "clean_failure": 216,
+     "failures_per_position": [
+      216,
+      216,
+      216,
+      216
+     ],
+     "abstain": 864,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 864
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "premise": 960,
+    "timing_rejected": 960,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 220,
+     "failures": 642,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      215,
+      213,
+      214
+     ],
+     "abstain": 0,
+     "wrong_returned": 642,
+     "wrong_premise": 642,
+     "failures_premise": 642
+    },
+    "dp": {
+     "any_failure": 240,
+     "failures": 690,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      233,
+      226,
+      231
+     ],
+     "abstain": 0,
+     "wrong_returned": 690,
+     "wrong_premise": 690,
+     "failures_premise": 690
+    },
+    "trim_speed": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 240,
+     "failures": 960,
+     "clean_failure": 240,
+     "failures_per_position": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "abstain": 960,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 960
+    }
+   }
+  },
+  "old": {
+   "released": {
+    "carriers": 216,
+    "events": 1296,
+    "premise": 1296,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1440,
+    "premise": 1440,
+    "timing_rejected": 0,
+    "measurement_rejected": 0,
+    "conditional": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "conditional_only_old_failed": 0,
+  "conditional_only_new_failed": 0
+ },
+ "U": {
+  "missing_reference": 0,
+  "new": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "premise": 0,
+    "timing_rejected": 0,
+    "measurement_rejected": 804,
+    "squared": {
+     "any_failure": 216,
+     "failures": 312,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      123,
+      46,
+      143
+     ],
+     "abstain": 0,
+     "wrong_returned": 312,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "dp": {
+     "any_failure": 216,
+     "failures": 462,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      117,
+      216,
+      129
+     ],
+     "abstain": 0,
+     "wrong_returned": 462,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_speed": {
+     "any_failure": 12,
+     "failures": 22,
+     "clean_failure": 10,
+     "failures_per_position": [
+      10,
+      0,
+      0,
+      12
+     ],
+     "abstain": 0,
+     "wrong_returned": 22,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 154,
+     "failures": 332,
+     "clean_failure": 12,
+     "failures_per_position": [
+      12,
+      12,
+      154,
+      154
+     ],
+     "abstain": 0,
+     "wrong_returned": 332,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 216,
+     "failures": 864,
+     "clean_failure": 216,
+     "failures_per_position": [
+      216,
+      216,
+      216,
+      216
+     ],
+     "abstain": 804,
+     "wrong_returned": 60,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "premise": 0,
+    "timing_rejected": 0,
+    "measurement_rejected": 896,
+    "squared": {
+     "any_failure": 240,
+     "failures": 342,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      135,
+      49,
+      158
+     ],
+     "abstain": 0,
+     "wrong_returned": 342,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "dp": {
+     "any_failure": 240,
+     "failures": 512,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      129,
+      240,
+      143
+     ],
+     "abstain": 0,
+     "wrong_returned": 512,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_speed": {
+     "any_failure": 12,
+     "failures": 22,
+     "clean_failure": 10,
+     "failures_per_position": [
+      10,
+      0,
+      0,
+      12
+     ],
+     "abstain": 0,
+     "wrong_returned": 22,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 0,
+     "failures": 0,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "abstain": 0,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 174,
+     "failures": 372,
+     "clean_failure": 12,
+     "failures_per_position": [
+      12,
+      12,
+      174,
+      174
+     ],
+     "abstain": 0,
+     "wrong_returned": 372,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 240,
+     "failures": 960,
+     "clean_failure": 240,
+     "failures_per_position": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "abstain": 896,
+     "wrong_returned": 64,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "spread": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "premise": 0,
+    "timing_rejected": 864,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 216,
+     "failures": 582,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      150,
+      216,
+      216
+     ],
+     "abstain": 0,
+     "wrong_returned": 582,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "dp": {
+     "any_failure": 216,
+     "failures": 586,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      165,
+      209,
+      212
+     ],
+     "abstain": 0,
+     "wrong_returned": 586,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_speed": {
+     "any_failure": 216,
+     "failures": 387,
+     "clean_failure": 12,
+     "failures_per_position": [
+      12,
+      0,
+      161,
+      214
+     ],
+     "abstain": 0,
+     "wrong_returned": 387,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 216,
+     "failures": 340,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      130,
+      210
+     ],
+     "abstain": 0,
+     "wrong_returned": 340,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 216,
+     "failures": 452,
+     "clean_failure": 12,
+     "failures_per_position": [
+      12,
+      8,
+      216,
+      216
+     ],
+     "abstain": 0,
+     "wrong_returned": 452,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 216,
+     "failures": 864,
+     "clean_failure": 216,
+     "failures_per_position": [
+      216,
+      216,
+      216,
+      216
+     ],
+     "abstain": 864,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "premise": 0,
+    "timing_rejected": 960,
+    "measurement_rejected": 0,
+    "squared": {
+     "any_failure": 240,
+     "failures": 645,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      165,
+      240,
+      240
+     ],
+     "abstain": 0,
+     "wrong_returned": 645,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "dp": {
+     "any_failure": 240,
+     "failures": 650,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      181,
+      233,
+      236
+     ],
+     "abstain": 0,
+     "wrong_returned": 650,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_speed": {
+     "any_failure": 240,
+     "failures": 425,
+     "clean_failure": 12,
+     "failures_per_position": [
+      12,
+      0,
+      176,
+      237
+     ],
+     "abstain": 0,
+     "wrong_returned": 425,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "trim_dp": {
+     "any_failure": 240,
+     "failures": 377,
+     "clean_failure": 0,
+     "failures_per_position": [
+      0,
+      0,
+      144,
+      233
+     ],
+     "abstain": 0,
+     "wrong_returned": 377,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "vote": {
+     "any_failure": 240,
+     "failures": 500,
+     "clean_failure": 12,
+     "failures_per_position": [
+      12,
+      8,
+      240,
+      240
+     ],
+     "abstain": 0,
+     "wrong_returned": 500,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    },
+    "conditional": {
+     "any_failure": 240,
+     "failures": 960,
+     "clean_failure": 240,
+     "failures_per_position": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "abstain": 960,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "old": {
+   "released": {
+    "carriers": 216,
+    "events": 1296,
+    "premise": 0,
+    "timing_rejected": 0,
+    "measurement_rejected": 1296,
+    "conditional": {
+     "any_failure": 216,
+     "failures": 1296,
+     "clean_failure": 216,
+     "failures_per_position": [
+      216,
+      216,
+      216,
+      216,
+      216,
+      216
+     ],
+     "abstain": 1296,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1440,
+    "premise": 0,
+    "timing_rejected": 0,
+    "measurement_rejected": 1440,
+    "conditional": {
+     "any_failure": 240,
+     "failures": 1440,
+     "clean_failure": 240,
+     "failures_per_position": [
+      240,
+      240,
+      240,
+      240,
+      240,
+      240
+     ],
+     "abstain": 1440,
+     "wrong_returned": 0,
+     "wrong_premise": 0,
+     "failures_premise": 0
+    }
+   }
+  },
+  "conditional_only_old_failed": 0,
+  "conditional_only_new_failed": 0
+ },
+ "tests": {
+  "timing": {
+   "C": {
+    "n": 216,
+    "improved": 216,
+    "harmed": 0,
+    "p": 1.8991135491519597e-65,
+    "holm": 3.7982270983039195e-65
+   },
+   "E": {
+    "n": 216,
+    "improved": 0,
+    "harmed": 0,
+    "p": 1.0,
+    "holm": 1.0
+   }
+  },
+  "decoder": {
+   "C": {
+    "n": 216,
+    "improved": 0,
+    "harmed": 0,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "E": {
+    "n": 216,
+    "improved": 0,
+    "harmed": 0,
+    "p": 1.0,
+    "holm": 1.0
+   }
+  }
+ }
+}
