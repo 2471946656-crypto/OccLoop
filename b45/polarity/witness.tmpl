@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OccLoop B45.15a · 双相机快门反例</title>
+<style>
+:root{color-scheme:light;--ink:#1a3142;--muted:#486374;--teal:#006c64;--rust:#a33d1b;--rule:#d6e2e5}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f6f6;color:var(--ink);font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1044px;margin:auto;padding:26px 22px}
+.row,header,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,.row{justify-content:space-between}
+.brand{color:var(--teal);font-weight:750;letter-spacing:1px;font-size:14px}
+h1{font-size:clamp(23px,3.4vw,35px);line-height:1.32;margin:11px 0 6px}
+h2{font-size:18px;margin:0}p{margin:6px 0;color:var(--muted)}
+section{border:1px solid var(--rule);border-radius:14px;margin-top:14px;background:#fff;padding:17px 20px}
+button{border:1px solid transparent;border-radius:7px;padding:6px 12px;background:#eaf0f2;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--teal);color:#fff}
+button:hover{border-color:var(--teal)}
+button:focus-visible{outline:3px solid #eaab4f;outline-offset:2px}
+#grid{display:grid;grid-template-columns:84px repeat(4,minmax(0,1fr));text-align:center;gap:5px 8px;align-items:center;margin:12px 0}
+#grid label{font-weight:650;text-align:left}#grid small{font-size:13px;color:var(--muted)}
+#grid button[aria-pressed=true]{background:#fbe5d9;color:#803313;border-color:#e7b59d;font-weight:650}
+#grid button{background:#ebf4f3;color:#195e56;padding:5px 2px}
+#grid .time{background:transparent;color:var(--muted);font-weight:650}
+#grid .time[aria-pressed=true]{background:var(--ink);color:white;border-color:transparent}
+#grid .equal{font-weight:650;color:var(--teal)}
+#grid .unequal{font-weight:650;color:var(--rust)}
+#hint{font-size:13px}
+#result{background:#e8f5f1;padding:11px 14px;border-radius:8px;display:flex;align-items:baseline;gap:3px 20px;flex-wrap:wrap}
+#result b{color:#005852;font-size:18px}
+#result.changed{background:#eef2f7}#result.changed b{color:var(--ink)}
+#result span{font-size:14px}
+#observation{display:grid;grid-template-columns:.95fr .95fr 1.9fr;gap:16px;align-items:start}
+figure{margin:0}canvas{display:block;image-rendering:pixelated;width:100%;border-radius:9px;background:black;aspect-ratio:1}
+figcaption{font-size:14px;margin:0 0 6px;font-weight:650}
+#reading{margin-top:9px;font-size:14px}#camera{margin-bottom:10px}
+#legend{font-size:13px;margin-top:11px}
+#crop{font-size:12px;margin-top:7px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;font-size:14px;padding:7px 3px;border-bottom:1px solid var(--rule)}
+th{font-weight:500;color:var(--muted)}
+td.fail{font-weight:700;color:var(--rust)}td.pass{color:var(--teal)}
+footer{font-size:13px;color:var(--muted);margin:14px 4px}
+@media(max-width:700px){
+main{padding:14px 10px}section{padding:13px}header{gap:5px}
+button{font-size:13px;padding:6px 8px}.actions{gap:4px}
+#grid{grid-template-columns:55px repeat(4,minmax(0,1fr));gap:4px;font-size:13px}
+#grid small{font-size:11px}#grid .time{font-size:12px}#observation{grid-template-columns:1fr 1fr;gap:11px}
+#detail{grid-column:1/-1}td,th{font-size:12px;padding:7px 2px}#result span{font-size:13px}
+#result{padding:10px}#result b{font-size:16px}
+}
+</style>
+<main>
+<header><span class="brand">OCCLOOP　 /　 B45.15a</span><div class="actions" id="law" aria-label="选择样本"></div></header>
+<h1>两条轨迹什么时候会拍出完全相同的照片？</h1>
+<p>两个外观相同的圆盘在两种轨迹下的出口身份正好相反。两次试验的曝光指令相同。切换实际采光顺序，比较图像。</p>
+<section>
+<div class="row"><h2>实际快门顺序</h2><div id="presets" class="actions" aria-label="选择反转组合"></div></div>
+<p id="hint">点“正常”或“反转”切换执行顺序，点时间查看对应图像。反转只影响该次曝光的两台相机，发送给算法的指令保持不变。</p>
+<div id="grid" aria-label="点击时刻或反转按钮查看对应图像"></div>
+<div id="result" aria-live="polite"><b id="headline"></b><span id="note"></span></div>
+</section>
+<section>
+<div id="observation">
+<figure><figcaption id="left">轨迹 A</figcaption><canvas id="a" width="32" height="32" aria-label="轨迹 A 原始相机图像"></canvas></figure>
+<figure><figcaption id="right">轨迹 B</figcaption><canvas id="b" width="32" height="32" aria-label="轨迹 B 原始相机图像"></canvas></figure>
+<div id="detail">
+<div class="row" id="camera"><h2 id="when"></h2><div class="actions" id="cams" aria-label="选择相机"></div></div>
+<b id="at"></b><p id="reading"></p>
+<p id="legend">每次判定使用 9 对图像，合计 345,600 个灰度值。前 4 次历史和入口均相同。上表的差异数包含两个视角。</p>
+<p id="crop"></p></div>
+</div>
+</section>
+<section>
+<div class="row"><h2>独立输入时的身份选择</h2><span id="meta" class="brand"></span></div>
+<table><thead><tr><th>轨迹</th><th>真值</th><th>原动态规划</th><th>允许一次反转</th><th>推测反转时刻</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="message"></p>
+</section>
+<footer>本页使用两类镜像试验各自放行名单的第一组，所有组合均来自已冻结结果。原序与交换按测得的横坐标排序。两种身份始终都通过必要条件检查，表中强制选择仅用于研究。每个相机使用覆盖所有非零像素的固定区域，原始灰度未经增强。页面可离线使用。</footer>
+</main>
+<script>
+"use strict";
+const data=@@PACKETS@@;
+const el=id=>document.getElementById(id);
+const names=["0.75 s","1 s","1.25 s","2 s"];
+const pairs=[[0,0],[1,8],[3,12]];
+const state={law:"T",flags:[3,12],time:1,cam:0};
+for(const v of Object.values(data)) for(const c of v.views) c.buf=Uint8Array.from(atob(c.gray),s=>s.charCodeAt(0));
+function add(parent,tag,id,label){
+ const e=document.createElement(tag);if(id)e.id=id;e.textContent=label;el(parent).append(e);return e
+}
+function press(id,b){el(id).setAttribute("aria-pressed",String(b))}
+function button(parent,id,label,run){
+ const b=add(parent,"button",id,label);b.type="button";b.onclick=()=>{run();redraw()};return b
+}
+for(const key of ["T","Q"])button("law","law"+key,key==="T"?"T · 常规":"Q · 短曝光",()=>state.law=key);
+["均正常","各反转一次","各反转两次"].forEach((label,i)=>button("presets","set"+i,label,()=>{state.flags=pairs[i].slice();state.time=1}));
+[0,1].forEach(c=>button("cams","cam"+c,"相机 "+(c+1),()=>state.cam=c));
+add("grid","small",null,"看图");
+for(let j=0;j<4;j++)button("grid","time"+j,names[j],()=>state.time=j).className="time";
+for(let w=0;w<2;w++){
+ add("grid","label",null,w?"轨迹 B":"轨迹 A");
+ for(let j=0;j<4;j++){
+  const btn=button("grid","bit"+w+j,"",()=>{state.flags[w]^=1<<j;state.time=j});
+  btn.setAttribute("aria-label",(w?"轨迹 B ":"轨迹 A ")+names[j]+" 反转");
+ }
+}
+add("grid","small",null,"灰度差异");
+for(let j=0;j<4;j++)add("grid","span","diff"+j,"");
+function flipped(w,j){return (state.flags[w]>>j)&1}
+function pixels(v,w,j,c){
+ const at=((flipped(w,j)*2+w)*9+j+5)*1024;
+ return v.views[c].buf.subarray(at,at+1024)
+}
+function draw(id,values){
+ const ctx=el(id).getContext("2d"),im=ctx.createImageData(32,32);
+ values.forEach((q,i)=>im.data.set([q,q,q,255],4*i));ctx.putImageData(im,0,0)
+}
+function redraw(){
+ const v=data[state.law],t=state.time,c=state.cam;
+ for(const key of ["T","Q"])press("law"+key,key===state.law);
+ for(let i=0;i<3;i++)press("set"+i,state.flags.every((k,j)=>k===pairs[i][j]));
+ let total=0,here=0,windows=0;
+ for(let j=0;j<4;j++){
+  press("time"+j,j===t);
+  let diff=0;
+  for(let w=0;w<2;w++){
+   const key="bit"+w+j,flag=flipped(w,j);
+   press(key,!!flag);el(key).textContent=flag?"反转":"正常";
+  }
+  for(let z=0;z<2;z++){
+   const a=pixels(v,0,j,z),b=pixels(v,1,j,z);
+   let count=0;for(let i=0;i<1024;i++)count+=Number(a[i]!==b[i]);
+   if(count!==(flipped(0,j)===flipped(1,j)?v.reference[5+j][z]:0))throw Error("数据与原始全幅图像不一致");
+   if(t===j&&c===z)here=count;diff+=count;
+  }
+  el("diff"+j).textContent=diff+" 处";
+  el("diff"+j).className=diff?"unequal":"equal";total+=diff;windows+=Number(diff>0)
+ }
+ el("result").classList.toggle("changed",total>0);
+ el("headline").textContent=total?windows+" 个时刻有差异 · 共 "+total+" 处":"全部 18 张图逐像素相同";
+ el("note").textContent=total?"存在可观测的差别。仍需判断能否可靠区分。":"两种解释的图像和指令完全一致，出口身份相反。";
+ for(let i=0;i<2;i++)press("cam"+i,c===i);
+ draw("a",pixels(v,0,t,c));draw("b",pixels(v,1,t,c));
+ el("when").textContent=names[t]+(t===3?" · 出口":" · 补拍 "+(t+1));
+ el("at").textContent="当前相机有 "+here+" 个像素不同";
+ const cmd=v.command[t+5]*(1-2*c);
+ const order=s=>s>0?"偏晚":"偏早";
+ for(let w=0;w<2;w++)el(w?"right":"left").textContent=(w?"轨迹 B":"轨迹 A")+" · 实际"+order(flipped(w,t)?-cmd:cmd);
+ el("reading").textContent="本次曝光跨度 "+(v.width[t+5]*1000).toFixed(1)+" ms，指令要求该相机"+order(cmd)+"采光。另一相机的顺序相反。";
+ el("crop").textContent="显示区域左上角 ("+v.views[c].x+", "+v.views[c].y+")，大小 32 × 32。";
+ el("meta").textContent=state.law+" / "+v.seed;
+ el("rows").replaceChildren();
+ for(let w=0;w<2;w++){
+  const k=state.flags[w],y=v.truth[k][w],r=el("rows").insertRow();
+  r.insertCell().textContent=w?"B":"A";r.insertCell().textContent=y?"交换":"原序";
+  for(const method of ["keep","profile"]){
+   const prediction=v[method][k][w],td=r.insertCell();
+   td.textContent=(prediction?"交换":"原序")+(prediction===y?" ✓":" ×");
+   td.className=prediction===y?"pass":"fail"
+  }
+  r.insertCell().textContent=names[v.when[k][w]-1]||"无";
+ }
+ el("message").textContent=total?"算法只能看到各自的图像和下发指令。真值和实际反转位置仅用于复核。":"同一算法对完全相同的输入会给出同一选择。两条轨迹若等可能出现，强制判定就会错一半。";
+}
+redraw();
+</script>
+</html>

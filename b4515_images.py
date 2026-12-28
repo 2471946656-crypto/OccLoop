@@ -1,7 +1,9 @@
 """Independent reconstruction of B45.15a sensor outputs and complementary packets.
 
 Use B45.14's audit trajectory integral and moment identity. No acquisition or
-scoring functions from B45.15a are imported. Only local NumPy is required.
+scoring functions from B45.15a are imported. The inherited B45.14 audit
+modules load the project simulation dependencies. For a NumPy-only check
+of stored observations and decisions run b4515_review.py.
 """
 from pathlib import Path
 import json
