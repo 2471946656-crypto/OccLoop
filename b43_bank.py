@@ -28,7 +28,7 @@ def path(times,p,perm):
         excursion = 16*(u*(1-u))**2*(.7+.6*u)
     else:
         # Two acceleration bursts with a dip in forward speed around mid-crossing.
-        f = r-.9*np.sin(4*np.pi*r)/(4*np.pi)
+        f = r-np.sin(4*np.pi*r)/(4*np.pi)
         excursion = envelope*(1.4-.8*u)
     j = perm.argsort()
     x = a+(b[j]-a)*f+u*(1-u)*((1-u)*v-u*w[j])+offset*excursion
@@ -102,4 +102,4 @@ if __name__=='__main__':
         seeds,masks = map(np.stack,zip(*(design(j) for j in range(60))))
         np.savez_compressed(ROOT/'design.npz',seed=seeds,common=masks,hom=hom)
     with ProcessPoolExecutor(4) as pool:
-        list(pool.map(build,[*TEST,*range(76,88)] if test else [*TRAIN,*CAL]))
+        list(pool.map(build,[j for j in [*TEST,*range(76,88)] if not (ROOT/f'run{j:02d}.npz').exists()] if test else [*TRAIN,*CAL]))
