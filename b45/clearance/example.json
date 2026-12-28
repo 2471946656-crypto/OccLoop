@@ -1,0 +1,14 @@
+{
+ "max_chain_gap": 1.0,
+ "attempts": 3,
+ "skipped": 0,
+ "rejected": 0,
+ "votes_for_winner": 2,
+ "used_endpoints_only": false,
+ "status": "conditional",
+ "exit_to_entry": [
+  2,
+  1,
+  0
+ ]
+}
