@@ -1,0 +1,3 @@
+# B38.2 post hoc missing-audit stress, locked before new generation
+
+Twelve fresh runs 52..63. Replay identical high-noise pairs with zero or one uniformly missing delayed tick, retain original initial attempts and losses. Compare full B38, removing only future veto, delayed-only DP, combined DP and memoryless. Keep thresholds, change only available evidence. Score net revisions, false corrections, detection and carry-over. Auxiliary negative control: construct 60 B31 all-permutation families, check pixel identity of the two future frames under each assignment. No claim that detector assumptions hold when occlusion, scene dynamics or delayed-camera availability change.
