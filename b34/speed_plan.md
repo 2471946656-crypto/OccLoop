@@ -1,0 +1,5 @@
+# B34.2 locked velocity intervention
+
+360 new paired triples. Start from a common all-six-feasible base. Compare no added cue, cue toward true assignment and cue toward a uniformly sampled different assignment. Add 0.22 and 0.40 times indicated displacement to entrance and exit horizontal velocities, respectively. Jointly require actual trajectories feasible in all three conditions. Base screening applies to all six permutations only before the intervention. No extra excursion. Keep labels, positions at t=0 and t=1, other parameters, imaging seed, coordinate noise, drift and burst identical. This changes actual paths, not merely a metadata field.
+
+Five attempts, two consecutive losses, B34 regular sensor setting, shifted imaging. No changes to models or thresholds. Primary diagnostic is paired increase in forced gate errors under misleading versus aligned cue, with 97.5% paired bootstrap interval. Compare shifts to DP and count predictions of the designated decoy. This tests sensitivity, not independent evidence of deployment performance.
