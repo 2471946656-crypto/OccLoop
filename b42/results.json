@@ -1,0 +1,2238 @@
+{
+  "primary": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 863,
+        "switches": 0,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3932,
+        "switches": 2304,
+        "first": 984,
+        "failed": 338,
+        "rescued": 13,
+        "harmed": 3082
+      },
+      "geometry": {
+        "errors": 1076,
+        "switches": 316,
+        "first": 260,
+        "failed": 672,
+        "rescued": 4,
+        "harmed": 217
+      },
+      "tree": {
+        "errors": 1804,
+        "switches": 911,
+        "first": 451,
+        "failed": 535,
+        "rescued": 6,
+        "harmed": 947
+      },
+      "refit": {
+        "errors": 863,
+        "switches": 0,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 2014,
+        "switches": 1055,
+        "first": 499,
+        "failed": 496,
+        "rescued": 8,
+        "harmed": 1159
+      },
+      "rolling": {
+        "errors": 1261,
+        "switches": 374,
+        "first": 308,
+        "failed": 625,
+        "rescued": 3,
+        "harmed": 401
+      },
+      "instant": {
+        "errors": 863,
+        "switches": 2,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 863,
+        "switches": 5,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 863,
+        "switches": 57,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 863,
+        "switches": 35,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 863,
+        "switches": 5,
+        "first": 208,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3069,
+        2900.9875,
+        3226.0
+      ],
+      "geometry": [
+        213,
+        153.9875,
+        278.0
+      ],
+      "tree": [
+        941,
+        831.0,
+        1048.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1151,
+        1028.0,
+        1267.0
+      ],
+      "rolling": [
+        398,
+        318.0,
+        477.0125000000007
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1146.0715921469598,
+    "veto_count": 1050,
+    "veto_help": 1159,
+    "veto_harm": 8,
+    "beneficial": 8,
+    "bad": 874,
+    "oracle_net": 9,
+    "restricted_oracle_net": 6,
+    "per_draw_oracle_net": 13,
+    "adjusted_expected": -654.2635594174537,
+    "original_expected": 125.88121720962226
+  },
+  "minus": {
+    "released": 1157,
+    "trials": 4628,
+    "results": {
+      "fixed": {
+        "errors": 429,
+        "switches": 0,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3181,
+        "switches": 1157,
+        "first": 796,
+        "failed": 2,
+        "rescued": 13,
+        "harmed": 2765
+      },
+      "geometry": {
+        "errors": 642,
+        "switches": 181,
+        "first": 152,
+        "failed": 336,
+        "rescued": 4,
+        "harmed": 217
+      },
+      "tree": {
+        "errors": 1370,
+        "switches": 621,
+        "first": 343,
+        "failed": 199,
+        "rescued": 6,
+        "harmed": 947
+      },
+      "refit": {
+        "errors": 429,
+        "switches": 0,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 1580,
+        "switches": 683,
+        "first": 391,
+        "failed": 160,
+        "rescued": 8,
+        "harmed": 1159
+      },
+      "rolling": {
+        "errors": 827,
+        "switches": 242,
+        "first": 200,
+        "failed": 289,
+        "rescued": 3,
+        "harmed": 401
+      },
+      "instant": {
+        "errors": 429,
+        "switches": 1,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 429,
+        "switches": 1,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 429,
+        "switches": 0,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 429,
+        "switches": 1,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 429,
+        "switches": 1,
+        "first": 100,
+        "failed": 370,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        2752,
+        2589.0,
+        2899.0
+      ],
+      "geometry": [
+        213,
+        153.9875,
+        278.0
+      ],
+      "tree": [
+        941,
+        831.0,
+        1048.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1151,
+        1028.0,
+        1267.0
+      ],
+      "rolling": [
+        398,
+        318.0,
+        477.0125000000007
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1149.0526315789475,
+    "veto_count": 682,
+    "veto_help": 1159,
+    "veto_harm": 8,
+    "beneficial": 8,
+    "bad": 777,
+    "oracle_net": 9,
+    "restricted_oracle_net": 6,
+    "per_draw_oracle_net": 13,
+    "adjusted_expected": -535.2502435510412,
+    "original_expected": 95.60901711136103
+  },
+  "plus": {
+    "released": 1147,
+    "trials": 4588,
+    "results": {
+      "fixed": {
+        "errors": 434,
+        "switches": 0,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 751,
+        "switches": 1147,
+        "first": 188,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 317
+      },
+      "geometry": {
+        "errors": 434,
+        "switches": 135,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "tree": {
+        "errors": 434,
+        "switches": 290,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "refit": {
+        "errors": 434,
+        "switches": 0,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 434,
+        "switches": 372,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "rolling": {
+        "errors": 434,
+        "switches": 132,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "instant": {
+        "errors": 434,
+        "switches": 1,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 434,
+        "switches": 4,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 434,
+        "switches": 57,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 434,
+        "switches": 34,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 434,
+        "switches": 4,
+        "first": 108,
+        "failed": 336,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        317,
+        260.0,
+        378.0
+      ],
+      "geometry": [
+        0,
+        0.0,
+        0.0
+      ],
+      "tree": [
+        0,
+        0.0,
+        0.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        0,
+        0.0,
+        0.0
+      ],
+      "rolling": [
+        0,
+        0.0,
+        0.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 0.0,
+    "veto_count": 368,
+    "veto_help": 0,
+    "veto_harm": 0,
+    "beneficial": 0,
+    "bad": 97,
+    "oracle_net": 0,
+    "restricted_oracle_net": 0,
+    "per_draw_oracle_net": 0,
+    "adjusted_expected": -119.0133158664126,
+    "original_expected": 30.272200098261237
+  },
+  "position0": {
+    "released": 570,
+    "trials": 2280,
+    "results": {
+      "fixed": {
+        "errors": 216,
+        "switches": 0,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 948,
+        "switches": 570,
+        "first": 237,
+        "failed": 74,
+        "rescued": 0,
+        "harmed": 732
+      },
+      "geometry": {
+        "errors": 279,
+        "switches": 80,
+        "first": 64,
+        "failed": 165,
+        "rescued": 0,
+        "harmed": 63
+      },
+      "tree": {
+        "errors": 468,
+        "switches": 230,
+        "first": 114,
+        "failed": 111,
+        "rescued": 0,
+        "harmed": 252
+      },
+      "refit": {
+        "errors": 216,
+        "switches": 0,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 452,
+        "switches": 244,
+        "first": 108,
+        "failed": 121,
+        "rescued": 0,
+        "harmed": 236
+      },
+      "rolling": {
+        "errors": 320,
+        "switches": 95,
+        "first": 75,
+        "failed": 145,
+        "rescued": 0,
+        "harmed": 104
+      },
+      "instant": {
+        "errors": 216,
+        "switches": 1,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 216,
+        "switches": 1,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 216,
+        "switches": 12,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 216,
+        "switches": 6,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 216,
+        "switches": 2,
+        "first": 49,
+        "failed": 168,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        732,
+        636.0,
+        830.0
+      ],
+      "geometry": [
+        63,
+        31.0,
+        99.0
+      ],
+      "tree": [
+        252,
+        193.0,
+        312.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        236,
+        179.0,
+        296.0
+      ],
+      "rolling": [
+        104,
+        67.0,
+        143.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 234.08333333333331,
+    "veto_count": 242,
+    "veto_help": 236,
+    "veto_harm": 0,
+    "beneficial": 0,
+    "bad": 210,
+    "oracle_net": 0,
+    "restricted_oracle_net": 0,
+    "per_draw_oracle_net": 0,
+    "adjusted_expected": -145.61959397557047,
+    "original_expected": 29.70813847333193
+  },
+  "position1": {
+    "released": 575,
+    "trials": 2300,
+    "results": {
+      "fixed": {
+        "errors": 212,
+        "switches": 0,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 957,
+        "switches": 575,
+        "first": 238,
+        "failed": 108,
+        "rescued": 1,
+        "harmed": 746
+      },
+      "geometry": {
+        "errors": 258,
+        "switches": 75,
+        "first": 64,
+        "failed": 184,
+        "rescued": 1,
+        "harmed": 47
+      },
+      "tree": {
+        "errors": 412,
+        "switches": 234,
+        "first": 105,
+        "failed": 171,
+        "rescued": 0,
+        "harmed": 200
+      },
+      "refit": {
+        "errors": 212,
+        "switches": 0,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 483,
+        "switches": 284,
+        "first": 122,
+        "failed": 152,
+        "rescued": 1,
+        "harmed": 272
+      },
+      "rolling": {
+        "errors": 314,
+        "switches": 97,
+        "first": 78,
+        "failed": 183,
+        "rescued": 0,
+        "harmed": 102
+      },
+      "instant": {
+        "errors": 212,
+        "switches": 0,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 212,
+        "switches": 1,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 212,
+        "switches": 15,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 212,
+        "switches": 8,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 212,
+        "switches": 1,
+        "first": 53,
+        "failed": 193,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        745,
+        660.0,
+        831.0125000000007
+      ],
+      "geometry": [
+        46,
+        22.0,
+        73.0
+      ],
+      "tree": [
+        200,
+        132.9875,
+        272.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        271,
+        203.0,
+        342.0
+      ],
+      "rolling": [
+        102,
+        63.0,
+        142.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 270.42857142857144,
+    "veto_count": 283,
+    "veto_help": 272,
+    "veto_harm": 1,
+    "beneficial": 1,
+    "bad": 212,
+    "oracle_net": 1,
+    "restricted_oracle_net": 1,
+    "per_draw_oracle_net": 1,
+    "adjusted_expected": -160.80924380596085,
+    "original_expected": 30.699504025280476
+  },
+  "position2": {
+    "released": 586,
+    "trials": 2344,
+    "results": {
+      "fixed": {
+        "errors": 210,
+        "switches": 0,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 1018,
+        "switches": 586,
+        "first": 257,
+        "failed": 72,
+        "rescued": 7,
+        "harmed": 815
+      },
+      "geometry": {
+        "errors": 257,
+        "switches": 79,
+        "first": 64,
+        "failed": 156,
+        "rescued": 1,
+        "harmed": 48
+      },
+      "tree": {
+        "errors": 452,
+        "switches": 227,
+        "first": 116,
+        "failed": 114,
+        "rescued": 5,
+        "harmed": 247
+      },
+      "refit": {
+        "errors": 210,
+        "switches": 0,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 531,
+        "switches": 269,
+        "first": 136,
+        "failed": 96,
+        "rescued": 5,
+        "harmed": 326
+      },
+      "rolling": {
+        "errors": 298,
+        "switches": 93,
+        "first": 77,
+        "failed": 139,
+        "rescued": 2,
+        "harmed": 90
+      },
+      "instant": {
+        "errors": 210,
+        "switches": 1,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 210,
+        "switches": 1,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 210,
+        "switches": 15,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 210,
+        "switches": 12,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 210,
+        "switches": 1,
+        "first": 52,
+        "failed": 167,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        808,
+        727.0,
+        886.0
+      ],
+      "geometry": [
+        47,
+        23.0,
+        74.0
+      ],
+      "tree": [
+        242,
+        197.0,
+        289.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        321,
+        271.0,
+        377.0
+      ],
+      "rolling": [
+        88,
+        58.0,
+        119.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 320.375,
+    "veto_count": 268,
+    "veto_help": 326,
+    "veto_harm": 5,
+    "beneficial": 3,
+    "bad": 229,
+    "oracle_net": 4,
+    "restricted_oracle_net": 3,
+    "per_draw_oracle_net": 7,
+    "adjusted_expected": -176.25369929895675,
+    "original_expected": 33.387888414785266
+  },
+  "position3": {
+    "released": 573,
+    "trials": 2292,
+    "results": {
+      "fixed": {
+        "errors": 225,
+        "switches": 0,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 1009,
+        "switches": 573,
+        "first": 252,
+        "failed": 84,
+        "rescued": 5,
+        "harmed": 789
+      },
+      "geometry": {
+        "errors": 282,
+        "switches": 82,
+        "first": 68,
+        "failed": 167,
+        "rescued": 2,
+        "harmed": 59
+      },
+      "tree": {
+        "errors": 472,
+        "switches": 220,
+        "first": 116,
+        "failed": 139,
+        "rescued": 1,
+        "harmed": 248
+      },
+      "refit": {
+        "errors": 225,
+        "switches": 0,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 548,
+        "switches": 258,
+        "first": 133,
+        "failed": 127,
+        "rescued": 2,
+        "harmed": 325
+      },
+      "rolling": {
+        "errors": 329,
+        "switches": 89,
+        "first": 78,
+        "failed": 158,
+        "rescued": 1,
+        "harmed": 105
+      },
+      "instant": {
+        "errors": 225,
+        "switches": 0,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 225,
+        "switches": 2,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 225,
+        "switches": 15,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 225,
+        "switches": 9,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 225,
+        "switches": 1,
+        "first": 54,
+        "failed": 178,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        784,
+        696.0,
+        872.0
+      ],
+      "geometry": [
+        57,
+        25.0,
+        91.0
+      ],
+      "tree": [
+        247,
+        188.0,
+        310.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        323,
+        259.0,
+        386.0125000000007
+      ],
+      "rolling": [
+        104,
+        73.0,
+        136.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 321.6666666666667,
+    "veto_count": 257,
+    "veto_help": 325,
+    "veto_harm": 2,
+    "beneficial": 4,
+    "bad": 223,
+    "oracle_net": 4,
+    "restricted_oracle_net": 2,
+    "per_draw_oracle_net": 5,
+    "adjusted_expected": -171.58102233696567,
+    "original_expected": 32.085686296224594
+  },
+  "reverse": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 933,
+        "switches": 0,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3958,
+        "switches": 2304,
+        "first": 991,
+        "failed": 421,
+        "rescued": 13,
+        "harmed": 3038
+      },
+      "geometry": {
+        "errors": 1107,
+        "switches": 307,
+        "first": 281,
+        "failed": 767,
+        "rescued": 4,
+        "harmed": 178
+      },
+      "tree": {
+        "errors": 1934,
+        "switches": 927,
+        "first": 484,
+        "failed": 615,
+        "rescued": 3,
+        "harmed": 1004
+      },
+      "refit": {
+        "errors": 933,
+        "switches": 0,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 2047,
+        "switches": 1036,
+        "first": 512,
+        "failed": 590,
+        "rescued": 5,
+        "harmed": 1119
+      },
+      "rolling": {
+        "errors": 1300,
+        "switches": 321,
+        "first": 323,
+        "failed": 732,
+        "rescued": 0,
+        "harmed": 367
+      },
+      "instant": {
+        "errors": 933,
+        "switches": 6,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 933,
+        "switches": 7,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 933,
+        "switches": 60,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 933,
+        "switches": 37,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 933,
+        "switches": 7,
+        "first": 236,
+        "failed": 784,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3025,
+        2902.0,
+        3145.0
+      ],
+      "geometry": [
+        174,
+        126.0,
+        227.0
+      ],
+      "tree": [
+        1001,
+        877.0,
+        1127.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1114,
+        1004.0,
+        1221.0
+      ],
+      "rolling": [
+        367,
+        311.0,
+        425.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1106.9775894406935,
+    "veto_count": 1029,
+    "veto_help": 1119,
+    "veto_harm": 5,
+    "beneficial": 8,
+    "bad": 855,
+    "oracle_net": 12,
+    "restricted_oracle_net": 5,
+    "per_draw_oracle_net": 13,
+    "adjusted_expected": -652.8662492854904,
+    "original_expected": 121.57220229506493
+  },
+  "one": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 909,
+        "switches": 0,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3941,
+        "switches": 2304,
+        "first": 987,
+        "failed": 382,
+        "rescued": 16,
+        "harmed": 3048
+      },
+      "geometry": {
+        "errors": 1108,
+        "switches": 309,
+        "first": 268,
+        "failed": 703,
+        "rescued": 7,
+        "harmed": 206
+      },
+      "tree": {
+        "errors": 1864,
+        "switches": 912,
+        "first": 463,
+        "failed": 566,
+        "rescued": 5,
+        "harmed": 960
+      },
+      "refit": {
+        "errors": 909,
+        "switches": 0,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 2033,
+        "switches": 1034,
+        "first": 499,
+        "failed": 530,
+        "rescued": 9,
+        "harmed": 1133
+      },
+      "rolling": {
+        "errors": 1302,
+        "switches": 347,
+        "first": 314,
+        "failed": 674,
+        "rescued": 1,
+        "harmed": 394
+      },
+      "instant": {
+        "errors": 909,
+        "switches": 3,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 909,
+        "switches": 4,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 909,
+        "switches": 46,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 909,
+        "switches": 27,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 909,
+        "switches": 6,
+        "first": 216,
+        "failed": 739,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3032,
+        2896.0,
+        3169.0
+      ],
+      "geometry": [
+        199,
+        146.0,
+        252.0
+      ],
+      "tree": [
+        955,
+        849.0,
+        1063.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1124,
+        1013.0,
+        1237.0125000000007
+      ],
+      "rolling": [
+        393,
+        318.0,
+        471.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1117.8704954954956,
+    "veto_count": 1028,
+    "veto_help": 1133,
+    "veto_harm": 9,
+    "beneficial": 10,
+    "bad": 861,
+    "oracle_net": 14,
+    "restricted_oracle_net": 7,
+    "per_draw_oracle_net": 16,
+    "adjusted_expected": -636.9081704493377,
+    "original_expected": 121.85221423394978
+  },
+  "eight": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 905,
+        "switches": 0,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3908,
+        "switches": 2304,
+        "first": 976,
+        "failed": 359,
+        "rescued": 15,
+        "harmed": 3018
+      },
+      "geometry": {
+        "errors": 1095,
+        "switches": 309,
+        "first": 273,
+        "failed": 727,
+        "rescued": 4,
+        "harmed": 194
+      },
+      "tree": {
+        "errors": 1865,
+        "switches": 930,
+        "first": 467,
+        "failed": 549,
+        "rescued": 6,
+        "harmed": 966
+      },
+      "refit": {
+        "errors": 905,
+        "switches": 0,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 2007,
+        "switches": 1054,
+        "first": 498,
+        "failed": 527,
+        "rescued": 9,
+        "harmed": 1111
+      },
+      "rolling": {
+        "errors": 1248,
+        "switches": 340,
+        "first": 309,
+        "failed": 681,
+        "rescued": 1,
+        "harmed": 344
+      },
+      "instant": {
+        "errors": 905,
+        "switches": 4,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 905,
+        "switches": 6,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 905,
+        "switches": 65,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 905,
+        "switches": 40,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 905,
+        "switches": 7,
+        "first": 226,
+        "failed": 757,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3003,
+        2884.9875,
+        3121.0125000000007
+      ],
+      "geometry": [
+        190,
+        147.0,
+        235.0
+      ],
+      "tree": [
+        960,
+        847.0,
+        1073.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1102,
+        968.0,
+        1237.0
+      ],
+      "rolling": [
+        343,
+        277.0,
+        407.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1095.1983144504136,
+    "veto_count": 1047,
+    "veto_help": 1111,
+    "veto_harm": 9,
+    "beneficial": 10,
+    "bad": 858,
+    "oracle_net": 13,
+    "restricted_oracle_net": 8,
+    "per_draw_oracle_net": 15,
+    "adjusted_expected": -654.74254197549,
+    "original_expected": 125.1378974057734
+  },
+  "twenty": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 849,
+        "switches": 0,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3952,
+        "switches": 2304,
+        "first": 992,
+        "failed": 342,
+        "rescued": 18,
+        "harmed": 3121
+      },
+      "geometry": {
+        "errors": 1046,
+        "switches": 316,
+        "first": 252,
+        "failed": 675,
+        "rescued": 7,
+        "harmed": 204
+      },
+      "tree": {
+        "errors": 1760,
+        "switches": 907,
+        "first": 435,
+        "failed": 546,
+        "rescued": 8,
+        "harmed": 919
+      },
+      "refit": {
+        "errors": 849,
+        "switches": 0,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 1977,
+        "switches": 1034,
+        "first": 489,
+        "failed": 501,
+        "rescued": 9,
+        "harmed": 1137
+      },
+      "rolling": {
+        "errors": 1291,
+        "switches": 399,
+        "first": 317,
+        "failed": 621,
+        "rescued": 2,
+        "harmed": 444
+      },
+      "instant": {
+        "errors": 849,
+        "switches": 5,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 849,
+        "switches": 6,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 849,
+        "switches": 66,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 849,
+        "switches": 40,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 849,
+        "switches": 7,
+        "first": 203,
+        "failed": 706,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3103,
+        2960.0,
+        3242.0
+      ],
+      "geometry": [
+        197,
+        149.0,
+        248.0
+      ],
+      "tree": [
+        911,
+        814.0,
+        1016.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1128,
+        1001.0,
+        1262.0
+      ],
+      "rolling": [
+        442,
+        312.0,
+        577.0125000000007
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1120.4230694037146,
+    "veto_count": 1027,
+    "veto_help": 1137,
+    "veto_harm": 9,
+    "beneficial": 11,
+    "bad": 881,
+    "oracle_net": 15,
+    "restricted_oracle_net": 8,
+    "per_draw_oracle_net": 18,
+    "adjusted_expected": -644.9202530648959,
+    "original_expected": 121.44223477132618
+  },
+  "forty": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 905,
+        "switches": 0,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3912,
+        "switches": 2304,
+        "first": 977,
+        "failed": 414,
+        "rescued": 14,
+        "harmed": 3021
+      },
+      "geometry": {
+        "errors": 1083,
+        "switches": 308,
+        "first": 266,
+        "failed": 731,
+        "rescued": 5,
+        "harmed": 183
+      },
+      "tree": {
+        "errors": 1918,
+        "switches": 933,
+        "first": 479,
+        "failed": 582,
+        "rescued": 6,
+        "harmed": 1019
+      },
+      "refit": {
+        "errors": 905,
+        "switches": 0,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 2042,
+        "switches": 1058,
+        "first": 509,
+        "failed": 560,
+        "rescued": 9,
+        "harmed": 1146
+      },
+      "rolling": {
+        "errors": 1278,
+        "switches": 425,
+        "first": 314,
+        "failed": 678,
+        "rescued": 2,
+        "harmed": 375
+      },
+      "instant": {
+        "errors": 905,
+        "switches": 6,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 905,
+        "switches": 8,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 905,
+        "switches": 70,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 905,
+        "switches": 50,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 905,
+        "switches": 10,
+        "first": 221,
+        "failed": 748,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3007,
+        2855.0,
+        3155.0
+      ],
+      "geometry": [
+        178,
+        135.0,
+        224.0
+      ],
+      "tree": [
+        1013,
+        917.9875,
+        1108.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1137,
+        1016.0,
+        1258.0
+      ],
+      "rolling": [
+        373,
+        234.0,
+        511.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1126.4765400041135,
+    "veto_count": 1048,
+    "veto_help": 1146,
+    "veto_harm": 9,
+    "beneficial": 10,
+    "bad": 848,
+    "oracle_net": 12,
+    "restricted_oracle_net": 7,
+    "per_draw_oracle_net": 14,
+    "adjusted_expected": -638.3780646586137,
+    "original_expected": 125.36913435906172
+  },
+  "random": {
+    "released": 2304,
+    "trials": 9216,
+    "results": {
+      "fixed": {
+        "errors": 870,
+        "switches": 0,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3983,
+        "switches": 2304,
+        "first": 997,
+        "failed": 379,
+        "rescued": 8,
+        "harmed": 3121
+      },
+      "geometry": {
+        "errors": 1069,
+        "switches": 313,
+        "first": 268,
+        "failed": 701,
+        "rescued": 2,
+        "harmed": 201
+      },
+      "tree": {
+        "errors": 1834,
+        "switches": 910,
+        "first": 460,
+        "failed": 574,
+        "rescued": 2,
+        "harmed": 966
+      },
+      "refit": {
+        "errors": 870,
+        "switches": 0,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "b402": {
+        "errors": 2008,
+        "switches": 1031,
+        "first": 501,
+        "failed": 549,
+        "rescued": 3,
+        "harmed": 1141
+      },
+      "rolling": {
+        "errors": 1235,
+        "switches": 327,
+        "first": 309,
+        "failed": 674,
+        "rescued": 1,
+        "harmed": 366
+      },
+      "instant": {
+        "errors": 870,
+        "switches": 2,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "blind_gate": {
+        "errors": 870,
+        "switches": 6,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "geometric": {
+        "errors": 870,
+        "switches": 57,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "direct": {
+        "errors": 870,
+        "switches": 32,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "risk": {
+        "errors": 870,
+        "switches": 7,
+        "first": 218,
+        "failed": 718,
+        "rescued": 0,
+        "harmed": 0
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        3113,
+        2949.0,
+        3268.0
+      ],
+      "geometry": [
+        199,
+        139.0,
+        261.0
+      ],
+      "tree": [
+        964,
+        841.0,
+        1097.0
+      ],
+      "refit": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        1138,
+        998.0,
+        1276.0
+      ],
+      "rolling": [
+        365,
+        267.0,
+        475.0
+      ],
+      "instant": [
+        0,
+        0.0,
+        0.0
+      ],
+      "blind_gate": [
+        0,
+        0.0,
+        0.0
+      ],
+      "geometric": [
+        0,
+        0.0,
+        0.0
+      ],
+      "direct": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "passed": false,
+    "memory_supported": false,
+    "random_veto_net": 1130.2923625713,
+    "veto_count": 1024,
+    "veto_help": 1141,
+    "veto_harm": 3,
+    "beneficial": 6,
+    "bad": 874,
+    "oracle_net": 7,
+    "restricted_oracle_net": 3,
+    "per_draw_oracle_net": 8,
+    "adjusted_expected": -637.9480366346147,
+    "original_expected": 126.94642920047045
+  }
+}
