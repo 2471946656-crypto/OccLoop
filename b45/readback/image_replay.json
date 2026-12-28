@@ -1,0 +1,38 @@
+{
+  "bound": "2acf1c665ebef0207cd22a483370dfa5ffb1907d6ef839e89edd32a4e469e8e7",
+  "laws": {
+    "T": {
+      "gray": 884736000,
+      "images": 46080,
+      "pairs": 10240,
+      "different": 0
+    },
+    "Q": {
+      "gray": 884736000,
+      "images": 46080,
+      "pairs": 10240,
+      "different": 0
+    },
+    "R": {
+      "gray": 442368000,
+      "images": 23040,
+      "pairs": 0,
+      "different": 0
+    },
+    "J": {
+      "gray": 442368000,
+      "images": 23040,
+      "pairs": 0,
+      "different": 0
+    },
+    "L": {
+      "gray": 442368000,
+      "images": 23040,
+      "pairs": 0,
+      "different": 0
+    }
+  },
+  "gray": 3096576000,
+  "equal_pairs": 20480,
+  "differences": 0
+}

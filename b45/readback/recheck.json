@@ -1,0 +1,56 @@
+{
+  "source": "ecae40b447876912a3996c40ea7c3c7943a9fdec03b0d89f5bf16fb45800ce3e",
+  "totals": {
+    "max_center": 1.6653345369377348e-16,
+    "max_rate": 1.7563728249569976e-13,
+    "address": 859520,
+    "potential": 1719040,
+    "routes": 1516800,
+    "packets": 50560,
+    "screened": 1213440,
+    "retained": 156878,
+    "miscompares": 0
+  },
+  "primary": {
+    "ignore": {
+      "p": "1.37130763922312533E-340",
+      "passed": true
+    },
+    "fixed_075": {
+      "p": "1.40737028351581315E-39",
+      "passed": true
+    },
+    "fixed_100": {
+      "p": "0.0106870948954477600",
+      "passed": false
+    },
+    "fixed_125": {
+      "p": "0.00461405225073727688",
+      "passed": true
+    },
+    "fixed_200": {
+      "p": "6.21314949427248343E-42",
+      "passed": true
+    },
+    "root": {
+      "p": "3.38439083213481146E-31",
+      "passed": true
+    },
+    "median": {
+      "p": "8.42202258540871504E-54",
+      "passed": true
+    },
+    "root_vote": {
+      "p": "1.89447305134588542E-231",
+      "passed": true
+    },
+    "peak": {
+      "p": "0.00575024207175012236",
+      "passed": false
+    },
+    "repair": {
+      "p": "2.16341224453162234E-243",
+      "passed": true
+    }
+  }
+}
