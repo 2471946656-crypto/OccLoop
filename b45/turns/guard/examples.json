@@ -1,0 +1,211 @@
+{
+  "replayed": 28560,
+  "by_law": {
+    "R": {
+      "records": 4480,
+      "counts": [
+        0,
+        867,
+        1746,
+        1867,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    },
+    "B": {
+      "records": 4480,
+      "counts": [
+        0,
+        3194,
+        235,
+        1051,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    },
+    "U": {
+      "records": 4480,
+      "counts": [
+        0,
+        2302,
+        1390,
+        788,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    },
+    "X": {
+      "records": 4480,
+      "counts": [
+        0,
+        2060,
+        2338,
+        82,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    },
+    "S": {
+      "records": 4480,
+      "counts": [
+        0,
+        1878,
+        1032,
+        1570,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    },
+    "J": {
+      "records": 4480,
+      "counts": [
+        0,
+        2670,
+        694,
+        1116,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    },
+    "L": {
+      "records": 1680,
+      "counts": [
+        0,
+        1,
+        6,
+        1673,
+        0
+      ],
+      "mask_diffs": 0,
+      "route_diffs": 0,
+      "choice_diffs": 0
+    }
+  },
+  "posthoc_examples": {
+    "unique": {
+      "example": "unique.json",
+      "law": "R",
+      "case": "clean",
+      "row": 1,
+      "seed": 96000016,
+      "truth": 1,
+      "classic": 1,
+      "old_full_mask": 2,
+      "result": {
+        "status": "unique",
+        "surviving_exit_to_entry": [
+          [
+            1,
+            0
+          ]
+        ],
+        "conditional_exit_to_entry": [
+          1,
+          0
+        ],
+        "benchmark_exit_to_entry": [
+          1,
+          0
+        ],
+        "omitted_time_in_best_path": 1.25
+      }
+    },
+    "rescue": {
+      "example": "rescue.json",
+      "law": "S",
+      "case": "clean",
+      "row": 4,
+      "seed": 96400016,
+      "truth": 0,
+      "classic": 1,
+      "old_full_mask": 3,
+      "result": {
+        "status": "ambiguous",
+        "surviving_exit_to_entry": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "conditional_exit_to_entry": null,
+        "benchmark_exit_to_entry": [
+          0,
+          1
+        ],
+        "omitted_time_in_best_path": 1.0
+      }
+    },
+    "boundary": {
+      "example": "boundary.json",
+      "law": "L",
+      "case": "clean",
+      "row": 1,
+      "seed": 96600011,
+      "truth": 1,
+      "classic": 0,
+      "old_full_mask": 1,
+      "result": {
+        "status": "ambiguous",
+        "surviving_exit_to_entry": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "conditional_exit_to_entry": null,
+        "benchmark_exit_to_entry": [
+          0,
+          1
+        ],
+        "omitted_time_in_best_path": 0.75
+      }
+    },
+    "twins": {
+      "example": "same_views.json",
+      "outside_evaluation": true,
+      "possible_truths": [
+        1,
+        0
+      ],
+      "result": {
+        "status": "ambiguous",
+        "surviving_exit_to_entry": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "conditional_exit_to_entry": null,
+        "benchmark_exit_to_entry": [
+          1,
+          0
+        ],
+        "omitted_time_in_best_path": 1.0
+      }
+    }
+  }
+}
