@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OccLoop B45.15c · 快门记录与身份误判</title>
+<style>
+:root{color-scheme:light;--ink:#102e43;--muted:#445f71;--accent:#00695e;--gold:#a53d14;--blue:#215488;--line:#cedcde}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f6;color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:36px 22px 60px}
+header{padding-bottom:22px;border-bottom:2px solid var(--ink)}
+h1{margin:6px 0 10px;line-height:1.28;font-size:clamp(25px,4vw,36px)}
+h2{font-size:19px;margin:0 0 6px}p{margin:6px 0}.kicker{font-size:13px;letter-spacing:2px;font-weight:700;color:var(--accent)}
+.note,small{font-size:14px;color:var(--muted)}
+.controls,.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+select,input,button{font:inherit;color:inherit}label{font-weight:600;display:block;min-width:0}
+select,button{border:1px solid #a5babf;background:white;border-radius:6px;padding:9px;cursor:pointer}
+select{margin-top:5px;width:100%;min-width:0;max-width:100%}
+button{font-size:14px;padding:6px 10px}
+button:hover,button:focus{background:#e3f4ef}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #07827a;outline-offset:3px}
+input[type=range]{width:100%;accent-color:var(--accent);margin:14px 0}
+input[type=number]{width:86px;border:1px solid #a5babf;border-radius:6px;padding:5px;background:white}
+.panel{background:white;padding:19px 21px;border:1px solid var(--line);border-radius:10px;min-width:0}
+.slider{margin-top:18px}.flex{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#change{font-size:clamp(21px,3.3vw,28px);font-weight:750;line-height:1.45}
+.summary{display:flex;flex-direction:column;justify-content:center}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:right;padding:7px 6px;border-bottom:1px solid #e2eaeb}
+th{font-size:13px;white-space:nowrap;color:var(--muted)}
+td:first-child,th:first-child{text-align:left}
+.ranking{margin:18px 0}.scroll{overflow-x:auto}.detail{min-width:620px}
+.bar{width:28%}.bar div{height:10px;border-radius:2px;background:#e6edee}
+.bar i{display:block;height:100%;border-radius:2px;background:#8198a4}
+.main{color:var(--accent);font-weight:700}.ref{color:var(--blue);font-weight:700}
+.main .bar i{background:var(--accent)}.ref .bar i{background:var(--blue)}
+footer{font-size:14px;overflow-wrap:anywhere;color:var(--muted)}
+@media(max-width:675px){main{padding:20px 12px}.controls,.cards{grid-template-columns:1fr;gap:10px}.panel{padding:15px 12px}.bar,#scale{display:none}.detail{min-width:490px}td,th{padding:6px 4px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">OCCLOOP　/　B45.15c　/　双相机仿真</div>
+<h1>快门记录出错时，局部方向还能帮忙吗？</h1>
+<p>固定输入和查询时刻，调整快门记录的误码率，比较局部方向规则能纠正几次，又会新增几次错认。</p>
+</header>
+<noscript>此离线复算页需要启用 JavaScript。完整结果在同目录的 README.md 和 results.json。</noscript>
+<div class="controls">
+<label>选择场景<select id="law">
+<option value="J_01">变速反向 J · 零或一次反序</option>
+<option value="TQ_2">镜像身份 T/Q · 两次反序</option>
+<option value="L_1">极端反向 L · 一次反序</option>
+</select></label>
+<label>选择对照方法<select id="other">
+<option value="guard_dp">仅校正残差的动态规划（有保护）</option>
+<option value="peak">原峰值法（优先全程方向）</option>
+<option value="anchor">允许未查询时刻各自反序的动态规划</option>
+<option value="local">局部方向优先（不检查出口分歧）</option>
+<option value="split_net">检查出口分歧后优先全程方向</option>
+</select></label>
+</div>
+<section class="panel slider">
+<div class="flex"><label for="number">记录误码率</label><input id="number" type="number" step="0.01" min="0" max="50" value="5">%　
+<button id="ideal" type="button">全对 0%</button><button id="reset" type="button">登记值 5%</button><button id="random" type="button">随机 50%</button></div>
+<input type="range" id="range" aria-label="记录误码率（百分数）" min="0" max="50" step="0.01" value="5">
+<div class="note" id="n"></div>
+</section>
+<div class="cards">
+<section class="panel summary" aria-live="polite">
+<h2>局部方向规则相对所选对照</h2>
+<div id="change"></div>
+<p id="difference"></p><p id="formula" class="note"></p>
+</section>
+<section class="panel">
+<h2>同一回复下的逐次比较</h2>
+<table><thead><tr><th>记录状态</th><th>纠正次数</th><th>新增错认</th></tr></thead><tbody id="parts"></tbody></table>
+</section>
+</div>
+<section class="panel ranking">
+<h2>全部预先固定的方法</h2>
+<p class="note"><span id="scale"></span>两列原始错数分别假设记录全对和全部反向。横向滑动可查看窄屏下的完整表格。</p>
+<div class="scroll" tabindex="0" role="region" aria-label="全部方法的期望错认率">
+<table class="detail"><thead><tr><th>方法</th><th>全对时</th><th>全反时</th><th>期望错数</th><th>错误率</th><th class="bar"></th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+<footer>这是已冻结分支的事后换算。q 是记录答复相对于实际执行情况的独立对称误码概率。反序次数指快门执行与原指令不同的窗口数。每个模拟决策只用一条答复。9 对积分图、3 次补拍、相同 90% 放行名单。误码率和硬件可得性均未实测。比较表没有进行新检验。主结果请见随附的研究报告。<p id="hash"></p></footer>
+</main>
+<script>
+"use strict";
+const data=__STORED_DATA__;
+const el=id=>document.getElementById(id);
+const pretty=v=>v.toLocaleString('zh-CN',{maximumFractionDigits:2,minimumFractionDigits:2});
+const defaults={J_01:'guard_dp',TQ_2:'anchor',L_1:'peak'};
+function recalculate(law,other,pct){
+  const q=pct/100, group=data.groups[law], n=group.n;
+  const compare=group.compare[other];
+  const mean=pair=>(1-q)*pair[0]+q*pair[1];
+  const rows=group.counts.map(([name,a,b])=>[name,a,b,mean([a,b]),100*mean([a,b])/n]);
+  const help=mean(compare.corrections), harm=mean(compare.harms);
+  return {rows,compare,delta:harm-help,harm,help,n};
+}
+function render(value){
+  const pct=Math.min(50,Math.max(0,Number(value)||0));
+  el('number').value=pct;
+  el('range').value=pct;
+  const other=el('other').value;
+  const {rows,compare,delta,harm,help,n}=recalculate(el('law').value,other,pct);
+  const slope=compare.slope;
+  el('n').textContent=n.toLocaleString('zh-CN')+' 次强制判定。期望错数按两种回复的概率加权，可以是小数。';
+  el('change').textContent=Math.abs(delta)<1e-9?'两种方法期望错数相同':('预计'+(delta>0?'多':'少')+'错 '+pretty(Math.abs(delta))+' 次');
+  el('change').style.color=delta>1e-9?'var(--gold)':'var(--accent)';
+  el('difference').textContent='期望错认率相差 '+Math.abs(100*delta/n).toFixed(4)+' 个百分点。';
+  el('formula').textContent='新增减去纠正 = '+compare.excess_at_zero+(slope<0?' − ':' + ')+Math.abs(slope)+' × q，其中 q = '+(pct/100).toFixed(4)+'。';
+  const part=(label,good,bad)=>'<tr><td>'+label+'</td><td>'+good+'</td><td>'+bad+'</td></tr>';
+  el('parts').innerHTML=part('记录正确',compare.corrections[0],compare.harms[0])+part('记录相反',compare.corrections[1],compare.harms[1])+part('当前期望',pretty(help),pretty(harm));
+  const maximum=Math.max(...rows.map(r=>r[4]));
+  const upper=[1,2,5,10,20,30,40,50,60,80,100].find(v=>v>=maximum)||100;
+  el('scale').textContent='表中条长表示期望错认率，当前范围为 0–'+upper+'%。';
+  el('rows').innerHTML=rows.map(([name,h,i,count,rate])=>'<tr class="'+(name==='split'?'main':name===other?'ref':'')+'"><td>'+data.labels[name]+(name==='split'?' · 提案':name===other?' · 对照':'')+'</td><td>'+h+'</td><td>'+i+'</td><td>'+pretty(count)+'</td><td>'+rate.toFixed(4)+'%</td><td class="bar"><div><i style="width:'+(100*rate/upper)+'%"></i></div></td></tr>').join('');
+}
+el('hash').textContent='来源文件 results.json · SHA-256 '+data.sha256;
+el('law').onchange=()=>{el('other').value=defaults[el('law').value];render(el('range').value)};
+el('other').onchange=()=>render(el('range').value);
+el('range').oninput=()=>render(el('range').value);
+el('number').onchange=()=>render(el('number').value);
+for(const [key,pct] of [['ideal',0],['reset',5],['random',50]]) el(key).onclick=()=>render(pct);
+render(5);
+</script>
+</body>
+</html>

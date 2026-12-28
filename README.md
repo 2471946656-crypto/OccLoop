@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15c · 读对局部方向能否恢复身份](b45/local/README.md) · 共用一次快门查询、假设误码率 5%，变速反向时从原峰值法的 2.43% 降至 0.65%，仅校正残差则为 0.13%。镜像双反序时提案错 10.14%，允许其他时刻各自反序的强化动态规划错 7.10%。保留原方法。[数据表](b45/local/errors.csv) · [离线交互复算](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/local/sensitivity.html) · [复核说明](b45/local/reproduction.md)
+
 [B45.15b · 只核对一次曝光执行记录](b45/readback/README.md) · 在画面相同、身份相反的双反序仿真中，额外查询一位模拟记录，假设误码率 5%，期望错认率由 50% 降至 7.94%。简单峰值法为 7.58%，两类保护工况出现退化，保留原动态规划。[原始数据](b45/readback/bank) · [只读复算](b45/readback/reproduction.md) · [失误分解](b45/readback/trace.json)
 
 [B45.15a · 双相机曝光顺序故障](b45/polarity/README.md) · 单次反序时推测故障位置，9,216 次判定由 677 错降至 627 错，未通过预定检验。极端反向且时序正常时反而多错 159 次。两次反序可产生完全相同的图像和相反身份。[成对反例与证明](b45/polarity/proof.md) · [交互演示](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/polarity/witness.html) · [原始数据](b45/polarity/bank)
