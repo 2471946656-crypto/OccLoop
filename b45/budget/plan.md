@@ -1,0 +1,19 @@
+# B45.4 | Minimum exposures for speed-only identifiability
+
+Exploratory analysis of the **same** [B45.3](../trios/README.md) recordings and [B45 3D-ZeF](../README.md) labels. The earlier network result is already known and does not enter the schedule calculation. This is a diagnostic plan fixed before computing the new quantities. No new external test claim. Give a deployable coordinate-only routine and offline scheduling oracle separate names and inputs.
+
+## Models
+
+For exact point sets with constant cardinality, free passage through intersections and only a speed bound, use the first and second minimum of the worst edge speed over all matchings between two frames. Distinct matchings with the same cost count separately. The upper endpoint is strict. Use acquisition steps as time units for real archives. No inertia, appearance or exclusion-radius assumption. The speed-only class is wider than the behavior supported by an actual machine.
+
+* **Reference cap** Vref is the largest one-step speed in the stored correspondence across the gap. It uses identity history and is never passed to a live predictor. Use this cap to report whether a unique assignment is possible at the fixed pair, any two times, a larger budget or no available budget. If unique, the assignment must reproduce the stored correspondence. Check budgets 0, 1, 2, 4, 8, 16 and all frames. Report the full minimum-exposure distribution. These are interior counts in addition to the two boundaries.
+* **Dense minimum cap** L is the largest minimum bottleneck speed over consecutive anonymous sets. At V ≥ L a dense path exists. Use V=L to repeat the budget calculation, as a diagnostic using all coordinates but no correspondence. The archive correspondence might itself violate L. Verify the two-exposure criterion via all pairs of interior timestamps. Cross-check a longest-hop greedy algorithm against the shortest path for every window. Compare to the causal sufficient policy using disjoint reachability balls at a given speed cap.
+* **Observed-only diagnostic** for two fixed shutters. From the other recordings of the same archive and coordinate system use the empirical 95th percentile (higher order statistic) of L, computed on released windows, as a prospective cap proxy. Evaluate on the held-out recording. At run time take only the two boundary sets and the two chosen ones. Report how often a unique match is found, disagreements among those matches, impossible inputs, and how often the assumed cap is exceeded. No formal coverage promise under a failed speed assumption. The offline upper bounds use the full recordings and do not define an equal-budget policy.
+
+## Data
+
+Use the exact pre-existing release masks. Collignon et al. use all 11,664 primary released windows with a 37-frame gap and interior offsets 12 and 25. The second check is the same 161 3D-ZeF primary windows in three dimensions, gap 48, offsets 15 and 33, including all 2 or 5 targets. The latter must exactly reproduce the earlier 28 reference-cap unique windows at the fixed pair. Compare the functions to an independent exhaustive construction on small synthetic cases including repeated positions, high speeds, ties and a non-feasible dense path. No trainable component, no post-hoc correction to an earlier prediction. No raw external data in version control.
+
+## Validation and scope
+
+The proposed method reduces minimum exposure count to the shortest path of uniquely matchable intervals. Verify when a greedy farthest hop is valid, how to maximize the admissible speed envelope over a fixed budget, and why a valid certificate differs from low empirical tracking error. Report the contrast with ordinary minimum squared displacement matching over nested refinements and the actual sensitivity of earlier exit disagreements to adding frames. This comparison changes budget and is for diagnosis only.
