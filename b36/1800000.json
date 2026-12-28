@@ -1,0 +1,123 @@
+{
+  "ordinary": {
+    "dp": {
+      "matched": 142,
+      "forced": 172,
+      "released": 542,
+      "wrong": 144
+    },
+    "cubic": {
+      "matched": 274,
+      "forced": 315,
+      "released": 533,
+      "wrong": 268
+    },
+    "ridge": {
+      "matched": 254,
+      "forced": 294,
+      "released": 531,
+      "wrong": 249
+    },
+    "blend": {
+      "matched": 133,
+      "forced": 162,
+      "released": 544,
+      "wrong": 134
+    },
+    "b34": {
+      "matched": 27,
+      "forced": 50,
+      "released": 571,
+      "wrong": 36
+    },
+    "b35": {
+      "matched": 243,
+      "forced": 293,
+      "released": 519,
+      "wrong": 230
+    },
+    "equal": {
+      "matched": 40,
+      "forced": 65,
+      "released": 566,
+      "wrong": 51
+    },
+    "plain": {
+      "matched": 42,
+      "forced": 77,
+      "released": 565,
+      "wrong": 55
+    },
+    "trust": {
+      "matched": 40,
+      "forced": 75,
+      "released": 569,
+      "wrong": 54
+    },
+    "trust37": {
+      "matched": 40,
+      "forced": 75,
+      "released": 570,
+      "wrong": 58
+    },
+    "trust38": {
+      "matched": 37,
+      "forced": 70,
+      "released": 571,
+      "wrong": 51
+    },
+    "saved": {
+      "dp": [
+        102,
+        79.0,
+        126.0
+      ],
+      "cubic": [
+        234,
+        206.0,
+        263.0
+      ],
+      "ridge": [
+        214,
+        187.0,
+        242.0
+      ],
+      "blend": [
+        93,
+        70.98750000000001,
+        116.0
+      ],
+      "b34": [
+        -13,
+        -25.0,
+        -2.0
+      ],
+      "b35": [
+        203,
+        175.0,
+        231.0
+      ],
+      "equal": [
+        0,
+        -10.0,
+        9.0
+      ],
+      "plain": [
+        2,
+        -6.0,
+        10.0
+      ]
+    },
+    "reliability": {
+      "n": 269,
+      "left_wins": 256,
+      "right_wins": 13,
+      "mean": 0.8197412490844727,
+      "auc": 0.7472956730769231,
+      "brier": 0.12327919155359268,
+      "hits": 220,
+      "fused_hits": 231
+    },
+    "pass": false
+  }
+}

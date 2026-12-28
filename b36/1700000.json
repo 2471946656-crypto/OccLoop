@@ -1,0 +1,369 @@
+{
+  "neutral": {
+    "dp": {
+      "matched": 72,
+      "forced": 86,
+      "released": 222,
+      "wrong": 75
+    },
+    "cubic": {
+      "matched": 31,
+      "forced": 43,
+      "released": 227,
+      "wrong": 37
+    },
+    "ridge": {
+      "matched": 33,
+      "forced": 46,
+      "released": 229,
+      "wrong": 41
+    },
+    "blend": {
+      "matched": 66,
+      "forced": 82,
+      "released": 221,
+      "wrong": 68
+    },
+    "b34": {
+      "matched": 121,
+      "forced": 136,
+      "released": 215,
+      "wrong": 120
+    },
+    "b35": {
+      "matched": 34,
+      "forced": 48,
+      "released": 225,
+      "wrong": 40
+    },
+    "equal": {
+      "matched": 79,
+      "forced": 100,
+      "released": 215,
+      "wrong": 78
+    },
+    "plain": {
+      "matched": 50,
+      "forced": 62,
+      "released": 214,
+      "wrong": 48
+    },
+    "trust": {
+      "matched": 54,
+      "forced": 69,
+      "released": 214,
+      "wrong": 53
+    },
+    "trust37": {
+      "matched": 51,
+      "forced": 65,
+      "released": 215,
+      "wrong": 51
+    },
+    "trust38": {
+      "matched": 55,
+      "forced": 71,
+      "released": 214,
+      "wrong": 54
+    },
+    "saved": {
+      "dp": [
+        18,
+        4.0,
+        33.0
+      ],
+      "cubic": [
+        -23,
+        -37.0,
+        -9.0
+      ],
+      "ridge": [
+        -21,
+        -35.0,
+        -7.0
+      ],
+      "blend": [
+        12,
+        -4.0,
+        28.0
+      ],
+      "b34": [
+        67,
+        50.0,
+        84.0
+      ],
+      "b35": [
+        -20,
+        -34.0,
+        -6.0
+      ],
+      "equal": [
+        25,
+        10.0,
+        40.0
+      ],
+      "plain": [
+        -4,
+        -12.0,
+        4.0
+      ]
+    },
+    "reliability": {
+      "n": 106,
+      "left_wins": 9,
+      "right_wins": 97,
+      "mean": 0.33450591564178467,
+      "auc": 0.8304696449026346,
+      "brier": 0.11268643289804459,
+      "hits": 87,
+      "fused_hits": 76
+    },
+    "pass": null
+  },
+  "aligned": {
+    "dp": {
+      "matched": 44,
+      "forced": 61,
+      "released": 226,
+      "wrong": 51
+    },
+    "cubic": {
+      "matched": 43,
+      "forced": 54,
+      "released": 222,
+      "wrong": 46
+    },
+    "ridge": {
+      "matched": 45,
+      "forced": 58,
+      "released": 223,
+      "wrong": 49
+    },
+    "blend": {
+      "matched": 39,
+      "forced": 50,
+      "released": 227,
+      "wrong": 43
+    },
+    "b34": {
+      "matched": 9,
+      "forced": 19,
+      "released": 230,
+      "wrong": 14
+    },
+    "b35": {
+      "matched": 44,
+      "forced": 60,
+      "released": 211,
+      "wrong": 41
+    },
+    "equal": {
+      "matched": 7,
+      "forced": 16,
+      "released": 232,
+      "wrong": 13
+    },
+    "plain": {
+      "matched": 12,
+      "forced": 22,
+      "released": 225,
+      "wrong": 15
+    },
+    "trust": {
+      "matched": 12,
+      "forced": 18,
+      "released": 228,
+      "wrong": 13
+    },
+    "trust37": {
+      "matched": 12,
+      "forced": 20,
+      "released": 230,
+      "wrong": 14
+    },
+    "trust38": {
+      "matched": 10,
+      "forced": 18,
+      "released": 229,
+      "wrong": 13
+    },
+    "saved": {
+      "dp": [
+        32,
+        19.0,
+        46.0
+      ],
+      "cubic": [
+        31,
+        17.0,
+        45.0
+      ],
+      "ridge": [
+        33,
+        18.0,
+        48.0
+      ],
+      "blend": [
+        27,
+        15.0,
+        40.0
+      ],
+      "b34": [
+        -3,
+        -8.0,
+        2.0
+      ],
+      "b35": [
+        32,
+        18.0,
+        46.0
+      ],
+      "equal": [
+        -5,
+        -11.0,
+        -1.0
+      ],
+      "plain": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "reliability": {
+      "n": 59,
+      "left_wins": 50,
+      "right_wins": 9,
+      "mean": 0.7677652835845947,
+      "auc": 0.6,
+      "brier": 0.18206174671649933,
+      "hits": 42,
+      "fused_hits": 50
+    },
+    "pass": true
+  },
+  "decoy": {
+    "dp": {
+      "matched": 85,
+      "forced": 102,
+      "released": 216,
+      "wrong": 85
+    },
+    "cubic": {
+      "matched": 42,
+      "forced": 60,
+      "released": 213,
+      "wrong": 39
+    },
+    "ridge": {
+      "matched": 47,
+      "forced": 65,
+      "released": 209,
+      "wrong": 42
+    },
+    "blend": {
+      "matched": 87,
+      "forced": 101,
+      "released": 218,
+      "wrong": 89
+    },
+    "b34": {
+      "matched": 146,
+      "forced": 166,
+      "released": 218,
+      "wrong": 148
+    },
+    "b35": {
+      "matched": 42,
+      "forced": 58,
+      "released": 207,
+      "wrong": 37
+    },
+    "equal": {
+      "matched": 106,
+      "forced": 126,
+      "released": 205,
+      "wrong": 97
+    },
+    "plain": {
+      "matched": 80,
+      "forced": 98,
+      "released": 197,
+      "wrong": 70
+    },
+    "trust": {
+      "matched": 83,
+      "forced": 98,
+      "released": 198,
+      "wrong": 70
+    },
+    "trust37": {
+      "matched": 78,
+      "forced": 94,
+      "released": 200,
+      "wrong": 68
+    },
+    "trust38": {
+      "matched": 84,
+      "forced": 102,
+      "released": 197,
+      "wrong": 76
+    },
+    "saved": {
+      "dp": [
+        2,
+        -16.0,
+        21.0
+      ],
+      "cubic": [
+        -41,
+        -58.0,
+        -24.0
+      ],
+      "ridge": [
+        -36,
+        -53.0,
+        -19.0
+      ],
+      "blend": [
+        4,
+        -14.0,
+        21.0
+      ],
+      "b34": [
+        63,
+        45.0,
+        81.0
+      ],
+      "b35": [
+        -41,
+        -58.0,
+        -25.0
+      ],
+      "equal": [
+        23,
+        8.0,
+        38.0
+      ],
+      "plain": [
+        -3,
+        -12.0,
+        5.0
+      ]
+    },
+    "reliability": {
+      "n": 122,
+      "left_wins": 7,
+      "right_wins": 115,
+      "mean": 0.385371595621109,
+      "auc": 0.5788819875776398,
+      "brier": 0.2183619737625122,
+      "hits": 84,
+      "fused_hits": 75
+    },
+    "pass": false
+  },
+  "aligned_minus_decoy_weight": [
+    0.3823937475681305,
+    0.875
+  ]
+}
