@@ -1,0 +1,110 @@
+{
+  "neutral": {
+    "dp": {
+      "forced": 135,
+      "decoy": 36,
+      "released": 334,
+      "wrong": 114
+    },
+    "gru": {
+      "forced": 266,
+      "decoy": 66,
+      "released": 290,
+      "wrong": 213
+    },
+    "equal": {
+      "forced": 183,
+      "decoy": 47,
+      "released": 299,
+      "wrong": 143
+    },
+    "gate": {
+      "forced": 195,
+      "decoy": 52,
+      "released": 299,
+      "wrong": 148
+    },
+    "mean_dp_weight": 0.31757426261901855
+  },
+  "aligned": {
+    "dp": {
+      "forced": 84,
+      "decoy": 24,
+      "released": 319,
+      "wrong": 60
+    },
+    "gru": {
+      "forced": 63,
+      "decoy": 20,
+      "released": 298,
+      "wrong": 32
+    },
+    "equal": {
+      "forced": 50,
+      "decoy": 14,
+      "released": 334,
+      "wrong": 39
+    },
+    "gate": {
+      "forced": 45,
+      "decoy": 17,
+      "released": 319,
+      "wrong": 29
+    },
+    "mean_dp_weight": 0.286275178194046
+  },
+  "decoy": {
+    "dp": {
+      "forced": 128,
+      "decoy": 51,
+      "released": 324,
+      "wrong": 106
+    },
+    "gru": {
+      "forced": 316,
+      "decoy": 220,
+      "released": 266,
+      "wrong": 240
+    },
+    "equal": {
+      "forced": 204,
+      "decoy": 110,
+      "released": 286,
+      "wrong": 162
+    },
+    "gate": {
+      "forced": 222,
+      "decoy": 154,
+      "released": 286,
+      "wrong": 170
+    },
+    "mean_dp_weight": 0.31864020228385925
+  },
+  "decoy_minus_aligned": {
+    "dp": [
+      0.12222222222222222,
+      0.08333333333333333,
+      0.1638888888888889
+    ],
+    "gru": [
+      0.7027777777777777,
+      0.6444444444444445,
+      0.7583333333333333
+    ],
+    "equal": [
+      0.42777777777777776,
+      0.3694097222222223,
+      0.4888888888888889
+    ],
+    "gate": [
+      0.49166666666666664,
+      0.4305555555555556,
+      0.5527777777777778
+    ]
+  },
+  "gate_minus_dp_change": [
+    0.36944444444444446,
+    0.3055555555555556,
+    0.43333333333333335
+  ]
+}
