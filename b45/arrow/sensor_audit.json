@@ -1,0 +1,138 @@
+{
+  "design": "48c732b8072b8db04312b23c90e0859688472a32791d31c56717c80653bac8b5",
+  "arms": [
+    "flat",
+    "ramp",
+    "offset"
+  ],
+  "laws": {
+    "T": {
+      "images": 69120,
+      "gray_values": 1327104000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Q": {
+      "images": 69120,
+      "gray_values": 1327104000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "R": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "B": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "U": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "X": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "S": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "J": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    },
+    "L": {
+      "images": 34560,
+      "gray_values": 663552000,
+      "differences": [
+        0,
+        0,
+        0
+      ],
+      "max_intensity_diff": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "total": 7299072000,
+  "different": 0
+}

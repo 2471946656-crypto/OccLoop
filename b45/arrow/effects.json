@@ -1,0 +1,1853 @@
+{
+  "design": "Post-test descriptive contrasts, no selection or new gate",
+  "input": "2e4eeb4b2155be3f85853f2580318008b8cbb1c2d6304672952a3c92a00c9746",
+  "tie_data": "2a54e70909da7eb7dba47f5a602efb6b8d2ae5a14a404282dcbaf896a5dced5e",
+  "by_law": {
+    "T": {
+      "trimmed": {
+        "total": 639,
+        "release": 576,
+        "per_carrier": [
+          3,
+          570,
+          3
+        ]
+      },
+      "old_reversal": {
+        "total": 640,
+        "release": 576,
+        "per_carrier": [
+          0,
+          576,
+          0
+        ]
+      },
+      "selected_position": {
+        "total": 640,
+        "release": 576,
+        "per_carrier": [
+          0,
+          576,
+          0
+        ]
+      },
+      "analytic": {
+        "total": 11,
+        "release": 11,
+        "per_carrier": [
+          565,
+          11,
+          0
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "erased": {
+        "total": 640,
+        "release": 577,
+        "per_carrier": [
+          4,
+          567,
+          5
+        ]
+      },
+      "reversed": {
+        "total": 1280,
+        "release": 1152,
+        "per_carrier": [
+          0,
+          0,
+          576
+        ]
+      },
+      "skip_meter": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "flat": {
+        "total": 640,
+        "release": 576,
+        "per_carrier": [
+          0,
+          576,
+          0
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0,
+          0
+        ]
+      }
+    },
+    "Q": {
+      "trimmed": {
+        "total": 642,
+        "release": 577,
+        "per_carrier": [
+          0,
+          575,
+          1
+        ]
+      },
+      "old_reversal": {
+        "total": 640,
+        "release": 576,
+        "per_carrier": [
+          0,
+          576,
+          0
+        ]
+      },
+      "selected_position": {
+        "total": 640,
+        "release": 576,
+        "per_carrier": [
+          0,
+          576,
+          0
+        ]
+      },
+      "analytic": {
+        "total": 305,
+        "release": 276,
+        "per_carrier": [
+          300,
+          276,
+          0
+        ]
+      },
+      "classical_direction": {
+        "total": 125,
+        "release": 111,
+        "per_carrier": [
+          465,
+          111,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 125,
+        "release": 111,
+        "per_carrier": [
+          465,
+          111,
+          0
+        ]
+      },
+      "learned": {
+        "total": 47,
+        "release": 40,
+        "per_carrier": [
+          536,
+          40,
+          0
+        ]
+      },
+      "erased": {
+        "total": 642,
+        "release": 578,
+        "per_carrier": [
+          0,
+          574,
+          2
+        ]
+      },
+      "reversed": {
+        "total": 1234,
+        "release": 1112,
+        "per_carrier": [
+          0,
+          40,
+          536
+        ]
+      },
+      "skip_meter": {
+        "total": 65,
+        "release": 60,
+        "per_carrier": [
+          516,
+          60,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 23,
+        "release": 20,
+        "per_carrier": [
+          556,
+          20,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 56,
+        "release": 47,
+        "per_carrier": [
+          529,
+          47,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 29,
+        "release": 26,
+        "per_carrier": [
+          550,
+          26,
+          0
+        ]
+      },
+      "flat": {
+        "total": 640,
+        "release": 576,
+        "per_carrier": [
+          0,
+          576,
+          0
+        ]
+      },
+      "ramp": {
+        "total": 47,
+        "release": 40,
+        "per_carrier": [
+          536,
+          40,
+          0
+        ]
+      },
+      "offset": {
+        "total": 42,
+        "release": 36,
+        "per_carrier": [
+          540,
+          36,
+          0
+        ]
+      }
+    },
+    "R": {
+      "trimmed": {
+        "total": 32,
+        "release": 30,
+        "per_carrier": [
+          546,
+          30
+        ]
+      },
+      "old_reversal": {
+        "total": 1,
+        "release": 1,
+        "per_carrier": [
+          575,
+          1
+        ]
+      },
+      "selected_position": {
+        "total": 1,
+        "release": 1,
+        "per_carrier": [
+          575,
+          1
+        ]
+      },
+      "analytic": {
+        "total": 12,
+        "release": 11,
+        "per_carrier": [
+          565,
+          11
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 12,
+        "release": 11,
+        "per_carrier": [
+          565,
+          11
+        ]
+      },
+      "reversed": {
+        "total": 199,
+        "release": 179,
+        "per_carrier": [
+          397,
+          179
+        ]
+      },
+      "skip_meter": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 12,
+        "release": 11,
+        "per_carrier": [
+          565,
+          11
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    },
+    "B": {
+      "trimmed": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "old_reversal": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "selected_position": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "analytic": {
+        "total": 43,
+        "release": 38,
+        "per_carrier": [
+          538,
+          38
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "reversed": {
+        "total": 58,
+        "release": 51,
+        "per_carrier": [
+          525,
+          51
+        ]
+      },
+      "skip_meter": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    },
+    "U": {
+      "trimmed": {
+        "total": 1,
+        "release": 1,
+        "per_carrier": [
+          575,
+          1
+        ]
+      },
+      "old_reversal": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "selected_position": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "analytic": {
+        "total": 3,
+        "release": 3,
+        "per_carrier": [
+          573,
+          3
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "reversed": {
+        "total": 74,
+        "release": 66,
+        "per_carrier": [
+          510,
+          66
+        ]
+      },
+      "skip_meter": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    },
+    "X": {
+      "trimmed": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "old_reversal": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "selected_position": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "analytic": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "reversed": {
+        "total": 24,
+        "release": 22,
+        "per_carrier": [
+          554,
+          22
+        ]
+      },
+      "skip_meter": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    },
+    "S": {
+      "trimmed": {
+        "total": 20,
+        "release": 18,
+        "per_carrier": [
+          558,
+          18
+        ]
+      },
+      "old_reversal": {
+        "total": 3,
+        "release": 3,
+        "per_carrier": [
+          573,
+          3
+        ]
+      },
+      "selected_position": {
+        "total": 3,
+        "release": 3,
+        "per_carrier": [
+          573,
+          3
+        ]
+      },
+      "analytic": {
+        "total": 20,
+        "release": 20,
+        "per_carrier": [
+          556,
+          20
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 41,
+        "release": 38,
+        "per_carrier": [
+          538,
+          38
+        ]
+      },
+      "reversed": {
+        "total": 135,
+        "release": 123,
+        "per_carrier": [
+          453,
+          123
+        ]
+      },
+      "skip_meter": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 41,
+        "release": 38,
+        "per_carrier": [
+          538,
+          38
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    },
+    "J": {
+      "trimmed": {
+        "total": 13,
+        "release": 11,
+        "per_carrier": [
+          565,
+          11
+        ]
+      },
+      "old_reversal": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "selected_position": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "analytic": {
+        "total": 21,
+        "release": 19,
+        "per_carrier": [
+          557,
+          19
+        ]
+      },
+      "classical_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "shared_direction": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "reversed": {
+        "total": 124,
+        "release": 112,
+        "per_carrier": [
+          464,
+          112
+        ]
+      },
+      "skip_meter": {
+        "total": 1,
+        "release": 1,
+        "per_carrier": [
+          575,
+          1
+        ]
+      },
+      "fitted_dp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    },
+    "L": {
+      "trimmed": {
+        "total": 544,
+        "release": 490,
+        "per_carrier": [
+          86,
+          490
+        ]
+      },
+      "old_reversal": {
+        "total": 309,
+        "release": 273,
+        "per_carrier": [
+          303,
+          273
+        ]
+      },
+      "selected_position": {
+        "total": 309,
+        "release": 273,
+        "per_carrier": [
+          303,
+          273
+        ]
+      },
+      "analytic": {
+        "total": 586,
+        "release": 529,
+        "per_carrier": [
+          47,
+          529
+        ]
+      },
+      "classical_direction": {
+        "total": 21,
+        "release": 17,
+        "per_carrier": [
+          559,
+          17
+        ]
+      },
+      "shared_direction": {
+        "total": 21,
+        "release": 17,
+        "per_carrier": [
+          559,
+          17
+        ]
+      },
+      "learned": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "erased": {
+        "total": 436,
+        "release": 390,
+        "per_carrier": [
+          186,
+          390
+        ]
+      },
+      "reversed": {
+        "total": 158,
+        "release": 143,
+        "per_carrier": [
+          433,
+          143
+        ]
+      },
+      "skip_meter": {
+        "total": 216,
+        "release": 192,
+        "per_carrier": [
+          384,
+          192
+        ]
+      },
+      "fitted_dp": {
+        "total": 25,
+        "release": 24,
+        "per_carrier": [
+          552,
+          24
+        ]
+      },
+      "classic_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "fitted_vote": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "flat": {
+        "total": 436,
+        "release": 390,
+        "per_carrier": [
+          186,
+          390
+        ]
+      },
+      "ramp": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      },
+      "offset": {
+        "total": 0,
+        "release": 0,
+        "per_carrier": [
+          576,
+          0
+        ]
+      }
+    }
+  },
+  "paired": {
+    "TQ": {
+      "meter_in_dp": {
+        "base": "classical_direction",
+        "proposal": "fitted_dp",
+        "n": 2304,
+        "groups": 1152,
+        "helped": 94,
+        "harmed": 3,
+        "net": 91,
+        "better_groups": 94,
+        "worse_groups": 3,
+        "delta_points": 3.9496527777777777,
+        "ci_points": [
+          3.1684027777777777,
+          4.730902777777778
+        ],
+        "p": "1.92095834574730673E-24",
+        "tail": "304388",
+        "nonzero_groups": 97,
+        "base_errors": 111,
+        "proposal_errors": 20
+      },
+      "rank_given_meter": {
+        "base": "fitted_dp",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 1152,
+        "helped": 4,
+        "harmed": 24,
+        "net": -20,
+        "better_groups": 4,
+        "worse_groups": 24,
+        "delta_points": -0.8680555555555556,
+        "ci_points": [
+          -1.3020833333333333,
+          -0.4340277777777778
+        ],
+        "p": "0.000179991126060485840",
+        "tail": "48316",
+        "nonzero_groups": 28,
+        "base_errors": 20,
+        "proposal_errors": 40
+      },
+      "classic_vote_vs_model": {
+        "base": "classic_vote",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 1152,
+        "helped": 22,
+        "harmed": 15,
+        "net": 7,
+        "better_groups": 22,
+        "worse_groups": 15,
+        "delta_points": 0.3038194444444444,
+        "ci_points": [
+          -0.2170138888888889,
+          0.8246527777777778
+        ],
+        "p": "0.324008600087836385",
+        "tail": "44531402912",
+        "nonzero_groups": 37,
+        "base_errors": 47,
+        "proposal_errors": 40
+      },
+      "fitted_vote_vs_model": {
+        "base": "fitted_vote",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 1152,
+        "helped": 5,
+        "harmed": 19,
+        "net": -14,
+        "better_groups": 5,
+        "worse_groups": 19,
+        "delta_points": -0.6076388888888888,
+        "ci_points": [
+          -1.0416666666666667,
+          -0.2170138888888889
+        ],
+        "p": "0.00661075115203857422",
+        "tail": "110910",
+        "nonzero_groups": 24,
+        "base_errors": 26,
+        "proposal_errors": 40
+      },
+      "preserve_skipped_direction": {
+        "base": "skip_meter",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 1152,
+        "helped": 25,
+        "harmed": 5,
+        "net": 20,
+        "better_groups": 25,
+        "worse_groups": 5,
+        "delta_points": 0.8680555555555556,
+        "ci_points": [
+          0.4340277777777778,
+          1.3454861111111112
+        ],
+        "p": "0.000324914231896400452",
+        "tail": "348874",
+        "nonzero_groups": 30,
+        "base_errors": 60,
+        "proposal_errors": 40
+      }
+    },
+    "T": {
+      "meter_in_dp": {
+        "base": "classical_direction",
+        "proposal": "fitted_dp",
+        "n": 1152,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "rank_given_meter": {
+        "base": "fitted_dp",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "classic_vote_vs_model": {
+        "base": "classic_vote",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "fitted_vote_vs_model": {
+        "base": "fitted_vote",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "preserve_skipped_direction": {
+        "base": "skip_meter",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      }
+    },
+    "Q": {
+      "meter_in_dp": {
+        "base": "classical_direction",
+        "proposal": "fitted_dp",
+        "n": 1152,
+        "groups": 576,
+        "helped": 94,
+        "harmed": 3,
+        "net": 91,
+        "better_groups": 94,
+        "worse_groups": 3,
+        "delta_points": 7.899305555555555,
+        "ci_points": [
+          6.336805555555555,
+          9.461805555555555
+        ],
+        "p": "1.92095834574730673E-24",
+        "tail": "304388",
+        "nonzero_groups": 97,
+        "base_errors": 111,
+        "proposal_errors": 20
+      },
+      "rank_given_meter": {
+        "base": "fitted_dp",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 4,
+        "harmed": 24,
+        "net": -20,
+        "better_groups": 4,
+        "worse_groups": 24,
+        "delta_points": -1.7361111111111112,
+        "ci_points": [
+          -2.6909722222222223,
+          -0.8680555555555556
+        ],
+        "p": "0.000179991126060485840",
+        "tail": "48316",
+        "nonzero_groups": 28,
+        "base_errors": 20,
+        "proposal_errors": 40
+      },
+      "classic_vote_vs_model": {
+        "base": "classic_vote",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 22,
+        "harmed": 15,
+        "net": 7,
+        "better_groups": 22,
+        "worse_groups": 15,
+        "delta_points": 0.6076388888888888,
+        "ci_points": [
+          -0.4340277777777778,
+          1.6493055555555556
+        ],
+        "p": "0.324008600087836385",
+        "tail": "44531402912",
+        "nonzero_groups": 37,
+        "base_errors": 47,
+        "proposal_errors": 40
+      },
+      "fitted_vote_vs_model": {
+        "base": "fitted_vote",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 5,
+        "harmed": 19,
+        "net": -14,
+        "better_groups": 5,
+        "worse_groups": 19,
+        "delta_points": -1.2152777777777777,
+        "ci_points": [
+          -2.0833333333333335,
+          -0.4340277777777778
+        ],
+        "p": "0.00661075115203857422",
+        "tail": "110910",
+        "nonzero_groups": 24,
+        "base_errors": 26,
+        "proposal_errors": 40
+      },
+      "preserve_skipped_direction": {
+        "base": "skip_meter",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 576,
+        "helped": 25,
+        "harmed": 5,
+        "net": 20,
+        "better_groups": 25,
+        "worse_groups": 5,
+        "delta_points": 1.7361111111111112,
+        "ci_points": [
+          0.8680555555555556,
+          2.6909722222222223
+        ],
+        "p": "0.000324914231896400452",
+        "tail": "348874",
+        "nonzero_groups": 30,
+        "base_errors": 60,
+        "proposal_errors": 40
+      }
+    },
+    "RBUX": {
+      "meter_in_dp": {
+        "base": "classical_direction",
+        "proposal": "fitted_dp",
+        "n": 2304,
+        "groups": 2304,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "rank_given_meter": {
+        "base": "fitted_dp",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 2304,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "classic_vote_vs_model": {
+        "base": "classic_vote",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 2304,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "fitted_vote_vs_model": {
+        "base": "fitted_vote",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 2304,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "preserve_skipped_direction": {
+        "base": "skip_meter",
+        "proposal": "learned",
+        "n": 2304,
+        "groups": 2304,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      }
+    },
+    "SJ": {
+      "meter_in_dp": {
+        "base": "classical_direction",
+        "proposal": "fitted_dp",
+        "n": 1152,
+        "groups": 1152,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "rank_given_meter": {
+        "base": "fitted_dp",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 1152,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "classic_vote_vs_model": {
+        "base": "classic_vote",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 1152,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "fitted_vote_vs_model": {
+        "base": "fitted_vote",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 1152,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "preserve_skipped_direction": {
+        "base": "skip_meter",
+        "proposal": "learned",
+        "n": 1152,
+        "groups": 1152,
+        "helped": 1,
+        "harmed": 0,
+        "net": 1,
+        "better_groups": 1,
+        "worse_groups": 0,
+        "delta_points": 0.08680555555555555,
+        "ci_points": [
+          0.0,
+          0.2604166666666667
+        ],
+        "p": "1",
+        "tail": "2",
+        "nonzero_groups": 1,
+        "base_errors": 1,
+        "proposal_errors": 0
+      }
+    },
+    "L": {
+      "meter_in_dp": {
+        "base": "classical_direction",
+        "proposal": "fitted_dp",
+        "n": 576,
+        "groups": 576,
+        "helped": 9,
+        "harmed": 16,
+        "net": -7,
+        "better_groups": 9,
+        "worse_groups": 16,
+        "delta_points": -1.2152777777777777,
+        "ci_points": [
+          -2.951388888888889,
+          0.5208333333333334
+        ],
+        "p": "0.229522943496704102",
+        "tail": "7701512",
+        "nonzero_groups": 25,
+        "base_errors": 17,
+        "proposal_errors": 24
+      },
+      "rank_given_meter": {
+        "base": "fitted_dp",
+        "proposal": "learned",
+        "n": 576,
+        "groups": 576,
+        "helped": 24,
+        "harmed": 0,
+        "net": 24,
+        "better_groups": 24,
+        "worse_groups": 0,
+        "delta_points": 4.166666666666667,
+        "ci_points": [
+          2.6041666666666665,
+          5.902777777777778
+        ],
+        "p": "1.1920928955078125E-7",
+        "tail": "2",
+        "nonzero_groups": 24,
+        "base_errors": 24,
+        "proposal_errors": 0
+      },
+      "classic_vote_vs_model": {
+        "base": "classic_vote",
+        "proposal": "learned",
+        "n": 576,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "fitted_vote_vs_model": {
+        "base": "fitted_vote",
+        "proposal": "learned",
+        "n": 576,
+        "groups": 576,
+        "helped": 0,
+        "harmed": 0,
+        "net": 0,
+        "better_groups": 0,
+        "worse_groups": 0,
+        "delta_points": 0.0,
+        "ci_points": [
+          0.0,
+          0.0
+        ],
+        "p": "1",
+        "tail": "1",
+        "nonzero_groups": 0,
+        "base_errors": 0,
+        "proposal_errors": 0
+      },
+      "preserve_skipped_direction": {
+        "base": "skip_meter",
+        "proposal": "learned",
+        "n": 576,
+        "groups": 576,
+        "helped": 192,
+        "harmed": 0,
+        "net": 192,
+        "better_groups": 192,
+        "worse_groups": 0,
+        "delta_points": 33.333333333333336,
+        "ci_points": [
+          29.51388888888889,
+          37.326388888888886
+        ],
+        "p": "3.18618382226490455E-58",
+        "tail": "2",
+        "nonzero_groups": 192,
+        "base_errors": 192,
+        "proposal_errors": 0
+      }
+    }
+  }
+}

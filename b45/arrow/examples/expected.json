@@ -1,0 +1,799 @@
+{
+  "T_flat_0": {
+    "row": 0,
+    "world": 0,
+    "arm": "flat",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        }
+      }
+    }
+  },
+  "T_flat_1": {
+    "row": 0,
+    "world": 1,
+    "arm": "flat",
+    "truth": 0,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        }
+      }
+    }
+  },
+  "T_ramp_0": {
+    "row": 0,
+    "world": 0,
+    "arm": "ramp",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        -0.48278673412843387,
+        -0.4165472011698741,
+        -0.08971872306191453,
+        0.2161702533685379,
+        -0.13803303717250748,
+        0.6756622717486435,
+        1.1956941306640347,
+        0.9729472106153474,
+        0.7838738904047875
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "T_ramp_1": {
+    "row": 0,
+    "world": 1,
+    "arm": "ramp",
+    "truth": 0,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        -0.48278673412843387,
+        -0.4165472011698741,
+        -0.08971872306191453,
+        0.2161702533685379,
+        -0.13803303717250748,
+        -1.108353778248163,
+        -1.6928636311939858,
+        -1.5416599126038046,
+        -1.0662044289829302
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        }
+      }
+    }
+  },
+  "T_offset_0": {
+    "row": 0,
+    "world": 0,
+    "arm": "offset",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        -0.48278673412843387,
+        -0.4165472011698741,
+        -0.08971872306191453,
+        0.2161702533685379,
+        -0.13803303717250748,
+        0.6693822828457867,
+        1.1692843611222103,
+        0.9637689516313223,
+        0.7870248670045712
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 9,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "T_offset_1": {
+    "row": 0,
+    "world": 1,
+    "arm": "offset",
+    "truth": 0,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        -0.48278673412843387,
+        -0.4165472011698741,
+        -0.08971872306191453,
+        0.2161702533685379,
+        -0.13803303717250748,
+        -1.1163605774968635,
+        -1.6732667450409777,
+        -1.5202780485064258,
+        -1.0612635895342695
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 16,
+          "omitted_time": 1.25
+        }
+      }
+    }
+  },
+  "Q_flat_0": {
+    "row": 49,
+    "world": 0,
+    "arm": "flat",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "Q_flat_1": {
+    "row": 49,
+    "world": 1,
+    "arm": "flat",
+    "truth": 0,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "Q_ramp_0": {
+    "row": 49,
+    "world": 0,
+    "arm": "ramp",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.26718393733467183,
+        -0.14175243171586582,
+        -0.6062411803908889,
+        -0.0835794976609393,
+        0.06203744624018004,
+        -1.16303058684663,
+        -0.4240890130302557,
+        1.5031957205840816,
+        -0.3030655859012139
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 17,
+          "omitted_time": 1.25
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 17,
+          "omitted_time": 1.25
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "Q_ramp_1": {
+    "row": 49,
+    "world": 1,
+    "arm": "ramp",
+    "truth": 0,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.26718393733467183,
+        -0.14175243171586582,
+        -0.6062411803908889,
+        -0.0835794976609393,
+        0.06203744624018004,
+        -2.0,
+        -2.0,
+        -1.0889144862732434,
+        -2.0
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "Q_offset_0": {
+    "row": 49,
+    "world": 0,
+    "arm": "offset",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.26718393733467183,
+        -0.14175243171586582,
+        -0.6062411803908889,
+        -0.0835794976609393,
+        0.06203744624018004,
+        -1.075481875023817,
+        -0.37679491603188087,
+        1.588830188065517,
+        -0.30194826883386683
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 17,
+          "omitted_time": 1.25
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 17,
+          "omitted_time": 1.25
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "Q_offset_1": {
+    "row": 49,
+    "world": 1,
+    "arm": "offset",
+    "truth": 0,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        0.26718393733467183,
+        -0.14175243171586582,
+        -0.6062411803908889,
+        -0.0835794976609393,
+        0.06203744624018004,
+        -2.0,
+        -2.0,
+        -1.0803873299038953,
+        -2.0
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  },
+  "L_ramp_0": {
+    "row": 14,
+    "world": 0,
+    "arm": "ramp",
+    "truth": 1,
+    "inference": {
+      "status": "ambiguous",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "conditional_exit_to_entry": null,
+      "direction_rad_s": [
+        1.3495035898383003,
+        1.507610132669399,
+        1.2105742636960324,
+        1.4314174469906527,
+        0.08158242767358126,
+        -1.6250047529632425,
+        -1.0285800116131465,
+        -1.544082125410903,
+        -1.4327858998516636
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 1,
+          "omitted_time": 0.75
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 14,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            1,
+            0
+          ],
+          "path": 1,
+          "omitted_time": 0.75
+        }
+      }
+    }
+  },
+  "R_ramp_0": {
+    "row": 1,
+    "world": 0,
+    "arm": "ramp",
+    "truth": 0,
+    "inference": {
+      "status": "unique",
+      "surviving_exit_to_entry": [
+        [
+          0,
+          1
+        ]
+      ],
+      "conditional_exit_to_entry": [
+        0,
+        1
+      ],
+      "direction_rad_s": [
+        0.9209796905389818,
+        0.6701590902598756,
+        1.1738581165014155,
+        1.1099881312716862,
+        0.6382255760715271,
+        0.6620447003568357,
+        1.2595650050556249,
+        1.0323913085873144,
+        1.0928550126566277
+      ],
+      "benchmark": {
+        "classical_direction": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 0,
+          "omitted_time": 0.75
+        },
+        "fitted_dp": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        },
+        "learned": {
+          "exit_to_entry": [
+            0,
+            1
+          ],
+          "path": 8,
+          "omitted_time": 1.0
+        }
+      }
+    }
+  }
+}

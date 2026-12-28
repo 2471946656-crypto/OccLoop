@@ -95,6 +95,7 @@ def truth(bank,law):
     np.testing.assert_allclose(physical,bank['actual'],atol=1.e-14,rtol=0)
     measured_rate = np.angle(z[:,:,:,-1]/z[:,:,:,0])/bank['width'][:,None]
     np.testing.assert_allclose(measured_rate,bank['target'],atol=2.e-12,rtol=0)
+    return centers
 
 
 def camera(counts,index,pixels,hom):
