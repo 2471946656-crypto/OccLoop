@@ -1,0 +1,1432 @@
+{
+  "new": {
+    "released": 6912,
+    "persistent": 975,
+    "four_harms": 383,
+    "observed": {
+      "errors": 1036,
+      "dp_errors": 769,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 975,
+      "four_harm_still_wrong": 383,
+      "four_harm_still_harmed": 383,
+      "unavailable": 197,
+      "available_but_wrong": 839,
+      "rescued": 193,
+      "harmed": 460,
+      "net_vs_dp": [
+        -267,
+        -320.0,
+        -213.0
+      ]
+    },
+    "outside": {
+      "errors": 1133,
+      "dp_errors": 778,
+      "lost": 136,
+      "gained": 39,
+      "saved": [
+        -97,
+        -125.0,
+        -69.0
+      ],
+      "still_wrong": 949,
+      "four_harm_still_wrong": 369,
+      "four_harm_still_harmed": 356,
+      "unavailable": 211,
+      "available_but_wrong": 922,
+      "rescued": 196,
+      "harmed": 551,
+      "net_vs_dp": [
+        -355,
+        -410.0,
+        -301.0
+      ]
+    },
+    "inside": {
+      "errors": 1156,
+      "dp_errors": 783,
+      "lost": 155,
+      "gained": 35,
+      "saved": [
+        -120,
+        -150.0,
+        -90.0
+      ],
+      "still_wrong": 957,
+      "four_harm_still_wrong": 374,
+      "four_harm_still_harmed": 364,
+      "unavailable": 205,
+      "available_but_wrong": 951,
+      "rescued": 194,
+      "harmed": 567,
+      "net_vs_dp": [
+        -373,
+        -426.0,
+        -321.0
+      ]
+    },
+    "all": {
+      "errors": 1036,
+      "dp_errors": 796,
+      "lost": 44,
+      "gained": 44,
+      "saved": [
+        0,
+        -20.0,
+        20.0
+      ],
+      "still_wrong": 959,
+      "four_harm_still_wrong": 370,
+      "four_harm_still_harmed": 348,
+      "unavailable": 213,
+      "available_but_wrong": 823,
+      "rescued": 192,
+      "harmed": 432,
+      "net_vs_dp": [
+        -240,
+        -288.0,
+        -192.0
+      ]
+    },
+    "now": {
+      "errors": 1054,
+      "dp_errors": 796,
+      "lost": 50,
+      "gained": 32,
+      "saved": [
+        -18,
+        -40.0,
+        3.0
+      ],
+      "still_wrong": 966,
+      "four_harm_still_wrong": 374,
+      "four_harm_still_harmed": 352,
+      "unavailable": 213,
+      "available_but_wrong": 841,
+      "rescued": 189,
+      "harmed": 447,
+      "net_vs_dp": [
+        -258,
+        -308.0,
+        -208.0
+      ]
+    },
+    "past": {
+      "errors": 1022,
+      "dp_errors": 769,
+      "lost": 9,
+      "gained": 23,
+      "saved": [
+        14,
+        2.0,
+        25.0
+      ],
+      "still_wrong": 971,
+      "four_harm_still_wrong": 380,
+      "four_harm_still_harmed": 380,
+      "unavailable": 197,
+      "available_but_wrong": 825,
+      "rescued": 192,
+      "harmed": 445,
+      "net_vs_dp": [
+        -253,
+        -304.0,
+        -202.0
+      ]
+    }
+  },
+  "field": {
+    "released": 1728,
+    "persistent": 66,
+    "four_harms": 30,
+    "observed": {
+      "errors": 73,
+      "dp_errors": 64,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 66,
+      "four_harm_still_wrong": 30,
+      "four_harm_still_harmed": 30,
+      "unavailable": 12,
+      "available_but_wrong": 61,
+      "rescued": 30,
+      "harmed": 39,
+      "net_vs_dp": [
+        -9,
+        -29.0,
+        10.0
+      ]
+    },
+    "outside": {
+      "errors": 91,
+      "dp_errors": 64,
+      "lost": 22,
+      "gained": 4,
+      "saved": [
+        -18,
+        -29.0,
+        -8.0
+      ],
+      "still_wrong": 62,
+      "four_harm_still_wrong": 29,
+      "four_harm_still_harmed": 29,
+      "unavailable": 12,
+      "available_but_wrong": 79,
+      "rescued": 34,
+      "harmed": 61,
+      "net_vs_dp": [
+        -27,
+        -47.0,
+        -8.0
+      ]
+    },
+    "inside": {
+      "errors": 94,
+      "dp_errors": 63,
+      "lost": 22,
+      "gained": 1,
+      "saved": [
+        -21,
+        -34.0,
+        -10.0
+      ],
+      "still_wrong": 65,
+      "four_harm_still_wrong": 30,
+      "four_harm_still_harmed": 30,
+      "unavailable": 13,
+      "available_but_wrong": 81,
+      "rescued": 30,
+      "harmed": 61,
+      "net_vs_dp": [
+        -31,
+        -55.0,
+        -8.0
+      ]
+    },
+    "all": {
+      "errors": 68,
+      "dp_errors": 67,
+      "lost": 4,
+      "gained": 9,
+      "saved": [
+        5,
+        -4.0,
+        14.0
+      ],
+      "still_wrong": 61,
+      "four_harm_still_wrong": 26,
+      "four_harm_still_harmed": 26,
+      "unavailable": 13,
+      "available_but_wrong": 55,
+      "rescued": 32,
+      "harmed": 33,
+      "net_vs_dp": [
+        -1,
+        -17.0,
+        15.0
+      ]
+    },
+    "now": {
+      "errors": 72,
+      "dp_errors": 67,
+      "lost": 5,
+      "gained": 6,
+      "saved": [
+        1,
+        -6.0,
+        8.0
+      ],
+      "still_wrong": 62,
+      "four_harm_still_wrong": 26,
+      "four_harm_still_harmed": 26,
+      "unavailable": 13,
+      "available_but_wrong": 59,
+      "rescued": 31,
+      "harmed": 36,
+      "net_vs_dp": [
+        -5,
+        -24.0,
+        12.0
+      ]
+    },
+    "past": {
+      "errors": 71,
+      "dp_errors": 64,
+      "lost": 1,
+      "gained": 3,
+      "saved": [
+        2,
+        -2.0,
+        7.0
+      ],
+      "still_wrong": 66,
+      "four_harm_still_wrong": 30,
+      "four_harm_still_harmed": 30,
+      "unavailable": 12,
+      "available_but_wrong": 59,
+      "rescued": 29,
+      "harmed": 36,
+      "net_vs_dp": [
+        -7,
+        -26.0,
+        12.0
+      ]
+    }
+  },
+  "spread": {
+    "released": 1728,
+    "persistent": 109,
+    "four_harms": 94,
+    "observed": {
+      "errors": 130,
+      "dp_errors": 37,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 109,
+      "four_harm_still_wrong": 94,
+      "four_harm_still_harmed": 94,
+      "unavailable": 7,
+      "available_but_wrong": 123,
+      "rescued": 24,
+      "harmed": 117,
+      "net_vs_dp": [
+        -93,
+        -116.0,
+        -70.0
+      ]
+    },
+    "outside": {
+      "errors": 195,
+      "dp_errors": 37,
+      "lost": 68,
+      "gained": 3,
+      "saved": [
+        -65,
+        -80.0,
+        -50.0
+      ],
+      "still_wrong": 106,
+      "four_harm_still_wrong": 91,
+      "four_harm_still_harmed": 89,
+      "unavailable": 9,
+      "available_but_wrong": 186,
+      "rescued": 21,
+      "harmed": 179,
+      "net_vs_dp": [
+        -158,
+        -184.0,
+        -133.0
+      ]
+    },
+    "inside": {
+      "errors": 195,
+      "dp_errors": 37,
+      "lost": 71,
+      "gained": 6,
+      "saved": [
+        -65,
+        -82.0,
+        -49.0
+      ],
+      "still_wrong": 106,
+      "four_harm_still_wrong": 91,
+      "four_harm_still_harmed": 90,
+      "unavailable": 9,
+      "available_but_wrong": 186,
+      "rescued": 21,
+      "harmed": 179,
+      "net_vs_dp": [
+        -158,
+        -186.0,
+        -130.0
+      ]
+    },
+    "all": {
+      "errors": 117,
+      "dp_errors": 38,
+      "lost": 6,
+      "gained": 19,
+      "saved": [
+        13,
+        3.0,
+        23.0
+      ],
+      "still_wrong": 104,
+      "four_harm_still_wrong": 89,
+      "four_harm_still_harmed": 87,
+      "unavailable": 11,
+      "available_but_wrong": 106,
+      "rescued": 20,
+      "harmed": 99,
+      "net_vs_dp": [
+        -79,
+        -100.0,
+        -60.0
+      ]
+    },
+    "now": {
+      "errors": 127,
+      "dp_errors": 38,
+      "lost": 11,
+      "gained": 14,
+      "saved": [
+        3,
+        -9.0,
+        16.0
+      ],
+      "still_wrong": 106,
+      "four_harm_still_wrong": 91,
+      "four_harm_still_harmed": 89,
+      "unavailable": 11,
+      "available_but_wrong": 116,
+      "rescued": 20,
+      "harmed": 109,
+      "net_vs_dp": [
+        -89,
+        -111.0,
+        -68.0
+      ]
+    },
+    "past": {
+      "errors": 118,
+      "dp_errors": 37,
+      "lost": 2,
+      "gained": 14,
+      "saved": [
+        12,
+        4.0,
+        20.0
+      ],
+      "still_wrong": 107,
+      "four_harm_still_wrong": 92,
+      "four_harm_still_harmed": 92,
+      "unavailable": 7,
+      "available_but_wrong": 111,
+      "rescued": 23,
+      "harmed": 104,
+      "net_vs_dp": [
+        -81,
+        -104.0,
+        -58.0
+      ]
+    }
+  },
+  "fork": {
+    "released": 1728,
+    "persistent": 790,
+    "four_harms": 259,
+    "observed": {
+      "errors": 817,
+      "dp_errors": 605,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 790,
+      "four_harm_still_wrong": 259,
+      "four_harm_still_harmed": 259,
+      "unavailable": 175,
+      "available_but_wrong": 642,
+      "rescued": 91,
+      "harmed": 303,
+      "net_vs_dp": [
+        -212,
+        -251.0,
+        -174.0
+      ]
+    },
+    "outside": {
+      "errors": 826,
+      "dp_errors": 617,
+      "lost": 37,
+      "gained": 28,
+      "saved": [
+        -9,
+        -28.0,
+        11.0
+      ],
+      "still_wrong": 772,
+      "four_harm_still_wrong": 249,
+      "four_harm_still_harmed": 238,
+      "unavailable": 186,
+      "available_but_wrong": 640,
+      "rescued": 97,
+      "harmed": 306,
+      "net_vs_dp": [
+        -209,
+        -250.0,
+        -168.0
+      ]
+    },
+    "inside": {
+      "errors": 846,
+      "dp_errors": 616,
+      "lost": 53,
+      "gained": 24,
+      "saved": [
+        -29,
+        -48.0,
+        -10.0
+      ],
+      "still_wrong": 777,
+      "four_harm_still_wrong": 253,
+      "four_harm_still_harmed": 244,
+      "unavailable": 179,
+      "available_but_wrong": 667,
+      "rescued": 94,
+      "harmed": 324,
+      "net_vs_dp": [
+        -230,
+        -263.0,
+        -196.0
+      ]
+    },
+    "all": {
+      "errors": 831,
+      "dp_errors": 629,
+      "lost": 27,
+      "gained": 13,
+      "saved": [
+        -14,
+        -27.0,
+        -2.0
+      ],
+      "still_wrong": 785,
+      "four_harm_still_wrong": 255,
+      "four_harm_still_harmed": 235,
+      "unavailable": 184,
+      "available_but_wrong": 647,
+      "rescued": 94,
+      "harmed": 296,
+      "net_vs_dp": [
+        -202,
+        -238.0,
+        -165.0
+      ]
+    },
+    "now": {
+      "errors": 837,
+      "dp_errors": 629,
+      "lost": 28,
+      "gained": 8,
+      "saved": [
+        -20,
+        -35.0,
+        -6.0
+      ],
+      "still_wrong": 788,
+      "four_harm_still_wrong": 257,
+      "four_harm_still_harmed": 237,
+      "unavailable": 184,
+      "available_but_wrong": 653,
+      "rescued": 92,
+      "harmed": 300,
+      "net_vs_dp": [
+        -208,
+        -247.0,
+        -169.0
+      ]
+    },
+    "past": {
+      "errors": 817,
+      "dp_errors": 605,
+      "lost": 5,
+      "gained": 5,
+      "saved": [
+        0,
+        -6.0,
+        6.0
+      ],
+      "still_wrong": 788,
+      "four_harm_still_wrong": 258,
+      "four_harm_still_harmed": 258,
+      "unavailable": 175,
+      "available_but_wrong": 642,
+      "rescued": 92,
+      "harmed": 304,
+      "net_vs_dp": [
+        -212,
+        -248.0,
+        -177.0
+      ]
+    }
+  },
+  "relay": {
+    "released": 1728,
+    "persistent": 10,
+    "four_harms": 0,
+    "observed": {
+      "errors": 16,
+      "dp_errors": 63,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 10,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 3,
+      "available_but_wrong": 13,
+      "rescued": 48,
+      "harmed": 1,
+      "net_vs_dp": [
+        47,
+        29.0,
+        67.0
+      ]
+    },
+    "outside": {
+      "errors": 21,
+      "dp_errors": 60,
+      "lost": 9,
+      "gained": 4,
+      "saved": [
+        -5,
+        -15.0,
+        4.0
+      ],
+      "still_wrong": 9,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 4,
+      "available_but_wrong": 17,
+      "rescued": 44,
+      "harmed": 5,
+      "net_vs_dp": [
+        39,
+        25.0,
+        54.0
+      ]
+    },
+    "inside": {
+      "errors": 21,
+      "dp_errors": 67,
+      "lost": 9,
+      "gained": 4,
+      "saved": [
+        -5,
+        -15.0,
+        4.0
+      ],
+      "still_wrong": 9,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 4,
+      "available_but_wrong": 17,
+      "rescued": 49,
+      "harmed": 3,
+      "net_vs_dp": [
+        46,
+        30.0,
+        62.0
+      ]
+    },
+    "all": {
+      "errors": 20,
+      "dp_errors": 62,
+      "lost": 7,
+      "gained": 3,
+      "saved": [
+        -4,
+        -11.0,
+        4.0
+      ],
+      "still_wrong": 9,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 5,
+      "available_but_wrong": 15,
+      "rescued": 46,
+      "harmed": 4,
+      "net_vs_dp": [
+        42,
+        25.0,
+        60.0
+      ]
+    },
+    "now": {
+      "errors": 18,
+      "dp_errors": 62,
+      "lost": 6,
+      "gained": 4,
+      "saved": [
+        -2,
+        -9.0,
+        5.0
+      ],
+      "still_wrong": 10,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 5,
+      "available_but_wrong": 13,
+      "rescued": 46,
+      "harmed": 2,
+      "net_vs_dp": [
+        44,
+        30.0,
+        59.0
+      ]
+    },
+    "past": {
+      "errors": 16,
+      "dp_errors": 63,
+      "lost": 1,
+      "gained": 1,
+      "saved": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "still_wrong": 10,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 3,
+      "available_but_wrong": 13,
+      "rescued": 48,
+      "harmed": 1,
+      "net_vs_dp": [
+        47,
+        29.0,
+        67.0
+      ]
+    }
+  },
+  "repeat": {
+    "released": 2304,
+    "persistent": 28,
+    "four_harms": 12,
+    "observed": {
+      "errors": 36,
+      "dp_errors": 51,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 28,
+      "four_harm_still_wrong": 12,
+      "four_harm_still_harmed": 12,
+      "unavailable": 10,
+      "available_but_wrong": 26,
+      "rescued": 32,
+      "harmed": 17,
+      "net_vs_dp": [
+        15,
+        1.0,
+        29.012500000000728
+      ]
+    },
+    "outside": {
+      "errors": 44,
+      "dp_errors": 49,
+      "lost": 12,
+      "gained": 4,
+      "saved": [
+        -8,
+        -16.0,
+        -1.0
+      ],
+      "still_wrong": 25,
+      "four_harm_still_wrong": 10,
+      "four_harm_still_harmed": 8,
+      "unavailable": 9,
+      "available_but_wrong": 35,
+      "rescued": 28,
+      "harmed": 23,
+      "net_vs_dp": [
+        5,
+        -9.0,
+        20.0
+      ]
+    },
+    "inside": {
+      "errors": 41,
+      "dp_errors": 52,
+      "lost": 13,
+      "gained": 8,
+      "saved": [
+        -5,
+        -14.0,
+        4.0
+      ],
+      "still_wrong": 23,
+      "four_harm_still_wrong": 8,
+      "four_harm_still_harmed": 8,
+      "unavailable": 9,
+      "available_but_wrong": 32,
+      "rescued": 31,
+      "harmed": 20,
+      "net_vs_dp": [
+        11,
+        -3.0,
+        26.0
+      ]
+    },
+    "all": {
+      "errors": 37,
+      "dp_errors": 49,
+      "lost": 8,
+      "gained": 7,
+      "saved": [
+        -1,
+        -10.0,
+        7.0
+      ],
+      "still_wrong": 25,
+      "four_harm_still_wrong": 10,
+      "four_harm_still_harmed": 8,
+      "unavailable": 9,
+      "available_but_wrong": 28,
+      "rescued": 28,
+      "harmed": 16,
+      "net_vs_dp": [
+        12,
+        -2.0,
+        27.0
+      ]
+    },
+    "now": {
+      "errors": 37,
+      "dp_errors": 49,
+      "lost": 7,
+      "gained": 6,
+      "saved": [
+        -1,
+        -7.0,
+        5.012500000000728
+      ],
+      "still_wrong": 26,
+      "four_harm_still_wrong": 10,
+      "four_harm_still_harmed": 8,
+      "unavailable": 9,
+      "available_but_wrong": 28,
+      "rescued": 27,
+      "harmed": 15,
+      "net_vs_dp": [
+        12,
+        -1.0,
+        25.0
+      ]
+    },
+    "past": {
+      "errors": 34,
+      "dp_errors": 51,
+      "lost": 2,
+      "gained": 4,
+      "saved": [
+        2,
+        -3.0,
+        7.0
+      ],
+      "still_wrong": 27,
+      "four_harm_still_wrong": 11,
+      "four_harm_still_harmed": 11,
+      "unavailable": 10,
+      "available_but_wrong": 24,
+      "rescued": 32,
+      "harmed": 15,
+      "net_vs_dp": [
+        17,
+        1.0,
+        34.0
+      ]
+    }
+  },
+  "saturation": {
+    "released": 576,
+    "persistent": 0,
+    "four_harms": 0,
+    "observed": {
+      "errors": 1,
+      "dp_errors": 8,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 7,
+      "harmed": 0,
+      "net_vs_dp": [
+        7,
+        1.9875000000000114,
+        13.0
+      ]
+    },
+    "outside": {
+      "errors": 1,
+      "dp_errors": 9,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 8,
+      "harmed": 0,
+      "net_vs_dp": [
+        8,
+        3.0,
+        13.0
+      ]
+    },
+    "inside": {
+      "errors": 1,
+      "dp_errors": 7,
+      "lost": 1,
+      "gained": 1,
+      "saved": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 7,
+      "harmed": 1,
+      "net_vs_dp": [
+        6,
+        0.0,
+        14.0
+      ]
+    },
+    "all": {
+      "errors": 1,
+      "dp_errors": 7,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 6,
+      "harmed": 0,
+      "net_vs_dp": [
+        6,
+        1.0,
+        11.012500000000728
+      ]
+    },
+    "now": {
+      "errors": 1,
+      "dp_errors": 7,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 6,
+      "harmed": 0,
+      "net_vs_dp": [
+        6,
+        1.0,
+        11.012500000000728
+      ]
+    },
+    "past": {
+      "errors": 1,
+      "dp_errors": 8,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 7,
+      "harmed": 0,
+      "net_vs_dp": [
+        7,
+        1.9875000000000114,
+        13.0
+      ]
+    }
+  },
+  "asymmetric": {
+    "released": 576,
+    "persistent": 0,
+    "four_harms": 0,
+    "observed": {
+      "errors": 1,
+      "dp_errors": 1,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 1,
+      "harmed": 1,
+      "net_vs_dp": [
+        0,
+        -3.0,
+        3.0
+      ]
+    },
+    "outside": {
+      "errors": 1,
+      "dp_errors": 1,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 1,
+      "harmed": 1,
+      "net_vs_dp": [
+        0,
+        -3.0,
+        3.0
+      ]
+    },
+    "inside": {
+      "errors": 0,
+      "dp_errors": 1,
+      "lost": 0,
+      "gained": 1,
+      "saved": [
+        1,
+        0.0,
+        3.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 0,
+      "rescued": 1,
+      "harmed": 0,
+      "net_vs_dp": [
+        1,
+        0.0,
+        3.0
+      ]
+    },
+    "all": {
+      "errors": 0,
+      "dp_errors": 1,
+      "lost": 0,
+      "gained": 1,
+      "saved": [
+        1,
+        0.0,
+        3.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 0,
+      "rescued": 1,
+      "harmed": 0,
+      "net_vs_dp": [
+        1,
+        0.0,
+        3.0
+      ]
+    },
+    "now": {
+      "errors": 0,
+      "dp_errors": 1,
+      "lost": 0,
+      "gained": 1,
+      "saved": [
+        1,
+        0.0,
+        3.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 0,
+      "rescued": 1,
+      "harmed": 0,
+      "net_vs_dp": [
+        1,
+        0.0,
+        3.0
+      ]
+    },
+    "past": {
+      "errors": 1,
+      "dp_errors": 1,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 0,
+      "four_harm_still_wrong": 0,
+      "four_harm_still_harmed": 0,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 1,
+      "harmed": 1,
+      "net_vs_dp": [
+        0,
+        -3.0,
+        3.0
+      ]
+    }
+  },
+  "yaw": {
+    "released": 576,
+    "persistent": 2,
+    "four_harms": 2,
+    "observed": {
+      "errors": 3,
+      "dp_errors": 2,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 2,
+      "four_harm_still_wrong": 2,
+      "four_harm_still_harmed": 2,
+      "unavailable": 0,
+      "available_but_wrong": 3,
+      "rescued": 2,
+      "harmed": 3,
+      "net_vs_dp": [
+        -1,
+        -7.0,
+        4.0
+      ]
+    },
+    "outside": {
+      "errors": 3,
+      "dp_errors": 3,
+      "lost": 1,
+      "gained": 1,
+      "saved": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "still_wrong": 1,
+      "four_harm_still_wrong": 1,
+      "four_harm_still_harmed": 1,
+      "unavailable": 0,
+      "available_but_wrong": 3,
+      "rescued": 2,
+      "harmed": 2,
+      "net_vs_dp": [
+        0,
+        -6.0,
+        6.0
+      ]
+    },
+    "inside": {
+      "errors": 3,
+      "dp_errors": 2,
+      "lost": 1,
+      "gained": 1,
+      "saved": [
+        0,
+        -3.0,
+        3.0
+      ],
+      "still_wrong": 1,
+      "four_harm_still_wrong": 1,
+      "four_harm_still_harmed": 1,
+      "unavailable": 0,
+      "available_but_wrong": 3,
+      "rescued": 2,
+      "harmed": 3,
+      "net_vs_dp": [
+        -1,
+        -7.0,
+        4.0
+      ]
+    },
+    "all": {
+      "errors": 1,
+      "dp_errors": 2,
+      "lost": 0,
+      "gained": 2,
+      "saved": [
+        2,
+        0.0,
+        5.0
+      ],
+      "still_wrong": 1,
+      "four_harm_still_wrong": 1,
+      "four_harm_still_harmed": 1,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 2,
+      "harmed": 1,
+      "net_vs_dp": [
+        1,
+        -3.0,
+        5.0
+      ]
+    },
+    "now": {
+      "errors": 1,
+      "dp_errors": 2,
+      "lost": 0,
+      "gained": 2,
+      "saved": [
+        2,
+        0.0,
+        5.0
+      ],
+      "still_wrong": 1,
+      "four_harm_still_wrong": 1,
+      "four_harm_still_harmed": 1,
+      "unavailable": 0,
+      "available_but_wrong": 1,
+      "rescued": 2,
+      "harmed": 1,
+      "net_vs_dp": [
+        1,
+        -3.0,
+        5.0
+      ]
+    },
+    "past": {
+      "errors": 2,
+      "dp_errors": 2,
+      "lost": 0,
+      "gained": 1,
+      "saved": [
+        1,
+        0.0,
+        4.0
+      ],
+      "still_wrong": 2,
+      "four_harm_still_wrong": 2,
+      "four_harm_still_harmed": 2,
+      "unavailable": 0,
+      "available_but_wrong": 2,
+      "rescued": 2,
+      "harmed": 2,
+      "net_vs_dp": [
+        0,
+        -4.0,
+        4.0
+      ]
+    }
+  },
+  "harmonic": {
+    "released": 576,
+    "persistent": 26,
+    "four_harms": 10,
+    "observed": {
+      "errors": 31,
+      "dp_errors": 40,
+      "lost": 0,
+      "gained": 0,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ],
+      "still_wrong": 26,
+      "four_harm_still_wrong": 10,
+      "four_harm_still_harmed": 10,
+      "unavailable": 10,
+      "available_but_wrong": 21,
+      "rescued": 22,
+      "harmed": 13,
+      "net_vs_dp": [
+        9,
+        -2.0,
+        20.0
+      ]
+    },
+    "outside": {
+      "errors": 39,
+      "dp_errors": 36,
+      "lost": 11,
+      "gained": 3,
+      "saved": [
+        -8,
+        -15.0,
+        -2.0
+      ],
+      "still_wrong": 24,
+      "four_harm_still_wrong": 9,
+      "four_harm_still_harmed": 7,
+      "unavailable": 9,
+      "available_but_wrong": 30,
+      "rescued": 17,
+      "harmed": 20,
+      "net_vs_dp": [
+        -3,
+        -14.0,
+        9.0
+      ]
+    },
+    "inside": {
+      "errors": 37,
+      "dp_errors": 42,
+      "lost": 11,
+      "gained": 5,
+      "saved": [
+        -6,
+        -14.0,
+        1.0
+      ],
+      "still_wrong": 22,
+      "four_harm_still_wrong": 7,
+      "four_harm_still_harmed": 7,
+      "unavailable": 9,
+      "available_but_wrong": 28,
+      "rescued": 21,
+      "harmed": 16,
+      "net_vs_dp": [
+        5,
+        -5.0,
+        16.0
+      ]
+    },
+    "all": {
+      "errors": 35,
+      "dp_errors": 39,
+      "lost": 8,
+      "gained": 4,
+      "saved": [
+        -4,
+        -12.0,
+        3.0
+      ],
+      "still_wrong": 24,
+      "four_harm_still_wrong": 9,
+      "four_harm_still_harmed": 7,
+      "unavailable": 9,
+      "available_but_wrong": 26,
+      "rescued": 19,
+      "harmed": 15,
+      "net_vs_dp": [
+        4,
+        -8.0,
+        17.0
+      ]
+    },
+    "now": {
+      "errors": 35,
+      "dp_errors": 39,
+      "lost": 7,
+      "gained": 3,
+      "saved": [
+        -4,
+        -9.0,
+        1.0
+      ],
+      "still_wrong": 25,
+      "four_harm_still_wrong": 9,
+      "four_harm_still_harmed": 7,
+      "unavailable": 9,
+      "available_but_wrong": 26,
+      "rescued": 18,
+      "harmed": 14,
+      "net_vs_dp": [
+        4,
+        -7.0,
+        15.0
+      ]
+    },
+    "past": {
+      "errors": 30,
+      "dp_errors": 40,
+      "lost": 2,
+      "gained": 3,
+      "saved": [
+        1,
+        -4.0,
+        6.0
+      ],
+      "still_wrong": 25,
+      "four_harm_still_wrong": 9,
+      "four_harm_still_harmed": 9,
+      "unavailable": 10,
+      "available_but_wrong": 20,
+      "rescued": 22,
+      "harmed": 12,
+      "net_vs_dp": [
+        10,
+        -4.0,
+        24.0
+      ]
+    }
+  }
+}

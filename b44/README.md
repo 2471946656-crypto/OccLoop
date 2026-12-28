@@ -22,6 +22,7 @@
 - [相同像素、不同真实身份](check/twins/README.md)给出四个真实历史共用同一套图像的具体反例。等权时用该观测最多判对 25%。保持观察次数并改取图时刻，普通 DP 在该构造的 1,152 个判定上从 864 错降至 7 错。没有证明模型能自主发现这些时刻。
 - [同样的工单，只换顺序](history/report.md)分离了当前测量与过去经验。另见[让行耦合干预](check/intervention/README.md)和[开合、分流与历史分离](axis/intervention/README.md)。干预修改了轨迹，结论只用于定位失效来源。
 - [最新覆盖审计](axis/audit.json)显示 4,135 次错误中有 3,354 次本来就有策略给出了正确建议。最值得检验的后续问题是能否识别当前工件组与历史分布的失配，从而避免覆盖正确初判。现有置信度在分流合流中会过度乐观。
+- [定位误差诊断](axis/position/README.md)保留同一轨迹和采样时刻，用精确匿名位置替换测量。原先四版全错的 975 组有 959 组仍错。全新规律每组只计一次，共 6,912 次。首版总错仍为 1,036，其中 44 组由错转对，另 44 组由对转错。
 - [独立归档核对](archive.json)汇总六轮 980 个源分片的名单、真值、测量有效性和主要方法的实测计数。从根目录运行 `python b44/verify_archive.py`，只依赖 NumPy 和标准库，不导入训练器。验证同一提交中的 [NPZ、PT、ZIP 校验值](SHA256SUMS)及各轮逐工件统计。自行重训或重存数组后可加 `--counts-only` 区分计数一致与文件字节一致。不要在核对前运行会更新参考文件的 `--record`。
 
 ## 运行环境和快速核查
@@ -34,7 +35,7 @@
 
 ~~~sh
 python b44/verify_archive.py
-python -m unittest -q test_b44 test_b442 test_b443 test_b443_detour test_b443_twins test_b444 test_b445 test_b446 test_b446_intervention test_b446_explore
+python -m unittest -q test_b44 test_b442 test_b443 test_b443_detour test_b443_twins test_b444 test_b445 test_b446 test_b446_intervention test_b446_explore test_b446_position
 python b44/edge/test_edge.py
 ~~~
 

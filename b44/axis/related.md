@@ -14,6 +14,12 @@ OccLoop 在一个固定遮挡窗口结束后比较六种可能的出口身份排
 - [Henderson 与 Ferrari，ECCV 2016](https://calvin-vision.net/wp-content/uploads/Publications/henderson16eccv.pdf)从输入特征选择离散能量最小化算法。[Xu 等的 SATzilla 2012](https://ml.informatik.uni-freiburg.de/wp-content/uploads/papers/12-SATzilla-solver-description.pdf#page=1)研究了代价敏感的算法选择。以胜过某个策略为学习目标不能单独声称原创。
 - [Zaheer 等，Deep Sets](https://arxiv.org/abs/1703.06114)研究了对集合排列不变的函数。本轮采用质心和中心矩等手工统计，没有复现其网络。双向比较后令收益反号是显式对称化的代数结果。
 
+## 净收益监督有直接先例
+
+[Jitkrittum 等，NeurIPS 2023，第 4.2 节和表 1](https://arxiv.org/pdf/2307.02764#page=6)提出过用后一个分类器的正确指示量减前一个分类器的正确指示量作回归目标，并讨论在分布变化下何时值得转交。对于两个不同的身份排列，这个量的取值正是本实验救回的 +1、同错的 0 和误伤的 −1。完美估计时，三分类的救回概率减误伤概率与直接回归瞄准同一个条件均值。净救回目标本身没有独立的原创性依据。
+
+该论文讨论是否值得额外运行后级模型。这里已经运行完所有候选，面对相同测量的多个完整排列，判断是否改写强动态规划的初判。三类概率能把两种判断都错与存在较大双向改判风险区分开。是否改善选取，仍需做同输入的目标函数对照。[Yan 等，CVPR 2021](https://openaccess.thecvf.com/content/CVPR2021/papers/Yan_Positive-Congruent_Training_Towards_Regression-Free_Model_Updates_CVPR_2021_paper.pdf#page=1)也曾在模型更新场景单列正确判定被改错的情况。误伤这个计数不能独立主张新颖性。
+
 ## 项目贡献的三个独立验证条件
 
 1. 在相同输入、相同强初判、相同候选池下，改判能否净救回错误且减少持续错。若只胜过弱 DP，不能证明自主纠错有效。
