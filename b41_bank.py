@@ -76,7 +76,7 @@ def setup(seed,n,shift,hom):
     return np.array(views),poly
 
 
-def images(seed,p,perm,h,poly,noisy,trajectory=path):
+def images(seed,p,perm,h,poly,noisy,trajectory=path,locked=False):
     rng = np.random.default_rng(seed+2000000)
     repeats = 4 if noisy else 1
     times = np.r_[VIDEO,np.tile([5/8,6/8],repeats)]
@@ -100,10 +100,13 @@ def images(seed,p,perm,h,poly,noisy,trajectory=path):
             # Pixel intensities are integrated over three shutter samples.
             image = cv2.add(cv2.addWeighted(layers[0],1/3,layers[1],1/3,0),layers[2]//3)
             y,x = np.nonzero(image)
+            if locked:
+                rng = np.random.default_rng([int(seed),420,j,k])
             exposure = rng.uniform(.45,1.55)
             stripe = 165*np.maximum(0,np.cos(.42*x+.21*y+rng.uniform(0,2*np.pi)))**6
             signal = image[y,x]*(1+stripe/150)*exposure
-            frame[y,x] = (signal+rng.normal(0,12,len(y))).clip(0,255).astype('u1')
+            noise = rng.normal(0,12,(H,W))[y,x] if locked else rng.normal(0,12,len(y))
+            frame[y,x] = (signal+noise).clip(0,255).astype('u1')
     return frames,drift,width
 
 

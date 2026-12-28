@@ -1,0 +1,482 @@
+{
+  "all": {
+    "released": 3456,
+    "trials": 13824,
+    "results": {
+      "original": {
+        "errors": 1710,
+        "first": 441,
+        "saved": [
+          1644,
+          1479.0,
+          1817.0
+        ],
+        "saved_first": [
+          426,
+          381.0,
+          472.0
+        ],
+        "better": 613,
+        "worse": 12,
+        "failed": 1420
+      },
+      "split": {
+        "errors": 296,
+        "first": 72,
+        "saved": [
+          230,
+          115.0,
+          345.0
+        ],
+        "saved_first": [
+          57,
+          29.0,
+          84.01250000000073
+        ],
+        "better": 75,
+        "worse": 12,
+        "failed": 0
+      },
+      "learned": {
+        "errors": 66,
+        "first": 15,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "failed": 0
+      },
+      "untrained": {
+        "errors": 1629,
+        "first": 406,
+        "saved": [
+          1563,
+          1035.9875,
+          2114.0125000000007
+        ],
+        "saved_first": [
+          391,
+          257.0,
+          532.0
+        ],
+        "better": 410,
+        "worse": 2,
+        "failed": 0
+      },
+      "cubic": {
+        "errors": 318,
+        "first": 82,
+        "saved": [
+          252,
+          129.0,
+          388.0
+        ],
+        "saved_first": [
+          67,
+          34.0,
+          102.0
+        ],
+        "better": 70,
+        "worse": 0,
+        "failed": 0
+      },
+      "smooth": {
+        "errors": 258,
+        "first": 64,
+        "saved": [
+          192,
+          92.0,
+          307.0
+        ],
+        "saved_first": [
+          49,
+          23.0,
+          79.0
+        ],
+        "better": 56,
+        "worse": 0,
+        "failed": 0
+      },
+      "phase": {
+        "errors": 138,
+        "first": 35,
+        "saved": [
+          72,
+          6.0,
+          143.0
+        ],
+        "saved_first": [
+          20,
+          3.0,
+          38.0
+        ],
+        "better": 40,
+        "worse": 13,
+        "failed": 0
+      },
+      "linear": {
+        "errors": 533,
+        "first": 131,
+        "saved": [
+          467,
+          260.9875,
+          683.0
+        ],
+        "saved_first": [
+          116,
+          65.0,
+          169.0
+        ],
+        "better": 123,
+        "worse": 0,
+        "failed": 0
+      },
+      "hard_min": {
+        "errors": 65,
+        "first": 15,
+        "saved": [
+          -1,
+          -4.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "failed": 0
+      }
+    },
+    "passed": true
+  },
+  "A": {
+    "released": 1728,
+    "trials": 6912,
+    "results": {
+      "original": {
+        "errors": 787,
+        "first": 207,
+        "saved": [
+          721,
+          640.9875,
+          801.0
+        ],
+        "saved_first": [
+          192,
+          168.0,
+          217.0
+        ],
+        "better": 286,
+        "worse": 12,
+        "failed": 704
+      },
+      "split": {
+        "errors": 87,
+        "first": 22,
+        "saved": [
+          21,
+          -31.0,
+          70.0
+        ],
+        "saved_first": [
+          7,
+          -6.0,
+          19.0
+        ],
+        "better": 17,
+        "worse": 12,
+        "failed": 0
+      },
+      "learned": {
+        "errors": 66,
+        "first": 15,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "failed": 0
+      },
+      "untrained": {
+        "errors": 1390,
+        "first": 348,
+        "saved": [
+          1324,
+          1147.0,
+          1536.0
+        ],
+        "saved_first": [
+          333,
+          287.0,
+          388.0
+        ],
+        "better": 343,
+        "worse": 2,
+        "failed": 0
+      },
+      "cubic": {
+        "errors": 318,
+        "first": 82,
+        "saved": [
+          252,
+          195.0,
+          306.0125000000007
+        ],
+        "saved_first": [
+          67,
+          53.0,
+          81.0
+        ],
+        "better": 70,
+        "worse": 0,
+        "failed": 0
+      },
+      "smooth": {
+        "errors": 258,
+        "first": 64,
+        "saved": [
+          192,
+          132.0,
+          256.0
+        ],
+        "saved_first": [
+          49,
+          33.0,
+          66.0
+        ],
+        "better": 56,
+        "worse": 0,
+        "failed": 0
+      },
+      "phase": {
+        "errors": 61,
+        "first": 15,
+        "saved": [
+          -5,
+          -42.0,
+          35.0
+        ],
+        "saved_first": [
+          0,
+          -10.0,
+          11.0
+        ],
+        "better": 14,
+        "worse": 13,
+        "failed": 0
+      },
+      "linear": {
+        "errors": 517,
+        "first": 127,
+        "saved": [
+          451,
+          379.9875,
+          522.0
+        ],
+        "saved_first": [
+          112,
+          95.0,
+          129.0
+        ],
+        "better": 119,
+        "worse": 0,
+        "failed": 0
+      },
+      "hard_min": {
+        "errors": 65,
+        "first": 15,
+        "saved": [
+          -1,
+          -4.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 1,
+        "failed": 0
+      }
+    },
+    "passed": false
+  },
+  "B": {
+    "released": 1728,
+    "trials": 6912,
+    "results": {
+      "original": {
+        "errors": 923,
+        "first": 234,
+        "saved": [
+          923,
+          810.0,
+          1041.0
+        ],
+        "saved_first": [
+          234,
+          202.0,
+          268.0
+        ],
+        "better": 327,
+        "worse": 0,
+        "failed": 716
+      },
+      "split": {
+        "errors": 209,
+        "first": 50,
+        "saved": [
+          209,
+          150.0,
+          266.0
+        ],
+        "saved_first": [
+          50,
+          35.0,
+          65.0
+        ],
+        "better": 58,
+        "worse": 0,
+        "failed": 0
+      },
+      "learned": {
+        "errors": 0,
+        "first": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "failed": 0
+      },
+      "untrained": {
+        "errors": 239,
+        "first": 58,
+        "saved": [
+          239,
+          159.0,
+          319.0
+        ],
+        "saved_first": [
+          58,
+          37.0,
+          78.0
+        ],
+        "better": 67,
+        "worse": 0,
+        "failed": 0
+      },
+      "cubic": {
+        "errors": 0,
+        "first": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "failed": 0
+      },
+      "smooth": {
+        "errors": 0,
+        "first": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "failed": 0
+      },
+      "phase": {
+        "errors": 77,
+        "first": 20,
+        "saved": [
+          77,
+          41.0,
+          124.0
+        ],
+        "saved_first": [
+          20,
+          10.0,
+          32.0
+        ],
+        "better": 26,
+        "worse": 0,
+        "failed": 0
+      },
+      "linear": {
+        "errors": 16,
+        "first": 4,
+        "saved": [
+          16,
+          4.0,
+          32.0
+        ],
+        "saved_first": [
+          4,
+          1.0,
+          8.0
+        ],
+        "better": 4,
+        "worse": 0,
+        "failed": 0
+      },
+      "hard_min": {
+        "errors": 0,
+        "first": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "better": 0,
+        "worse": 0,
+        "failed": 0
+      }
+    },
+    "passed": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "fitted_errors": 304,
+  "saved": [
+    238,
+    125.0,
+    352.0
+  ],
+  "recurrence": [
+    3437,
+    3,
+    0,
+    1,
+    15
+  ],
+  "reliable": {
+    "released": 877,
+    "errors": 13,
+    "fitted": 4
+  },
+  "misleading": {
+    "released": 855,
+    "errors": 17,
+    "fitted": 145
+  },
+  "transition": {
+    "released": 1724,
+    "errors": 36,
+    "fitted": 155
+  }
+}
