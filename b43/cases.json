@@ -1,0 +1,283 @@
+{
+  "original": {
+    "released": 3456,
+    "trials": 13824,
+    "errors": 66,
+    "recurrence": [
+      3437,
+      3,
+      0,
+      1,
+      15
+    ],
+    "phase": {
+      "help": 49,
+      "harm": 121
+    },
+    "split": {
+      "help": 38,
+      "harm": 268
+    }
+  },
+  "locked": {
+    "released": 3456,
+    "trials": 13824,
+    "errors": 75,
+    "recurrence": [
+      3435,
+      2,
+      1,
+      1,
+      17
+    ],
+    "phase": {
+      "help": 52,
+      "harm": 106
+    },
+    "split": {
+      "help": 45,
+      "harm": 281
+    }
+  },
+  "selected": 15,
+  "no_offset_feasible": 15,
+  "selected_counts": {
+    "original_learned": {
+      "errors": 60,
+      "all_wrong": 15,
+      "all_right": 0,
+      "same_as_original": 15
+    },
+    "original_phase": {
+      "errors": 12,
+      "all_wrong": 3,
+      "all_right": 12,
+      "same_as_original": 3
+    },
+    "original_split": {
+      "errors": 28,
+      "all_wrong": 7,
+      "all_right": 8,
+      "same_as_original": 7
+    },
+    "locked_learned": {
+      "errors": 59,
+      "all_wrong": 14,
+      "all_right": 0,
+      "same_as_original": 14
+    },
+    "locked_phase": {
+      "errors": 12,
+      "all_wrong": 3,
+      "all_right": 12,
+      "same_as_original": 3
+    },
+    "locked_split": {
+      "errors": 30,
+      "all_wrong": 6,
+      "all_right": 7,
+      "same_as_original": 6
+    },
+    "exact_learned": {
+      "errors": 60,
+      "all_wrong": 15,
+      "all_right": 0,
+      "same_as_original": 15
+    },
+    "exact_phase": {
+      "errors": 12,
+      "all_wrong": 3,
+      "all_right": 12,
+      "same_as_original": 3
+    },
+    "exact_split": {
+      "errors": 32,
+      "all_wrong": 8,
+      "all_right": 7,
+      "same_as_original": 8
+    },
+    "no_offset_learned": {
+      "errors": 0,
+      "all_wrong": 0,
+      "all_right": 15,
+      "same_as_original": 0
+    },
+    "no_offset_phase": {
+      "errors": 0,
+      "all_wrong": 0,
+      "all_right": 15,
+      "same_as_original": 0
+    },
+    "no_offset_split": {
+      "errors": 0,
+      "all_wrong": 0,
+      "all_right": 15,
+      "same_as_original": 0
+    },
+    "no_offset_locked_learned": {
+      "errors": 0,
+      "all_wrong": 0,
+      "all_right": 15,
+      "same_as_original": 0
+    },
+    "no_offset_locked_phase": {
+      "errors": 0,
+      "all_wrong": 0,
+      "all_right": 15,
+      "same_as_original": 0
+    },
+    "no_offset_locked_split": {
+      "errors": 0,
+      "all_wrong": 0,
+      "all_right": 15,
+      "same_as_original": 0
+    },
+    "exact_video_learned": {
+      "errors": 58,
+      "all_wrong": 14,
+      "all_right": 0,
+      "same_as_original": 14
+    },
+    "exact_video_phase": {
+      "errors": 13,
+      "all_wrong": 3,
+      "all_right": 11,
+      "same_as_original": 3
+    },
+    "exact_video_split": {
+      "errors": 30,
+      "all_wrong": 7,
+      "all_right": 7,
+      "same_as_original": 7
+    },
+    "exact_pilot_learned": {
+      "errors": 60,
+      "all_wrong": 15,
+      "all_right": 0,
+      "same_as_original": 15
+    },
+    "exact_pilot_phase": {
+      "errors": 12,
+      "all_wrong": 3,
+      "all_right": 12,
+      "same_as_original": 3
+    },
+    "exact_pilot_split": {
+      "errors": 28,
+      "all_wrong": 7,
+      "all_right": 8,
+      "same_as_original": 7
+    },
+    "exact_second_learned": {
+      "errors": 60,
+      "all_wrong": 15,
+      "all_right": 0,
+      "same_as_original": 15
+    },
+    "exact_second_phase": {
+      "errors": 12,
+      "all_wrong": 3,
+      "all_right": 12,
+      "same_as_original": 3
+    },
+    "exact_second_split": {
+      "errors": 28,
+      "all_wrong": 7,
+      "all_right": 8,
+      "same_as_original": 7
+    },
+    "exact_both_learned": {
+      "errors": 60,
+      "all_wrong": 15,
+      "all_right": 0,
+      "same_as_original": 15
+    },
+    "exact_both_phase": {
+      "errors": 12,
+      "all_wrong": 3,
+      "all_right": 12,
+      "same_as_original": 3
+    },
+    "exact_both_split": {
+      "errors": 28,
+      "all_wrong": 7,
+      "all_right": 8,
+      "same_as_original": 7
+    }
+  },
+  "consistent_wrong": 15,
+  "gap_min_median_max": [
+    0.018627166748046875,
+    1.2943158149719238,
+    3.249966621398926
+  ],
+  "swapped_pairs": 15,
+  "ablation": {
+    "acc_x": {
+      "exact_fixed": 0,
+      "largest_penalty": 0,
+      "mean_delta": -0.2989002764225006,
+      "locked_errors": 116
+    },
+    "acc_y": {
+      "exact_fixed": 0,
+      "largest_penalty": 0,
+      "mean_delta": 0.0,
+      "locked_errors": 84
+    },
+    "linear_x": {
+      "exact_fixed": 4,
+      "largest_penalty": 3,
+      "mean_delta": 0.767499566078186,
+      "locked_errors": 55
+    },
+    "cubic_x": {
+      "exact_fixed": 2,
+      "largest_penalty": 0,
+      "mean_delta": 0.43575331568717957,
+      "locked_errors": 64
+    },
+    "smooth_x": {
+      "exact_fixed": 1,
+      "largest_penalty": 0,
+      "mean_delta": 0.36516597867012024,
+      "locked_errors": 67
+    },
+    "lane_agreement": {
+      "exact_fixed": 0,
+      "largest_penalty": 0,
+      "mean_delta": 1.335580812230547e-31,
+      "locked_errors": 89
+    },
+    "chord_y": {
+      "exact_fixed": 0,
+      "largest_penalty": 0,
+      "mean_delta": 0.0,
+      "locked_errors": 76
+    },
+    "speed_x": {
+      "exact_fixed": 0,
+      "largest_penalty": 0,
+      "mean_delta": -0.012558956630527973,
+      "locked_errors": 73
+    },
+    "common_phase": {
+      "exact_fixed": 5,
+      "largest_penalty": 10,
+      "mean_delta": 1.1441454887390137,
+      "locked_errors": 42
+    },
+    "peak_residual": {
+      "exact_fixed": 0,
+      "largest_penalty": 2,
+      "mean_delta": 0.23491746187210083,
+      "locked_errors": 74
+    },
+    "drift_agreement": {
+      "exact_fixed": 0,
+      "largest_penalty": 0,
+      "mean_delta": -1.172554850578308,
+      "locked_errors": 164
+    }
+  }
+}
