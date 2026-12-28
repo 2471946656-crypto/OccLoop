@@ -1,0 +1,348 @@
+{
+  "cuts": {
+    "dp": 0.0987533831375913,
+    "cubic": 0.0005465016993241408,
+    "ridge": 0.00020123324854242177,
+    "blend": 0.06594958312272914,
+    "b34": 0.5618013441562653,
+    "b35": 0.39670395851135254,
+    "equal": 0.43468981981277466,
+    "trust": 0.45345064997673035,
+    "hard": 0.4704725593328476,
+    "rolling": 0.4306973069906235
+  },
+  "block": {
+    "neutral": {
+      "dp": 103,
+      "cubic": 68,
+      "ridge": 71,
+      "blend": 107,
+      "b34": 162,
+      "b35": 62,
+      "equal": 113,
+      "trust": 70,
+      "hard": 67,
+      "rolling": 69
+    },
+    "aligned": {
+      "dp": 52,
+      "cubic": 55,
+      "ridge": 54,
+      "blend": 41,
+      "b34": 20,
+      "b35": 54,
+      "equal": 16,
+      "trust": 15,
+      "hard": 22,
+      "rolling": 18
+    },
+    "decoy": {
+      "dp": 117,
+      "cubic": 66,
+      "ridge": 69,
+      "blend": 123,
+      "b34": 182,
+      "b35": 58,
+      "equal": 139,
+      "trust": 108,
+      "hard": 97,
+      "rolling": 75
+    },
+    "ordinary": {
+      "dp": 66,
+      "cubic": 138,
+      "ridge": 122,
+      "blend": 60,
+      "b34": 20,
+      "b35": 114,
+      "equal": 26,
+      "trust": 22,
+      "hard": 31,
+      "rolling": 26
+    },
+    "totals": {
+      "dp": {
+        "forced": 415,
+        "released": 1097,
+        "wrong": 352,
+        "saved": [
+          152,
+          103.0,
+          201.0
+        ],
+        "first5": 81,
+        "later": 334,
+        "post_switch": 57
+      },
+      "cubic": {
+        "forced": 386,
+        "released": 1089,
+        "wrong": 329,
+        "saved": [
+          123,
+          87.0,
+          158.0
+        ],
+        "first5": 65,
+        "later": 321,
+        "post_switch": 39
+      },
+      "ridge": {
+        "forced": 374,
+        "released": 1095,
+        "wrong": 323,
+        "saved": [
+          111,
+          84.0,
+          141.0
+        ],
+        "first5": 58,
+        "later": 316,
+        "post_switch": 35
+      },
+      "blend": {
+        "forced": 390,
+        "released": 1103,
+        "wrong": 338,
+        "saved": [
+          127,
+          86.0,
+          169.0
+        ],
+        "first5": 76,
+        "later": 314,
+        "post_switch": 49
+      },
+      "b34": {
+        "forced": 459,
+        "released": 1106,
+        "wrong": 391,
+        "saved": [
+          196,
+          158.0,
+          234.0
+        ],
+        "first5": 96,
+        "later": 363,
+        "post_switch": 68
+      },
+      "b35": {
+        "forced": 365,
+        "released": 1081,
+        "wrong": 293,
+        "saved": [
+          102,
+          78.0,
+          127.0
+        ],
+        "first5": 62,
+        "later": 303,
+        "post_switch": 37
+      },
+      "equal": {
+        "forced": 365,
+        "released": 1102,
+        "wrong": 290,
+        "saved": [
+          102,
+          80.0,
+          129.0
+        ],
+        "first5": 65,
+        "later": 300,
+        "post_switch": 46
+      },
+      "trust": {
+        "forced": 286,
+        "released": 1090,
+        "wrong": 212,
+        "saved": [
+          23,
+          5.0,
+          41.0
+        ],
+        "first5": 49,
+        "later": 237,
+        "post_switch": 32
+      },
+      "hard": {
+        "forced": 284,
+        "released": 1094,
+        "wrong": 219,
+        "saved": [
+          21,
+          2.0,
+          39.0
+        ],
+        "first5": 43,
+        "later": 241,
+        "post_switch": 29
+      },
+      "rolling": {
+        "forced": 263,
+        "released": 1122,
+        "wrong": 211,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "first5": 62,
+        "later": 201,
+        "post_switch": 46
+      }
+    }
+  },
+  "shuffled": {
+    "neutral": {
+      "dp": 103,
+      "cubic": 68,
+      "ridge": 71,
+      "blend": 107,
+      "b34": 162,
+      "b35": 62,
+      "equal": 113,
+      "trust": 70,
+      "hard": 67,
+      "rolling": 85
+    },
+    "aligned": {
+      "dp": 52,
+      "cubic": 55,
+      "ridge": 54,
+      "blend": 41,
+      "b34": 20,
+      "b35": 54,
+      "equal": 16,
+      "trust": 15,
+      "hard": 22,
+      "rolling": 33
+    },
+    "decoy": {
+      "dp": 117,
+      "cubic": 66,
+      "ridge": 69,
+      "blend": 123,
+      "b34": 182,
+      "b35": 58,
+      "equal": 139,
+      "trust": 108,
+      "hard": 97,
+      "rolling": 101
+    },
+    "ordinary": {
+      "dp": 66,
+      "cubic": 138,
+      "ridge": 122,
+      "blend": 60,
+      "b34": 20,
+      "b35": 114,
+      "equal": 26,
+      "trust": 22,
+      "hard": 31,
+      "rolling": 42
+    },
+    "totals": {
+      "dp": {
+        "forced": 415,
+        "released": 1097,
+        "wrong": 352,
+        "saved": [
+          82,
+          48.0,
+          115.0
+        ]
+      },
+      "cubic": {
+        "forced": 386,
+        "released": 1089,
+        "wrong": 329,
+        "saved": [
+          53,
+          8.0,
+          104.0
+        ]
+      },
+      "ridge": {
+        "forced": 374,
+        "released": 1095,
+        "wrong": 323,
+        "saved": [
+          41,
+          1.0,
+          85.0
+        ]
+      },
+      "blend": {
+        "forced": 390,
+        "released": 1103,
+        "wrong": 338,
+        "saved": [
+          57,
+          33.0,
+          81.0
+        ]
+      },
+      "b34": {
+        "forced": 459,
+        "released": 1106,
+        "wrong": 391,
+        "saved": [
+          126,
+          88.0,
+          163.0
+        ]
+      },
+      "b35": {
+        "forced": 365,
+        "released": 1081,
+        "wrong": 293,
+        "saved": [
+          32,
+          8.0,
+          57.0
+        ]
+      },
+      "equal": {
+        "forced": 365,
+        "released": 1102,
+        "wrong": 290,
+        "saved": [
+          32,
+          8.0,
+          56.0
+        ]
+      },
+      "trust": {
+        "forced": 286,
+        "released": 1090,
+        "wrong": 212,
+        "saved": [
+          -47,
+          -78.0,
+          -18.0
+        ]
+      },
+      "hard": {
+        "forced": 284,
+        "released": 1094,
+        "wrong": 219,
+        "saved": [
+          -49,
+          -83.0,
+          -19.0
+        ]
+      },
+      "rolling": {
+        "forced": 333,
+        "released": 1089,
+        "wrong": 265,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "1600000": {
+    "neutral": {
+      "matched": {
+        "dp": 91,
+        "cubic": 50,
+        "ridge": 52,
+        "blend": 86,
+        "b34": 138,
+        "b35": 47,
+        "equal": 109,
+        "plain": 65,
+        "trust": 63,
+        "trust37": 64,
+        "trust38": 69
+      },
+      "reliability": {
+        "n": 118,
+        "left_wins": 14,
+        "right_wins": 104,
+        "mean": 0.3652793765068054,
+        "auc": 0.7623626373626373,
+        "brier": 0.18102917075157166,
+        "hits": 89,
+        "fused_hits": 85
+      }
+    },
+    "aligned": {
+      "matched": {
+        "dp": 60,
+        "cubic": 60,
+        "ridge": 58,
+        "blend": 44,
+        "b34": 31,
+        "b35": 54,
+        "equal": 24,
+        "plain": 25,
+        "trust": 25,
+        "trust37": 24,
+        "trust38": 24
+      },
+      "reliability": {
+        "n": 76,
+        "left_wins": 50,
+        "right_wins": 26,
+        "mean": 0.7954233884811401,
+        "auc": 0.8153846153846154,
+        "brier": 0.16903096437454224,
+        "hits": 58,
+        "fused_hits": 60
+      }
+    },
+    "decoy": {
+      "matched": {
+        "dp": 95,
+        "cubic": 59,
+        "ridge": 54,
+        "blend": 96,
+        "b34": 150,
+        "b35": 54,
+        "equal": 117,
+        "plain": 90,
+        "trust": 90,
+        "trust37": 88,
+        "trust38": 93
+      },
+      "reliability": {
+        "n": 118,
+        "left_wins": 10,
+        "right_wins": 108,
+        "mean": 0.43607908487319946,
+        "auc": 0.6083333333333333,
+        "brier": 0.23737771809101105,
+        "hits": 71,
+        "fused_hits": 70
+      }
+    }
+  },
+  "1700000": {
+    "neutral": {
+      "matched": {
+        "dp": 66,
+        "cubic": 23,
+        "ridge": 24,
+        "blend": 65,
+        "b34": 111,
+        "b35": 28,
+        "equal": 71,
+        "plain": 44,
+        "trust": 48,
+        "trust37": 47,
+        "trust38": 49
+      },
+      "reliability": {
+        "n": 102,
+        "left_wins": 8,
+        "right_wins": 94,
+        "mean": 0.404678612947464,
+        "auc": 0.8497340425531915,
+        "brier": 0.14303259551525116,
+        "hits": 83,
+        "fused_hits": 74
+      }
+    },
+    "aligned": {
+      "matched": {
+        "dp": 39,
+        "cubic": 33,
+        "ridge": 36,
+        "blend": 34,
+        "b34": 4,
+        "b35": 31,
+        "equal": 4,
+        "plain": 5,
+        "trust": 5,
+        "trust37": 5,
+        "trust38": 5
+      },
+      "reliability": {
+        "n": 54,
+        "left_wins": 42,
+        "right_wins": 12,
+        "mean": 0.8701590299606323,
+        "auc": 0.6607142857142857,
+        "brier": 0.17302455008029938,
+        "hits": 43,
+        "fused_hits": 43
+      }
+    },
+    "decoy": {
+      "matched": {
+        "dp": 74,
+        "cubic": 35,
+        "ridge": 38,
+        "blend": 76,
+        "b34": 141,
+        "b35": 34,
+        "equal": 103,
+        "plain": 85,
+        "trust": 85,
+        "trust37": 83,
+        "trust38": 92
+      },
+      "reliability": {
+        "n": 121,
+        "left_wins": 6,
+        "right_wins": 115,
+        "mean": 0.4664553999900818,
+        "auc": 0.5942028985507246,
+        "brier": 0.2999081313610077,
+        "hits": 72,
+        "fused_hits": 62
+      }
+    }
+  },
+  "1800000": {
+    "ordinary": {
+      "matched": {
+        "dp": 161,
+        "cubic": 274,
+        "ridge": 264,
+        "blend": 145,
+        "b34": 36,
+        "b35": 250,
+        "equal": 50,
+        "plain": 76,
+        "trust": 70,
+        "trust37": 69,
+        "trust38": 58
+      },
+      "reliability": {
+        "n": 270,
+        "left_wins": 255,
+        "right_wins": 15,
+        "mean": 0.7192969918251038,
+        "auc": 0.6449673202614379,
+        "brier": 0.20120152831077576,
+        "hits": 186,
+        "fused_hits": 206
+      }
+    }
+  }
+}
