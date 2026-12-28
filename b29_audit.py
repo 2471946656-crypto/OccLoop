@@ -6,9 +6,9 @@ import numpy as np
 ROOT = Path('b29')
 
 
-def audit():
+def audit(splits=(310000,311000,312000),extra=()):
     rows = np.concatenate([np.genfromtxt(ROOT/f'{s}.csv',names=True,delimiter=',',dtype=None,encoding='utf8')
-                           for s in (310000,311000,312000)])
+                           for s in splits])
     def view(k):
         v = rows[rows['method']==k]
         g = np.stack([v[f'g{i}'] for i in range(4)])
@@ -16,7 +16,7 @@ def audit():
         return v,g!=v['truth'],accept
     x,old,a = view('base')
     result = {}
-    for k in ('auto','exact','raw','b28auto','b28'):
+    for k in ('auto','exact','raw','b28auto','b28')+extra:
         v,new,b = view(k)
         for name in ('scene','seed','source','truth','fixed'):
             np.testing.assert_array_equal(v[name],x[name])

@@ -32,9 +32,9 @@ def design(x):
     return np.column_stack([np.ones(len(x)),x])
 
 
-def fit(x,y):
+def fit(x,y,scale=1):
     z = design(x)
-    ridge = np.diag([0,.25,.25])
+    ridge = scale*np.diag([0,.25,.25])
     return np.linalg.solve(z.T@z+ridge,z.T@y+ridge[:,1:])
 
 
@@ -84,8 +84,14 @@ def policy(d,seed,cfg):
     src,other,prior,sel,veto = scheduled(d,seed,28,conf)
     np.testing.assert_array_equal(a,src)
     old = adjust(prior,conf['28']['coef'])
-    return a,dict(base=(b,p,c,np.zeros_like(auto)),b28=(other,prior,old,sel),b28auto=(other,prior,old,veto),
+    plans = dict(base=(b,p,c,np.zeros_like(auto)),b28=(other,prior,old,sel),b28auto=(other,prior,old,veto),
                   exact=(b,p,c,slots),raw=(b,p,c,raw),auto=(b,p,c,auto))
+
+
+    if 'shared' in cfg:
+        shared = adjust(p,cfg['shared'])
+        plans['shared'] = (b,p,shared,slots&(shared[:,0]>0)&(shared[:,1]>=0))
+    return a,plans
 
 
 def stats(blocks):
@@ -139,7 +145,7 @@ def run(s,cfg):
     return result
 
 
-def summarize(results):
+def summarize(results,method="auto",name="summary.json"):
     ix = np.random.default_rng(29).integers(N//B,size=(3,10000,N//B))
     draws,means = {},{}
     for k in results[0]:
@@ -148,14 +154,17 @@ def summarize(results):
         draws[k] = sum(a[b].sum(1) for a,b in zip(blocks,ix))
         draws[k][:,:6] /= 3*N
     intervals = {}
-    for a,b in [('base','auto'),('base','exact'),('b28','exact'),('b28auto','auto'),('raw','auto')]:
+    pairs = [('base','auto'),('base','exact'),('b28','exact'),('b28auto','auto'),('raw','auto')]
+    if method!='auto':
+        pairs.extend([('base',method),('auto',method)])
+    for a,b in pairs:
         delta = draws[a]-draws[b]
         intervals[a+'-minus-'+b] = {k:[means[a][k]-means[b][k],*np.percentile(delta[:,j],[1.25,98.75]).tolist()]
                                      for j,k in enumerate(FIELDS[:9])}
-    primary = intervals['base-minus-auto']
+    primary = intervals['base-minus-'+method]
     passed = all(primary[k][1]>0 for k in ('wrong','fixed')) and all(primary[k][0]>=0 for k in ('persistent','dynamic'))
     report = dict(metrics=means,intervals=intervals,passed=passed)
-    (ROOT/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
+    (ROOT/name).write_text(json.dumps(report,indent=2)+'\n')
     print(passed,primary['wrong'],primary['fixed'])
 
 
