@@ -12,7 +12,7 @@ def build(job):
     inv = np.linalg.inv(h)
     rows = []
     for seed in range(base+120*j, base+120*j+120):
-        shift = base == 430000 or (base == 410000 and seed % 2 == 1)
+        shift = base in (430000,450000) or (base == 410000 and seed % 2 == 1)
         p, labels, _ = sample(seed, 0, shift)
         label = labels[0]
         perm = PERM[label]
