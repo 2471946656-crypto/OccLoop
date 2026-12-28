@@ -1,6 +1,6 @@
 # B44.3 · 以可核查的物理分数限制学习改判
 
-[预设方案](../plan3.md) · [测试前冻结说明](freeze.md) · [结果与局限](report.md) · [全部指标](results.json) · [逐次记录](jobs.csv) · [逐流错数](streams.csv) · [候选分数和决策](policy.npz) · [同像素反例](twins/README.md)
+[预设方案](../plan3.md) · [测试前冻结说明](freeze.md) · [结果与局限](report.md) · [全部指标](results.json) · [逐次记录](jobs.csv) · [逐流错数](streams.csv) · [候选分数和决策](policy.npz) · [同像素反例](twins/README.md) · [让行耦合干预](intervention/README.md)
 
 ## 计算初判与备选
 
