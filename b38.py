@@ -15,7 +15,7 @@ def initial(j):
     return z,t,p
 
 
-def witness(obs,j,degraded):
+def witness(obs,j,degraded,drop=False):
     z,t,p = obs
     with np.load(ROOT/f'extra{j}.npz') as f:
         delayed,tail = f['audit'],f['after']
@@ -26,9 +26,14 @@ def witness(obs,j,degraded):
     tail += sigma*rng.normal(size=tail.shape)+drift
     projected = z[:,None,None,-1]+(FUTURE-1.6)[None,:,None,None,None]*10*(z[:,None,None,-1]-z[:,None,None,-2])
     future_rms = np.sqrt(((tail-projected)**2).mean((1,2,3,4)))
+    ticks = np.tile(ODD,(len(z),1))
+    if drop:
+        lost = np.random.default_rng(73000000+j).integers(4,size=len(z))
+        keep = np.arange(4)!=lost[:,None]
+        delayed = delayed[keep].reshape(len(z),3,2,3,2)
+        ticks = ticks[keep].reshape(len(z),3)
     stereo_rms = np.sqrt(((delayed[:,:,0]-delayed[:,:,1])**2).mean((1,2,3)))
     assert np.isfinite(delayed).all()
-    ticks = np.tile(ODD,(len(z),1))
     avg = delayed.mean(2)
     scores = np.stack([smooth(z,ticks,v) for v in (avg,delayed[:,:,0],delayed[:,:,1])],1)
     best = scores.argmin(2)
@@ -40,7 +45,7 @@ def witness(obs,j,degraded):
     idx = all_t.argsort(1)
     all_p = np.take_along_axis(np.concatenate([p,avg],1),idx[:,:,None,None],axis=1)
     joint = smooth(z,np.sort(all_t,axis=1),all_p)
-    return dict(odd=best[:,0],seven=joint.argmin(1),margin=margin,views=views,future=future,
+    return dict(audit_ticks=ticks,odd=best[:,0],seven=joint.argmin(1),margin=margin,views=views,future=future,
                 stereo_rms=stereo_rms,future_rms=future_rms,scores=scores,all_cost=joint,
                 delayed=delayed,tail=tail)
 
