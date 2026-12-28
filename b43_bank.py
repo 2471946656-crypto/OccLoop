@@ -105,7 +105,7 @@ if __name__=='__main__':
         sys.exit()
     test = '--test' in sys.argv
     if '--extra' in sys.argv:
-        with np.load(ROOT/('follow_design.npz' if j>=88 else 'design.npz')) as f:
+        with np.load(ROOT/'design.npz') as f:
             hom = f['hom']
         seeds,masks = map(np.stack,zip(*(design(j) for j in range(88))))
         np.savez_compressed(ROOT/'design.npz',seed=seeds,common=masks,hom=hom)

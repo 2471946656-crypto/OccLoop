@@ -1,0 +1,58 @@
+{
+  "all": {
+    "errors": 564,
+    "available_correct": 411,
+    "all_candidates_wrong": 153,
+    "fitted_dp_could_fix": 31,
+    "persistent_all_wrong": 35,
+    "wrong_every_draw_despite_alternative_each_time": 75,
+    "linear_selector": 703,
+    "saved": [
+      139,
+      61.0,
+      218.0
+    ]
+  },
+  "cycloid": {
+    "errors": 54,
+    "available_correct": 54,
+    "all_candidates_wrong": 0,
+    "fitted_dp_could_fix": 0,
+    "persistent_all_wrong": 0,
+    "wrong_every_draw_despite_alternative_each_time": 11,
+    "linear_selector": 87,
+    "saved": [
+      33,
+      6.0,
+      67.0
+    ]
+  },
+  "slow": {
+    "errors": 326,
+    "available_correct": 208,
+    "all_candidates_wrong": 118,
+    "fitted_dp_could_fix": 5,
+    "persistent_all_wrong": 27,
+    "wrong_every_draw_despite_alternative_each_time": 35,
+    "linear_selector": 425,
+    "saved": [
+      99,
+      58.0,
+      138.0
+    ]
+  },
+  "mix": {
+    "errors": 184,
+    "available_correct": 149,
+    "all_candidates_wrong": 35,
+    "fitted_dp_could_fix": 26,
+    "persistent_all_wrong": 8,
+    "wrong_every_draw_despite_alternative_each_time": 29,
+    "linear_selector": 191,
+    "saved": [
+      7,
+      -34.0,
+      50.0
+    ]
+  }
+}
