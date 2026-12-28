@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.14 · 曝光时间方向与遮挡身份恢复](b45/arrow/README.md) · 2,304 次镜像判定中，固定强化动态规划，只学习转向测量，错误从 111 次降至 20 次。再学习路径排序错 40 次。渐变曝光未胜过平均采光时刻相同的错时矩形曝光。[逐帧演示](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/arrow/evidence.html) · [双相机数据](b45/arrow/bank) · [CPU 复核包](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/arrow/OccLoop-B45.14-CPU.zip) · [查新](b45/arrow/prior.md)
+
 [B45.13 · 不可互穿、运动方向和转向限制](b45/turns/README.md) · 正常工况唯一判定率由 78.43% 升至 85.79%。学习型评分器错 3 次，强化动态规划错 9 次，未通过主检验。[急反向追加验证](b45/turns/guard/README.md)中，允许一次反向的动态规划把错误从 187 次降至 31 次，极端边界却多错 40 次。[相同画面、相反身份的反例](b45/turns/twins.md) · [双相机数据](b45/turns/guard/bank) · [免训练检查接口](b4513_predict.py)
 
 [B45.12 · 带定位误差的遮挡恢复](b45/lenses/README.md) · 1,728 次主判定中，联合检查比逐对检查多确定 9 次身份，三帧检查也能解决这 9 次。与删帧二阶动态规划搭配后仍错 188 次。把入口前四帧纳入位置约束后，全部 643 次歧义仍有两种可行身份。[判据与反例](b45/lenses/proof.md) · [双相机数据](b45/lenses/bank) · [逐条复算](b45/lenses/audit.md)

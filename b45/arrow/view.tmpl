@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OccLoop B45.14 · 曝光内的方向信息</title>
+<style>
+:root{color-scheme:light;--ink:#102c3a;--teal:#006b63;--dim:#455f6b;--cool:#176098;--warm:#ae4819}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f1f5f5;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1170px;padding:clamp(14px,3vw,36px);margin:auto}
+header,.row,.buttons{display:flex;flex-wrap:wrap;gap:7px;align-items:center}header,.row{justify-content:space-between}
+h1{font-size:clamp(24px,3.4vw,36px);line-height:1.25;margin:9px 0}h2{font-size:19px;line-height:1.4;margin:0}
+p{margin:.5em 0;color:var(--dim)}b{font-weight:650}header b,section>small{color:var(--teal);font-weight:700}
+section{margin-top:15px;padding:19px 22px;background:white;border:1px solid #dce5e7;border-radius:14px}
+button{cursor:pointer;color:var(--ink);font:inherit;font-size:14px;border:1px solid transparent;background:#e9f0f2;border-radius:7px;padding:6px 13px}
+button:hover{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);color:white}
+button:focus-visible{outline:3px solid #e89337;outline-offset:1px}
+#time{display:grid;grid-template-columns:repeat(9,1fr);margin:14px 0}
+#time button{padding:4px;font-variant-numeric:tabular-nums}
+#time small{display:block;font-size:12px}
+#compare{display:grid;grid-template-columns:1fr 1fr 1fr 1.3fr;gap:14px;align-items:start}
+figure{margin:0}figcaption{font-size:14px;margin-bottom:6px;font-weight:650}
+canvas{display:block;image-rendering:pixelated;background:#000;width:100%;border-radius:8px;aspect-ratio:1}
+.legend{font-size:13px;margin:.5em 0}.cool{color:var(--cool)}.warm{color:var(--warm)}
+#curve{width:100%;display:block;margin-top:9px}#dose{font-size:14px}#explain{font-size:14px}
+#out{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;font-size:14px}
+th,td{padding:6px 14px 6px 0;border-bottom:1px solid #e0eaeb}
+th{color:var(--dim);font-weight:500}td small{color:var(--teal);margin-left:3px}td.bad,td.bad small{color:#a03e18}
+footer{padding:12px 0;font-size:13px;color:var(--dim)}
+@media(max-width:820px){#compare{grid-template-columns:1fr 1fr}#time{grid-template-columns:repeat(3,1fr)}#time small{display:inline;margin-left:7px}
+section{padding:14px}.buttons{gap:4px}.row{gap:10px}button{font-size:13px;padding:5px 8px}table{white-space:normal;font-size:13px}th,td{padding-right:3px}th{font-size:12px}th span{display:block}th:first-child{min-width:30px}th:nth-child(2){min-width:35px}}
+</style>
+<main>
+<header><b>OCCLOOP　/　B45.14　 ·　双相机实验</b><div class="buttons" id="family" aria-label="示例"></div></header>
+<h1>同一组工件，谁换了位置？</h1>
+<p>两条真实轨迹共有相同的入口，各有一次补拍被替换，正确的出口身份相反。切换曝光方案，检查相机能否把它们区分开。</p>
+<section>
+<div class="row"><div class="buttons" id="arms" aria-label="曝光方式"></div><div class="buttons" id="camera" aria-label="摄像机"></div></div>
+<div class="buttons" id="time" aria-label="观测时刻"></div>
+<div id="compare">
+<figure><figcaption>轨迹 A 的观测</figcaption><canvas width="32" height="32" id="a"></canvas><p class="legend" id="rateA"></p></figure>
+<figure><figcaption>轨迹 B 的观测</figcaption><canvas width="32" height="32" id="b"></canvas><p class="legend" id="rateB"></p></figure>
+<figure><figcaption>逐像素灰度差</figcaption><canvas width="32" height="32" id="gap"></canvas><p class="legend" id="count" aria-live="polite"></p></figure>
+<div>
+<b>一次曝光内的透过率</b>
+<svg viewBox="0 0 296 131" id="curve" role="img" aria-label="九个采样点上两相机的时间权重"></svg>
+<div class="legend"><b class="cool">相机 1</b>　<b class="warm">相机 2</b>　等总透过率</div>
+<p id="dose"></p><p id="explain"></p>
+</div></div>
+<div class="legend" id="readout"></div>
+</section>
+<section>
+<div id="out"><h2>用完整九个时刻判断出口身份</h2><small>原序或交换 · 每条轨迹单独推断</small></div>
+<p id="example"></p>
+<table><thead><tr><th>轨迹</th><th>真值</th><th>传统方向<span> + DP</span></th><th>学习方向<span> + DP</span></th><th>学习方向<span> + 学习排序</span></th></tr></thead><tbody id="table"></tbody></table>
+<p id="note"></p>
+</section>
+<footer>以上为事后选取的教学样例。主表另含 1,152 个独立镜像组，每个镜像组有两条轨迹。入口前四次记录、入口和出口均无替换。模拟工件没有人工标记。所有图像来自公开实验档案，本页可离线使用。</footer>
+</main>
+<script>
+"use strict";
+const data=@@MEASURED@@;
+const elem=id=>document.getElementById(id);
+const state={family:0,arms:1,camera:0,time:6};
+const labels={family:["T · 恢复成功","Q · 排序失败"],arms:["同时居中","反向渐变","错时矩形"],camera:["相机 1","相机 2"],time:["历史","历史","历史","历史","入口","补拍 1","补拍 2","补拍 3","出口"]};
+for(const [key,options] of Object.entries(labels)) {
+ options.forEach((text,i)=>{
+   const btn=document.createElement("button");
+   btn.textContent=text;
+   if(key==="time"){const el=document.createElement("small");el.textContent=data.times[i]+" s";btn.append(el)}
+   btn.onclick=()=>{state[key]=i;refresh()};
+   elem(key).append(btn);
+ });
+}
+for(const d of Object.values(data.cases)) for(const c of d.cameras) c.raw=Uint8Array.from(atob(c.values),x=>x.charCodeAt(0));
+function draw(id,v,amp){
+ const ctx=elem(id).getContext("2d"), im=ctx.createImageData(32,32);
+ v.forEach((p,i)=>{const q=p*amp;im.data.set([q,q,q,255],4*i)});ctx.putImageData(im,0,0);
+}
+function plot(s,arm){
+ let output="";
+ for(let y of [12,56,100])output+='<path d="M32 '+y+' H285" stroke="#d3dde0"/>';
+ for(let j of [0,1]){
+   const color=j?"#ae4819":"#176098";
+   data.shutter[arm].forEach((w,i)=>{
+      const n=(s>0)!==Boolean(j)?i:8-i;
+      output+='<rect x="'+(35+n*28+10*j)+'" y="'+(100-w*88)+'" width="9" height="'+w*88+'" fill="'+color+'"/>';
+   });
+ }
+ elem("curve").innerHTML=output+'<g font-size="12" fill="#455f6b"><text x="2" y="16">100%</text><text x="9" y="60">50%</text><text x="15" y="104">0</text><text x="35" y="123">早</text><text x="143" y="123">中心</text><text x="267" y="123">晚</text></g>';
+}
+function label(k){return k?"交换":"原序"}
+function refresh(){
+ for(const [key,i] of Object.entries(state)) Array.from(elem(key).children).forEach((b,n)=>b.setAttribute("aria-pressed",String(n===i)));
+ const {family:f,arms:a,camera:c,time:t}=state,d=data.cases[f?"Q":"T"],v=d.cameras[c],r=d.records[a];
+ function frame(w){let i=((a*2+w)*9+t)*1024;return v.raw.subarray(i,i+1024)}
+ const x=frame(0),y=frame(1),diff=x.map((v,i)=>Math.abs(v-y[i]));
+ draw("a",x,1);draw("b",y,1);draw("gap",diff,8);
+ elem("count").textContent=diff.filter(p=>p).length+" 个像素不同，最大差 "+Math.max(...diff);
+ elem("readout").textContent="两幅图截取相同的 32 × 32 像素区域，左上角为 ("+v.x+", "+v.y+")，区域外全黑。差值图取绝对值并放大 8 倍，数字使用原始灰度。";
+ for(const [w,id] of ["rateA","rateB"].entries())elem(id).textContent=a?"估计角速度 "+r[w].inference.direction_rad_s[t].toFixed(2)+" rad/s":"方向估计已关闭";
+ plot(d.cmd[t],a);
+ elem("dose").textContent="窗口跨度 "+(d.span[t]*1000).toFixed(1)+" 毫秒，平均采光时刻相差 "+(d.span[t]*(a?375:0)).toFixed(1)+" 毫秒。";
+ elem("explain").textContent=["两台相机对称曝光。时间反转后，每次积分的结果都相同。","一台相机偏早，另一台偏晚。每张图仍然只读出一次。","每路只在六个时点透光，平均采光时刻与渐变方案一致。"][a];
+ elem("example").textContent=f?"Q 组第 50 个样本，曝光时间更短，成像噪声也更强。":"T 组第 1 个样本。两条轨迹的出口次序相反。";
+ elem("table").innerHTML=r.map((row,i)=>{
+    let html="<tr><td>"+(i?"B":"A")+"</td><td>"+label(row.truth)+"</td>";
+    for(const key of ["classical_direction","fitted_dp","learned"]){
+       const prediction=row.inference.benchmark[key].exit_to_entry[0],bad=prediction!==row.truth;
+       html+='<td class="'+(bad?"bad":"")+'">'+label(prediction)+" <small>"+(bad?"错":"对")+"</small></td>";
+    }
+    return html+"</tr>";
+ }).join("");
+ elem("note").textContent=["相同画面只能给出相同判断，每种方法都会在两条轨迹中错一条。","物理筛选仍保留两个出口。即使猜对也不能声称身份已唯一确定。","即使两个方案的结果相同，也不能据此认定所有情况下等效。"][a];
+}
+refresh();
+</script></html>
