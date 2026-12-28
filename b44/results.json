@@ -1,0 +1,4240 @@
+{
+  "methods": [
+    "b42",
+    "base",
+    "phase",
+    "linear",
+    "cubic",
+    "smooth",
+    "tuned",
+    "bounded",
+    "dp",
+    "fitted",
+    "b432",
+    "geogrid",
+    "anisodp",
+    "vote",
+    "borda",
+    "direct",
+    "b44",
+    "masked",
+    "unrestricted",
+    "eight",
+    "eight_direct",
+    "flat",
+    "flat_direct",
+    "linear_rank",
+    "linear_rank_direct",
+    "method"
+  ],
+  "all": {
+    "released": 5760,
+    "trials": 23040,
+    "results": {
+      "b42": {
+        "errors": 5801,
+        "all_errors": 6418,
+        "first": 1450,
+        "persistent": 1425,
+        "same_wrong": 1416,
+        "missing": 0,
+        "rescued": 1487,
+        "harmed": 323,
+        "better_scenes": 426,
+        "worse_scenes": 97,
+        "saved": [
+          1164,
+          969.0,
+          1351.0
+        ],
+        "saved_first": [
+          302,
+          253.0,
+          348.0
+        ],
+        "saved_persistent": [
+          310,
+          258.0,
+          359.0
+        ]
+      },
+      "base": {
+        "errors": 8339,
+        "all_errors": 9260,
+        "first": 2090,
+        "persistent": 2032,
+        "same_wrong": 1925,
+        "missing": 0,
+        "rescued": 4760,
+        "harmed": 1058,
+        "better_scenes": 1259,
+        "worse_scenes": 299,
+        "saved": [
+          3702,
+          3470.0,
+          3942.0
+        ],
+        "saved_first": [
+          942,
+          880.0,
+          1004.0
+        ],
+        "saved_persistent": [
+          917,
+          855.0,
+          981.0
+        ]
+      },
+      "phase": {
+        "errors": 6852,
+        "all_errors": 7620,
+        "first": 1715,
+        "persistent": 1655,
+        "same_wrong": 1596,
+        "missing": 0,
+        "rescued": 3517,
+        "harmed": 1302,
+        "better_scenes": 949,
+        "worse_scenes": 364,
+        "saved": [
+          2215,
+          1978.0,
+          2464.0125000000007
+        ],
+        "saved_first": [
+          567,
+          504.0,
+          631.0125000000007
+        ],
+        "saved_persistent": [
+          540,
+          475.0,
+          606.0
+        ]
+      },
+      "linear": {
+        "errors": 6381,
+        "all_errors": 7118,
+        "first": 1598,
+        "persistent": 1564,
+        "same_wrong": 1549,
+        "missing": 0,
+        "rescued": 2222,
+        "harmed": 478,
+        "better_scenes": 602,
+        "worse_scenes": 150,
+        "saved": [
+          1744,
+          1517.0,
+          1975.0
+        ],
+        "saved_first": [
+          450,
+          393.0,
+          507.0
+        ],
+        "saved_persistent": [
+          449,
+          394.0,
+          506.0
+        ]
+      },
+      "cubic": {
+        "errors": 6441,
+        "all_errors": 7174,
+        "first": 1613,
+        "persistent": 1574,
+        "same_wrong": 1548,
+        "missing": 0,
+        "rescued": 2088,
+        "harmed": 284,
+        "better_scenes": 573,
+        "worse_scenes": 94,
+        "saved": [
+          1804,
+          1580.0,
+          2021.0
+        ],
+        "saved_first": [
+          465,
+          409.0,
+          518.0
+        ],
+        "saved_persistent": [
+          459,
+          400.0,
+          515.0
+        ]
+      },
+      "smooth": {
+        "errors": 6884,
+        "all_errors": 7627,
+        "first": 1718,
+        "persistent": 1681,
+        "same_wrong": 1659,
+        "missing": 0,
+        "rescued": 2477,
+        "harmed": 230,
+        "better_scenes": 685,
+        "worse_scenes": 74,
+        "saved": [
+          2247,
+          2043.9875,
+          2450.0
+        ],
+        "saved_first": [
+          570,
+          517.0,
+          623.0
+        ],
+        "saved_persistent": [
+          566,
+          513.0,
+          619.0
+        ]
+      },
+      "tuned": {
+        "errors": 7476,
+        "all_errors": 8299,
+        "first": 1874,
+        "persistent": 1826,
+        "same_wrong": 1797,
+        "missing": 0,
+        "rescued": 3556,
+        "harmed": 717,
+        "better_scenes": 947,
+        "worse_scenes": 211,
+        "saved": [
+          2839,
+          2570.0,
+          3121.0
+        ],
+        "saved_first": [
+          726,
+          658.9875,
+          795.0
+        ],
+        "saved_persistent": [
+          711,
+          641.0,
+          782.0
+        ]
+      },
+      "bounded": {
+        "errors": 6904,
+        "all_errors": 7648,
+        "first": 1727,
+        "persistent": 1683,
+        "same_wrong": 1671,
+        "missing": 0,
+        "rescued": 2830,
+        "harmed": 563,
+        "better_scenes": 765,
+        "worse_scenes": 164,
+        "saved": [
+          2267,
+          2015.0,
+          2506.0
+        ],
+        "saved_first": [
+          579,
+          515.0,
+          641.0
+        ],
+        "saved_persistent": [
+          568,
+          504.0,
+          629.0
+        ]
+      },
+      "dp": {
+        "errors": 6313,
+        "all_errors": 6970,
+        "first": 1581,
+        "persistent": 1521,
+        "same_wrong": 1487,
+        "missing": 0,
+        "rescued": 2738,
+        "harmed": 1062,
+        "better_scenes": 753,
+        "worse_scenes": 294,
+        "saved": [
+          1676,
+          1420.0,
+          1925.0
+        ],
+        "saved_first": [
+          433,
+          366.0,
+          498.0
+        ],
+        "saved_persistent": [
+          406,
+          346.0,
+          464.0
+        ]
+      },
+      "fitted": {
+        "errors": 6371,
+        "all_errors": 7026,
+        "first": 1599,
+        "persistent": 1534,
+        "same_wrong": 1511,
+        "missing": 0,
+        "rescued": 2754,
+        "harmed": 1020,
+        "better_scenes": 755,
+        "worse_scenes": 284,
+        "saved": [
+          1734,
+          1475.0,
+          1998.0
+        ],
+        "saved_first": [
+          451,
+          382.0,
+          521.0
+        ],
+        "saved_persistent": [
+          419,
+          355.0,
+          481.0125000000007
+        ]
+      },
+      "b432": {
+        "errors": 5748,
+        "all_errors": 6384,
+        "first": 1437,
+        "persistent": 1375,
+        "same_wrong": 1329,
+        "missing": 0,
+        "rescued": 1321,
+        "harmed": 210,
+        "better_scenes": 402,
+        "worse_scenes": 73,
+        "saved": [
+          1111,
+          924.9875,
+          1302.0
+        ],
+        "saved_first": [
+          289,
+          243.0,
+          338.0
+        ],
+        "saved_persistent": [
+          260,
+          214.0,
+          308.0125000000007
+        ]
+      },
+      "geogrid": {
+        "errors": 6130,
+        "all_errors": 6804,
+        "first": 1529,
+        "persistent": 1510,
+        "same_wrong": 1498,
+        "missing": 0,
+        "rescued": 1671,
+        "harmed": 178,
+        "better_scenes": 465,
+        "worse_scenes": 64,
+        "saved": [
+          1493,
+          1309.0,
+          1676.0125000000007
+        ],
+        "saved_first": [
+          381,
+          336.0,
+          426.0
+        ],
+        "saved_persistent": [
+          395,
+          348.0,
+          441.0
+        ]
+      },
+      "anisodp": {
+        "errors": 6350,
+        "all_errors": 6999,
+        "first": 1589,
+        "persistent": 1533,
+        "same_wrong": 1502,
+        "missing": 0,
+        "rescued": 2741,
+        "harmed": 1028,
+        "better_scenes": 753,
+        "worse_scenes": 290,
+        "saved": [
+          1713,
+          1445.9875,
+          1975.0125000000007
+        ],
+        "saved_first": [
+          441,
+          373.0,
+          508.0
+        ],
+        "saved_persistent": [
+          418,
+          352.0,
+          481.0125000000007
+        ]
+      },
+      "vote": {
+        "errors": 6405,
+        "all_errors": 7091,
+        "first": 1598,
+        "persistent": 1538,
+        "same_wrong": 1501,
+        "missing": 0,
+        "rescued": 2330,
+        "harmed": 562,
+        "better_scenes": 664,
+        "worse_scenes": 162,
+        "saved": [
+          1768,
+          1516.0,
+          2019.0
+        ],
+        "saved_first": [
+          450,
+          387.0,
+          513.0
+        ],
+        "saved_persistent": [
+          423,
+          364.0,
+          482.0
+        ]
+      },
+      "borda": {
+        "errors": 6132,
+        "all_errors": 6792,
+        "first": 1526,
+        "persistent": 1471,
+        "same_wrong": 1444,
+        "missing": 0,
+        "rescued": 2025,
+        "harmed": 530,
+        "better_scenes": 581,
+        "worse_scenes": 160,
+        "saved": [
+          1495,
+          1247.0,
+          1736.0
+        ],
+        "saved_first": [
+          378,
+          315.0,
+          439.0
+        ],
+        "saved_persistent": [
+          356,
+          294.0,
+          416.0125000000007
+        ]
+      },
+      "direct": {
+        "errors": 4555,
+        "all_errors": 5065,
+        "first": 1137,
+        "persistent": 1098,
+        "same_wrong": 1081,
+        "missing": 0,
+        "rescued": 81,
+        "harmed": 163,
+        "better_scenes": 39,
+        "worse_scenes": 79,
+        "saved": [
+          -82,
+          -147.0,
+          -20.0
+        ],
+        "saved_first": [
+          -11,
+          -32.0,
+          9.0
+        ],
+        "saved_persistent": [
+          -17,
+          -37.0,
+          3.0
+        ]
+      },
+      "b44": {
+        "errors": 4637,
+        "all_errors": 5157,
+        "first": 1148,
+        "persistent": 1115,
+        "same_wrong": 1090,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "better_scenes": 0,
+        "worse_scenes": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "masked": {
+        "errors": 4751,
+        "all_errors": 5281,
+        "first": 1178,
+        "persistent": 1146,
+        "same_wrong": 1119,
+        "missing": 0,
+        "rescued": 115,
+        "harmed": 1,
+        "better_scenes": 36,
+        "worse_scenes": 1,
+        "saved": [
+          114,
+          79.0,
+          152.0
+        ],
+        "saved_first": [
+          30,
+          21.0,
+          40.0
+        ],
+        "saved_persistent": [
+          31,
+          22.0,
+          41.0
+        ]
+      },
+      "unrestricted": {
+        "errors": 4340,
+        "all_errors": 4839,
+        "first": 1086,
+        "persistent": 1047,
+        "same_wrong": 1032,
+        "missing": 0,
+        "rescued": 98,
+        "harmed": 395,
+        "better_scenes": 45,
+        "worse_scenes": 151,
+        "saved": [
+          -297,
+          -387.0,
+          -209.98749999999927
+        ],
+        "saved_first": [
+          -62,
+          -91.0,
+          -33.0
+        ],
+        "saved_persistent": [
+          -68,
+          -96.0,
+          -41.0
+        ]
+      },
+      "eight": {
+        "errors": 5030,
+        "all_errors": 5585,
+        "first": 1253,
+        "persistent": 1202,
+        "same_wrong": 1176,
+        "missing": 0,
+        "rescued": 633,
+        "harmed": 240,
+        "better_scenes": 212,
+        "worse_scenes": 90,
+        "saved": [
+          393,
+          270.0,
+          512.0
+        ],
+        "saved_first": [
+          105,
+          73.0,
+          137.0
+        ],
+        "saved_persistent": [
+          87,
+          57.0,
+          116.01250000000073
+        ]
+      },
+      "eight_direct": {
+        "errors": 4793,
+        "all_errors": 5337,
+        "first": 1196,
+        "persistent": 1145,
+        "same_wrong": 1126,
+        "missing": 0,
+        "rescued": 537,
+        "harmed": 381,
+        "better_scenes": 180,
+        "worse_scenes": 127,
+        "saved": [
+          156,
+          13.987500000000011,
+          290.0
+        ],
+        "saved_first": [
+          48,
+          9.0,
+          86.0
+        ],
+        "saved_persistent": [
+          30,
+          -4.0,
+          62.0
+        ]
+      },
+      "flat": {
+        "errors": 4784,
+        "all_errors": 5323,
+        "first": 1192,
+        "persistent": 1147,
+        "same_wrong": 1116,
+        "missing": 0,
+        "rescued": 430,
+        "harmed": 283,
+        "better_scenes": 146,
+        "worse_scenes": 110,
+        "saved": [
+          147,
+          35.0,
+          251.0
+        ],
+        "saved_first": [
+          44,
+          13.0,
+          75.0
+        ],
+        "saved_persistent": [
+          32,
+          3.0,
+          59.0
+        ]
+      },
+      "flat_direct": {
+        "errors": 4780,
+        "all_errors": 5319,
+        "first": 1193,
+        "persistent": 1144,
+        "same_wrong": 1111,
+        "missing": 0,
+        "rescued": 447,
+        "harmed": 304,
+        "better_scenes": 149,
+        "worse_scenes": 114,
+        "saved": [
+          143,
+          35.0,
+          246.0
+        ],
+        "saved_first": [
+          45,
+          14.0,
+          74.0
+        ],
+        "saved_persistent": [
+          29,
+          1.0,
+          56.0
+        ]
+      },
+      "linear_rank": {
+        "errors": 5316,
+        "all_errors": 5918,
+        "first": 1328,
+        "persistent": 1286,
+        "same_wrong": 1265,
+        "missing": 0,
+        "rescued": 900,
+        "harmed": 221,
+        "better_scenes": 275,
+        "worse_scenes": 75,
+        "saved": [
+          679,
+          525.0,
+          832.0125000000007
+        ],
+        "saved_first": [
+          180,
+          140.0,
+          220.0
+        ],
+        "saved_persistent": [
+          171,
+          131.0,
+          212.0
+        ]
+      },
+      "linear_rank_direct": {
+        "errors": 5303,
+        "all_errors": 5908,
+        "first": 1324,
+        "persistent": 1277,
+        "same_wrong": 1254,
+        "missing": 0,
+        "rescued": 890,
+        "harmed": 224,
+        "better_scenes": 273,
+        "worse_scenes": 75,
+        "saved": [
+          666,
+          513.0,
+          816.0
+        ],
+        "saved_first": [
+          176,
+          137.0,
+          213.0
+        ],
+        "saved_persistent": [
+          162,
+          121.0,
+          204.0
+        ]
+      },
+      "method": {
+        "errors": 5168,
+        "all_errors": 5741,
+        "first": 1294,
+        "persistent": 1218,
+        "same_wrong": 1156,
+        "missing": 0,
+        "rescued": 948,
+        "harmed": 417,
+        "better_scenes": 307,
+        "worse_scenes": 148,
+        "saved": [
+          531,
+          362.0,
+          694.0
+        ],
+        "saved_first": [
+          146,
+          103.0,
+          189.0
+        ],
+        "saved_persistent": [
+          103,
+          60.0,
+          146.0
+        ]
+      }
+    },
+    "passed": true,
+    "extra_passed": true,
+    "risk": {
+      "current": {
+        "n": 23040,
+        "events": 4637,
+        "expected": 2038.0247738317412,
+        "auc": 0.7650139109277584,
+        "brier": 0.14440518273326725,
+        "bins": [
+          [
+            0,
+            10658,
+            24.14749324165909,
+            862
+          ],
+          [
+            0.01,
+            4532,
+            112.30236757733631,
+            705
+          ],
+          [
+            0.05,
+            1979,
+            142.99675408000502,
+            439
+          ],
+          [
+            0.1,
+            2856,
+            467.9263391855302,
+            887
+          ],
+          [
+            0.25,
+            2300,
+            823.9228630918549,
+            1160
+          ],
+          [
+            0.5,
+            543,
+            312.56385501496175,
+            418
+          ],
+          [
+            0.75,
+            172,
+            154.16510164039371,
+            166
+          ]
+        ]
+      },
+      "initial": {
+        "n": 23040,
+        "events": 5748,
+        "expected": 3133.37304335161,
+        "auc": 0.8276414944678582,
+        "brier": 0.13842090836613166,
+        "bins": [
+          [
+            0,
+            10615,
+            23.899397820450794,
+            858
+          ],
+          [
+            0.01,
+            4340,
+            106.77164586655371,
+            674
+          ],
+          [
+            0.05,
+            1765,
+            126.816903538159,
+            403
+          ],
+          [
+            0.1,
+            2251,
+            363.54928987434135,
+            764
+          ],
+          [
+            0.25,
+            1614,
+            583.5647103117169,
+            926
+          ],
+          [
+            0.5,
+            1032,
+            639.6538869263372,
+            798
+          ],
+          [
+            0.75,
+            1423,
+            1289.1172090140508,
+            1325
+          ]
+        ]
+      },
+      "recurrent_ranking_auc": 0.7523328079862486
+    },
+    "correction": {
+      "opportunities": 2138,
+      "changed": 1803,
+      "rescued": 1321,
+      "harmed": 210,
+      "wrong_to_wrong": 272,
+      "expected_net": 1095.3482695198688,
+      "actual_net": 1111,
+      "random_matched_net": 1023.4692212822442,
+      "direct_recoverable": 1484,
+      "old_oracle_errors": 2678,
+      "new_oracle_errors": 2414,
+      "all_ten_wrong_every_time": 564,
+      "correct_available_every_time": 482,
+      "changed_to_dp_only": 116,
+      "dp_only_help": 115,
+      "dp_only_harm": 1,
+      "persistent_cleared": 313,
+      "persistent_created": 53
+    },
+    "mechanisms": {
+      "eight": true,
+      "masked": true,
+      "method": true,
+      "flat": true,
+      "direct": false
+    }
+  },
+  "ramp": {
+    "released": 1440,
+    "trials": 5760,
+    "results": {
+      "b42": {
+        "errors": 116,
+        "all_errors": 128,
+        "first": 30,
+        "persistent": 28,
+        "same_wrong": 28,
+        "missing": 0,
+        "rescued": 96,
+        "harmed": 12,
+        "better_scenes": 25,
+        "worse_scenes": 5,
+        "saved": [
+          84,
+          44.0,
+          124.0
+        ],
+        "saved_first": [
+          22,
+          11.0,
+          32.0
+        ],
+        "saved_persistent": [
+          22,
+          12.0,
+          32.0
+        ]
+      },
+      "base": {
+        "errors": 8,
+        "all_errors": 10,
+        "first": 2,
+        "persistent": 2,
+        "same_wrong": 2,
+        "missing": 0,
+        "rescued": 8,
+        "harmed": 32,
+        "better_scenes": 2,
+        "worse_scenes": 11,
+        "saved": [
+          -24,
+          -51.0,
+          1.0
+        ],
+        "saved_first": [
+          -6,
+          -13.0,
+          0.0
+        ],
+        "saved_persistent": [
+          -4,
+          -11.0,
+          3.0
+        ]
+      },
+      "phase": {
+        "errors": 83,
+        "all_errors": 88,
+        "first": 20,
+        "persistent": 19,
+        "same_wrong": 19,
+        "missing": 0,
+        "rescued": 74,
+        "harmed": 23,
+        "better_scenes": 22,
+        "worse_scenes": 8,
+        "saved": [
+          51,
+          8.0,
+          93.0
+        ],
+        "saved_first": [
+          12,
+          2.0,
+          23.0
+        ],
+        "saved_persistent": [
+          13,
+          2.0,
+          24.0
+        ]
+      },
+      "linear": {
+        "errors": 459,
+        "all_errors": 497,
+        "first": 114,
+        "persistent": 108,
+        "same_wrong": 107,
+        "missing": 0,
+        "rescued": 429,
+        "harmed": 2,
+        "better_scenes": 116,
+        "worse_scenes": 1,
+        "saved": [
+          427,
+          353.0,
+          501.0
+        ],
+        "saved_first": [
+          106,
+          87.0,
+          125.0
+        ],
+        "saved_persistent": [
+          102,
+          81.0,
+          123.0
+        ]
+      },
+      "cubic": {
+        "errors": 380,
+        "all_errors": 408,
+        "first": 94,
+        "persistent": 90,
+        "same_wrong": 90,
+        "missing": 0,
+        "rescued": 349,
+        "harmed": 1,
+        "better_scenes": 93,
+        "worse_scenes": 1,
+        "saved": [
+          348,
+          281.0,
+          417.0
+        ],
+        "saved_first": [
+          86,
+          68.0,
+          103.0
+        ],
+        "saved_persistent": [
+          84,
+          66.0,
+          103.0
+        ]
+      },
+      "smooth": {
+        "errors": 339,
+        "all_errors": 361,
+        "first": 85,
+        "persistent": 80,
+        "same_wrong": 80,
+        "missing": 0,
+        "rescued": 307,
+        "harmed": 0,
+        "better_scenes": 82,
+        "worse_scenes": 0,
+        "saved": [
+          307,
+          257.0,
+          356.0
+        ],
+        "saved_first": [
+          77,
+          64.0,
+          89.0
+        ],
+        "saved_persistent": [
+          74,
+          59.0,
+          88.0
+        ]
+      },
+      "tuned": {
+        "errors": 4,
+        "all_errors": 4,
+        "first": 1,
+        "persistent": 1,
+        "same_wrong": 1,
+        "missing": 0,
+        "rescued": 4,
+        "harmed": 32,
+        "better_scenes": 1,
+        "worse_scenes": 11,
+        "saved": [
+          -28,
+          -54.0,
+          -3.0
+        ],
+        "saved_first": [
+          -7,
+          -14.0,
+          -1.0
+        ],
+        "saved_persistent": [
+          -5,
+          -12.0,
+          1.0
+        ]
+      },
+      "bounded": {
+        "errors": 4,
+        "all_errors": 4,
+        "first": 1,
+        "persistent": 1,
+        "same_wrong": 1,
+        "missing": 0,
+        "rescued": 4,
+        "harmed": 32,
+        "better_scenes": 1,
+        "worse_scenes": 11,
+        "saved": [
+          -28,
+          -54.0,
+          -3.0
+        ],
+        "saved_first": [
+          -7,
+          -14.0,
+          -1.0
+        ],
+        "saved_persistent": [
+          -5,
+          -12.0,
+          1.0
+        ]
+      },
+      "dp": {
+        "errors": 17,
+        "all_errors": 17,
+        "first": 3,
+        "persistent": 3,
+        "same_wrong": 3,
+        "missing": 0,
+        "rescued": 7,
+        "harmed": 22,
+        "better_scenes": 2,
+        "worse_scenes": 9,
+        "saved": [
+          -15,
+          -40.0,
+          8.0
+        ],
+        "saved_first": [
+          -5,
+          -11.0,
+          1.0
+        ],
+        "saved_persistent": [
+          -3,
+          -9.0,
+          2.0
+        ]
+      },
+      "fitted": {
+        "errors": 10,
+        "all_errors": 10,
+        "first": 2,
+        "persistent": 2,
+        "same_wrong": 2,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 22,
+        "better_scenes": 0,
+        "worse_scenes": 9,
+        "saved": [
+          -22,
+          -44.0,
+          -5.0
+        ],
+        "saved_first": [
+          -6,
+          -12.0,
+          -1.0
+        ],
+        "saved_persistent": [
+          -4,
+          -10.0,
+          0.0
+        ]
+      },
+      "b432": {
+        "errors": 96,
+        "all_errors": 97,
+        "first": 23,
+        "persistent": 20,
+        "same_wrong": 20,
+        "missing": 0,
+        "rescued": 71,
+        "harmed": 7,
+        "better_scenes": 23,
+        "worse_scenes": 3,
+        "saved": [
+          64,
+          33.0,
+          95.0
+        ],
+        "saved_first": [
+          15,
+          7.0,
+          23.0
+        ],
+        "saved_persistent": [
+          14,
+          5.0,
+          23.0
+        ]
+      },
+      "geogrid": {
+        "errors": 195,
+        "all_errors": 215,
+        "first": 49,
+        "persistent": 47,
+        "same_wrong": 47,
+        "missing": 0,
+        "rescued": 171,
+        "harmed": 8,
+        "better_scenes": 46,
+        "worse_scenes": 3,
+        "saved": [
+          163,
+          118.0,
+          208.01250000000073
+        ],
+        "saved_first": [
+          41,
+          28.0,
+          53.0
+        ],
+        "saved_persistent": [
+          41,
+          29.0,
+          53.01250000000073
+        ]
+      },
+      "anisodp": {
+        "errors": 11,
+        "all_errors": 11,
+        "first": 2,
+        "persistent": 2,
+        "same_wrong": 2,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 21,
+        "better_scenes": 0,
+        "worse_scenes": 9,
+        "saved": [
+          -21,
+          -43.0,
+          -5.0
+        ],
+        "saved_first": [
+          -6,
+          -12.0,
+          -1.0
+        ],
+        "saved_persistent": [
+          -4,
+          -10.0,
+          0.0
+        ]
+      },
+      "vote": {
+        "errors": 54,
+        "all_errors": 54,
+        "first": 12,
+        "persistent": 12,
+        "same_wrong": 12,
+        "missing": 0,
+        "rescued": 37,
+        "harmed": 15,
+        "better_scenes": 11,
+        "worse_scenes": 7,
+        "saved": [
+          22,
+          -9.0,
+          56.0
+        ],
+        "saved_first": [
+          4,
+          -4.0,
+          12.0
+        ],
+        "saved_persistent": [
+          6,
+          -2.0,
+          15.0
+        ]
+      },
+      "borda": {
+        "errors": 54,
+        "all_errors": 54,
+        "first": 12,
+        "persistent": 12,
+        "same_wrong": 12,
+        "missing": 0,
+        "rescued": 37,
+        "harmed": 15,
+        "better_scenes": 11,
+        "worse_scenes": 7,
+        "saved": [
+          22,
+          -9.0,
+          56.0
+        ],
+        "saved_first": [
+          4,
+          -4.0,
+          12.0
+        ],
+        "saved_persistent": [
+          6,
+          -2.0,
+          15.0
+        ]
+      },
+      "direct": {
+        "errors": 27,
+        "all_errors": 27,
+        "first": 7,
+        "persistent": 6,
+        "same_wrong": 6,
+        "missing": 0,
+        "rescued": 2,
+        "harmed": 7,
+        "better_scenes": 1,
+        "worse_scenes": 4,
+        "saved": [
+          -5,
+          -17.0,
+          4.0
+        ],
+        "saved_first": [
+          -1,
+          -5.0,
+          3.0
+        ],
+        "saved_persistent": [
+          0,
+          -3.0,
+          3.0
+        ]
+      },
+      "b44": {
+        "errors": 32,
+        "all_errors": 32,
+        "first": 8,
+        "persistent": 6,
+        "same_wrong": 6,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "better_scenes": 0,
+        "worse_scenes": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "masked": {
+        "errors": 36,
+        "all_errors": 36,
+        "first": 9,
+        "persistent": 7,
+        "same_wrong": 7,
+        "missing": 0,
+        "rescued": 4,
+        "harmed": 0,
+        "better_scenes": 1,
+        "worse_scenes": 0,
+        "saved": [
+          4,
+          0.0,
+          16.0
+        ],
+        "saved_first": [
+          1,
+          0.0,
+          4.0
+        ],
+        "saved_persistent": [
+          1,
+          0.0,
+          4.0
+        ]
+      },
+      "unrestricted": {
+        "errors": 28,
+        "all_errors": 28,
+        "first": 8,
+        "persistent": 6,
+        "same_wrong": 6,
+        "missing": 0,
+        "rescued": 3,
+        "harmed": 7,
+        "better_scenes": 2,
+        "worse_scenes": 4,
+        "saved": [
+          -4,
+          -16.0,
+          6.0
+        ],
+        "saved_first": [
+          0,
+          -4.0,
+          4.0
+        ],
+        "saved_persistent": [
+          0,
+          -3.0,
+          3.0
+        ]
+      },
+      "eight": {
+        "errors": 73,
+        "all_errors": 73,
+        "first": 16,
+        "persistent": 15,
+        "same_wrong": 15,
+        "missing": 0,
+        "rescued": 51,
+        "harmed": 10,
+        "better_scenes": 15,
+        "worse_scenes": 5,
+        "saved": [
+          41,
+          13.0,
+          71.0
+        ],
+        "saved_first": [
+          8,
+          1.0,
+          16.0
+        ],
+        "saved_persistent": [
+          9,
+          2.0,
+          17.0
+        ]
+      },
+      "eight_direct": {
+        "errors": 54,
+        "all_errors": 54,
+        "first": 13,
+        "persistent": 10,
+        "same_wrong": 10,
+        "missing": 0,
+        "rescued": 35,
+        "harmed": 13,
+        "better_scenes": 11,
+        "worse_scenes": 5,
+        "saved": [
+          22,
+          -5.0,
+          51.0
+        ],
+        "saved_first": [
+          5,
+          -2.0,
+          12.0
+        ],
+        "saved_persistent": [
+          4,
+          -2.0,
+          11.0
+        ]
+      },
+      "flat": {
+        "errors": 22,
+        "all_errors": 22,
+        "first": 5,
+        "persistent": 3,
+        "same_wrong": 3,
+        "missing": 0,
+        "rescued": 11,
+        "harmed": 21,
+        "better_scenes": 4,
+        "worse_scenes": 9,
+        "saved": [
+          -10,
+          -26.0,
+          5.0
+        ],
+        "saved_first": [
+          -3,
+          -9.0,
+          3.0
+        ],
+        "saved_persistent": [
+          -3,
+          -7.0,
+          0.0
+        ]
+      },
+      "flat_direct": {
+        "errors": 20,
+        "all_errors": 20,
+        "first": 5,
+        "persistent": 3,
+        "same_wrong": 3,
+        "missing": 0,
+        "rescued": 9,
+        "harmed": 21,
+        "better_scenes": 3,
+        "worse_scenes": 9,
+        "saved": [
+          -12,
+          -29.0,
+          4.0
+        ],
+        "saved_first": [
+          -3,
+          -9.0,
+          3.0
+        ],
+        "saved_persistent": [
+          -3,
+          -7.0,
+          0.0
+        ]
+      },
+      "linear_rank": {
+        "errors": 92,
+        "all_errors": 104,
+        "first": 21,
+        "persistent": 20,
+        "same_wrong": 20,
+        "missing": 0,
+        "rescued": 66,
+        "harmed": 6,
+        "better_scenes": 19,
+        "worse_scenes": 4,
+        "saved": [
+          60,
+          30.0,
+          90.0
+        ],
+        "saved_first": [
+          13,
+          4.0,
+          21.0
+        ],
+        "saved_persistent": [
+          14,
+          6.0,
+          22.0
+        ]
+      },
+      "linear_rank_direct": {
+        "errors": 90,
+        "all_errors": 102,
+        "first": 20,
+        "persistent": 19,
+        "same_wrong": 19,
+        "missing": 0,
+        "rescued": 64,
+        "harmed": 6,
+        "better_scenes": 21,
+        "worse_scenes": 4,
+        "saved": [
+          58,
+          30.0,
+          86.0
+        ],
+        "saved_first": [
+          12,
+          4.0,
+          20.0
+        ],
+        "saved_persistent": [
+          13,
+          6.0,
+          20.0
+        ]
+      },
+      "method": {
+        "errors": 24,
+        "all_errors": 24,
+        "first": 6,
+        "persistent": 5,
+        "same_wrong": 5,
+        "missing": 0,
+        "rescued": 9,
+        "harmed": 17,
+        "better_scenes": 3,
+        "worse_scenes": 8,
+        "saved": [
+          -8,
+          -28.0,
+          12.0
+        ],
+        "saved_first": [
+          -2,
+          -8.0,
+          3.0
+        ],
+        "saved_persistent": [
+          -1,
+          -6.0,
+          4.0
+        ]
+      }
+    },
+    "passed": false,
+    "extra_passed": false,
+    "risk": {
+      "current": {
+        "n": 5760,
+        "events": 32,
+        "expected": 126.12614905384861,
+        "auc": 0.9977195356145251,
+        "brier": 0.004623933812602161,
+        "bins": [
+          [
+            0,
+            3900,
+            9.014182986809134,
+            0
+          ],
+          [
+            0.01,
+            1288,
+            29.522505098897653,
+            0
+          ],
+          [
+            0.05,
+            298,
+            20.669961239219322,
+            0
+          ],
+          [
+            0.1,
+            165,
+            25.312270857572457,
+            0
+          ],
+          [
+            0.25,
+            99,
+            36.04935942208071,
+            25
+          ],
+          [
+            0.5,
+            10,
+            5.5578694492693295,
+            7
+          ],
+          [
+            0.75,
+            0,
+            0.0,
+            0
+          ]
+        ]
+      },
+      "initial": {
+        "n": 5760,
+        "events": 96,
+        "expected": 167.5174525136066,
+        "auc": 0.9992441295903954,
+        "brier": 0.004592999729207994,
+        "bins": [
+          [
+            0,
+            3900,
+            9.014182986809134,
+            0
+          ],
+          [
+            0.01,
+            1276,
+            29.156538659337603,
+            0
+          ],
+          [
+            0.05,
+            289,
+            19.974440549547403,
+            0
+          ],
+          [
+            0.1,
+            150,
+            22.671716462242873,
+            0
+          ],
+          [
+            0.25,
+            57,
+            21.27120452046091,
+            18
+          ],
+          [
+            0.5,
+            52,
+            33.025962838704984,
+            42
+          ],
+          [
+            0.75,
+            36,
+            32.403406496503706,
+            36
+          ]
+        ]
+      },
+      "recurrent_ranking_auc": 0.9970943747094374
+    },
+    "correction": {
+      "opportunities": 87,
+      "changed": 78,
+      "rescued": 71,
+      "harmed": 7,
+      "wrong_to_wrong": 0,
+      "expected_net": 41.39130345975802,
+      "actual_net": 64,
+      "random_matched_net": 62.66666666666667,
+      "direct_recoverable": 78,
+      "old_oracle_errors": 4,
+      "new_oracle_errors": 0,
+      "all_ten_wrong_every_time": 0,
+      "correct_available_every_time": 6,
+      "changed_to_dp_only": 4,
+      "dp_only_help": 4,
+      "dp_only_harm": 0,
+      "persistent_cleared": 16,
+      "persistent_created": 2
+    },
+    "mechanisms": {
+      "eight": true,
+      "masked": false,
+      "method": false,
+      "flat": false,
+      "direct": false
+    }
+  },
+  "dwell": {
+    "released": 1440,
+    "trials": 5760,
+    "results": {
+      "b42": {
+        "errors": 1612,
+        "all_errors": 1800,
+        "first": 403,
+        "persistent": 387,
+        "same_wrong": 385,
+        "missing": 0,
+        "rescued": 642,
+        "harmed": 75,
+        "better_scenes": 189,
+        "worse_scenes": 23,
+        "saved": [
+          567,
+          458.0,
+          676.0
+        ],
+        "saved_first": [
+          146,
+          120.0,
+          173.0
+        ],
+        "saved_persistent": [
+          145,
+          117.0,
+          174.0
+        ]
+      },
+      "base": {
+        "errors": 4516,
+        "all_errors": 5027,
+        "first": 1129,
+        "persistent": 1118,
+        "same_wrong": 1029,
+        "missing": 0,
+        "rescued": 3499,
+        "harmed": 28,
+        "better_scenes": 905,
+        "worse_scenes": 7,
+        "saved": [
+          3471,
+          3330.0,
+          3630.0
+        ],
+        "saved_first": [
+          872,
+          834.0,
+          914.0
+        ],
+        "saved_persistent": [
+          876,
+          838.0,
+          918.0
+        ]
+      },
+      "phase": {
+        "errors": 3229,
+        "all_errors": 3614,
+        "first": 809,
+        "persistent": 789,
+        "same_wrong": 744,
+        "missing": 0,
+        "rescued": 2304,
+        "harmed": 120,
+        "better_scenes": 613,
+        "worse_scenes": 33,
+        "saved": [
+          2184,
+          2053.0,
+          2317.0
+        ],
+        "saved_first": [
+          552,
+          515.0,
+          589.0
+        ],
+        "saved_persistent": [
+          547,
+          508.0,
+          586.0
+        ]
+      },
+      "linear": {
+        "errors": 1229,
+        "all_errors": 1377,
+        "first": 308,
+        "persistent": 295,
+        "same_wrong": 289,
+        "missing": 0,
+        "rescued": 454,
+        "harmed": 270,
+        "better_scenes": 124,
+        "worse_scenes": 86,
+        "saved": [
+          184,
+          76.0,
+          278.0
+        ],
+        "saved_first": [
+          51,
+          24.0,
+          78.0
+        ],
+        "saved_persistent": [
+          53,
+          30.0,
+          74.0
+        ]
+      },
+      "cubic": {
+        "errors": 1307,
+        "all_errors": 1460,
+        "first": 327,
+        "persistent": 316,
+        "same_wrong": 306,
+        "missing": 0,
+        "rescued": 455,
+        "harmed": 193,
+        "better_scenes": 129,
+        "worse_scenes": 62,
+        "saved": [
+          262,
+          156.0,
+          366.0
+        ],
+        "saved_first": [
+          70,
+          43.0,
+          98.0
+        ],
+        "saved_persistent": [
+          74,
+          46.0,
+          100.0
+        ]
+      },
+      "smooth": {
+        "errors": 1669,
+        "all_errors": 1864,
+        "first": 415,
+        "persistent": 397,
+        "same_wrong": 390,
+        "missing": 0,
+        "rescued": 755,
+        "harmed": 131,
+        "better_scenes": 219,
+        "worse_scenes": 42,
+        "saved": [
+          624,
+          540.0,
+          728.0
+        ],
+        "saved_first": [
+          158,
+          135.0,
+          188.0
+        ],
+        "saved_persistent": [
+          155,
+          132.0,
+          181.0
+        ]
+      },
+      "tuned": {
+        "errors": 3180,
+        "all_errors": 3539,
+        "first": 791,
+        "persistent": 780,
+        "same_wrong": 759,
+        "missing": 0,
+        "rescued": 2295,
+        "harmed": 160,
+        "better_scenes": 600,
+        "worse_scenes": 47,
+        "saved": [
+          2135,
+          1941.0,
+          2328.0
+        ],
+        "saved_first": [
+          534,
+          486.0,
+          584.0
+        ],
+        "saved_persistent": [
+          538,
+          486.0,
+          589.0
+        ]
+      },
+      "bounded": {
+        "errors": 2799,
+        "all_errors": 3109,
+        "first": 695,
+        "persistent": 682,
+        "same_wrong": 674,
+        "missing": 0,
+        "rescued": 1855,
+        "harmed": 101,
+        "better_scenes": 491,
+        "worse_scenes": 29,
+        "saved": [
+          1754,
+          1561.0,
+          1930.0
+        ],
+        "saved_first": [
+          438,
+          389.0,
+          484.0
+        ],
+        "saved_persistent": [
+          440,
+          392.0,
+          486.0
+        ]
+      },
+      "dp": {
+        "errors": 3141,
+        "all_errors": 3482,
+        "first": 790,
+        "persistent": 755,
+        "same_wrong": 721,
+        "missing": 0,
+        "rescued": 2161,
+        "harmed": 65,
+        "better_scenes": 586,
+        "worse_scenes": 17,
+        "saved": [
+          2096,
+          1918.0,
+          2258.0
+        ],
+        "saved_first": [
+          533,
+          484.0,
+          578.0
+        ],
+        "saved_persistent": [
+          513,
+          470.0,
+          552.0
+        ]
+      },
+      "fitted": {
+        "errors": 3175,
+        "all_errors": 3522,
+        "first": 798,
+        "persistent": 765,
+        "same_wrong": 742,
+        "missing": 0,
+        "rescued": 2194,
+        "harmed": 64,
+        "better_scenes": 594,
+        "worse_scenes": 16,
+        "saved": [
+          2130,
+          1949.0,
+          2303.0125000000007
+        ],
+        "saved_first": [
+          541,
+          491.0,
+          593.0
+        ],
+        "saved_persistent": [
+          523,
+          476.0,
+          567.0
+        ]
+      },
+      "b432": {
+        "errors": 1372,
+        "all_errors": 1533,
+        "first": 341,
+        "persistent": 307,
+        "same_wrong": 287,
+        "missing": 0,
+        "rescued": 407,
+        "harmed": 80,
+        "better_scenes": 138,
+        "worse_scenes": 30,
+        "saved": [
+          327,
+          225.0,
+          444.0
+        ],
+        "saved_first": [
+          84,
+          60.0,
+          114.0
+        ],
+        "saved_persistent": [
+          65,
+          40.0,
+          95.0
+        ]
+      },
+      "geogrid": {
+        "errors": 1328,
+        "all_errors": 1485,
+        "first": 330,
+        "persistent": 320,
+        "same_wrong": 315,
+        "missing": 0,
+        "rescued": 370,
+        "harmed": 87,
+        "better_scenes": 113,
+        "worse_scenes": 30,
+        "saved": [
+          283,
+          200.9875,
+          365.0
+        ],
+        "saved_first": [
+          73,
+          53.0,
+          93.0
+        ],
+        "saved_persistent": [
+          78,
+          57.0,
+          99.0
+        ]
+      },
+      "anisodp": {
+        "errors": 3155,
+        "all_errors": 3491,
+        "first": 789,
+        "persistent": 762,
+        "same_wrong": 731,
+        "missing": 0,
+        "rescued": 2180,
+        "harmed": 70,
+        "better_scenes": 587,
+        "worse_scenes": 19,
+        "saved": [
+          2110,
+          1920.0,
+          2283.0
+        ],
+        "saved_first": [
+          532,
+          482.0,
+          581.0
+        ],
+        "saved_persistent": [
+          520,
+          471.0,
+          563.0
+        ]
+      },
+      "vote": {
+        "errors": 2455,
+        "all_errors": 2736,
+        "first": 608,
+        "persistent": 578,
+        "same_wrong": 551,
+        "missing": 0,
+        "rescued": 1522,
+        "harmed": 112,
+        "better_scenes": 427,
+        "worse_scenes": 31,
+        "saved": [
+          1410,
+          1243.0,
+          1585.0
+        ],
+        "saved_first": [
+          351,
+          309.0,
+          394.0125000000007
+        ],
+        "saved_persistent": [
+          336,
+          294.0,
+          378.0
+        ]
+      },
+      "borda": {
+        "errors": 2199,
+        "all_errors": 2443,
+        "first": 547,
+        "persistent": 513,
+        "same_wrong": 496,
+        "missing": 0,
+        "rescued": 1246,
+        "harmed": 92,
+        "better_scenes": 355,
+        "worse_scenes": 33,
+        "saved": [
+          1154,
+          994.0,
+          1315.0
+        ],
+        "saved_first": [
+          290,
+          248.0,
+          334.0
+        ],
+        "saved_persistent": [
+          271,
+          231.0,
+          311.0
+        ]
+      },
+      "direct": {
+        "errors": 1033,
+        "all_errors": 1163,
+        "first": 256,
+        "persistent": 242,
+        "same_wrong": 236,
+        "missing": 0,
+        "rescued": 30,
+        "harmed": 42,
+        "better_scenes": 15,
+        "worse_scenes": 21,
+        "saved": [
+          -12,
+          -46.0,
+          16.0
+        ],
+        "saved_first": [
+          -1,
+          -15.0,
+          11.0
+        ],
+        "saved_persistent": [
+          0,
+          -8.0,
+          7.0
+        ]
+      },
+      "b44": {
+        "errors": 1045,
+        "all_errors": 1180,
+        "first": 257,
+        "persistent": 242,
+        "same_wrong": 231,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "better_scenes": 0,
+        "worse_scenes": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "masked": {
+        "errors": 1044,
+        "all_errors": 1179,
+        "first": 257,
+        "persistent": 242,
+        "same_wrong": 231,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 1,
+        "better_scenes": 0,
+        "worse_scenes": 1,
+        "saved": [
+          -1,
+          -4.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "unrestricted": {
+        "errors": 903,
+        "all_errors": 1024,
+        "first": 225,
+        "persistent": 210,
+        "same_wrong": 208,
+        "missing": 0,
+        "rescued": 30,
+        "harmed": 172,
+        "better_scenes": 15,
+        "worse_scenes": 62,
+        "saved": [
+          -142,
+          -209.0,
+          -87.0
+        ],
+        "saved_first": [
+          -32,
+          -52.0,
+          -13.0
+        ],
+        "saved_persistent": [
+          -32,
+          -50.0,
+          -16.0
+        ]
+      },
+      "eight": {
+        "errors": 1072,
+        "all_errors": 1200,
+        "first": 267,
+        "persistent": 243,
+        "same_wrong": 236,
+        "missing": 0,
+        "rescued": 120,
+        "harmed": 93,
+        "better_scenes": 50,
+        "worse_scenes": 39,
+        "saved": [
+          27,
+          -27.0,
+          78.0
+        ],
+        "saved_first": [
+          10,
+          -4.0,
+          23.0
+        ],
+        "saved_persistent": [
+          1,
+          -13.0,
+          14.0
+        ]
+      },
+      "eight_direct": {
+        "errors": 1049,
+        "all_errors": 1180,
+        "first": 258,
+        "persistent": 241,
+        "same_wrong": 235,
+        "missing": 0,
+        "rescued": 145,
+        "harmed": 141,
+        "better_scenes": 54,
+        "worse_scenes": 48,
+        "saved": [
+          4,
+          -59.0,
+          65.0
+        ],
+        "saved_first": [
+          1,
+          -18.0,
+          19.0
+        ],
+        "saved_persistent": [
+          -1,
+          -17.0,
+          14.0
+        ]
+      },
+      "flat": {
+        "errors": 1134,
+        "all_errors": 1273,
+        "first": 281,
+        "persistent": 264,
+        "same_wrong": 255,
+        "missing": 0,
+        "rescued": 167,
+        "harmed": 78,
+        "better_scenes": 60,
+        "worse_scenes": 33,
+        "saved": [
+          89,
+          47.0,
+          145.0
+        ],
+        "saved_first": [
+          24,
+          10.0,
+          40.0
+        ],
+        "saved_persistent": [
+          22,
+          8.0,
+          36.0
+        ]
+      },
+      "flat_direct": {
+        "errors": 1148,
+        "all_errors": 1291,
+        "first": 285,
+        "persistent": 267,
+        "same_wrong": 258,
+        "missing": 0,
+        "rescued": 181,
+        "harmed": 78,
+        "better_scenes": 64,
+        "worse_scenes": 31,
+        "saved": [
+          103,
+          61.0,
+          158.0
+        ],
+        "saved_first": [
+          28,
+          14.0,
+          43.0
+        ],
+        "saved_persistent": [
+          25,
+          11.0,
+          39.0
+        ]
+      },
+      "linear_rank": {
+        "errors": 1212,
+        "all_errors": 1361,
+        "first": 302,
+        "persistent": 283,
+        "same_wrong": 275,
+        "missing": 0,
+        "rescued": 237,
+        "harmed": 70,
+        "better_scenes": 80,
+        "worse_scenes": 24,
+        "saved": [
+          167,
+          84.0,
+          261.0
+        ],
+        "saved_first": [
+          45,
+          21.0,
+          71.0
+        ],
+        "saved_persistent": [
+          41,
+          19.0,
+          65.0
+        ]
+      },
+      "linear_rank_direct": {
+        "errors": 1214,
+        "all_errors": 1365,
+        "first": 301,
+        "persistent": 280,
+        "same_wrong": 270,
+        "missing": 0,
+        "rescued": 241,
+        "harmed": 72,
+        "better_scenes": 79,
+        "worse_scenes": 25,
+        "saved": [
+          169,
+          84.0,
+          259.0
+        ],
+        "saved_first": [
+          44,
+          22.0,
+          66.0
+        ],
+        "saved_persistent": [
+          38,
+          16.0,
+          62.0
+        ]
+      },
+      "method": {
+        "errors": 1265,
+        "all_errors": 1421,
+        "first": 317,
+        "persistent": 287,
+        "same_wrong": 258,
+        "missing": 0,
+        "rescued": 349,
+        "harmed": 129,
+        "better_scenes": 117,
+        "worse_scenes": 48,
+        "saved": [
+          220,
+          134.0,
+          311.0
+        ],
+        "saved_first": [
+          60,
+          37.0,
+          85.0
+        ],
+        "saved_persistent": [
+          45,
+          23.0,
+          69.0
+        ]
+      }
+    },
+    "passed": true,
+    "extra_passed": true,
+    "risk": {
+      "current": {
+        "n": 5760,
+        "events": 1045,
+        "expected": 660.6449566452508,
+        "auc": 0.8266294580565943,
+        "brier": 0.11602196818883234,
+        "bins": [
+          [
+            0,
+            2245,
+            4.891945596190191,
+            63
+          ],
+          [
+            0.01,
+            1030,
+            26.888130168666244,
+            129
+          ],
+          [
+            0.05,
+            602,
+            43.3118115889052,
+            119
+          ],
+          [
+            0.1,
+            895,
+            147.3428406799189,
+            202
+          ],
+          [
+            0.25,
+            740,
+            262.44767488633664,
+            332
+          ],
+          [
+            0.5,
+            156,
+            90.95118832625602,
+            108
+          ],
+          [
+            0.75,
+            92,
+            84.81136539897756,
+            92
+          ]
+        ]
+      },
+      "initial": {
+        "n": 5760,
+        "events": 1372,
+        "expected": 1035.1747103760483,
+        "auc": 0.8826303050195206,
+        "brier": 0.10990184644700605,
+        "bins": [
+          [
+            0,
+            2209,
+            4.6909657354065715,
+            63
+          ],
+          [
+            0.01,
+            942,
+            24.55383647334185,
+            112
+          ],
+          [
+            0.05,
+            533,
+            38.083132887290816,
+            105
+          ],
+          [
+            0.1,
+            738,
+            120.92802261997775,
+            184
+          ],
+          [
+            0.25,
+            550,
+            196.68729029027463,
+            246
+          ],
+          [
+            0.5,
+            265,
+            165.95366125219266,
+            172
+          ],
+          [
+            0.75,
+            523,
+            484.27780111756397,
+            490
+          ]
+        ]
+      },
+      "recurrent_ranking_auc": 0.80980143957159
+    },
+    "correction": {
+      "opportunities": 678,
+      "changed": 565,
+      "rescued": 407,
+      "harmed": 80,
+      "wrong_to_wrong": 78,
+      "expected_net": 374.52975373079755,
+      "actual_net": 327,
+      "random_matched_net": 289.00832219141046,
+      "direct_recoverable": 449,
+      "old_oracle_errors": 584,
+      "new_oracle_errors": 584,
+      "all_ten_wrong_every_time": 134,
+      "correct_available_every_time": 91,
+      "changed_to_dp_only": 1,
+      "dp_only_help": 0,
+      "dp_only_harm": 1,
+      "persistent_cleared": 86,
+      "persistent_created": 21
+    },
+    "mechanisms": {
+      "eight": false,
+      "masked": false,
+      "method": true,
+      "flat": true,
+      "direct": false
+    }
+  },
+  "rebound": {
+    "released": 1440,
+    "trials": 5760,
+    "results": {
+      "b42": {
+        "errors": 2667,
+        "all_errors": 2951,
+        "first": 667,
+        "persistent": 664,
+        "same_wrong": 659,
+        "missing": 0,
+        "rescued": 450,
+        "harmed": 144,
+        "better_scenes": 124,
+        "worse_scenes": 43,
+        "saved": [
+          306,
+          174.0,
+          426.0
+        ],
+        "saved_first": [
+          79,
+          44.0,
+          108.0
+        ],
+        "saved_persistent": [
+          87,
+          48.0,
+          121.0
+        ]
+      },
+      "base": {
+        "errors": 2015,
+        "all_errors": 2231,
+        "first": 507,
+        "persistent": 483,
+        "same_wrong": 477,
+        "missing": 0,
+        "rescued": 306,
+        "harmed": 652,
+        "better_scenes": 88,
+        "worse_scenes": 184,
+        "saved": [
+          -346,
+          -502.0,
+          -192.0
+        ],
+        "saved_first": [
+          -81,
+          -123.0,
+          -40.0
+        ],
+        "saved_persistent": [
+          -94,
+          -135.0,
+          -55.0
+        ]
+      },
+      "phase": {
+        "errors": 1747,
+        "all_errors": 1942,
+        "first": 438,
+        "persistent": 417,
+        "same_wrong": 414,
+        "missing": 0,
+        "rescued": 246,
+        "harmed": 860,
+        "better_scenes": 70,
+        "worse_scenes": 240,
+        "saved": [
+          -614,
+          -756.0,
+          -472.0
+        ],
+        "saved_first": [
+          -150,
+          -187.0,
+          -113.0
+        ],
+        "saved_persistent": [
+          -160,
+          -199.0,
+          -122.0
+        ]
+      },
+      "linear": {
+        "errors": 3143,
+        "all_errors": 3509,
+        "first": 787,
+        "persistent": 779,
+        "same_wrong": 772,
+        "missing": 0,
+        "rescued": 862,
+        "harmed": 80,
+        "better_scenes": 232,
+        "worse_scenes": 23,
+        "saved": [
+          782,
+          637.0,
+          933.0
+        ],
+        "saved_first": [
+          199,
+          163.9875,
+          236.0
+        ],
+        "saved_persistent": [
+          202,
+          166.0,
+          239.0
+        ]
+      },
+      "cubic": {
+        "errors": 3219,
+        "all_errors": 3583,
+        "first": 806,
+        "persistent": 794,
+        "same_wrong": 779,
+        "missing": 0,
+        "rescued": 875,
+        "harmed": 17,
+        "better_scenes": 237,
+        "worse_scenes": 6,
+        "saved": [
+          858,
+          708.0,
+          1002.0
+        ],
+        "saved_first": [
+          218,
+          182.0,
+          252.0
+        ],
+        "saved_persistent": [
+          217,
+          178.0,
+          253.0
+        ]
+      },
+      "smooth": {
+        "errors": 3234,
+        "all_errors": 3575,
+        "first": 807,
+        "persistent": 803,
+        "same_wrong": 792,
+        "missing": 0,
+        "rescued": 927,
+        "harmed": 54,
+        "better_scenes": 248,
+        "worse_scenes": 15,
+        "saved": [
+          873,
+          731.0,
+          1006.0
+        ],
+        "saved_first": [
+          219,
+          183.0,
+          252.0
+        ],
+        "saved_persistent": [
+          226,
+          188.9875,
+          261.0
+        ]
+      },
+      "tuned": {
+        "errors": 2474,
+        "all_errors": 2736,
+        "first": 623,
+        "persistent": 604,
+        "same_wrong": 599,
+        "missing": 0,
+        "rescued": 450,
+        "harmed": 337,
+        "better_scenes": 127,
+        "worse_scenes": 97,
+        "saved": [
+          113,
+          -56.0,
+          272.0
+        ],
+        "saved_first": [
+          35,
+          -7.0,
+          73.0
+        ],
+        "saved_persistent": [
+          27,
+          -14.0,
+          67.0
+        ]
+      },
+      "bounded": {
+        "errors": 2470,
+        "all_errors": 2734,
+        "first": 621,
+        "persistent": 605,
+        "same_wrong": 604,
+        "missing": 0,
+        "rescued": 340,
+        "harmed": 231,
+        "better_scenes": 100,
+        "worse_scenes": 66,
+        "saved": [
+          109,
+          -14.0,
+          232.0
+        ],
+        "saved_first": [
+          33,
+          2.0,
+          64.0
+        ],
+        "saved_persistent": [
+          28,
+          -2.0,
+          59.0
+        ]
+      },
+      "dp": {
+        "errors": 1886,
+        "all_errors": 2066,
+        "first": 471,
+        "persistent": 461,
+        "same_wrong": 461,
+        "missing": 0,
+        "rescued": 112,
+        "harmed": 587,
+        "better_scenes": 37,
+        "worse_scenes": 161,
+        "saved": [
+          -475,
+          -594.0,
+          -355.0
+        ],
+        "saved_first": [
+          -117,
+          -148.0,
+          -86.0
+        ],
+        "saved_persistent": [
+          -116,
+          -144.0125,
+          -88.0
+        ]
+      },
+      "fitted": {
+        "errors": 1903,
+        "all_errors": 2085,
+        "first": 476,
+        "persistent": 462,
+        "same_wrong": 462,
+        "missing": 0,
+        "rescued": 104,
+        "harmed": 562,
+        "better_scenes": 33,
+        "worse_scenes": 155,
+        "saved": [
+          -458,
+          -582.0,
+          -329.0
+        ],
+        "saved_first": [
+          -112,
+          -146.0,
+          -78.0
+        ],
+        "saved_persistent": [
+          -115,
+          -145.0,
+          -84.0
+        ]
+      },
+      "b432": {
+        "errors": 2869,
+        "all_errors": 3174,
+        "first": 720,
+        "persistent": 708,
+        "same_wrong": 690,
+        "missing": 0,
+        "rescued": 561,
+        "harmed": 53,
+        "better_scenes": 157,
+        "worse_scenes": 18,
+        "saved": [
+          508,
+          387.0,
+          627.0
+        ],
+        "saved_first": [
+          132,
+          103.0,
+          161.0
+        ],
+        "saved_persistent": [
+          131,
+          101.0,
+          159.0
+        ]
+      },
+      "geogrid": {
+        "errors": 3106,
+        "all_errors": 3427,
+        "first": 775,
+        "persistent": 774,
+        "same_wrong": 771,
+        "missing": 0,
+        "rescued": 762,
+        "harmed": 17,
+        "better_scenes": 202,
+        "worse_scenes": 8,
+        "saved": [
+          745,
+          610.0,
+          877.0
+        ],
+        "saved_first": [
+          187,
+          154.9875,
+          218.0
+        ],
+        "saved_persistent": [
+          197,
+          162.9875,
+          231.0
+        ]
+      },
+      "anisodp": {
+        "errors": 1919,
+        "all_errors": 2102,
+        "first": 478,
+        "persistent": 468,
+        "same_wrong": 468,
+        "missing": 0,
+        "rescued": 116,
+        "harmed": 558,
+        "better_scenes": 39,
+        "worse_scenes": 154,
+        "saved": [
+          -442,
+          -569.0,
+          -318.0
+        ],
+        "saved_first": [
+          -110,
+          -142.0,
+          -79.0
+        ],
+        "saved_persistent": [
+          -109,
+          -140.0125,
+          -79.0
+        ]
+      },
+      "vote": {
+        "errors": 2437,
+        "all_errors": 2698,
+        "first": 612,
+        "persistent": 597,
+        "same_wrong": 592,
+        "missing": 0,
+        "rescued": 353,
+        "harmed": 277,
+        "better_scenes": 103,
+        "worse_scenes": 79,
+        "saved": [
+          76,
+          -69.0,
+          218.0
+        ],
+        "saved_first": [
+          24,
+          -13.0,
+          59.0
+        ],
+        "saved_persistent": [
+          20,
+          -15.012499999999989,
+          54.0
+        ]
+      },
+      "borda": {
+        "errors": 2476,
+        "all_errors": 2747,
+        "first": 617,
+        "persistent": 609,
+        "same_wrong": 601,
+        "missing": 0,
+        "rescued": 362,
+        "harmed": 247,
+        "better_scenes": 104,
+        "worse_scenes": 70,
+        "saved": [
+          115,
+          -40.0,
+          260.0
+        ],
+        "saved_first": [
+          29,
+          -9.0,
+          64.0
+        ],
+        "saved_persistent": [
+          32,
+          -8.0,
+          70.01250000000073
+        ]
+      },
+      "direct": {
+        "errors": 2318,
+        "all_errors": 2566,
+        "first": 580,
+        "persistent": 568,
+        "same_wrong": 559,
+        "missing": 0,
+        "rescued": 19,
+        "harmed": 62,
+        "better_scenes": 9,
+        "worse_scenes": 29,
+        "saved": [
+          -43,
+          -87.0,
+          -2.0
+        ],
+        "saved_first": [
+          -8,
+          -19.0,
+          4.0
+        ],
+        "saved_persistent": [
+          -9,
+          -22.0,
+          2.0
+        ]
+      },
+      "b44": {
+        "errors": 2361,
+        "all_errors": 2613,
+        "first": 588,
+        "persistent": 577,
+        "same_wrong": 566,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "better_scenes": 0,
+        "worse_scenes": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "masked": {
+        "errors": 2440,
+        "all_errors": 2700,
+        "first": 608,
+        "persistent": 597,
+        "same_wrong": 586,
+        "missing": 0,
+        "rescued": 79,
+        "harmed": 0,
+        "better_scenes": 25,
+        "worse_scenes": 0,
+        "saved": [
+          79,
+          52.0,
+          107.0
+        ],
+        "saved_first": [
+          20,
+          13.0,
+          27.0
+        ],
+        "saved_persistent": [
+          20,
+          13.0,
+          27.0
+        ]
+      },
+      "unrestricted": {
+        "errors": 2290,
+        "all_errors": 2540,
+        "first": 574,
+        "persistent": 562,
+        "same_wrong": 551,
+        "missing": 0,
+        "rescued": 35,
+        "harmed": 106,
+        "better_scenes": 14,
+        "worse_scenes": 45,
+        "saved": [
+          -71,
+          -115.01249999999999,
+          -27.0
+        ],
+        "saved_first": [
+          -14,
+          -30.0,
+          2.0
+        ],
+        "saved_persistent": [
+          -15,
+          -29.0,
+          -2.0
+        ]
+      },
+      "eight": {
+        "errors": 2601,
+        "all_errors": 2884,
+        "first": 650,
+        "persistent": 633,
+        "same_wrong": 618,
+        "missing": 0,
+        "rescued": 303,
+        "harmed": 63,
+        "better_scenes": 96,
+        "worse_scenes": 22,
+        "saved": [
+          240,
+          161.0,
+          320.0
+        ],
+        "saved_first": [
+          62,
+          40.0,
+          84.0
+        ],
+        "saved_persistent": [
+          56,
+          36.0,
+          76.0
+        ]
+      },
+      "eight_direct": {
+        "errors": 2485,
+        "all_errors": 2756,
+        "first": 623,
+        "persistent": 604,
+        "same_wrong": 596,
+        "missing": 0,
+        "rescued": 236,
+        "harmed": 112,
+        "better_scenes": 75,
+        "worse_scenes": 36,
+        "saved": [
+          124,
+          17.98750000000001,
+          219.0
+        ],
+        "saved_first": [
+          35,
+          6.0,
+          61.0
+        ],
+        "saved_persistent": [
+          27,
+          2.0,
+          49.0
+        ]
+      },
+      "flat": {
+        "errors": 2434,
+        "all_errors": 2707,
+        "first": 609,
+        "persistent": 594,
+        "same_wrong": 578,
+        "missing": 0,
+        "rescued": 157,
+        "harmed": 84,
+        "better_scenes": 52,
+        "worse_scenes": 31,
+        "saved": [
+          73,
+          -20.0,
+          155.0
+        ],
+        "saved_first": [
+          21,
+          -4.0,
+          43.0
+        ],
+        "saved_persistent": [
+          17,
+          -5.0,
+          37.0
+        ]
+      },
+      "flat_direct": {
+        "errors": 2419,
+        "all_errors": 2690,
+        "first": 605,
+        "persistent": 589,
+        "same_wrong": 571,
+        "missing": 0,
+        "rescued": 159,
+        "harmed": 101,
+        "better_scenes": 51,
+        "worse_scenes": 36,
+        "saved": [
+          58,
+          -29.01249999999999,
+          136.0
+        ],
+        "saved_first": [
+          17,
+          -7.0,
+          38.0
+        ],
+        "saved_persistent": [
+          12,
+          -9.0,
+          31.0
+        ]
+      },
+      "linear_rank": {
+        "errors": 2717,
+        "all_errors": 3010,
+        "first": 683,
+        "persistent": 668,
+        "same_wrong": 659,
+        "missing": 0,
+        "rescued": 419,
+        "harmed": 63,
+        "better_scenes": 121,
+        "worse_scenes": 20,
+        "saved": [
+          356,
+          251.0,
+          459.0125000000007
+        ],
+        "saved_first": [
+          95,
+          69.0,
+          118.0
+        ],
+        "saved_persistent": [
+          91,
+          63.0,
+          121.0
+        ]
+      },
+      "linear_rank_direct": {
+        "errors": 2705,
+        "all_errors": 2999,
+        "first": 679,
+        "persistent": 664,
+        "same_wrong": 653,
+        "missing": 0,
+        "rescued": 409,
+        "harmed": 65,
+        "better_scenes": 119,
+        "worse_scenes": 20,
+        "saved": [
+          344,
+          241.9875,
+          446.0125000000007
+        ],
+        "saved_first": [
+          91,
+          66.0,
+          114.0
+        ],
+        "saved_persistent": [
+          87,
+          59.0,
+          117.01250000000073
+        ]
+      },
+      "method": {
+        "errors": 2601,
+        "all_errors": 2876,
+        "first": 654,
+        "persistent": 624,
+        "same_wrong": 598,
+        "missing": 0,
+        "rescued": 370,
+        "harmed": 130,
+        "better_scenes": 116,
+        "worse_scenes": 45,
+        "saved": [
+          240,
+          128.0,
+          351.0
+        ],
+        "saved_first": [
+          66,
+          40.0,
+          92.0
+        ],
+        "saved_persistent": [
+          47,
+          19.0,
+          76.0
+        ]
+      }
+    },
+    "passed": false,
+    "extra_passed": false,
+    "risk": {
+      "current": {
+        "n": 5760,
+        "events": 2361,
+        "expected": 723.0165955249381,
+        "auc": 0.6659828070617476,
+        "brier": 0.30344850798092626,
+        "bins": [
+          [
+            0,
+            1961,
+            4.85927719821944,
+            538
+          ],
+          [
+            0.01,
+            1109,
+            28.345227653531197,
+            384
+          ],
+          [
+            0.05,
+            555,
+            41.13517365266362,
+            216
+          ],
+          [
+            0.1,
+            981,
+            159.92574132468468,
+            468
+          ],
+          [
+            0.25,
+            880,
+            318.66787675566513,
+            524
+          ],
+          [
+            0.5,
+            232,
+            133.83003257321823,
+            195
+          ],
+          [
+            0.75,
+            42,
+            36.25326636695576,
+            36
+          ]
+        ]
+      },
+      "initial": {
+        "n": 5760,
+        "events": 2869,
+        "expected": 1169.2970597297776,
+        "auc": 0.7672651233458628,
+        "brier": 0.2897487432001057,
+        "bins": [
+          [
+            0,
+            1954,
+            4.812161637794761,
+            534
+          ],
+          [
+            0.01,
+            1050,
+            26.61391905728354,
+            370
+          ],
+          [
+            0.05,
+            466,
+            34.47676250108225,
+            204
+          ],
+          [
+            0.1,
+            706,
+            112.79121646293623,
+            404
+          ],
+          [
+            0.25,
+            582,
+            213.38828489779178,
+            444
+          ],
+          [
+            0.5,
+            437,
+            270.9158928696502,
+            383
+          ],
+          [
+            0.75,
+            565,
+            506.2988223032389,
+            530
+          ]
+        ]
+      },
+      "recurrent_ranking_auc": 0.6502540964522836
+    },
+    "correction": {
+      "opportunities": 861,
+      "changed": 753,
+      "rescued": 561,
+      "harmed": 53,
+      "wrong_to_wrong": 139,
+      "expected_net": 446.2804642048395,
+      "actual_net": 508,
+      "random_matched_net": 483.09325314560164,
+      "direct_recoverable": 623,
+      "old_oracle_errors": 1431,
+      "new_oracle_errors": 1276,
+      "all_ten_wrong_every_time": 298,
+      "correct_available_every_time": 237,
+      "changed_to_dp_only": 79,
+      "dp_only_help": 79,
+      "dp_only_harm": 0,
+      "persistent_cleared": 143,
+      "persistent_created": 12
+    },
+    "mechanisms": {
+      "eight": true,
+      "masked": true,
+      "method": true,
+      "flat": false,
+      "direct": false
+    }
+  },
+  "mixed": {
+    "released": 1440,
+    "trials": 5760,
+    "results": {
+      "b42": {
+        "errors": 1406,
+        "all_errors": 1539,
+        "first": 350,
+        "persistent": 346,
+        "same_wrong": 344,
+        "missing": 0,
+        "rescued": 299,
+        "harmed": 92,
+        "better_scenes": 88,
+        "worse_scenes": 26,
+        "saved": [
+          207,
+          121.0,
+          297.0
+        ],
+        "saved_first": [
+          55,
+          35.0,
+          76.0
+        ],
+        "saved_persistent": [
+          56,
+          36.0,
+          77.0
+        ]
+      },
+      "base": {
+        "errors": 1800,
+        "all_errors": 1992,
+        "first": 452,
+        "persistent": 429,
+        "same_wrong": 417,
+        "missing": 0,
+        "rescued": 947,
+        "harmed": 346,
+        "better_scenes": 264,
+        "worse_scenes": 97,
+        "saved": [
+          601,
+          517.0,
+          691.0
+        ],
+        "saved_first": [
+          157,
+          136.0,
+          181.0
+        ],
+        "saved_persistent": [
+          139,
+          116.0,
+          164.0
+        ]
+      },
+      "phase": {
+        "errors": 1793,
+        "all_errors": 1976,
+        "first": 448,
+        "persistent": 430,
+        "same_wrong": 419,
+        "missing": 0,
+        "rescued": 893,
+        "harmed": 299,
+        "better_scenes": 244,
+        "worse_scenes": 83,
+        "saved": [
+          594,
+          460.0,
+          732.0125000000007
+        ],
+        "saved_first": [
+          153,
+          120.0,
+          187.0
+        ],
+        "saved_persistent": [
+          140,
+          107.0,
+          175.0
+        ]
+      },
+      "linear": {
+        "errors": 1550,
+        "all_errors": 1735,
+        "first": 389,
+        "persistent": 382,
+        "same_wrong": 381,
+        "missing": 0,
+        "rescued": 477,
+        "harmed": 126,
+        "better_scenes": 130,
+        "worse_scenes": 40,
+        "saved": [
+          351,
+          250.0,
+          461.0
+        ],
+        "saved_first": [
+          94,
+          68.0,
+          122.0
+        ],
+        "saved_persistent": [
+          92,
+          64.0,
+          121.0
+        ]
+      },
+      "cubic": {
+        "errors": 1535,
+        "all_errors": 1723,
+        "first": 386,
+        "persistent": 374,
+        "same_wrong": 373,
+        "missing": 0,
+        "rescued": 409,
+        "harmed": 73,
+        "better_scenes": 114,
+        "worse_scenes": 25,
+        "saved": [
+          336,
+          241.0,
+          432.0
+        ],
+        "saved_first": [
+          91,
+          67.0,
+          115.0
+        ],
+        "saved_persistent": [
+          84,
+          59.0,
+          109.01250000000073
+        ]
+      },
+      "smooth": {
+        "errors": 1642,
+        "all_errors": 1827,
+        "first": 411,
+        "persistent": 401,
+        "same_wrong": 397,
+        "missing": 0,
+        "rescued": 488,
+        "harmed": 45,
+        "better_scenes": 136,
+        "worse_scenes": 17,
+        "saved": [
+          443,
+          348.0,
+          539.0125000000007
+        ],
+        "saved_first": [
+          116,
+          91.0,
+          142.01250000000073
+        ],
+        "saved_persistent": [
+          111,
+          87.0,
+          137.0
+        ]
+      },
+      "tuned": {
+        "errors": 1818,
+        "all_errors": 2020,
+        "first": 459,
+        "persistent": 441,
+        "same_wrong": 438,
+        "missing": 0,
+        "rescued": 807,
+        "harmed": 188,
+        "better_scenes": 219,
+        "worse_scenes": 56,
+        "saved": [
+          619,
+          516.0,
+          719.0
+        ],
+        "saved_first": [
+          164,
+          138.0,
+          189.0
+        ],
+        "saved_persistent": [
+          151,
+          123.0,
+          178.0
+        ]
+      },
+      "bounded": {
+        "errors": 1631,
+        "all_errors": 1801,
+        "first": 410,
+        "persistent": 395,
+        "same_wrong": 392,
+        "missing": 0,
+        "rescued": 631,
+        "harmed": 199,
+        "better_scenes": 173,
+        "worse_scenes": 58,
+        "saved": [
+          432,
+          330.0,
+          530.0
+        ],
+        "saved_first": [
+          115,
+          89.0,
+          140.0
+        ],
+        "saved_persistent": [
+          105,
+          78.0,
+          130.0
+        ]
+      },
+      "dp": {
+        "errors": 1269,
+        "all_errors": 1405,
+        "first": 317,
+        "persistent": 302,
+        "same_wrong": 302,
+        "missing": 0,
+        "rescued": 458,
+        "harmed": 388,
+        "better_scenes": 128,
+        "worse_scenes": 107,
+        "saved": [
+          70,
+          -63.01249999999999,
+          207.01250000000073
+        ],
+        "saved_first": [
+          22,
+          -9.0,
+          55.0
+        ],
+        "saved_persistent": [
+          12,
+          -17.0,
+          42.0
+        ]
+      },
+      "fitted": {
+        "errors": 1283,
+        "all_errors": 1409,
+        "first": 323,
+        "persistent": 305,
+        "same_wrong": 305,
+        "missing": 0,
+        "rescued": 456,
+        "harmed": 372,
+        "better_scenes": 128,
+        "worse_scenes": 104,
+        "saved": [
+          84,
+          -52.0,
+          226.0
+        ],
+        "saved_first": [
+          28,
+          -4.0,
+          62.0
+        ],
+        "saved_persistent": [
+          15,
+          -16.0,
+          46.01250000000073
+        ]
+      },
+      "b432": {
+        "errors": 1411,
+        "all_errors": 1580,
+        "first": 353,
+        "persistent": 340,
+        "same_wrong": 332,
+        "missing": 0,
+        "rescued": 282,
+        "harmed": 70,
+        "better_scenes": 84,
+        "worse_scenes": 22,
+        "saved": [
+          212,
+          132.0,
+          299.0
+        ],
+        "saved_first": [
+          58,
+          36.0,
+          83.0
+        ],
+        "saved_persistent": [
+          50,
+          28.0,
+          74.0
+        ]
+      },
+      "geogrid": {
+        "errors": 1501,
+        "all_errors": 1677,
+        "first": 375,
+        "persistent": 369,
+        "same_wrong": 365,
+        "missing": 0,
+        "rescued": 368,
+        "harmed": 66,
+        "better_scenes": 104,
+        "worse_scenes": 23,
+        "saved": [
+          302,
+          221.0,
+          382.0
+        ],
+        "saved_first": [
+          80,
+          59.0,
+          101.0
+        ],
+        "saved_persistent": [
+          79,
+          58.0,
+          100.0
+        ]
+      },
+      "anisodp": {
+        "errors": 1265,
+        "all_errors": 1395,
+        "first": 320,
+        "persistent": 301,
+        "same_wrong": 301,
+        "missing": 0,
+        "rescued": 445,
+        "harmed": 379,
+        "better_scenes": 127,
+        "worse_scenes": 108,
+        "saved": [
+          66,
+          -62.01249999999999,
+          199.0
+        ],
+        "saved_first": [
+          25,
+          -6.0,
+          57.0
+        ],
+        "saved_persistent": [
+          11,
+          -20.0,
+          42.0
+        ]
+      },
+      "vote": {
+        "errors": 1459,
+        "all_errors": 1603,
+        "first": 366,
+        "persistent": 351,
+        "same_wrong": 346,
+        "missing": 0,
+        "rescued": 418,
+        "harmed": 158,
+        "better_scenes": 123,
+        "worse_scenes": 45,
+        "saved": [
+          260,
+          158.0,
+          358.0
+        ],
+        "saved_first": [
+          71,
+          45.0,
+          96.0
+        ],
+        "saved_persistent": [
+          61,
+          38.0,
+          82.0
+        ]
+      },
+      "borda": {
+        "errors": 1403,
+        "all_errors": 1548,
+        "first": 350,
+        "persistent": 337,
+        "same_wrong": 335,
+        "missing": 0,
+        "rescued": 380,
+        "harmed": 176,
+        "better_scenes": 111,
+        "worse_scenes": 50,
+        "saved": [
+          204,
+          96.98750000000001,
+          309.0125000000007
+        ],
+        "saved_first": [
+          55,
+          29.0,
+          80.0
+        ],
+        "saved_persistent": [
+          47,
+          22.0,
+          73.0
+        ]
+      },
+      "direct": {
+        "errors": 1177,
+        "all_errors": 1309,
+        "first": 294,
+        "persistent": 282,
+        "same_wrong": 280,
+        "missing": 0,
+        "rescued": 30,
+        "harmed": 52,
+        "better_scenes": 14,
+        "worse_scenes": 25,
+        "saved": [
+          -22,
+          -58.0,
+          8.0
+        ],
+        "saved_first": [
+          -1,
+          -11.0,
+          9.0
+        ],
+        "saved_persistent": [
+          -8,
+          -21.0,
+          5.0
+        ]
+      },
+      "b44": {
+        "errors": 1199,
+        "all_errors": 1332,
+        "first": 295,
+        "persistent": 290,
+        "same_wrong": 287,
+        "missing": 0,
+        "rescued": 0,
+        "harmed": 0,
+        "better_scenes": 0,
+        "worse_scenes": 0,
+        "saved": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_first": [
+          0,
+          0.0,
+          0.0
+        ],
+        "saved_persistent": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "masked": {
+        "errors": 1231,
+        "all_errors": 1366,
+        "first": 304,
+        "persistent": 300,
+        "same_wrong": 295,
+        "missing": 0,
+        "rescued": 32,
+        "harmed": 0,
+        "better_scenes": 10,
+        "worse_scenes": 0,
+        "saved": [
+          32,
+          12.0,
+          56.0
+        ],
+        "saved_first": [
+          9,
+          4.0,
+          15.0
+        ],
+        "saved_persistent": [
+          10,
+          4.987500000000011,
+          16.0
+        ]
+      },
+      "unrestricted": {
+        "errors": 1119,
+        "all_errors": 1247,
+        "first": 279,
+        "persistent": 269,
+        "same_wrong": 267,
+        "missing": 0,
+        "rescued": 30,
+        "harmed": 110,
+        "better_scenes": 14,
+        "worse_scenes": 40,
+        "saved": [
+          -80,
+          -127.0,
+          -37.0
+        ],
+        "saved_first": [
+          -16,
+          -30.0,
+          -2.0
+        ],
+        "saved_persistent": [
+          -21,
+          -37.0,
+          -5.0
+        ]
+      },
+      "eight": {
+        "errors": 1284,
+        "all_errors": 1428,
+        "first": 320,
+        "persistent": 311,
+        "same_wrong": 307,
+        "missing": 0,
+        "rescued": 159,
+        "harmed": 74,
+        "better_scenes": 51,
+        "worse_scenes": 24,
+        "saved": [
+          85,
+          17.0,
+          147.0
+        ],
+        "saved_first": [
+          25,
+          8.0,
+          41.0
+        ],
+        "saved_persistent": [
+          21,
+          5.0,
+          36.0
+        ]
+      },
+      "eight_direct": {
+        "errors": 1205,
+        "all_errors": 1347,
+        "first": 302,
+        "persistent": 290,
+        "same_wrong": 285,
+        "missing": 0,
+        "rescued": 121,
+        "harmed": 115,
+        "better_scenes": 40,
+        "worse_scenes": 38,
+        "saved": [
+          6,
+          -64.0,
+          71.0
+        ],
+        "saved_first": [
+          7,
+          -12.0,
+          24.0
+        ],
+        "saved_persistent": [
+          0,
+          -17.0,
+          16.0
+        ]
+      },
+      "flat": {
+        "errors": 1194,
+        "all_errors": 1321,
+        "first": 297,
+        "persistent": 286,
+        "same_wrong": 280,
+        "missing": 0,
+        "rescued": 95,
+        "harmed": 100,
+        "better_scenes": 30,
+        "worse_scenes": 37,
+        "saved": [
+          -5,
+          -48.0,
+          40.0
+        ],
+        "saved_first": [
+          2,
+          -9.0,
+          14.0
+        ],
+        "saved_persistent": [
+          -4,
+          -14.0,
+          8.0
+        ]
+      },
+      "flat_direct": {
+        "errors": 1193,
+        "all_errors": 1318,
+        "first": 298,
+        "persistent": 285,
+        "same_wrong": 279,
+        "missing": 0,
+        "rescued": 98,
+        "harmed": 104,
+        "better_scenes": 31,
+        "worse_scenes": 38,
+        "saved": [
+          -6,
+          -52.01249999999999,
+          42.01250000000073
+        ],
+        "saved_first": [
+          3,
+          -9.0,
+          16.0
+        ],
+        "saved_persistent": [
+          -5,
+          -17.0,
+          8.0
+        ]
+      },
+      "linear_rank": {
+        "errors": 1295,
+        "all_errors": 1443,
+        "first": 322,
+        "persistent": 315,
+        "same_wrong": 311,
+        "missing": 0,
+        "rescued": 178,
+        "harmed": 82,
+        "better_scenes": 55,
+        "worse_scenes": 27,
+        "saved": [
+          96,
+          30.0,
+          157.0
+        ],
+        "saved_first": [
+          27,
+          10.0,
+          44.0
+        ],
+        "saved_persistent": [
+          25,
+          8.0,
+          42.0
+        ]
+      },
+      "linear_rank_direct": {
+        "errors": 1294,
+        "all_errors": 1442,
+        "first": 324,
+        "persistent": 314,
+        "same_wrong": 312,
+        "missing": 0,
+        "rescued": 176,
+        "harmed": 81,
+        "better_scenes": 54,
+        "worse_scenes": 26,
+        "saved": [
+          95,
+          28.0,
+          157.0
+        ],
+        "saved_first": [
+          29,
+          12.0,
+          45.0
+        ],
+        "saved_persistent": [
+          24,
+          7.0,
+          40.0
+        ]
+      },
+      "method": {
+        "errors": 1278,
+        "all_errors": 1420,
+        "first": 317,
+        "persistent": 302,
+        "same_wrong": 295,
+        "missing": 0,
+        "rescued": 220,
+        "harmed": 141,
+        "better_scenes": 71,
+        "worse_scenes": 47,
+        "saved": [
+          79,
+          -4.0,
+          164.0
+        ],
+        "saved_first": [
+          22,
+          -3.0,
+          48.0
+        ],
+        "saved_persistent": [
+          12,
+          -10.0,
+          35.0
+        ]
+      }
+    },
+    "passed": false,
+    "extra_passed": false,
+    "risk": {
+      "current": {
+        "n": 5760,
+        "events": 1199,
+        "expected": 528.2370726077036,
+        "auc": 0.730790421529013,
+        "brier": 0.15352632095070817,
+        "bins": [
+          [
+            0,
+            2552,
+            5.382087460440328,
+            261
+          ],
+          [
+            0.01,
+            1105,
+            27.54650465624121,
+            192
+          ],
+          [
+            0.05,
+            524,
+            37.87980759921687,
+            104
+          ],
+          [
+            0.1,
+            815,
+            135.34548632335418,
+            217
+          ],
+          [
+            0.25,
+            581,
+            206.75795202777255,
+            279
+          ],
+          [
+            0.5,
+            145,
+            82.22476466621815,
+            108
+          ],
+          [
+            0.75,
+            38,
+            33.10046987446039,
+            38
+          ]
+        ]
+      },
+      "initial": {
+        "n": 5760,
+        "events": 1411,
+        "expected": 761.3838207321772,
+        "auc": 0.7842973750737194,
+        "brier": 0.14944004408820688,
+        "bins": [
+          [
+            0,
+            2552,
+            5.382087460440328,
+            261
+          ],
+          [
+            0.01,
+            1072,
+            26.447351676590728,
+            192
+          ],
+          [
+            0.05,
+            477,
+            34.282567600238536,
+            94
+          ],
+          [
+            0.1,
+            657,
+            107.15833432918448,
+            176
+          ],
+          [
+            0.25,
+            425,
+            152.21793060318964,
+            218
+          ],
+          [
+            0.5,
+            278,
+            169.75836996578948,
+            201
+          ],
+          [
+            0.75,
+            299,
+            266.13717909674403,
+            269
+          ]
+        ]
+      },
+      "recurrent_ranking_auc": 0.7187335926686077
+    },
+    "correction": {
+      "opportunities": 512,
+      "changed": 407,
+      "rescued": 282,
+      "harmed": 70,
+      "wrong_to_wrong": 55,
+      "expected_net": 233.14674812447367,
+      "actual_net": 212,
+      "random_matched_net": 188.70097927856546,
+      "direct_recoverable": 334,
+      "old_oracle_errors": 659,
+      "new_oracle_errors": 554,
+      "all_ten_wrong_every_time": 132,
+      "correct_available_every_time": 148,
+      "changed_to_dp_only": 32,
+      "dp_only_help": 32,
+      "dp_only_harm": 0,
+      "persistent_cleared": 68,
+      "persistent_created": 18
+    },
+    "mechanisms": {
+      "eight": true,
+      "masked": true,
+      "method": false,
+      "flat": false,
+      "direct": false
+    }
+  }
+}
