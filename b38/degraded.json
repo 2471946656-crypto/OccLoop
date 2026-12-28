@@ -1,0 +1,386 @@
+{
+  "helpful": {
+    "n": 640,
+    "errors": {
+      "history": 75,
+      "instant": 83,
+      "b37": 70,
+      "primary": 75,
+      "revised": 30,
+      "odd_dp": 0,
+      "seven_dp": 4,
+      "no_future": 0,
+      "no_consensus": 30,
+      "initial_dp": 177,
+      "cubic": 185,
+      "ridge": 190
+    },
+    "counts": {
+      "accepted": 357,
+      "isolated": 0,
+      "freeze": 1,
+      "resume": 0,
+      "future_ok": 358,
+      "views_ok": 638
+    },
+    "flagged": 45,
+    "precision": 1.0,
+    "recall": 0.6,
+    "fixed": 45,
+    "spoiled": 0,
+    "still_wrong": 0,
+    "pseudo_wrong": 0,
+    "attribution": {
+      "help": {
+        "actual": 23,
+        "estimated": 15,
+        "confirmed": 15
+      },
+      "harm": {
+        "actual": 15,
+        "estimated": 10,
+        "confirmed": 10
+      }
+    },
+    "saved_revision": [
+      45,
+      24.0,
+      68.0
+    ],
+    "saved_primary": [
+      0,
+      0.0,
+      0.0
+    ],
+    "saved_vs_odd": [
+      -30,
+      -47.0,
+      -16.0
+    ],
+    "saved_vs_seven": [
+      -26,
+      -43.0,
+      -11.0
+    ]
+  },
+  "misleading": {
+    "n": 640,
+    "errors": {
+      "history": 189,
+      "instant": 226,
+      "b37": 223,
+      "primary": 189,
+      "revised": 85,
+      "odd_dp": 1,
+      "seven_dp": 1,
+      "no_future": 2,
+      "no_consensus": 85,
+      "initial_dp": 272,
+      "cubic": 172,
+      "ridge": 180
+    },
+    "counts": {
+      "accepted": 346,
+      "isolated": 0,
+      "freeze": 0,
+      "resume": 0,
+      "future_ok": 348,
+      "views_ok": 635
+    },
+    "flagged": 104,
+    "precision": 1.0,
+    "recall": 0.5502645502645502,
+    "fixed": 104,
+    "spoiled": 0,
+    "still_wrong": 0,
+    "pseudo_wrong": 0,
+    "attribution": {
+      "help": {
+        "actual": 56,
+        "estimated": 26,
+        "confirmed": 26
+      },
+      "harm": {
+        "actual": 19,
+        "estimated": 10,
+        "confirmed": 10
+      }
+    },
+    "saved_revision": [
+      104,
+      79.0,
+      128.0
+    ],
+    "saved_primary": [
+      0,
+      0.0,
+      0.0
+    ],
+    "saved_vs_odd": [
+      -84,
+      -106.0,
+      -66.0
+    ],
+    "saved_vs_seven": [
+      -84,
+      -106.0,
+      -66.0
+    ]
+  },
+  "drift": {
+    "n": 1280,
+    "errors": {
+      "history": 273,
+      "instant": 295,
+      "b37": 291,
+      "primary": 270,
+      "revised": 132,
+      "odd_dp": 1,
+      "seven_dp": 4,
+      "no_future": 7,
+      "no_consensus": 129,
+      "initial_dp": 428,
+      "cubic": 330,
+      "ridge": 341
+    },
+    "counts": {
+      "accepted": 688,
+      "isolated": 146,
+      "freeze": 5,
+      "resume": 1,
+      "future_ok": 700,
+      "views_ok": 1263
+    },
+    "flagged": 138,
+    "precision": 1.0,
+    "recall": 0.5111111111111111,
+    "fixed": 138,
+    "spoiled": 0,
+    "still_wrong": 0,
+    "pseudo_wrong": 0,
+    "attribution": {
+      "help": {
+        "actual": 66,
+        "estimated": 38,
+        "confirmed": 38
+      },
+      "harm": {
+        "actual": 44,
+        "estimated": 29,
+        "confirmed": 29
+      }
+    },
+    "saved_revision": [
+      138,
+      116.0,
+      165.0
+    ],
+    "saved_primary": [
+      3,
+      -6.0,
+      13.0
+    ],
+    "saved_vs_odd": [
+      -131,
+      -153.0,
+      -109.0
+    ],
+    "saved_vs_seven": [
+      -128,
+      -149.0,
+      -106.0
+    ]
+  },
+  "abrupt": {
+    "n": 1280,
+    "errors": {
+      "history": 302,
+      "instant": 309,
+      "b37": 309,
+      "primary": 305,
+      "revised": 132,
+      "odd_dp": 1,
+      "seven_dp": 5,
+      "no_future": 3,
+      "no_consensus": 132,
+      "initial_dp": 449,
+      "cubic": 357,
+      "ridge": 370
+    },
+    "counts": {
+      "accepted": 703,
+      "isolated": 207,
+      "freeze": 6,
+      "resume": 1,
+      "future_ok": 706,
+      "views_ok": 1273
+    },
+    "flagged": 173,
+    "precision": 1.0,
+    "recall": 0.5672131147540984,
+    "fixed": 173,
+    "spoiled": 0,
+    "still_wrong": 0,
+    "pseudo_wrong": 0,
+    "attribution": {
+      "help": {
+        "actual": 70,
+        "estimated": 36,
+        "confirmed": 36
+      },
+      "harm": {
+        "actual": 63,
+        "estimated": 38,
+        "confirmed": 38
+      }
+    },
+    "saved_revision": [
+      173,
+      139.0,
+      209.0
+    ],
+    "saved_primary": [
+      -3,
+      -12.0,
+      6.0
+    ],
+    "saved_vs_odd": [
+      -131,
+      -161.0,
+      -106.0
+    ],
+    "saved_vs_seven": [
+      -127,
+      -156.0,
+      -101.0
+    ]
+  },
+  "rapid": {
+    "n": 1280,
+    "errors": {
+      "history": 377,
+      "instant": 309,
+      "b37": 329,
+      "primary": 354,
+      "revised": 154,
+      "odd_dp": 1,
+      "seven_dp": 5,
+      "no_future": 2,
+      "no_consensus": 154,
+      "initial_dp": 449,
+      "cubic": 357,
+      "ridge": 370
+    },
+    "counts": {
+      "accepted": 703,
+      "isolated": 464,
+      "freeze": 11,
+      "resume": 1,
+      "future_ok": 706,
+      "views_ok": 1273
+    },
+    "flagged": 200,
+    "precision": 1.0,
+    "recall": 0.5649717514124294,
+    "fixed": 200,
+    "spoiled": 0,
+    "still_wrong": 0,
+    "pseudo_wrong": 0,
+    "attribution": {
+      "help": {
+        "actual": 36,
+        "estimated": 17,
+        "confirmed": 17
+      },
+      "harm": {
+        "actual": 104,
+        "estimated": 58,
+        "confirmed": 58
+      }
+    },
+    "saved_revision": [
+      200,
+      164.0,
+      240.0
+    ],
+    "saved_primary": [
+      23,
+      4.0,
+      44.0
+    ],
+    "saved_vs_odd": [
+      -153,
+      -177.0,
+      -129.0
+    ],
+    "saved_vs_seven": [
+      -149,
+      -173.0,
+      -124.98749999999927
+    ]
+  },
+  "stable": {
+    "n": 1280,
+    "errors": {
+      "history": 264,
+      "instant": 309,
+      "b37": 293,
+      "primary": 264,
+      "revised": 115,
+      "odd_dp": 1,
+      "seven_dp": 5,
+      "no_future": 2,
+      "no_consensus": 115,
+      "initial_dp": 449,
+      "cubic": 357,
+      "ridge": 370
+    },
+    "counts": {
+      "accepted": 703,
+      "isolated": 0,
+      "freeze": 1,
+      "resume": 0,
+      "future_ok": 706,
+      "views_ok": 1273
+    },
+    "flagged": 149,
+    "precision": 1.0,
+    "recall": 0.5643939393939394,
+    "fixed": 149,
+    "spoiled": 0,
+    "still_wrong": 0,
+    "pseudo_wrong": 0,
+    "attribution": {
+      "help": {
+        "actual": 79,
+        "estimated": 41,
+        "confirmed": 41
+      },
+      "harm": {
+        "actual": 34,
+        "estimated": 20,
+        "confirmed": 20
+      }
+    },
+    "saved_revision": [
+      149,
+      111.0,
+      189.0
+    ],
+    "saved_primary": [
+      0,
+      0.0,
+      0.0
+    ],
+    "saved_vs_odd": [
+      -114,
+      -144.0125,
+      -86.0
+    ],
+    "saved_vs_seven": [
+      -110,
+      -140.0,
+      -81.0
+    ]
+  }
+}
