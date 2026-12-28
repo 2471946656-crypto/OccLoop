@@ -146,3 +146,93 @@ def causal_counts(x,cap):
         if not active.any():
             break
     return ans
+
+
+def _timeseries(positions,times,cap,error):
+    x = np.asarray(positions,dtype=float)
+    t = np.asarray(times,dtype=float)
+    if (x.ndim!=3 or x.shape[2]<1 or t.ndim!=1 or len(x)!=len(t) or len(x)<2
+            or not np.isfinite(x).all() or not np.isfinite(t).all() or (np.diff(t)<=0).any()):
+        raise ValueError('finite [observations,targets,coordinates], strictly increasing times required')
+    if not np.isfinite([cap,error]).all() or min(cap,error)<0:
+        raise ValueError('speed and position error must be finite and nonnegative')
+    permutations_of(x.shape[1])
+    return x,t
+
+
+def check(positions,times,cap,error=0.):
+    """Selected frames only. No knowledge of the hidden interval.
+
+    The output is conditional on the speed cap, a bijective observation at each time
+    and the stated localization error. Positive error gives a necessary edge filter.
+    """
+    x,t = _timeseries(positions,times,cap,error)
+    gap = np.diff(t)
+    a,b,perms,_ = edges(x[:-1],x[1:],gap,include_displacement=False)
+    # Work in speed units so a common tolerance is conservative for the upper endpoint.
+    low = max(0.,float((a-2*error/gap).max()))
+    high = float((b-2*error/gap).min())
+    status = 'infeasible' if cap+TOL<low else ('unique' if cap+TOL<high else 'ambiguous')
+    return dict(status=status,lower=low,upper_exclusive=high,interiors=len(x)-2,
+                exit_to_entry=join(perms[None])[0].tolist() if status=='unique' else None)
+
+
+def minimum(positions,times,cap):
+    """Offline only. Return a minimum subsequence or witnesses. The input must be exact.
+
+    A dense feasibility pass precedes a single forward scan. No interval is tested
+    twice beyond the prepass and at most two new tests per input frame are needed.
+    """
+    x,t = _timeseries(positions,times,cap,0.)
+    n = len(x)
+    adj,other,p,_ = edges(x[:-1],x[1:],np.diff(t),include_displacement=False)
+    base = dict(dense_lower=float(adj.max()),interval_tests=n-1)
+    if (adj>cap+TOL).any():
+        return dict(base,status='infeasible',edge=int(np.argmax(adj)),interiors=None)
+    if (other<=cap+TOL).any():
+        k = int(np.flatnonzero(other<=cap+TOL)[0])
+        valid = permutations_of(x.shape[1])
+        worst = np.linalg.norm(x[k,None]-x[k+1,valid],axis=2).max(1)/(t[k+1]-t[k])
+        alternatives = valid[worst<=cap+TOL]
+        order = np.repeat(p[None],2,axis=0)
+        order[:,k] = alternatives[:2]
+        witness = join(order)
+        assert not np.array_equal(*witness)
+        return dict(base,status='ambiguous_even_dense',edge=k,interiors=None,
+                    alternatives=alternatives[:2].tolist(),exit_witnesses=witness.tolist())
+    route = [0]
+    best = 1
+    for j in range(2,n):
+        i = route[-1]
+        _,high,_,_ = edges(x[i:i+1],x[j:j+1],np.array([t[j]-t[i]]),include_displacement=False)
+        base['interval_tests'] += 1
+        if high[0]<=cap+TOL:
+            route.append(best)
+        best = j
+    route.append(best)
+    assert len(route)==len(set(route))
+    recovered = check(x[route],t[route],cap)
+    assert recovered['status']=='unique'
+    return dict(base,status='unique',interiors=len(route)-2,indices=route,
+                times=t[route].tolist(),exit_to_entry=recovered['exit_to_entry'])
+
+
+def main():
+    import argparse
+    import json
+    from pathlib import Path
+    parser = argparse.ArgumentParser(description='Anonymous identity audit for 2 to 5 points')
+    parser.add_argument('mode',choices=('check','plan'))
+    parser.add_argument('input',type=Path,help='JSON with positions, times and cap, optional error')
+    a = parser.parse_args()
+    data = json.loads(a.input.read_text(encoding='utf8'))
+    err = float(data.get('error',0.))
+    args = (data['positions'],data['times'],float(data['cap']))
+    if a.mode=='plan' and err!=0:
+        parser.error('a minimum offline schedule requires exact positions')
+    result = check(*args,err) if a.mode=='check' else minimum(*args)
+    print(json.dumps(result,indent=2,allow_nan=False))
+
+
+if __name__=='__main__':
+    main()

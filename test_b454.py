@@ -75,6 +75,37 @@ class Tests(unittest.TestCase):
             self.assertTrue(z['cert_36'].all())
             self.assertFalse(z['error_2'].any())
 
+    def test_linear_plan(self):
+        from b454_budget import minimum,check
+        rng = np.random.default_rng(45421)
+        for _ in range(50):
+            t = np.cumsum(rng.uniform(.3,1.3,8))
+            x = rng.normal(0,.09,(8,3,2)).cumsum(0)
+            x += rng.uniform(-1.,1.,(1,3,2))
+            first = np.linalg.norm(np.diff(x,axis=0),axis=2)
+            v = (first/np.diff(t)[:,None]).max()
+            graph = np.zeros((1,8,8),bool)
+            for a,b in combinations(range(8),2):
+                graph[0,a,b] = check(x[[a,b]],t[[a,b]],v)['status']=='unique'
+            oracle = shortest(graph)[0]
+            result = minimum(x,t,v)
+            if oracle<0:
+                self.assertEqual(result['status'],'ambiguous_even_dense')
+                self.assertNotEqual(*result['exit_witnesses'])
+            else:
+                self.assertEqual(result['interiors'],oracle)
+                self.assertEqual(result['exit_to_entry'],[0,1,2])
+                self.assertLessEqual(result['interval_tests'],2*len(t))
+
+    def test_selected_errors(self):
+        from b454_budget import minimum,check
+        x = np.array([[[0.],[1.]],[[1.],[0.]]])
+        self.assertEqual(check(x,[0.,1.],.6)['exit_to_entry'],[1,0])
+        self.assertEqual(check(x,[0.,1.],.6,.2)['status'],'ambiguous')
+        self.assertEqual(minimum(x+np.array([0.,2.])[:,None,None],[0.,1.],.6)['status'],'infeasible')
+        with self.assertRaises(ValueError):
+            check(x,[0.,1.],.6,-.01)
+
     def test_nested(self):
         sets = dict(nested(37,[12,25]))
         np.testing.assert_array_equal(sets[2],[0,12,25,37])
