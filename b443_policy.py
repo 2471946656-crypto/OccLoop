@@ -32,7 +32,7 @@ def correction(table,models,cal):
     aux = {}
     for name,(cfg,net) in models.items():
         z,p,r = apply(net,cfg,table)
-        out[name] = z.argmax(1)
+        out['linear_head' if name=='linear' else name] = z.argmax(1)
         if name!='capped':
             continue
         a,b,c = decide(z,p,r,cfg['cap'])
@@ -74,6 +74,8 @@ class Trial:
         other = {k:base[k] for k in ('geogrid','anisodp','vote','borda','b432','b44')}
         new,aux = self.checker.solve(table)
         all_methods = dict(zip(LABELS,table.argmin(1).T))
+        assert not (set(all_methods) & (set(other) | set(new) | {'b442'}))
+        assert not (set(other) & (set(new) | {'b442'})) and 'b442' not in new
         all_methods.update(other,**new,b442=old)
         np.testing.assert_array_equal(all_methods['initial'],all_methods[self.checker.models['capped'][0]['anchor']])
         i = np.arange(len(valid))

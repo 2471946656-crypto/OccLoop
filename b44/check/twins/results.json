@@ -1,0 +1,61 @@
+{
+  "quartets": 80,
+  "released": 72,
+  "decisions": 1152,
+  "minimum_errors": 864,
+  "continuous_bounds": [
+    0.12500000000000028,
+    1.8558887432083286,
+    17.577854671280623,
+    0.014913849513078614
+  ],
+  "sampled_bounds": [
+    0.12504576751423052,
+    1.8510344334411666,
+    16.977460680743725,
+    0.01517779719681367
+  ],
+  "shifted_duplicated_quartet_draws": 0,
+  "standard_dp": {
+    "errors": 864,
+    "persistent": 216,
+    "first": 216,
+    "missing": 0
+  },
+  "standard_fitted": {
+    "errors": 864,
+    "persistent": 216,
+    "first": 216,
+    "missing": 0
+  },
+  "standard_specialized": {
+    "errors": 864,
+    "persistent": 216,
+    "first": 216,
+    "missing": 0
+  },
+  "standard_capped": {
+    "errors": 864,
+    "persistent": 216,
+    "first": 216,
+    "missing": 0
+  },
+  "shifted_dp": {
+    "errors": 7,
+    "persistent": 1,
+    "first": 2,
+    "missing": 0
+  },
+  "shifted_fitted": {
+    "errors": 7,
+    "persistent": 1,
+    "first": 2,
+    "missing": 0
+  },
+  "shifted_specialized": {
+    "errors": 0,
+    "persistent": 0,
+    "first": 0,
+    "missing": 0
+  }
+}

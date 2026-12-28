@@ -13,7 +13,7 @@ from b443_physics import LABELS, PHYSICAL, RULES
 TRAD = (*PHYSICAL,'geogrid','anisodp','vote','borda')
 HISTORY = ('b432','b44','b442')
 MAIN = (*TRAD,*HISTORY)
-ABLATE = ('no_hold','no_dp','unbounded','uncap_fixed','naked','linear')
+ABLATE = ('no_hold','no_dp','unbounded','uncap_fixed','naked','linear_head')
 
 
 def holm(d):
@@ -114,7 +114,7 @@ def save(b,names):
             met = stats[name]['metrics']
             print(name,stats[name]['passes']['all_adjusted'],min((met[k]['errors'],k) for k in TRAD),
                   *[met[k]['errors'] for k in ('dp','b442','hard_template','initial','capped','no_hold',
-                                                'no_dp','unbounded','linear')],flush=True)
+                                                'no_dp','unbounded','linear_head')],flush=True)
 
 
 def evaluate():

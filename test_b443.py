@@ -74,13 +74,15 @@ class Structure(unittest.TestCase):
             c = singles(f['restored'])
         pred,aux = Trial()(c)
         paired = {'b44':'b44','b442':'joint','hard_template':'kinetic_hard','dp':'dp','fitted':'fitted',
-                  'soft_template':'kinetic','mixed_template':'expanded','b432':'b432'}
+                  'soft_template':'kinetic','mixed_template':'expanded','b432':'b432','linear':'linear'}
         with np.load('b44/joint/policy.npz') as f:
             for new,old in paired.items():
                 np.testing.assert_array_equal(pred[new],f[old][19].ravel(),err_msg=new)
         self.assertTrue((pred['capped'][aux['margin']>4]==pred['initial'][aux['margin']>4]).all())
         np.testing.assert_allclose(aux['prob'].sum(-1),1.,atol=1e-7)
         self.assertEqual(len(MAIN),len(set(MAIN)))
+        self.assertFalse(set(MAIN)&set(ABLATE))
+        self.assertTrue(set(MAIN+ABLATE)<=set(pred))
 
     def test_randomization(self):
         rng = np.random.default_rng(37)
