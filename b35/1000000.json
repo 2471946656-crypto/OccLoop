@@ -1,0 +1,167 @@
+{
+  "neutral": {
+    "dp": {
+      "forced": 83,
+      "matched_wrong": 66,
+      "released": 205,
+      "wrong": 57,
+      "decoy": 15
+    },
+    "cubic": {
+      "forced": 42,
+      "matched_wrong": 29,
+      "released": 221,
+      "wrong": 31,
+      "decoy": 14
+    },
+    "ridge": {
+      "forced": 46,
+      "matched_wrong": 33,
+      "released": 220,
+      "wrong": 35,
+      "decoy": 17
+    },
+    "b34": {
+      "forced": 133,
+      "matched_wrong": 118,
+      "released": 224,
+      "wrong": 123,
+      "decoy": 21
+    },
+    "mixed": {
+      "forced": 40,
+      "matched_wrong": 27,
+      "released": 224,
+      "wrong": 30,
+      "decoy": 12
+    },
+    "paired": {
+      "forced": 37,
+      "matched_wrong": 27,
+      "released": 225,
+      "wrong": 29,
+      "decoy": 12
+    }
+  },
+  "aligned": {
+    "dp": {
+      "forced": 40,
+      "matched_wrong": 28,
+      "released": 218,
+      "wrong": 29,
+      "decoy": 11
+    },
+    "cubic": {
+      "forced": 44,
+      "matched_wrong": 33,
+      "released": 214,
+      "wrong": 33,
+      "decoy": 14
+    },
+    "ridge": {
+      "forced": 53,
+      "matched_wrong": 42,
+      "released": 206,
+      "wrong": 36,
+      "decoy": 17
+    },
+    "b34": {
+      "forced": 16,
+      "matched_wrong": 11,
+      "released": 229,
+      "wrong": 14,
+      "decoy": 4
+    },
+    "mixed": {
+      "forced": 46,
+      "matched_wrong": 34,
+      "released": 205,
+      "wrong": 31,
+      "decoy": 13
+    },
+    "paired": {
+      "forced": 46,
+      "matched_wrong": 32,
+      "released": 205,
+      "wrong": 29,
+      "decoy": 12
+    }
+  },
+  "decoy": {
+    "dp": {
+      "forced": 93,
+      "matched_wrong": 79,
+      "released": 210,
+      "wrong": 75,
+      "decoy": 34
+    },
+    "cubic": {
+      "forced": 48,
+      "matched_wrong": 35,
+      "released": 214,
+      "wrong": 33,
+      "decoy": 12
+    },
+    "ridge": {
+      "forced": 60,
+      "matched_wrong": 44,
+      "released": 207,
+      "wrong": 40,
+      "decoy": 17
+    },
+    "b34": {
+      "forced": 173,
+      "matched_wrong": 155,
+      "released": 223,
+      "wrong": 160,
+      "decoy": 121
+    },
+    "mixed": {
+      "forced": 51,
+      "matched_wrong": 36,
+      "released": 206,
+      "wrong": 31,
+      "decoy": 13
+    },
+    "paired": {
+      "forced": 53,
+      "matched_wrong": 35,
+      "released": 208,
+      "wrong": 32,
+      "decoy": 14
+    }
+  },
+  "saved": {
+    "dp": [
+      44,
+      27.0,
+      61.0
+    ],
+    "cubic": [
+      0,
+      -10.0,
+      10.0
+    ],
+    "ridge": [
+      9,
+      -2.0,
+      20.0
+    ],
+    "b34": [
+      120,
+      102.0,
+      138.0
+    ],
+    "mixed": [
+      1,
+      0.0,
+      4.0
+    ],
+    "gap_vs_b34": [
+      150,
+      130.0,
+      170.0
+    ]
+  },
+  "passed": false
+}

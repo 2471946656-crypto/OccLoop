@@ -1,0 +1,190 @@
+{
+  "900000": {
+    "dp": {
+      "flips": 51,
+      "broken": 37,
+      "rescued": 2,
+      "all_correct": 135,
+      "decoy_increase": [
+        19,
+        10.0,
+        29.0
+      ]
+    },
+    "cubic": {
+      "flips": 41,
+      "broken": 17,
+      "rescued": 16,
+      "all_correct": 150,
+      "decoy_increase": [
+        0,
+        -8.0,
+        8.0
+      ]
+    },
+    "ridge": {
+      "flips": 43,
+      "broken": 14,
+      "rescued": 22,
+      "all_correct": 147,
+      "decoy_increase": [
+        0,
+        -8.0,
+        8.0
+      ]
+    },
+    "b34": {
+      "flips": 144,
+      "broken": 126,
+      "rescued": 3,
+      "all_correct": 64,
+      "decoy_increase": [
+        85,
+        68.0,
+        103.0
+      ]
+    },
+    "mixed": {
+      "flips": 34,
+      "broken": 13,
+      "rescued": 17,
+      "all_correct": 152,
+      "decoy_increase": [
+        -6,
+        -13.0,
+        1.0
+      ]
+    },
+    "paired": {
+      "flips": 31,
+      "broken": 11,
+      "rescued": 15,
+      "all_correct": 155,
+      "decoy_increase": [
+        -7,
+        -14.0,
+        -1.0
+      ]
+    }
+  },
+  "1000000": {
+    "dp": {
+      "flips": 61,
+      "broken": 53,
+      "rescued": 0,
+      "all_correct": 134,
+      "decoy_increase": [
+        23,
+        13.0,
+        34.0
+      ]
+    },
+    "cubic": {
+      "flips": 28,
+      "broken": 14,
+      "rescued": 10,
+      "all_correct": 180,
+      "decoy_increase": [
+        -2,
+        -8.0,
+        3.0
+      ]
+    },
+    "ridge": {
+      "flips": 44,
+      "broken": 22,
+      "rescued": 15,
+      "all_correct": 163,
+      "decoy_increase": [
+        0,
+        -8.0,
+        8.0
+      ]
+    },
+    "b34": {
+      "flips": 169,
+      "broken": 159,
+      "rescued": 2,
+      "all_correct": 52,
+      "decoy_increase": [
+        117,
+        100.0,
+        135.0
+      ]
+    },
+    "mixed": {
+      "flips": 28,
+      "broken": 15,
+      "rescued": 10,
+      "all_correct": 177,
+      "decoy_increase": [
+        0,
+        -5.0,
+        6.0
+      ]
+    },
+    "paired": {
+      "flips": 27,
+      "broken": 16,
+      "rescued": 9,
+      "all_correct": 178,
+      "decoy_increase": [
+        2,
+        -3.0,
+        8.0
+      ]
+    }
+  },
+  "480000": {
+    "dp": [
+      173,
+      140
+    ],
+    "cubic": [
+      304,
+      257
+    ],
+    "ridge": [
+      288,
+      240
+    ],
+    "b34": [
+      55,
+      29
+    ],
+    "mixed": [
+      273,
+      227
+    ],
+    "paired": [
+      273,
+      228
+    ]
+  },
+  "490000": {
+    "dp": [
+      257,
+      214
+    ],
+    "cubic": [
+      211,
+      176
+    ],
+    "ridge": [
+      206,
+      172
+    ],
+    "b34": [
+      342,
+      308
+    ],
+    "mixed": [
+      204,
+      163
+    ],
+    "paired": [
+      207,
+      162
+    ]
+  }
+}
