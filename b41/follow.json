@@ -1,0 +1,934 @@
+{
+  "bounds": [
+    13.921476594273749,
+    19.44745690532794
+  ],
+  "all": {
+    "released": 3456,
+    "flagged": 1235,
+    "changed": 423,
+    "rescued": 129,
+    "harmed": 23,
+    "random_veto_net": 14.837561460023693,
+    "passed": true,
+    "results": {
+      "fixed": {
+        "errors": 1177,
+        "switches": 0,
+        "first": 300,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3184,
+        "switches": 3456,
+        "first": 796,
+        "rescued": 454,
+        "harmed": 2461
+      },
+      "geometry": {
+        "errors": 1222,
+        "switches": 628,
+        "first": 313,
+        "rescued": 101,
+        "harmed": 146
+      },
+      "tree": {
+        "errors": 1226,
+        "switches": 822,
+        "first": 305,
+        "rescued": 95,
+        "harmed": 144
+      },
+      "raw": {
+        "errors": 1209,
+        "switches": 1184,
+        "first": 307,
+        "rescued": 195,
+        "harmed": 227
+      },
+      "b402": {
+        "errors": 1207,
+        "switches": 1174,
+        "first": 306,
+        "rescued": 193,
+        "harmed": 223
+      },
+      "gate": {
+        "errors": 1215,
+        "switches": 1101,
+        "first": 308,
+        "rescued": 183,
+        "harmed": 221
+      },
+      "rolling": {
+        "errors": 1101,
+        "switches": 751,
+        "first": 279,
+        "rescued": 170,
+        "harmed": 94
+      },
+      "shuffled": {
+        "errors": 1192,
+        "switches": 939,
+        "first": 300,
+        "rescued": 161,
+        "harmed": 176
+      }
+    },
+    "saved": {
+      "fixed": [
+        76,
+        12.0,
+        141.0
+      ],
+      "late": [
+        2083,
+        1889.9875,
+        2251.0
+      ],
+      "geometry": [
+        121,
+        31.0,
+        212.0
+      ],
+      "tree": [
+        125,
+        67.0,
+        185.0
+      ],
+      "raw": [
+        108,
+        68.0,
+        147.01250000000073
+      ],
+      "b402": [
+        106,
+        67.0,
+        145.0
+      ],
+      "gate": [
+        114,
+        79.0,
+        149.0
+      ],
+      "shuffled": [
+        91,
+        50.0,
+        130.0
+      ]
+    }
+  },
+  "before": {
+    "released": 1152,
+    "flagged": 28,
+    "changed": 8,
+    "rescued": 0,
+    "harmed": 5,
+    "random_veto_net": -1.0198729582577133,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 377,
+        "switches": 0,
+        "first": 95,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 613,
+        "switches": 1152,
+        "first": 150,
+        "rescued": 228,
+        "harmed": 464
+      },
+      "geometry": {
+        "errors": 356,
+        "switches": 246,
+        "first": 90,
+        "rescued": 58,
+        "harmed": 37
+      },
+      "tree": {
+        "errors": 334,
+        "switches": 251,
+        "first": 80,
+        "rescued": 54,
+        "harmed": 11
+      },
+      "raw": {
+        "errors": 318,
+        "switches": 400,
+        "first": 77,
+        "rescued": 99,
+        "harmed": 40
+      },
+      "b402": {
+        "errors": 318,
+        "switches": 397,
+        "first": 77,
+        "rescued": 98,
+        "harmed": 39
+      },
+      "gate": {
+        "errors": 323,
+        "switches": 360,
+        "first": 78,
+        "rescued": 93,
+        "harmed": 39
+      },
+      "rolling": {
+        "errors": 323,
+        "switches": 389,
+        "first": 78,
+        "rescued": 93,
+        "harmed": 39
+      },
+      "shuffled": {
+        "errors": 331,
+        "switches": 321,
+        "first": 79,
+        "rescued": 80,
+        "harmed": 34
+      }
+    },
+    "saved": {
+      "fixed": [
+        54,
+        29.0,
+        83.0
+      ],
+      "late": [
+        290,
+        226.0,
+        351.0
+      ],
+      "geometry": [
+        33,
+        -3.0,
+        72.0
+      ],
+      "tree": [
+        11,
+        -16.0,
+        35.0
+      ],
+      "raw": [
+        -5,
+        -13.0,
+        2.0
+      ],
+      "b402": [
+        -5,
+        -13.0,
+        0.0
+      ],
+      "gate": [
+        0,
+        -10.0,
+        9.012500000000728
+      ],
+      "shuffled": [
+        8,
+        -4.0,
+        23.0
+      ]
+    }
+  },
+  "novel": {
+    "released": 1152,
+    "flagged": 967,
+    "changed": 333,
+    "rescued": 122,
+    "harmed": 3,
+    "random_veto_net": 120.44134551497635,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 506,
+        "switches": 0,
+        "first": 128,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 2035,
+        "switches": 1152,
+        "first": 506,
+        "rescued": 29,
+        "harmed": 1558
+      },
+      "geometry": {
+        "errors": 585,
+        "switches": 153,
+        "first": 147,
+        "rescued": 0,
+        "harmed": 79
+      },
+      "tree": {
+        "errors": 625,
+        "switches": 334,
+        "first": 158,
+        "rescued": 3,
+        "harmed": 122
+      },
+      "raw": {
+        "errors": 652,
+        "switches": 390,
+        "first": 166,
+        "rescued": 3,
+        "harmed": 149
+      },
+      "b402": {
+        "errors": 649,
+        "switches": 387,
+        "first": 165,
+        "rescued": 3,
+        "harmed": 146
+      },
+      "gate": {
+        "errors": 649,
+        "switches": 387,
+        "first": 165,
+        "rescued": 3,
+        "harmed": 146
+      },
+      "rolling": {
+        "errors": 530,
+        "switches": 54,
+        "first": 135,
+        "rescued": 0,
+        "harmed": 24
+      },
+      "shuffled": {
+        "errors": 622,
+        "switches": 313,
+        "first": 158,
+        "rescued": 3,
+        "harmed": 119
+      }
+    },
+    "saved": {
+      "fixed": [
+        -24,
+        -55.01249999999999,
+        -3.0
+      ],
+      "late": [
+        1505,
+        1355.9875,
+        1618.0125000000007
+      ],
+      "geometry": [
+        55,
+        3.0,
+        105.0
+      ],
+      "tree": [
+        95,
+        52.0,
+        139.0
+      ],
+      "raw": [
+        122,
+        89.0,
+        154.0
+      ],
+      "b402": [
+        119,
+        85.0,
+        152.0
+      ],
+      "gate": [
+        119,
+        85.0,
+        152.0
+      ],
+      "shuffled": [
+        92,
+        52.0,
+        132.0
+      ]
+    }
+  },
+  "after": {
+    "released": 1152,
+    "flagged": 240,
+    "changed": 82,
+    "rescued": 7,
+    "harmed": 15,
+    "random_veto_net": -9.77338281923325,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 294,
+        "switches": 0,
+        "first": 77,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 536,
+        "switches": 1152,
+        "first": 140,
+        "rescued": 197,
+        "harmed": 439
+      },
+      "geometry": {
+        "errors": 281,
+        "switches": 229,
+        "first": 76,
+        "rescued": 43,
+        "harmed": 30
+      },
+      "tree": {
+        "errors": 267,
+        "switches": 237,
+        "first": 67,
+        "rescued": 38,
+        "harmed": 11
+      },
+      "raw": {
+        "errors": 239,
+        "switches": 394,
+        "first": 64,
+        "rescued": 93,
+        "harmed": 38
+      },
+      "b402": {
+        "errors": 240,
+        "switches": 390,
+        "first": 64,
+        "rescued": 92,
+        "harmed": 38
+      },
+      "gate": {
+        "errors": 243,
+        "switches": 354,
+        "first": 65,
+        "rescued": 87,
+        "harmed": 36
+      },
+      "rolling": {
+        "errors": 248,
+        "switches": 308,
+        "first": 66,
+        "rescued": 77,
+        "harmed": 31
+      },
+      "shuffled": {
+        "errors": 239,
+        "switches": 305,
+        "first": 63,
+        "rescued": 78,
+        "harmed": 23
+      }
+    },
+    "saved": {
+      "fixed": [
+        46,
+        12.0,
+        89.0
+      ],
+      "late": [
+        288,
+        228.0,
+        347.0
+      ],
+      "geometry": [
+        33,
+        0.0,
+        70.0
+      ],
+      "tree": [
+        19,
+        -12.0,
+        52.0
+      ],
+      "raw": [
+        -9,
+        -23.0,
+        4.0
+      ],
+      "b402": [
+        -8,
+        -22.0,
+        4.0
+      ],
+      "gate": [
+        -5,
+        -16.0,
+        5.0
+      ],
+      "shuffled": [
+        -9,
+        -27.0,
+        8.0
+      ]
+    }
+  },
+  "arrival": {
+    "released": 347,
+    "flagged": 164,
+    "changed": 62,
+    "rescued": 27,
+    "harmed": 3,
+    "random_veto_net": 20.864285714285714,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 130,
+        "switches": 0,
+        "first": 31,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 671,
+        "switches": 347,
+        "first": 166,
+        "rescued": 7,
+        "harmed": 548
+      },
+      "geometry": {
+        "errors": 161,
+        "switches": 43,
+        "first": 39,
+        "rescued": 0,
+        "harmed": 31
+      },
+      "tree": {
+        "errors": 173,
+        "switches": 98,
+        "first": 43,
+        "rescued": 3,
+        "harmed": 46
+      },
+      "raw": {
+        "errors": 181,
+        "switches": 118,
+        "first": 45,
+        "rescued": 3,
+        "harmed": 54
+      },
+      "b402": {
+        "errors": 178,
+        "switches": 116,
+        "first": 44,
+        "rescued": 3,
+        "harmed": 51
+      },
+      "gate": {
+        "errors": 178,
+        "switches": 116,
+        "first": 44,
+        "rescued": 3,
+        "harmed": 51
+      },
+      "rolling": {
+        "errors": 154,
+        "switches": 54,
+        "first": 38,
+        "rescued": 0,
+        "harmed": 24
+      },
+      "shuffled": {
+        "errors": 172,
+        "switches": 94,
+        "first": 42,
+        "rescued": 3,
+        "harmed": 45
+      }
+    },
+    "saved": {
+      "fixed": [
+        -24,
+        -55.01249999999999,
+        -3.0
+      ],
+      "late": [
+        517,
+        455.0,
+        577.0
+      ],
+      "geometry": [
+        7,
+        -27.0,
+        43.0
+      ],
+      "tree": [
+        19,
+        -3.0,
+        46.0
+      ],
+      "raw": [
+        27,
+        4.0,
+        53.0
+      ],
+      "b402": [
+        24,
+        1.0,
+        51.0
+      ],
+      "gate": [
+        24,
+        1.0,
+        51.0
+      ],
+      "shuffled": [
+        18,
+        -5.0,
+        45.0
+      ]
+    }
+  },
+  "settled": {
+    "released": 805,
+    "flagged": 803,
+    "changed": 271,
+    "rescued": 95,
+    "harmed": 0,
+    "random_veto_net": 95.0,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 376,
+        "switches": 0,
+        "first": 97,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 1364,
+        "switches": 805,
+        "first": 340,
+        "rescued": 22,
+        "harmed": 1010
+      },
+      "geometry": {
+        "errors": 424,
+        "switches": 110,
+        "first": 108,
+        "rescued": 0,
+        "harmed": 48
+      },
+      "tree": {
+        "errors": 452,
+        "switches": 236,
+        "first": 115,
+        "rescued": 0,
+        "harmed": 76
+      },
+      "raw": {
+        "errors": 471,
+        "switches": 272,
+        "first": 121,
+        "rescued": 0,
+        "harmed": 95
+      },
+      "b402": {
+        "errors": 471,
+        "switches": 271,
+        "first": 121,
+        "rescued": 0,
+        "harmed": 95
+      },
+      "gate": {
+        "errors": 471,
+        "switches": 271,
+        "first": 121,
+        "rescued": 0,
+        "harmed": 95
+      },
+      "rolling": {
+        "errors": 376,
+        "switches": 0,
+        "first": 97,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "shuffled": {
+        "errors": 450,
+        "switches": 219,
+        "first": 116,
+        "rescued": 0,
+        "harmed": 74
+      }
+    },
+    "saved": {
+      "fixed": [
+        0,
+        0.0,
+        0.0
+      ],
+      "late": [
+        988,
+        882.0,
+        1089.0
+      ],
+      "geometry": [
+        48,
+        16.0,
+        81.0
+      ],
+      "tree": [
+        76,
+        38.0,
+        115.0
+      ],
+      "raw": [
+        95,
+        65.0,
+        127.0
+      ],
+      "b402": [
+        95,
+        65.0,
+        127.0
+      ],
+      "gate": [
+        95,
+        65.0,
+        127.0
+      ],
+      "shuffled": [
+        74,
+        38.0,
+        114.01250000000073
+      ]
+    }
+  },
+  "return": {
+    "released": 344,
+    "flagged": 180,
+    "changed": 63,
+    "rescued": 6,
+    "harmed": 13,
+    "random_veto_net": -7.403030303030302,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 92,
+        "switches": 0,
+        "first": 22,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 169,
+        "switches": 344,
+        "first": 41,
+        "rescued": 62,
+        "harmed": 139
+      },
+      "geometry": {
+        "errors": 83,
+        "switches": 62,
+        "first": 19,
+        "rescued": 16,
+        "harmed": 7
+      },
+      "tree": {
+        "errors": 86,
+        "switches": 66,
+        "first": 18,
+        "rescued": 12,
+        "harmed": 6
+      },
+      "raw": {
+        "errors": 81,
+        "switches": 113,
+        "first": 21,
+        "rescued": 22,
+        "harmed": 11
+      },
+      "b402": {
+        "errors": 81,
+        "switches": 112,
+        "first": 21,
+        "rescued": 22,
+        "harmed": 11
+      },
+      "gate": {
+        "errors": 85,
+        "switches": 99,
+        "first": 22,
+        "rescued": 17,
+        "harmed": 10
+      },
+      "rolling": {
+        "errors": 88,
+        "switches": 49,
+        "first": 23,
+        "rescued": 9,
+        "harmed": 5
+      },
+      "shuffled": {
+        "errors": 79,
+        "switches": 91,
+        "first": 20,
+        "rescued": 20,
+        "harmed": 7
+      }
+    },
+    "saved": {
+      "fixed": [
+        4,
+        -4.0,
+        13.012500000000728
+      ],
+      "late": [
+        81,
+        36.0,
+        133.01250000000073
+      ],
+      "geometry": [
+        -5,
+        -20.0,
+        8.0
+      ],
+      "tree": [
+        -2,
+        -17.0,
+        11.0
+      ],
+      "raw": [
+        -7,
+        -21.0,
+        5.0
+      ],
+      "b402": [
+        -7,
+        -21.0,
+        5.0
+      ],
+      "gate": [
+        -3,
+        -13.0,
+        6.0
+      ],
+      "shuffled": [
+        -9,
+        -22.0,
+        1.0
+      ]
+    }
+  },
+  "restored": {
+    "released": 808,
+    "flagged": 60,
+    "changed": 19,
+    "rescued": 1,
+    "harmed": 2,
+    "random_veto_net": -0.9445793972109761,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 202,
+        "switches": 0,
+        "first": 55,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 367,
+        "switches": 808,
+        "first": 99,
+        "rescued": 135,
+        "harmed": 300
+      },
+      "geometry": {
+        "errors": 198,
+        "switches": 167,
+        "first": 57,
+        "rescued": 27,
+        "harmed": 23
+      },
+      "tree": {
+        "errors": 181,
+        "switches": 171,
+        "first": 49,
+        "rescued": 26,
+        "harmed": 5
+      },
+      "raw": {
+        "errors": 158,
+        "switches": 281,
+        "first": 43,
+        "rescued": 71,
+        "harmed": 27
+      },
+      "b402": {
+        "errors": 159,
+        "switches": 278,
+        "first": 43,
+        "rescued": 70,
+        "harmed": 27
+      },
+      "gate": {
+        "errors": 158,
+        "switches": 255,
+        "first": 43,
+        "rescued": 70,
+        "harmed": 26
+      },
+      "rolling": {
+        "errors": 160,
+        "switches": 259,
+        "first": 43,
+        "rescued": 68,
+        "harmed": 26
+      },
+      "shuffled": {
+        "errors": 160,
+        "switches": 214,
+        "first": 43,
+        "rescued": 58,
+        "harmed": 16
+      }
+    },
+    "saved": {
+      "fixed": [
+        42,
+        10.0,
+        82.0
+      ],
+      "late": [
+        207,
+        154.0,
+        262.0
+      ],
+      "geometry": [
+        38,
+        13.0,
+        66.0
+      ],
+      "tree": [
+        21,
+        0.0,
+        47.0
+      ],
+      "raw": [
+        -2,
+        -5.0,
+        0.0
+      ],
+      "b402": [
+        -1,
+        -4.0,
+        0.0
+      ],
+      "gate": [
+        -2,
+        -5.0,
+        0.0
+      ],
+      "shuffled": [
+        0,
+        -9.0,
+        13.0
+      ]
+    }
+  }
+}
