@@ -1,0 +1,3 @@
+# Keep serialized audit inputs stable across checkouts.
+*.json text eol=lf
+*.npz binary
