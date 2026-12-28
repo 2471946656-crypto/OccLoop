@@ -26,13 +26,17 @@ def path(times,p,perm):
     elif k[0]==1:
         f = r-np.sin(2*np.pi*r)/(2*np.pi)
         excursion = 16*(u*(1-u))**2*(.7+.6*u)
+    elif k[0]==3:
+        mix = p[9]
+        f = r-(1-mix)*np.sin(2*np.pi*r)/(2*np.pi)-mix*np.sin(4*np.pi*r)/(4*np.pi)
+        excursion = envelope*(.8+.4*u)
     else:
         # Two acceleration bursts with a dip in forward speed around mid-crossing.
         f = r-np.sin(4*np.pi*r)/(4*np.pi)
         excursion = envelope*(1.4-.8*u)
     j = perm.argsort()
     x = a+(b[j]-a)*f+u*(1-u)*((1-u)*v-u*w[j])+offset*excursion
-    if len(p)>9:
+    if len(p)>9 and k[0]!=3:
         x += p[9]*np.sin(2*np.pi*u)*envelope
     x += t.clip(max=0)*v+(t-1).clip(min=0)*w[j]
     y = .59*(t-.5)+lane*np.sin(np.pi*(u+skew*envelope))**2
@@ -53,6 +57,8 @@ def sample(seed,kind,hard=False):
         skew = rng.uniform(-.075,.075,3)
         offset = rng.uniform(-.115,.115,3)
         p = np.stack([a,b,v,w,lane,warp,skew,offset,np.full(3,kind)])
+        if kind==3:
+            p = np.vstack([p,rng.uniform(.05,.95,3)])
         if hard:
             p = np.vstack([p,rng.uniform(-.16,.16,3)])
         z = path(TIME,p,perm)
@@ -68,12 +74,14 @@ def sample(seed,kind,hard=False):
 
 
 def build(j):
-    with np.load(ROOT/'design.npz') as f:
+    with np.load(ROOT/('follow_design.npz' if j>=88 else 'design.npz')) as f:
         seeds,keep,hom = f['seed'][j],f['common'][j],f['hom']
     kind = (0 if j<76 else 1) if j>=60 else (0 if j<28 else 1+(j>=44))
+    if j>=88:
+        kind = 1+(j-88)//12
     rows = []
     for seed in seeds:
-        p,label,bounds,attempt = sample(seed,kind,j>=60)
+        p,label,bounds,attempt = sample(seed,kind,60<=j<88)
         h,poly = setup(seed,3,True,hom)
         frames,drift,width = images(seed,p,P[label],h,poly,True,path,locked=True)
         frames = frames[IDX]
@@ -87,9 +95,17 @@ def build(j):
 
 
 if __name__=='__main__':
+    if '--follow' in sys.argv:
+        with np.load(ROOT/'design.npz') as f:
+            hom = f['hom']
+        seeds,masks = map(np.stack,zip(*(design(j) for j in range(124))))
+        np.savez_compressed(ROOT/'follow_design.npz',seed=seeds,common=masks,hom=hom)
+        with ProcessPoolExecutor(4) as pool:
+            list(pool.map(build,range(88,124)))
+        sys.exit()
     test = '--test' in sys.argv
     if '--extra' in sys.argv:
-        with np.load(ROOT/'design.npz') as f:
+        with np.load(ROOT/('follow_design.npz' if j>=88 else 'design.npz')) as f:
             hom = f['hom']
         seeds,masks = map(np.stack,zip(*(design(j) for j in range(88))))
         np.savez_compressed(ROOT/'design.npz',seed=seeds,common=masks,hom=hom)
