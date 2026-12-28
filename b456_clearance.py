@@ -36,9 +36,15 @@ def inputs(times, n, speed, spacing, error, bad, lost, rule='sharp'):
     if t.ndim!=1 or len(t)<2 or not np.isfinite(t).all() or not (np.diff(t)>0).all():
         raise ValueError('finite increasing timestamps including two boundaries required')
     if (not np.isfinite([speed,spacing,error]).all() or speed<0 or error<0
-            or spacing<=2*error or not np.isfinite(t[-1]-t[0])):
-        raise ValueError('require finite speed >= 0, error >= 0 and spacing > 2 error')
-    margin = coefficient(n,rule)*(spacing-2*error)*(1-GUARD)-2*error
+            or spacing<=0 or not np.isfinite(t[-1]-t[0])):
+        raise ValueError('require finite speed >= 0, error >= 0 and positive spacing')
+    if rule=='bounded':
+        from b458_bound import limit
+        margin = max(0.,limit(n,spacing,error)-GUARD*spacing)
+    else:
+        if spacing<=2*error:
+            raise ValueError('require spacing > 2 error')
+        margin = coefficient(n,rule)*(spacing-2*error)*(1-GUARD)-2*error
     demand = 1+2*integer(bad)+integer(lost)
     return t,margin,demand
 
@@ -112,7 +118,7 @@ def chains(length,r):
         yield [0,*range(first,length-1,r),length-1]
 
 
-def decode(positions, times, speed, spacing, error=0., bad=0, lost=0, erased=()):
+def decode(positions, times, speed, spacing, error=0., bad=0, lost=0, erased=(), rule='sharp'):
     """Received slots in planned order. Marked erasures may be dummy arrays.
 
     The budget is checked before reading positions. Do not remove erased rows.
@@ -122,7 +128,7 @@ def decode(positions, times, speed, spacing, error=0., bad=0, lost=0, erased=())
     if x.ndim!=3 or len(times)!=len(x) or x.shape[2]<1:
         raise ValueError('need [slots, points, coordinates] including erased slots')
     n = x.shape[1]
-    t,margin,r = inputs(times,n,speed,spacing,error,bad,lost)
+    t,margin,r = inputs(times,n,speed,spacing,error,bad,lost,rule)
     flags = set(map(integer,erased))
     if len(flags)>lost or not flags.issubset(range(1,len(x)-1)):
         raise ValueError('only interior losses up to the declared budget can be flagged')

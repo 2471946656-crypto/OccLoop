@@ -1,0 +1,14 @@
+{
+ "full": {
+  "max_n": 64,
+  "matrices": 201168,
+  "minimum_normalized_eigenvalue": -9.366283809721718e-16
+ },
+ "high": {
+  "digits": 90,
+  "cases": 1355,
+  "min_det": "-2.454546733e-91",
+  "min_diagonal": "-1.267578811e-67",
+  "max_identity_difference": "7.977276881e-91"
+ }
+}
