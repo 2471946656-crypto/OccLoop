@@ -1,0 +1,1771 @@
+{
+  "new": {
+    "released": 6912,
+    "decisions": 27648,
+    "dp_errors": 3092,
+    "dp10_errors": 3085,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 726,
+    "dp10_persistent": 731,
+    "axis": {
+      "overrides": 2730,
+      "rescued": 762,
+      "harmed": 1805,
+      "disagreements": 610,
+      "veto": 350,
+      "blocked_harm": 272,
+      "blocked_rescue": 61,
+      "both_wrong_veto": 17,
+      "original_errors": 4135,
+      "reverse_errors": 4129,
+      "guard_errors": 3924,
+      "best_possible_errors": 3863,
+      "agreed_harm": 1533,
+      "veto_net": [
+        211,
+        148.0,
+        276.0
+      ],
+      "guard_vs_dp": [
+        -832,
+        -1008.0,
+        -654.9874999999993
+      ],
+      "guard_vs_dp10": [
+        -839,
+        -1021.0,
+        -657.0
+      ],
+      "upper_vs_dp": [
+        -771,
+        -954.0,
+        -591.0
+      ],
+      "persistent": 975,
+      "guard_persistent": 920,
+      "original_four_harms": 383,
+      "guard_four_harms": 316,
+      "best_possible_persistent": 905
+    },
+    "again": {
+      "overrides": 2877,
+      "rescued": 754,
+      "harmed": 1941,
+      "disagreements": 568,
+      "veto": 349,
+      "blocked_harm": 281,
+      "blocked_rescue": 51,
+      "both_wrong_veto": 17,
+      "original_errors": 4279,
+      "reverse_errors": 4274,
+      "guard_errors": 4049,
+      "best_possible_errors": 3998,
+      "agreed_harm": 1660,
+      "veto_net": [
+        230,
+        166.0,
+        294.0
+      ],
+      "guard_vs_dp": [
+        -957,
+        -1158.0,
+        -762.9874999999993
+      ],
+      "guard_vs_dp10": [
+        -964,
+        -1162.0,
+        -764.0
+      ],
+      "upper_vs_dp": [
+        -906,
+        -1107.0125,
+        -711.9874999999993
+      ],
+      "persistent": 1017,
+      "guard_persistent": 948,
+      "original_four_harms": 422,
+      "guard_four_harms": 345,
+      "best_possible_persistent": 936
+    },
+    "third": {
+      "overrides": 2811,
+      "rescued": 737,
+      "harmed": 1900,
+      "disagreements": 514,
+      "veto": 309,
+      "blocked_harm": 251,
+      "blocked_rescue": 41,
+      "both_wrong_veto": 17,
+      "original_errors": 4255,
+      "reverse_errors": 4228,
+      "guard_errors": 4045,
+      "best_possible_errors": 4004,
+      "agreed_harm": 1649,
+      "veto_net": [
+        210,
+        154.0,
+        267.0
+      ],
+      "guard_vs_dp": [
+        -953,
+        -1154.0125,
+        -753.9874999999993
+      ],
+      "guard_vs_dp10": [
+        -960,
+        -1165.0,
+        -756.9749999999985
+      ],
+      "upper_vs_dp": [
+        -912,
+        -1116.0,
+        -709.0
+      ],
+      "persistent": 1010,
+      "guard_persistent": 954,
+      "original_four_harms": 412,
+      "guard_four_harms": 349,
+      "best_possible_persistent": 942
+    }
+  },
+  "new_first": {
+    "released": 6912,
+    "decisions": 6912,
+    "dp_errors": 769,
+    "dp10_errors": 773,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "axis": {
+      "overrides": 693,
+      "rescued": 193,
+      "harmed": 460,
+      "disagreements": 142,
+      "veto": 85,
+      "blocked_harm": 65,
+      "blocked_rescue": 16,
+      "both_wrong_veto": 4,
+      "original_errors": 1036,
+      "reverse_errors": 1032,
+      "guard_errors": 987,
+      "best_possible_errors": 971,
+      "agreed_harm": 395,
+      "veto_net": [
+        49,
+        30.0,
+        69.0
+      ],
+      "guard_vs_dp": [
+        -218,
+        -268.0,
+        -167.0
+      ],
+      "guard_vs_dp10": [
+        -214,
+        -266.0,
+        -162.0
+      ],
+      "upper_vs_dp": [
+        -202,
+        -254.0,
+        -150.0
+      ]
+    },
+    "again": {
+      "overrides": 724,
+      "rescued": 192,
+      "harmed": 489,
+      "disagreements": 137,
+      "veto": 90,
+      "blocked_harm": 73,
+      "blocked_rescue": 14,
+      "both_wrong_veto": 3,
+      "original_errors": 1066,
+      "reverse_errors": 1057,
+      "guard_errors": 1007,
+      "best_possible_errors": 993,
+      "agreed_harm": 416,
+      "veto_net": [
+        59,
+        40.0,
+        79.0
+      ],
+      "guard_vs_dp": [
+        -238,
+        -290.0,
+        -188.0
+      ],
+      "guard_vs_dp10": [
+        -234,
+        -286.0,
+        -182.0
+      ],
+      "upper_vs_dp": [
+        -224,
+        -275.0,
+        -174.0
+      ]
+    },
+    "third": {
+      "overrides": 702,
+      "rescued": 186,
+      "harmed": 474,
+      "disagreements": 126,
+      "veto": 77,
+      "blocked_harm": 60,
+      "blocked_rescue": 13,
+      "both_wrong_veto": 4,
+      "original_errors": 1057,
+      "reverse_errors": 1053,
+      "guard_errors": 1010,
+      "best_possible_errors": 997,
+      "agreed_harm": 414,
+      "veto_net": [
+        47,
+        32.0,
+        63.0
+      ],
+      "guard_vs_dp": [
+        -241,
+        -293.0,
+        -189.0
+      ],
+      "guard_vs_dp10": [
+        -237,
+        -289.0,
+        -185.0
+      ],
+      "upper_vs_dp": [
+        -228,
+        -282.0,
+        -175.0
+      ]
+    }
+  },
+  "repeat": {
+    "released": 2304,
+    "decisions": 9216,
+    "dp_errors": 201,
+    "dp10_errors": 229,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 45,
+    "dp10_persistent": 52,
+    "axis": {
+      "overrides": 198,
+      "rescued": 124,
+      "harmed": 66,
+      "disagreements": 59,
+      "veto": 33,
+      "blocked_harm": 14,
+      "blocked_rescue": 19,
+      "both_wrong_veto": 0,
+      "original_errors": 143,
+      "reverse_errors": 162,
+      "guard_errors": 148,
+      "best_possible_errors": 129,
+      "agreed_harm": 52,
+      "veto_net": [
+        -5,
+        -28.0,
+        16.0
+      ],
+      "guard_vs_dp": [
+        53,
+        13.0,
+        93.0
+      ],
+      "guard_vs_dp10": [
+        81,
+        24.0,
+        141.01250000000073
+      ],
+      "upper_vs_dp": [
+        72,
+        27.0,
+        117.0
+      ],
+      "persistent": 28,
+      "guard_persistent": 27,
+      "original_four_harms": 12,
+      "guard_four_harms": 8,
+      "best_possible_persistent": 24
+    },
+    "again": {
+      "overrides": 207,
+      "rescued": 117,
+      "harmed": 83,
+      "disagreements": 53,
+      "veto": 31,
+      "blocked_harm": 14,
+      "blocked_rescue": 17,
+      "both_wrong_veto": 0,
+      "original_errors": 167,
+      "reverse_errors": 179,
+      "guard_errors": 170,
+      "best_possible_errors": 153,
+      "agreed_harm": 69,
+      "veto_net": [
+        -3,
+        -20.0,
+        14.0
+      ],
+      "guard_vs_dp": [
+        31,
+        -24.0,
+        86.0
+      ],
+      "guard_vs_dp10": [
+        59,
+        -11.0,
+        132.0
+      ],
+      "upper_vs_dp": [
+        48,
+        -7.0,
+        102.0
+      ],
+      "persistent": 34,
+      "guard_persistent": 35,
+      "original_four_harms": 17,
+      "guard_four_harms": 14,
+      "best_possible_persistent": 31
+    },
+    "third": {
+      "overrides": 202,
+      "rescued": 127,
+      "harmed": 67,
+      "disagreements": 62,
+      "veto": 31,
+      "blocked_harm": 16,
+      "blocked_rescue": 15,
+      "both_wrong_veto": 0,
+      "original_errors": 141,
+      "reverse_errors": 164,
+      "guard_errors": 140,
+      "best_possible_errors": 125,
+      "agreed_harm": 51,
+      "veto_net": [
+        1,
+        -25.0,
+        25.0
+      ],
+      "guard_vs_dp": [
+        61,
+        3.0,
+        115.0
+      ],
+      "guard_vs_dp10": [
+        89,
+        17.0,
+        164.0
+      ],
+      "upper_vs_dp": [
+        76,
+        20.0,
+        128.0
+      ],
+      "persistent": 29,
+      "guard_persistent": 28,
+      "original_four_harms": 13,
+      "guard_four_harms": 9,
+      "best_possible_persistent": 25
+    }
+  },
+  "repeat_first": {
+    "released": 2304,
+    "decisions": 2304,
+    "dp_errors": 51,
+    "dp10_errors": 58,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "axis": {
+      "overrides": 51,
+      "rescued": 32,
+      "harmed": 17,
+      "disagreements": 16,
+      "veto": 8,
+      "blocked_harm": 3,
+      "blocked_rescue": 5,
+      "both_wrong_veto": 0,
+      "original_errors": 36,
+      "reverse_errors": 44,
+      "guard_errors": 38,
+      "best_possible_errors": 33,
+      "agreed_harm": 14,
+      "veto_net": [
+        -2,
+        -9.0,
+        4.0
+      ],
+      "guard_vs_dp": [
+        13,
+        1.0,
+        25.0
+      ],
+      "guard_vs_dp10": [
+        20,
+        6.0,
+        35.0
+      ],
+      "upper_vs_dp": [
+        18,
+        5.0,
+        31.0
+      ]
+    },
+    "again": {
+      "overrides": 51,
+      "rescued": 29,
+      "harmed": 20,
+      "disagreements": 16,
+      "veto": 8,
+      "blocked_harm": 4,
+      "blocked_rescue": 4,
+      "both_wrong_veto": 0,
+      "original_errors": 42,
+      "reverse_errors": 46,
+      "guard_errors": 42,
+      "best_possible_errors": 38,
+      "agreed_harm": 16,
+      "veto_net": [
+        0,
+        -5.0,
+        6.0
+      ],
+      "guard_vs_dp": [
+        9,
+        -6.0,
+        25.0
+      ],
+      "guard_vs_dp10": [
+        16,
+        -1.0124999999999886,
+        35.0
+      ],
+      "upper_vs_dp": [
+        13,
+        -2.0,
+        28.0
+      ]
+    },
+    "third": {
+      "overrides": 48,
+      "rescued": 30,
+      "harmed": 16,
+      "disagreements": 17,
+      "veto": 6,
+      "blocked_harm": 3,
+      "blocked_rescue": 3,
+      "both_wrong_veto": 0,
+      "original_errors": 37,
+      "reverse_errors": 42,
+      "guard_errors": 37,
+      "best_possible_errors": 34,
+      "agreed_harm": 13,
+      "veto_net": [
+        0,
+        -7.0,
+        7.0
+      ],
+      "guard_vs_dp": [
+        14,
+        1.0,
+        27.0
+      ],
+      "guard_vs_dp10": [
+        21,
+        5.0,
+        37.0
+      ],
+      "upper_vs_dp": [
+        17,
+        3.0,
+        30.0
+      ]
+    }
+  },
+  "field": {
+    "released": 1728,
+    "decisions": 6912,
+    "dp_errors": 257,
+    "dp10_errors": 268,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 57,
+    "dp10_persistent": 60,
+    "axis": {
+      "overrides": 284,
+      "rescued": 117,
+      "harmed": 157,
+      "disagreements": 95,
+      "veto": 54,
+      "blocked_harm": 38,
+      "blocked_rescue": 11,
+      "both_wrong_veto": 5,
+      "original_errors": 297,
+      "reverse_errors": 297,
+      "guard_errors": 270,
+      "best_possible_errors": 259,
+      "agreed_harm": 119,
+      "veto_net": [
+        27,
+        2.0,
+        53.0
+      ],
+      "guard_vs_dp": [
+        -13,
+        -79.0,
+        47.0
+      ],
+      "guard_vs_dp10": [
+        -2,
+        -63.0,
+        55.0
+      ],
+      "upper_vs_dp": [
+        -2,
+        -66.0,
+        58.0
+      ],
+      "persistent": 66,
+      "guard_persistent": 59,
+      "original_four_harms": 30,
+      "guard_four_harms": 20,
+      "best_possible_persistent": 56
+    },
+    "again": {
+      "overrides": 324,
+      "rescued": 124,
+      "harmed": 189,
+      "disagreements": 91,
+      "veto": 56,
+      "blocked_harm": 45,
+      "blocked_rescue": 7,
+      "both_wrong_veto": 4,
+      "original_errors": 322,
+      "reverse_errors": 319,
+      "guard_errors": 284,
+      "best_possible_errors": 277,
+      "agreed_harm": 144,
+      "veto_net": [
+        38,
+        12.0,
+        69.0
+      ],
+      "guard_vs_dp": [
+        -27,
+        -97.0,
+        41.0
+      ],
+      "guard_vs_dp10": [
+        -16,
+        -81.0,
+        51.0
+      ],
+      "upper_vs_dp": [
+        -20,
+        -91.0,
+        50.0
+      ],
+      "persistent": 72,
+      "guard_persistent": 64,
+      "original_four_harms": 37,
+      "guard_four_harms": 28,
+      "best_possible_persistent": 63
+    },
+    "third": {
+      "overrides": 314,
+      "rescued": 130,
+      "harmed": 182,
+      "disagreements": 80,
+      "veto": 52,
+      "blocked_harm": 42,
+      "blocked_rescue": 9,
+      "both_wrong_veto": 1,
+      "original_errors": 309,
+      "reverse_errors": 311,
+      "guard_errors": 276,
+      "best_possible_errors": 267,
+      "agreed_harm": 140,
+      "veto_net": [
+        33,
+        13.0,
+        55.0
+      ],
+      "guard_vs_dp": [
+        -19,
+        -86.0,
+        49.0
+      ],
+      "guard_vs_dp10": [
+        -8,
+        -78.0,
+        61.0
+      ],
+      "upper_vs_dp": [
+        -10,
+        -74.0,
+        56.0
+      ],
+      "persistent": 71,
+      "guard_persistent": 62,
+      "original_four_harms": 39,
+      "guard_four_harms": 28,
+      "best_possible_persistent": 60
+    }
+  },
+  "spread": {
+    "released": 1728,
+    "decisions": 6912,
+    "dp_errors": 153,
+    "dp10_errors": 139,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 31,
+    "dp10_persistent": 30,
+    "axis": {
+      "overrides": 546,
+      "rescued": 93,
+      "harmed": 448,
+      "disagreements": 185,
+      "veto": 109,
+      "blocked_harm": 109,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 508,
+      "reverse_errors": 511,
+      "guard_errors": 399,
+      "best_possible_errors": 399,
+      "agreed_harm": 339,
+      "veto_net": [
+        109,
+        75.0,
+        146.0
+      ],
+      "guard_vs_dp": [
+        -246,
+        -330.0,
+        -168.0
+      ],
+      "guard_vs_dp10": [
+        -260,
+        -355.0,
+        -168.98749999999927
+      ],
+      "upper_vs_dp": [
+        -246,
+        -330.0,
+        -168.0
+      ],
+      "persistent": 109,
+      "guard_persistent": 78,
+      "original_four_harms": 94,
+      "guard_four_harms": 63,
+      "best_possible_persistent": 78
+    },
+    "again": {
+      "overrides": 741,
+      "rescued": 89,
+      "harmed": 642,
+      "disagreements": 186,
+      "veto": 125,
+      "blocked_harm": 122,
+      "blocked_rescue": 1,
+      "both_wrong_veto": 2,
+      "original_errors": 706,
+      "reverse_errors": 702,
+      "guard_errors": 585,
+      "best_possible_errors": 584,
+      "agreed_harm": 520,
+      "veto_net": [
+        121,
+        83.0,
+        159.0
+      ],
+      "guard_vs_dp": [
+        -432,
+        -536.0,
+        -329.0
+      ],
+      "guard_vs_dp10": [
+        -446,
+        -541.0,
+        -345.9874999999993
+      ],
+      "upper_vs_dp": [
+        -431,
+        -536.0,
+        -328.0
+      ],
+      "persistent": 164,
+      "guard_persistent": 127,
+      "original_four_harms": 147,
+      "guard_four_harms": 111,
+      "best_possible_persistent": 127
+    },
+    "third": {
+      "overrides": 716,
+      "rescued": 92,
+      "harmed": 611,
+      "disagreements": 173,
+      "veto": 118,
+      "blocked_harm": 114,
+      "blocked_rescue": 3,
+      "both_wrong_veto": 1,
+      "original_errors": 672,
+      "reverse_errors": 656,
+      "guard_errors": 561,
+      "best_possible_errors": 558,
+      "agreed_harm": 497,
+      "veto_net": [
+        111,
+        80.0,
+        143.0
+      ],
+      "guard_vs_dp": [
+        -408,
+        -511.0,
+        -306.0
+      ],
+      "guard_vs_dp10": [
+        -422,
+        -521.0,
+        -320.0
+      ],
+      "upper_vs_dp": [
+        -405,
+        -509.0,
+        -303.0
+      ],
+      "persistent": 151,
+      "guard_persistent": 121,
+      "original_four_harms": 134,
+      "guard_four_harms": 105,
+      "best_possible_persistent": 121
+    }
+  },
+  "fork": {
+    "released": 1728,
+    "decisions": 6912,
+    "dp_errors": 2429,
+    "dp10_errors": 2386,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 579,
+    "dp10_persistent": 571,
+    "axis": {
+      "overrides": 1698,
+      "rescued": 363,
+      "harmed": 1189,
+      "disagreements": 290,
+      "veto": 159,
+      "blocked_harm": 116,
+      "blocked_rescue": 31,
+      "both_wrong_veto": 12,
+      "original_errors": 3255,
+      "reverse_errors": 3235,
+      "guard_errors": 3170,
+      "best_possible_errors": 3139,
+      "agreed_harm": 1073,
+      "veto_net": [
+        85,
+        43.0,
+        129.0
+      ],
+      "guard_vs_dp": [
+        -741,
+        -866.0,
+        -616.0
+      ],
+      "guard_vs_dp10": [
+        -784,
+        -907.0,
+        -665.0
+      ],
+      "upper_vs_dp": [
+        -710,
+        -839.0,
+        -580.0
+      ],
+      "persistent": 790,
+      "guard_persistent": 769,
+      "original_four_harms": 259,
+      "guard_four_harms": 233,
+      "best_possible_persistent": 761
+    },
+    "again": {
+      "overrides": 1617,
+      "rescued": 361,
+      "harmed": 1099,
+      "disagreements": 261,
+      "veto": 147,
+      "blocked_harm": 108,
+      "blocked_rescue": 28,
+      "both_wrong_veto": 11,
+      "original_errors": 3167,
+      "reverse_errors": 3169,
+      "guard_errors": 3087,
+      "best_possible_errors": 3059,
+      "agreed_harm": 991,
+      "veto_net": [
+        80,
+        41.0,
+        119.01250000000073
+      ],
+      "guard_vs_dp": [
+        -658,
+        -801.0125,
+        -529.0
+      ],
+      "guard_vs_dp10": [
+        -701,
+        -841.0125,
+        -563.0
+      ],
+      "upper_vs_dp": [
+        -630,
+        -771.0,
+        -502.0
+      ],
+      "persistent": 763,
+      "guard_persistent": 737,
+      "original_four_harms": 237,
+      "guard_four_harms": 205,
+      "best_possible_persistent": 728
+    },
+    "third": {
+      "overrides": 1596,
+      "rescued": 341,
+      "harmed": 1096,
+      "disagreements": 228,
+      "veto": 118,
+      "blocked_harm": 92,
+      "blocked_rescue": 11,
+      "both_wrong_veto": 15,
+      "original_errors": 3184,
+      "reverse_errors": 3165,
+      "guard_errors": 3103,
+      "best_possible_errors": 3092,
+      "agreed_harm": 1004,
+      "veto_net": [
+        81,
+        42.0,
+        119.0
+      ],
+      "guard_vs_dp": [
+        -674,
+        -813.0125,
+        -536.0
+      ],
+      "guard_vs_dp10": [
+        -717,
+        -859.0,
+        -582.0
+      ],
+      "upper_vs_dp": [
+        -663,
+        -805.0,
+        -523.0
+      ],
+      "persistent": 772,
+      "guard_persistent": 749,
+      "original_four_harms": 238,
+      "guard_four_harms": 215,
+      "best_possible_persistent": 745
+    }
+  },
+  "relay": {
+    "released": 1728,
+    "decisions": 6912,
+    "dp_errors": 253,
+    "dp10_errors": 292,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 59,
+    "dp10_persistent": 70,
+    "axis": {
+      "overrides": 202,
+      "rescued": 189,
+      "harmed": 11,
+      "disagreements": 40,
+      "veto": 28,
+      "blocked_harm": 9,
+      "blocked_rescue": 19,
+      "both_wrong_veto": 0,
+      "original_errors": 75,
+      "reverse_errors": 86,
+      "guard_errors": 85,
+      "best_possible_errors": 66,
+      "agreed_harm": 2,
+      "veto_net": [
+        -10,
+        -33.0,
+        10.0
+      ],
+      "guard_vs_dp": [
+        168,
+        109.0,
+        235.0
+      ],
+      "guard_vs_dp10": [
+        207,
+        142.0,
+        279.0
+      ],
+      "upper_vs_dp": [
+        187,
+        124.0,
+        256.0
+      ],
+      "persistent": 10,
+      "guard_persistent": 14,
+      "original_four_harms": 0,
+      "guard_four_harms": 0,
+      "best_possible_persistent": 10
+    },
+    "again": {
+      "overrides": 195,
+      "rescued": 180,
+      "harmed": 11,
+      "disagreements": 30,
+      "veto": 21,
+      "blocked_harm": 6,
+      "blocked_rescue": 15,
+      "both_wrong_veto": 0,
+      "original_errors": 84,
+      "reverse_errors": 84,
+      "guard_errors": 93,
+      "best_possible_errors": 78,
+      "agreed_harm": 5,
+      "veto_net": [
+        -9,
+        -27.0,
+        6.0
+      ],
+      "guard_vs_dp": [
+        160,
+        106.0,
+        224.0
+      ],
+      "guard_vs_dp10": [
+        199,
+        137.0,
+        268.0
+      ],
+      "upper_vs_dp": [
+        175,
+        114.0,
+        247.0
+      ],
+      "persistent": 18,
+      "guard_persistent": 20,
+      "original_four_harms": 1,
+      "guard_four_harms": 1,
+      "best_possible_persistent": 18
+    },
+    "third": {
+      "overrides": 185,
+      "rescued": 174,
+      "harmed": 11,
+      "disagreements": 33,
+      "veto": 21,
+      "blocked_harm": 3,
+      "blocked_rescue": 18,
+      "both_wrong_veto": 0,
+      "original_errors": 90,
+      "reverse_errors": 96,
+      "guard_errors": 105,
+      "best_possible_errors": 87,
+      "agreed_harm": 8,
+      "veto_net": [
+        -15,
+        -38.0,
+        1.0
+      ],
+      "guard_vs_dp": [
+        148,
+        91.0,
+        214.0
+      ],
+      "guard_vs_dp10": [
+        187,
+        121.0,
+        259.0
+      ],
+      "upper_vs_dp": [
+        166,
+        101.0,
+        241.0
+      ],
+      "persistent": 16,
+      "guard_persistent": 22,
+      "original_four_harms": 1,
+      "guard_four_harms": 1,
+      "best_possible_persistent": 16
+    }
+  },
+  "saturation": {
+    "released": 576,
+    "decisions": 2304,
+    "dp_errors": 30,
+    "dp10_errors": 35,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 6,
+    "dp10_persistent": 8,
+    "axis": {
+      "overrides": 27,
+      "rescued": 27,
+      "harmed": 0,
+      "disagreements": 2,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 3,
+      "reverse_errors": 1,
+      "guard_errors": 3,
+      "best_possible_errors": 3,
+      "agreed_harm": 0,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        27,
+        4.987500000000011,
+        51.01250000000073
+      ],
+      "guard_vs_dp10": [
+        32,
+        4.0,
+        67.0
+      ],
+      "upper_vs_dp": [
+        27,
+        4.987500000000011,
+        51.01250000000073
+      ],
+      "persistent": 0,
+      "guard_persistent": 0,
+      "original_four_harms": 0,
+      "guard_four_harms": 0,
+      "best_possible_persistent": 0
+    },
+    "again": {
+      "overrides": 30,
+      "rescued": 30,
+      "harmed": 0,
+      "disagreements": 0,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 0,
+      "reverse_errors": 0,
+      "guard_errors": 0,
+      "best_possible_errors": 0,
+      "agreed_harm": 0,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        30,
+        4.987500000000011,
+        60.0
+      ],
+      "guard_vs_dp10": [
+        35,
+        4.0,
+        76.0
+      ],
+      "upper_vs_dp": [
+        30,
+        4.987500000000011,
+        60.0
+      ],
+      "persistent": 0,
+      "guard_persistent": 0,
+      "original_four_harms": 0,
+      "guard_four_harms": 0,
+      "best_possible_persistent": 0
+    },
+    "third": {
+      "overrides": 30,
+      "rescued": 30,
+      "harmed": 0,
+      "disagreements": 0,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 0,
+      "reverse_errors": 0,
+      "guard_errors": 0,
+      "best_possible_errors": 0,
+      "agreed_harm": 0,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        30,
+        4.987500000000011,
+        60.0
+      ],
+      "guard_vs_dp10": [
+        35,
+        4.0,
+        76.0
+      ],
+      "upper_vs_dp": [
+        30,
+        4.987500000000011,
+        60.0
+      ],
+      "persistent": 0,
+      "guard_persistent": 0,
+      "original_four_harms": 0,
+      "guard_four_harms": 0,
+      "best_possible_persistent": 0
+    }
+  },
+  "asymmetric": {
+    "released": 576,
+    "decisions": 2304,
+    "dp_errors": 4,
+    "dp10_errors": 8,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 1,
+    "dp10_persistent": 2,
+    "axis": {
+      "overrides": 7,
+      "rescued": 4,
+      "harmed": 3,
+      "disagreements": 2,
+      "veto": 1,
+      "blocked_harm": 1,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 3,
+      "reverse_errors": 3,
+      "guard_errors": 2,
+      "best_possible_errors": 2,
+      "agreed_harm": 2,
+      "veto_net": [
+        1,
+        0.0,
+        3.0
+      ],
+      "guard_vs_dp": [
+        2,
+        -6.0,
+        12.0
+      ],
+      "guard_vs_dp10": [
+        6,
+        -6.0,
+        24.0
+      ],
+      "upper_vs_dp": [
+        2,
+        -6.0,
+        12.0
+      ],
+      "persistent": 0,
+      "guard_persistent": 0,
+      "original_four_harms": 0,
+      "guard_four_harms": 0,
+      "best_possible_persistent": 0
+    },
+    "again": {
+      "overrides": 10,
+      "rescued": 4,
+      "harmed": 6,
+      "disagreements": 0,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 6,
+      "reverse_errors": 6,
+      "guard_errors": 6,
+      "best_possible_errors": 6,
+      "agreed_harm": 6,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        -2,
+        -16.0,
+        12.0
+      ],
+      "guard_vs_dp10": [
+        2,
+        -16.0,
+        24.0
+      ],
+      "upper_vs_dp": [
+        -2,
+        -16.0,
+        12.0
+      ],
+      "persistent": 1,
+      "guard_persistent": 1,
+      "original_four_harms": 1,
+      "guard_four_harms": 1,
+      "best_possible_persistent": 1
+    },
+    "third": {
+      "overrides": 6,
+      "rescued": 4,
+      "harmed": 2,
+      "disagreements": 1,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 2,
+      "reverse_errors": 3,
+      "guard_errors": 2,
+      "best_possible_errors": 2,
+      "agreed_harm": 2,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        2,
+        -6.0,
+        12.0
+      ],
+      "guard_vs_dp10": [
+        6,
+        -6.0,
+        24.0
+      ],
+      "upper_vs_dp": [
+        2,
+        -6.0,
+        12.0
+      ],
+      "persistent": 0,
+      "guard_persistent": 0,
+      "original_four_harms": 0,
+      "guard_four_harms": 0,
+      "best_possible_persistent": 0
+    }
+  },
+  "yaw": {
+    "released": 576,
+    "decisions": 2304,
+    "dp_errors": 8,
+    "dp10_errors": 9,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 2,
+    "dp10_persistent": 1,
+    "axis": {
+      "overrides": 17,
+      "rescued": 8,
+      "harmed": 9,
+      "disagreements": 6,
+      "veto": 2,
+      "blocked_harm": 0,
+      "blocked_rescue": 2,
+      "both_wrong_veto": 0,
+      "original_errors": 9,
+      "reverse_errors": 15,
+      "guard_errors": 11,
+      "best_possible_errors": 9,
+      "agreed_harm": 9,
+      "veto_net": [
+        -2,
+        -6.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        -3,
+        -21.0,
+        14.0
+      ],
+      "guard_vs_dp10": [
+        -2,
+        -19.0,
+        18.0
+      ],
+      "upper_vs_dp": [
+        -1,
+        -20.0,
+        16.0
+      ],
+      "persistent": 2,
+      "guard_persistent": 2,
+      "original_four_harms": 2,
+      "guard_four_harms": 2,
+      "best_possible_persistent": 2
+    },
+    "again": {
+      "overrides": 20,
+      "rescued": 8,
+      "harmed": 12,
+      "disagreements": 0,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 12,
+      "reverse_errors": 12,
+      "guard_errors": 12,
+      "best_possible_errors": 12,
+      "agreed_harm": 12,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        -4,
+        -28.0,
+        16.0
+      ],
+      "guard_vs_dp10": [
+        -3,
+        -27.0,
+        19.0
+      ],
+      "upper_vs_dp": [
+        -4,
+        -28.0,
+        16.0
+      ],
+      "persistent": 3,
+      "guard_persistent": 3,
+      "original_four_harms": 3,
+      "guard_four_harms": 3,
+      "best_possible_persistent": 3
+    },
+    "third": {
+      "overrides": 16,
+      "rescued": 8,
+      "harmed": 8,
+      "disagreements": 0,
+      "veto": 0,
+      "blocked_harm": 0,
+      "blocked_rescue": 0,
+      "both_wrong_veto": 0,
+      "original_errors": 8,
+      "reverse_errors": 8,
+      "guard_errors": 8,
+      "best_possible_errors": 8,
+      "agreed_harm": 8,
+      "veto_net": [
+        0,
+        0.0,
+        0.0
+      ],
+      "guard_vs_dp": [
+        0,
+        -24.0,
+        20.0
+      ],
+      "guard_vs_dp10": [
+        1,
+        -24.0,
+        22.012500000000728
+      ],
+      "upper_vs_dp": [
+        0,
+        -24.0,
+        20.0
+      ],
+      "persistent": 2,
+      "guard_persistent": 2,
+      "original_four_harms": 2,
+      "guard_four_harms": 2,
+      "best_possible_persistent": 2
+    }
+  },
+  "harmonic": {
+    "released": 576,
+    "decisions": 2304,
+    "dp_errors": 159,
+    "dp10_errors": 177,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 36,
+    "dp10_persistent": 41,
+    "axis": {
+      "overrides": 147,
+      "rescued": 85,
+      "harmed": 54,
+      "disagreements": 49,
+      "veto": 30,
+      "blocked_harm": 13,
+      "blocked_rescue": 17,
+      "both_wrong_veto": 0,
+      "original_errors": 128,
+      "reverse_errors": 143,
+      "guard_errors": 132,
+      "best_possible_errors": 115,
+      "agreed_harm": 41,
+      "veto_net": [
+        -4,
+        -27.0,
+        16.0
+      ],
+      "guard_vs_dp": [
+        27,
+        0.0,
+        50.0
+      ],
+      "guard_vs_dp10": [
+        45,
+        4.0,
+        86.0
+      ],
+      "upper_vs_dp": [
+        44,
+        12.0,
+        75.0
+      ],
+      "persistent": 26,
+      "guard_persistent": 25,
+      "original_four_harms": 10,
+      "guard_four_harms": 6,
+      "best_possible_persistent": 22
+    },
+    "again": {
+      "overrides": 147,
+      "rescued": 75,
+      "harmed": 65,
+      "disagreements": 53,
+      "veto": 31,
+      "blocked_harm": 14,
+      "blocked_rescue": 17,
+      "both_wrong_veto": 0,
+      "original_errors": 149,
+      "reverse_errors": 161,
+      "guard_errors": 152,
+      "best_possible_errors": 135,
+      "agreed_harm": 51,
+      "veto_net": [
+        -3,
+        -20.0,
+        14.0
+      ],
+      "guard_vs_dp": [
+        7,
+        -32.0,
+        42.0
+      ],
+      "guard_vs_dp10": [
+        25,
+        -26.0,
+        78.0
+      ],
+      "upper_vs_dp": [
+        24,
+        -16.0,
+        58.0
+      ],
+      "persistent": 30,
+      "guard_persistent": 31,
+      "original_four_harms": 13,
+      "guard_four_harms": 10,
+      "best_possible_persistent": 27
+    },
+    "third": {
+      "overrides": 150,
+      "rescued": 85,
+      "harmed": 57,
+      "disagreements": 61,
+      "veto": 31,
+      "blocked_harm": 16,
+      "blocked_rescue": 15,
+      "both_wrong_veto": 0,
+      "original_errors": 131,
+      "reverse_errors": 153,
+      "guard_errors": 130,
+      "best_possible_errors": 115,
+      "agreed_harm": 41,
+      "veto_net": [
+        1,
+        -25.0,
+        24.0
+      ],
+      "guard_vs_dp": [
+        29,
+        -15.0,
+        66.0
+      ],
+      "guard_vs_dp10": [
+        47,
+        -7.0,
+        103.0
+      ],
+      "upper_vs_dp": [
+        44,
+        2.0,
+        78.0
+      ],
+      "persistent": 27,
+      "guard_persistent": 26,
+      "original_four_harms": 11,
+      "guard_four_harms": 7,
+      "best_possible_persistent": 23
+    }
+  },
+  "switched": {
+    "released": 6912,
+    "decisions": 27648,
+    "dp_errors": 3092,
+    "dp10_errors": 3085,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "dp_persistent": 726,
+    "dp10_persistent": 731,
+    "axis": {
+      "overrides": 2690,
+      "rescued": 750,
+      "harmed": 1771,
+      "disagreements": 640,
+      "veto": 372,
+      "blocked_harm": 300,
+      "blocked_rescue": 46,
+      "both_wrong_veto": 26,
+      "original_errors": 4113,
+      "reverse_errors": 4059,
+      "guard_errors": 3859,
+      "best_possible_errors": 3813,
+      "agreed_harm": 1471,
+      "veto_net": [
+        254,
+        183.0,
+        324.0
+      ],
+      "guard_vs_dp": [
+        -767,
+        -951.0,
+        -594.0
+      ],
+      "guard_vs_dp10": [
+        -774,
+        -971.0,
+        -588.0
+      ],
+      "upper_vs_dp": [
+        -721,
+        -906.0125,
+        -552.0
+      ],
+      "persistent": 974,
+      "guard_persistent": 900,
+      "original_four_harms": 380,
+      "guard_four_harms": 298,
+      "best_possible_persistent": 888
+    },
+    "again": {
+      "overrides": 2815,
+      "rescued": 729,
+      "harmed": 1884,
+      "disagreements": 588,
+      "veto": 334,
+      "blocked_harm": 271,
+      "blocked_rescue": 43,
+      "both_wrong_veto": 20,
+      "original_errors": 4247,
+      "reverse_errors": 4257,
+      "guard_errors": 4019,
+      "best_possible_errors": 3976,
+      "agreed_harm": 1613,
+      "veto_net": [
+        228,
+        171.0,
+        287.0
+      ],
+      "guard_vs_dp": [
+        -927,
+        -1104.0,
+        -763.0
+      ],
+      "guard_vs_dp10": [
+        -934,
+        -1125.0,
+        -762.9874999999993
+      ],
+      "upper_vs_dp": [
+        -884,
+        -1063.0,
+        -721.9874999999993
+      ],
+      "persistent": 1011,
+      "guard_persistent": 945,
+      "original_four_harms": 412,
+      "guard_four_harms": 337,
+      "best_possible_persistent": 933
+    },
+    "third": {
+      "overrides": 2715,
+      "rescued": 717,
+      "harmed": 1810,
+      "disagreements": 487,
+      "veto": 261,
+      "blocked_harm": 210,
+      "blocked_rescue": 22,
+      "both_wrong_veto": 29,
+      "original_errors": 4185,
+      "reverse_errors": 4177,
+      "guard_errors": 3997,
+      "best_possible_errors": 3975,
+      "agreed_harm": 1600,
+      "veto_net": [
+        188,
+        143.0,
+        235.0
+      ],
+      "guard_vs_dp": [
+        -905,
+        -1075.0,
+        -747.9874999999993
+      ],
+      "guard_vs_dp10": [
+        -912,
+        -1099.0,
+        -733.0
+      ],
+      "upper_vs_dp": [
+        -883,
+        -1048.0,
+        -731.0
+      ],
+      "persistent": 1005,
+      "guard_persistent": 940,
+      "original_four_harms": 398,
+      "guard_four_harms": 332,
+      "best_possible_persistent": 936
+    }
+  },
+  "switched_first": {
+    "released": 6912,
+    "decisions": 6912,
+    "dp_errors": 769,
+    "dp10_errors": 773,
+    "dp_changed": 0,
+    "dp10_changed": 0,
+    "axis": {
+      "overrides": 680,
+      "rescued": 184,
+      "harmed": 455,
+      "disagreements": 156,
+      "veto": 94,
+      "blocked_harm": 78,
+      "blocked_rescue": 9,
+      "both_wrong_veto": 7,
+      "original_errors": 1040,
+      "reverse_errors": 1017,
+      "guard_errors": 971,
+      "best_possible_errors": 962,
+      "agreed_harm": 377,
+      "veto_net": [
+        69,
+        48.0,
+        88.0
+      ],
+      "guard_vs_dp": [
+        -202,
+        -252.0,
+        -155.0
+      ],
+      "guard_vs_dp10": [
+        -198,
+        -252.0,
+        -148.0
+      ],
+      "upper_vs_dp": [
+        -193,
+        -245.0,
+        -146.0
+      ]
+    },
+    "again": {
+      "overrides": 709,
+      "rescued": 178,
+      "harmed": 479,
+      "disagreements": 145,
+      "veto": 85,
+      "blocked_harm": 70,
+      "blocked_rescue": 10,
+      "both_wrong_veto": 5,
+      "original_errors": 1070,
+      "reverse_errors": 1061,
+      "guard_errors": 1010,
+      "best_possible_errors": 1000,
+      "agreed_harm": 409,
+      "veto_net": [
+        60,
+        44.0,
+        76.0
+      ],
+      "guard_vs_dp": [
+        -241,
+        -290.0125,
+        -196.0
+      ],
+      "guard_vs_dp10": [
+        -237,
+        -292.0,
+        -186.0
+      ],
+      "upper_vs_dp": [
+        -231,
+        -281.0,
+        -186.0
+      ]
+    },
+    "third": {
+      "overrides": 678,
+      "rescued": 178,
+      "harmed": 454,
+      "disagreements": 124,
+      "veto": 66,
+      "blocked_harm": 53,
+      "blocked_rescue": 6,
+      "both_wrong_veto": 7,
+      "original_errors": 1045,
+      "reverse_errors": 1041,
+      "guard_errors": 998,
+      "best_possible_errors": 992,
+      "agreed_harm": 401,
+      "veto_net": [
+        47,
+        34.0,
+        60.0
+      ],
+      "guard_vs_dp": [
+        -229,
+        -274.0,
+        -187.0
+      ],
+      "guard_vs_dp10": [
+        -225,
+        -276.0,
+        -175.0
+      ],
+      "upper_vs_dp": [
+        -223,
+        -267.0,
+        -182.0
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # B44-DP · 以强化动态规划为初判的多假设纠错
 
-[结果及局限](report.md) · [原始数据](results.json) · [离线交互页](explore.html) · [事前方案](../plan_dp.md) · [冻结记录](freeze.md) · [历史诊断](diagnostic.json) · [误伤归因](intervention/README.md) · [精确位置替换](position/README.md) · [相关工作](related.md) · [同输入目标函数对照](contrast/README.md) · [CPU 推理](../edge/README.md) · [独立精确复核](recheck.md) · [下载纯 NumPy 复核包](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/OccLoop-B44-evidence.zip)
+[结果及局限](report.md) · [原始数据](results.json) · [离线交互页](explore.html) · [事前方案](../plan_dp.md) · [冻结记录](freeze.md) · [历史诊断](diagnostic.json) · [误伤归因](intervention/README.md) · [精确位置替换](position/README.md) · [相关工作](related.md) · [同输入目标函数对照](contrast/README.md) · [时间反向复核及其上界](reverse/README.md) · [CPU 推理](../edge/README.md) · [独立精确复核](recheck.md) · [下载纯 NumPy 复核包](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/OccLoop-B44-evidence.zip)
 
 ## 先看一个工件组
 
