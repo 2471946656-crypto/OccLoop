@@ -1,0 +1,62 @@
+[
+  {
+    "scene": 321003,
+    "twin": true,
+    "unique": 1
+  },
+  {
+    "scene": 321004,
+    "twin": true,
+    "unique": 1
+  },
+  {
+    "scene": 321014,
+    "twin": true,
+    "unique": 1
+  },
+  {
+    "scene": 321020,
+    "twin": true,
+    "unique": 1
+  },
+  {
+    "scene": 321021,
+    "twin": true,
+    "unique": 1
+  },
+  {
+    "scene": 321029,
+    "twin": true,
+    "unique": 1
+  },
+  {
+    "scene": 321000,
+    "twin": false,
+    "unique": 6
+  },
+  {
+    "scene": 321001,
+    "twin": false,
+    "unique": 6
+  },
+  {
+    "scene": 321002,
+    "twin": false,
+    "unique": 6
+  },
+  {
+    "scene": 321005,
+    "twin": false,
+    "unique": 6
+  },
+  {
+    "scene": 321006,
+    "twin": false,
+    "unique": 6
+  },
+  {
+    "scene": 321007,
+    "twin": false,
+    "unique": 6
+  }
+]

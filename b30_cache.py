@@ -10,12 +10,16 @@ from b25_model import prefix,restore
 
 
 @torch.no_grad()
-def build(s):
+def build(s,combined=False):
     net = trained(20)
     outputs = []
     for r in range(R):
         with np.load(ROOT/f'patch{s}_{r}.npz') as f:
             x = torch.from_numpy(f['patch']).float().mean(-1)/255
+            if combined:
+                with np.load(ROOT/f'combo{s}_{r}.npz') as h:
+                    z = torch.from_numpy(h['patch']).float().mean(-1)/255
+                x = torch.cat([x[:,:7],z],1)
             if r==0:
                 y = (f['perm'][:,None]==PERM).all(-1).argmax(-1)
                 twins = f['twins']
@@ -43,6 +47,12 @@ def build(s):
         if r==0:
             np.testing.assert_allclose(out[np.arange(N),base['actions'][:,0]],init[:,1].numpy(),atol=1e-5)
         outputs.append(out)
+    if combined:
+        with np.load(ROOT/f'cache{s}.npz') as ref:
+            np.testing.assert_allclose(np.stack(outputs)[:,:,:4],ref['out'][:,:,:4],atol=1e-5)
+            np.testing.assert_allclose(np.stack(outputs)[:,:,4],ref['out'][:,np.arange(N),a],atol=1e-5)
+        np.savez_compressed(ROOT/f'combined{s}.npz',out=np.stack(outputs)[:,:,4:])
+        return
     np.savez_compressed(ROOT/f'cache{s}.npz',y=y,twins=twins,out=np.stack(outputs),action=a.numpy(),
                         **{k:v.numpy() for k,v in d.items()})
     print(s,flush=True)

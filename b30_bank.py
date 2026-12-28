@@ -38,15 +38,19 @@ def geometry(edge):
     return bg,quads,eyes,maps,xy
 
 
-def render(seed,profile,twin,geo):
+def render(seed,profile,twin,geo,planned=None,override=None):
     bg,q,eyes,maps,xy = geo
     material,perm,a,tilt,power,gain,shift,noise = latent(seed,profile,twin,True)
-    full = np.empty((R,11,3,2,D,D,3),np.uint8)
+    if override is not None:
+        perm = np.asarray(override)
+    poses = [0,0,1,1,1,1,1,1,2,3,4] if planned is None else [1,2,3,4]
+    full = np.empty((R,len(poses),3,2,D,D,3),np.uint8)
     # Noise matches B24 draws for existing lights; four alternative modes
     # use common random numbers so their differences isolate geometry.
     draws = [noise[3:]]+[np.random.default_rng([seed,r,24]).normal(0,2.5,noise[3:].shape) for r in range(1,R)]
     shared = np.random.default_rng([seed,30]).normal(0,2.5,(R,2,3,24,24,3))
-    for f,pose in enumerate([0,0,1,1,1,1,1,1,2,3,4]):
+    for kpose,pose in enumerate(poses):
+        f = kpose if planned is None else 3+planned
         t = int(f>=2)
         ids = perm if t else np.arange(3)
         light = LIGHTS[f if f<7 else 2]
@@ -62,8 +66,9 @@ def render(seed,profile,twin,geo):
                     y,x,uv = maps[k]
                     frame[y,x] = cv2.remap((signal[i]+eps[i]).astype('f'),uv,None,cv2.INTER_LINEAR)[:,0].clip(0,255)
                 for i in range(3):
-                    full[r,f,i,j] = cv2.remap(frame,xy[6*pose+3*j+i],None,cv2.INTER_LINEAR)
-    full[1:,:3] = full[0,:3]
+                    full[r,kpose,i,j] = cv2.remap(frame,xy[6*pose+3*j+i],None,cv2.INTER_LINEAR)
+    if planned is None:
+        full[1:,:3] = full[0,:3]
     return full,perm,np.r_[a,tilt,power,gain.ravel(),shift.ravel()]
 
 
