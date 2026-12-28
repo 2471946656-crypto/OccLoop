@@ -1,0 +1,5 @@
+# B40.2 follow-up after the zero-switch failure, before generation
+
+New runs 128..151, same profile definitions, frozen B40 ensemble, geometry rule, error draws and list protocol. Select thresholds only on runs 92..103: probability floors 0,.05,...,.50 and spread multipliers 0,.5,1,2. Maximize minimum across profiles of mean run net error reduction minus one standard error (relative to #5); ties prefer fewer switches. Lock selected settings before follow-up scoring. Include original 0.50 rule, raw, calibrated expectation only, fixed, geometry, B39.2 and an extra depth-three geometry tree trained on the identical B40 training data. Add single-draw supervision control with the same network and seed ensemble.
+
+Primary: positive lower paired 97.5% bounds over fixed and geometry for each bank (12 runs each, 10000 cluster draws). Report gain against tree, single-draw and uncalibrated to delimit claims about mechanism. Check forecasts versus realizations, strictly positive 8-draw events, equal lists, and per-job variability. Separate from B40 test.
