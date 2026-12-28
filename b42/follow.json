@@ -1,0 +1,140 @@
+{
+  "released": 1440,
+  "trials": 5760,
+  "results": {
+    "original": {
+      "errors": 589,
+      "failed": 405,
+      "first": 150,
+      "rescued_vs_split": 0,
+      "harmed_vs_split": 400,
+      "all_errors": 667
+    },
+    "split": {
+      "errors": 189,
+      "failed": 0,
+      "first": 50,
+      "rescued_vs_split": 0,
+      "harmed_vs_split": 0,
+      "all_errors": 200
+    },
+    "joint": {
+      "errors": 189,
+      "failed": 0,
+      "first": 50,
+      "rescued_vs_split": 0,
+      "harmed_vs_split": 0,
+      "all_errors": 200
+    },
+    "learned": {
+      "errors": 0,
+      "failed": 0,
+      "first": 0,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 0,
+      "all_errors": 0
+    },
+    "untrained": {
+      "errors": 24,
+      "failed": 0,
+      "first": 7,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 24,
+      "all_errors": 24
+    },
+    "cubic": {
+      "errors": 23,
+      "failed": 0,
+      "first": 5,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 23,
+      "all_errors": 23
+    },
+    "smooth": {
+      "errors": 37,
+      "failed": 0,
+      "first": 10,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 37,
+      "all_errors": 43
+    },
+    "phase": {
+      "errors": 0,
+      "failed": 0,
+      "first": 0,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 0,
+      "all_errors": 0
+    },
+    "linear": {
+      "errors": 47,
+      "failed": 0,
+      "first": 12,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 47,
+      "all_errors": 51
+    },
+    "hard_min": {
+      "errors": 0,
+      "failed": 0,
+      "first": 0,
+      "rescued_vs_split": 189,
+      "harmed_vs_split": 0,
+      "all_errors": 0
+    }
+  },
+  "perception": [
+    400,
+    345.0,
+    453.0125000000007
+  ],
+  "saved": {
+    "original": [
+      589,
+      505.0,
+      679.0
+    ],
+    "split": [
+      189,
+      140.0,
+      244.0
+    ],
+    "joint": [
+      189,
+      140.0,
+      244.0
+    ],
+    "untrained": [
+      24,
+      9.0,
+      42.0
+    ],
+    "cubic": [
+      23,
+      8.0,
+      40.0
+    ],
+    "smooth": [
+      37,
+      14.0,
+      63.0
+    ],
+    "phase": [
+      0,
+      0.0,
+      0.0
+    ],
+    "linear": [
+      47,
+      25.0,
+      69.0
+    ],
+    "hard_min": [
+      0,
+      0.0,
+      0.0
+    ]
+  },
+  "perception_passed": true,
+  "association_passed": false
+}

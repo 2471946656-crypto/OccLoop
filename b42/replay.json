@@ -1,0 +1,124 @@
+{
+  "source": {
+    "trials": 9216,
+    "errors": {
+      "original": 1040,
+      "split": 164,
+      "learned": 33,
+      "untrained": 1102,
+      "cubic": 167,
+      "smooth": 110,
+      "phase": 82,
+      "linear": 321,
+      "hard_min": 33
+    },
+    "saved": {
+      "original": [
+        1007,
+        880.0,
+        1134.0
+      ],
+      "split": [
+        131,
+        60.0,
+        208.0
+      ],
+      "learned": [
+        0,
+        0.0,
+        0.0
+      ],
+      "untrained": [
+        1069,
+        619.9875,
+        1504.0125000000007
+      ],
+      "cubic": [
+        134,
+        50.0,
+        218.0
+      ],
+      "smooth": [
+        77,
+        23.0,
+        137.0
+      ],
+      "phase": [
+        49,
+        11.0,
+        90.0
+      ],
+      "linear": [
+        288,
+        125.0,
+        451.0
+      ],
+      "hard_min": [
+        0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "cycloid": {
+    "trials": 4608,
+    "errors": {
+      "original": 506,
+      "split": 279,
+      "learned": 0,
+      "untrained": 0,
+      "cubic": 0,
+      "smooth": 0,
+      "phase": 0,
+      "linear": 0,
+      "hard_min": 0
+    },
+    "saved": {
+      "original": [
+        506,
+        422.0,
+        599.0
+      ],
+      "split": [
+        279,
+        218.0,
+        338.0
+      ],
+      "learned": [
+        0,
+        0.0,
+        0.0
+      ],
+      "untrained": [
+        0,
+        0.0,
+        0.0
+      ],
+      "cubic": [
+        0,
+        0.0,
+        0.0
+      ],
+      "smooth": [
+        0,
+        0.0,
+        0.0
+      ],
+      "phase": [
+        0,
+        0.0,
+        0.0
+      ],
+      "linear": [
+        0,
+        0.0,
+        0.0
+      ],
+      "hard_min": [
+        0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
