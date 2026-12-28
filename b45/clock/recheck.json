@@ -1,0 +1,12 @@
+{
+ "U": {
+  "stereo": 5760,
+  "guarded": 6720,
+  "trimmed": 7680
+ },
+ "F": {
+  "stereo": 5760,
+  "guarded": 6720,
+  "trimmed": 7680
+ }
+}

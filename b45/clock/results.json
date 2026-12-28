@@ -1,0 +1,1012 @@
+{
+ "U": {
+  "missing_reference": 0,
+  "naive": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 216,
+    "spatial_violations": 0,
+    "within": 0,
+    "pred": {
+     "wrong": 60,
+     "abstain": 804,
+     "any_failure": 216,
+     "clean_failure": 216,
+     "failures_at_sites": [
+      216,
+      216,
+      216,
+      216
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 33
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 240,
+    "spatial_violations": 0,
+    "within": 0,
+    "pred": {
+     "wrong": 64,
+     "abstain": 896,
+     "any_failure": 240,
+     "clean_failure": 240,
+     "failures_at_sites": [
+      240,
+      240,
+      240,
+      240
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 35
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "broad": {
+   "released": {
+    "carriers": 216,
+    "events": 1512,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1512,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1680,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1680,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "range": {
+   "released": {
+    "carriers": 216,
+    "events": 1080,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1080,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1200,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1200,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "minus": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 864,
+    "low": 117,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 960,
+    "low": 128,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "central": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 864,
+    "low": 68,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 960,
+    "low": 73,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "plus": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 864,
+    "low": 25,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 960,
+    "low": 26,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  }
+ },
+ "F": {
+  "missing_reference": 0,
+  "naive": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 216,
+    "spatial_violations": 0,
+    "within": 0,
+    "pred": {
+     "wrong": 0,
+     "abstain": 262,
+     "any_failure": 86,
+     "clean_failure": 45,
+     "failures_at_sites": [
+      45,
+      85,
+      76,
+      56
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 240,
+    "spatial_violations": 0,
+    "within": 0,
+    "pred": {
+     "wrong": 0,
+     "abstain": 298,
+     "any_failure": 97,
+     "clean_failure": 52,
+     "failures_at_sites": [
+      52,
+      96,
+      87,
+      63
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "broad": {
+   "released": {
+    "carriers": 216,
+    "events": 1512,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1512,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1680,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1680,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "range": {
+   "released": {
+    "carriers": 216,
+    "events": 1080,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1080,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 1200,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 1200,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "minus": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 864,
+    "low": 115,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 960,
+    "low": 131,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "central": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 864,
+    "low": 73,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 960,
+    "low": 83,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  },
+  "plus": {
+   "released": {
+    "carriers": 216,
+    "events": 864,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 864,
+    "low": 23,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 960,
+    "clock_violation": 0,
+    "spatial_violations": 0,
+    "within": 960,
+    "low": 28,
+    "pred": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_nominal": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    },
+    "dp_midpoint": {
+     "wrong": 0,
+     "abstain": 0,
+     "any_failure": 0,
+     "clean_failure": 0,
+     "failures_at_sites": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "failure_within": 0,
+     "still_vulnerable": 0
+    }
+   }
+  }
+ }
+}
