@@ -38,8 +38,10 @@ def score_rows(row,config,nets):
             aux.update(prob=prob,expected_gain=gain,allow8=permitted(costs,8),allow10=permitted(costs),
                        confidence=prob[i,pred['b44']],initial_confidence=prob[i,pred['b432']])
         else:
-            pred[k] = protect(row,prob,cut,n)
-            pred[k+'_direct'] = best_allowed(z,costs,k)
+            key = 'linear_rank' if k=='linear' else k
+            assert key not in pred
+            pred[key] = protect(row,prob,cut,n)
+            pred[key+'_direct'] = best_allowed(z,costs,k)
     pred = {k:np.where(valid,v,-1).astype('i1') for k,v in pred.items()}
     return pred,aux
 
