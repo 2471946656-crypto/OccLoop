@@ -1,6 +1,6 @@
 # B45 · 两次取图何时足以恢复遮挡前的身份
 
-[事前方案](plan.md) · [冻结提交](https://github.com/2471946656-crypto/OccLoop/commit/777a7d4ef73bb6a697157e896094a12c73813312) · [判据与证明](identifiability.md) · [仿真结果](results.json) · [外部数据结果](external.json) · [原始仿真库](bank) · [离线双相机对照](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/explore.html) · [复算说明](reproduction.md) · [相关工作](related.md)
+[B45.1　单次补拍被假工件污染](certainty/README.md) · [事前方案](plan.md) · [冻结提交](https://github.com/2471946656-crypto/OccLoop/commit/777a7d4ef73bb6a697157e896094a12c73813312) · [判据与证明](identifiability.md) · [仿真结果](results.json) · [外部数据结果](external.json) · [原始仿真库](bank) · [离线双相机对照](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/explore.html) · [复算说明](reproduction.md) · [相关工作](related.md)
 
 **结论**　只有当入口位置能预测交换时刻时，本次实验才支持按入口选时。带假动作的工况下，即使用同一个强化动态规划，入口公式也把整组错误从 1,095 次降至 303 次。换成了解该类运动的几何规则后，入口公式、线性回归与小网络三者均为 0 错。拿掉入口与交换时刻的联系，小网络错了 696 次。真实鱼群轨迹上，按最近接近时刻选帧比等间隔方案多错 7 个窗口。现有证据支持研究取图的信息条件，无法证明新网络优于简单规则。
 

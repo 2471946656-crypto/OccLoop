@@ -1,0 +1,4818 @@
+{
+ "T": {
+  "released": {
+   "carriers": 360,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 263,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 2.379166666666667,
+      "histogram": [
+       0,
+       263,
+       206,
+       99,
+       72,
+       27,
+       53
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 412,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 1.676388888888889,
+      "histogram": [
+       0,
+       412,
+       220,
+       37,
+       21,
+       20,
+       10
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 14,
+      "carriers": 7,
+      "single": 720,
+      "false_single": 14,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 22,
+      "carriers": 11,
+      "single": 72,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.052777777777778,
+      "histogram": [
+       0,
+       72,
+       132,
+       80,
+       90,
+       94,
+       252
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 22,
+      "carriers": 4,
+      "single": 1303,
+      "false_single": 18,
+      "empty": 0,
+      "mean_size": 2.4161111111111113,
+      "histogram": [
+       0,
+       1303,
+       1019,
+       461,
+       375,
+       178,
+       264
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 102,
+      "carriers": 13,
+      "single": 2018,
+      "false_single": 56,
+      "empty": 0,
+      "mean_size": 1.6944444444444444,
+      "histogram": [
+       0,
+       2018,
+       1101,
+       232,
+       115,
+       80,
+       54
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 115,
+      "carriers": 31,
+      "single": 3600,
+      "false_single": 115,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 110,
+      "carriers": 11,
+      "single": 360,
+      "false_single": 20,
+      "empty": 0,
+      "mean_size": 4.052777777777778,
+      "histogram": [
+       0,
+       360,
+       660,
+       400,
+       450,
+       470,
+       1260
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 115,
+      "persistent": 56,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 115,
+      "persistent": 56,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 11,
+     "dp_single": 13,
+     "dp_joint": 31
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 103,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.2305555555555556,
+      "histogram": [
+       0,
+       103,
+       175,
+       149,
+       162,
+       8,
+       123
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 12,
+      "carriers": 6,
+      "single": 210,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 2.276388888888889,
+      "histogram": [
+       0,
+       210,
+       296,
+       107,
+       62,
+       2,
+       43
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 11,
+      "carriers": 6,
+      "single": 621,
+      "false_single": 11,
+      "empty": 0,
+      "mean_size": 1.1652777777777779,
+      "histogram": [
+       0,
+       621,
+       89,
+       4,
+       4,
+       0,
+       2
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 18,
+      "carriers": 9,
+      "single": 18,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.6305555555555555,
+      "histogram": [
+       0,
+       18,
+       56,
+       96,
+       192,
+       0,
+       358
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 45,
+      "persistent": 22,
+      "changes": 59,
+      "rescues": 14,
+      "harms": 45,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 483,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.276111111111111,
+      "histogram": [
+       0,
+       483,
+       844,
+       753,
+       859,
+       38,
+       623
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 62,
+      "carriers": 8,
+      "single": 1082,
+      "false_single": 26,
+      "empty": 0,
+      "mean_size": 2.2911111111111113,
+      "histogram": [
+       0,
+       1082,
+       1395,
+       552,
+       344,
+       18,
+       209
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 54,
+      "carriers": 15,
+      "single": 3012,
+      "false_single": 48,
+      "empty": 0,
+      "mean_size": 1.2055555555555555,
+      "histogram": [
+       0,
+       3012,
+       500,
+       46,
+       31,
+       0,
+       11
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 90,
+      "carriers": 9,
+      "single": 90,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 4.6305555555555555,
+      "histogram": [
+       0,
+       90,
+       280,
+       480,
+       960,
+       0,
+       1790
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 290,
+      "persistent": 138,
+      "changes": 374,
+      "rescues": 93,
+      "harms": 268,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 113,
+      "persistent": 55,
+      "changes": 2,
+      "rescues": 2,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 9,
+     "physical_single": 8,
+     "physical_joint": 15
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 425,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.6319444444444444,
+      "histogram": [
+       0,
+       425,
+       193,
+       60,
+       30,
+       8,
+       4
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 16,
+      "carriers": 8,
+      "single": 587,
+      "false_single": 7,
+      "empty": 4,
+      "mean_size": 1.2125,
+      "histogram": [
+       4,
+       587,
+       109,
+       16,
+       2,
+       0,
+       2
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 720,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 26,
+      "carriers": 13,
+      "single": 228,
+      "false_single": 12,
+      "empty": 0,
+      "mean_size": 2.7777777777777777,
+      "histogram": [
+       0,
+       228,
+       148,
+       110,
+       108,
+       42,
+       84
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 0,
+      "persistent": 0,
+      "changes": 14,
+      "rescues": 14,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 12,
+      "carriers": 3,
+      "single": 2070,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.6841666666666666,
+      "histogram": [
+       0,
+       2070,
+       957,
+       318,
+       170,
+       65,
+       20
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 92,
+      "carriers": 12,
+      "single": 2914,
+      "false_single": 47,
+      "empty": 22,
+      "mean_size": 1.2261111111111112,
+      "histogram": [
+       22,
+       2914,
+       537,
+       102,
+       15,
+       0,
+       10
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 26,
+      "carriers": 11,
+      "single": 3600,
+      "false_single": 26,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 130,
+      "carriers": 13,
+      "single": 1140,
+      "false_single": 60,
+      "empty": 0,
+      "mean_size": 2.7777777777777777,
+      "histogram": [
+       0,
+       1140,
+       740,
+       550,
+       540,
+       210,
+       420
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 26,
+      "persistent": 12,
+      "changes": 110,
+      "rescues": 97,
+      "harms": 8,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 113,
+      "persistent": 55,
+      "changes": 2,
+      "rescues": 2,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 13,
+     "learned_single": 12,
+     "learned_joint": 11
+    }
+   },
+   "deterministic": {
+    "total": 3600,
+    "excluded": 0,
+    "carriers": 0,
+    "single": 11,
+    "false_single": 0,
+    "empty": 0,
+    "mean_size": 5.223055555555556,
+    "histogram": [
+     0,
+     11,
+     323,
+     49,
+     600,
+     103,
+     2514
+    ]
+   },
+   "premise_true": 3010,
+   "premise_failures": 0
+  },
+  "all": {
+   "carriers": 400,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 283,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 2.39875,
+      "histogram": [
+       0,
+       283,
+       232,
+       112,
+       84,
+       34,
+       55
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 448,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 1.68625,
+      "histogram": [
+       0,
+       448,
+       250,
+       47,
+       25,
+       20,
+       10
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 14,
+      "carriers": 7,
+      "single": 800,
+      "false_single": 14,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 26,
+      "carriers": 13,
+      "single": 78,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.1,
+      "histogram": [
+       0,
+       78,
+       142,
+       90,
+       92,
+       108,
+       290
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 22,
+      "carriers": 4,
+      "single": 1407,
+      "false_single": 18,
+      "empty": 0,
+      "mean_size": 2.4305,
+      "histogram": [
+       0,
+       1407,
+       1147,
+       530,
+       434,
+       197,
+       285
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 106,
+      "carriers": 14,
+      "single": 2194,
+      "false_single": 56,
+      "empty": 0,
+      "mean_size": 1.70525,
+      "histogram": [
+       0,
+       2194,
+       1256,
+       283,
+       125,
+       86,
+       56
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 125,
+      "carriers": 35,
+      "single": 4000,
+      "false_single": 125,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 130,
+      "carriers": 13,
+      "single": 390,
+      "false_single": 20,
+      "empty": 0,
+      "mean_size": 4.1,
+      "histogram": [
+       0,
+       390,
+       710,
+       450,
+       460,
+       540,
+       1450
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 125,
+      "persistent": 61,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 125,
+      "persistent": 61,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 13,
+     "dp_single": 14,
+     "dp_joint": 35
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 111,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.26125,
+      "histogram": [
+       0,
+       111,
+       200,
+       160,
+       174,
+       8,
+       147
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 12,
+      "carriers": 6,
+      "single": 229,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 2.2975,
+      "histogram": [
+       0,
+       229,
+       325,
+       117,
+       82,
+       2,
+       45
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 11,
+      "carriers": 6,
+      "single": 694,
+      "false_single": 11,
+      "empty": 0,
+      "mean_size": 1.1575,
+      "histogram": [
+       0,
+       694,
+       96,
+       4,
+       4,
+       0,
+       2
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 18,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.615,
+      "histogram": [
+       0,
+       18,
+       70,
+       106,
+       210,
+       0,
+       396
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 47,
+      "persistent": 23,
+      "changes": 61,
+      "rescues": 14,
+      "harms": 47,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 527,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.30225,
+      "histogram": [
+       0,
+       527,
+       959,
+       810,
+       923,
+       44,
+       737
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 64,
+      "carriers": 9,
+      "single": 1177,
+      "false_single": 27,
+      "empty": 0,
+      "mean_size": 2.31325,
+      "histogram": [
+       0,
+       1177,
+       1548,
+       608,
+       412,
+       22,
+       233
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 58,
+      "carriers": 17,
+      "single": 3356,
+      "false_single": 52,
+      "empty": 0,
+      "mean_size": 1.1995,
+      "histogram": [
+       0,
+       3356,
+       555,
+       46,
+       32,
+       0,
+       11
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 100,
+      "carriers": 10,
+      "single": 90,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 4.615,
+      "histogram": [
+       0,
+       90,
+       350,
+       530,
+       1050,
+       0,
+       1980
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 307,
+      "persistent": 146,
+      "changes": 401,
+      "rescues": 103,
+      "harms": 285,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 123,
+      "persistent": 60,
+      "changes": 2,
+      "rescues": 2,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 10,
+     "physical_single": 9,
+     "physical_joint": 17
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 461,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.6475,
+      "histogram": [
+       0,
+       461,
+       226,
+       65,
+       34,
+       10,
+       4
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 18,
+      "carriers": 9,
+      "single": 653,
+      "false_single": 9,
+      "empty": 4,
+      "mean_size": 1.21125,
+      "histogram": [
+       4,
+       653,
+       121,
+       18,
+       2,
+       0,
+       2
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 800,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 30,
+      "carriers": 15,
+      "single": 244,
+      "false_single": 16,
+      "empty": 0,
+      "mean_size": 2.805,
+      "histogram": [
+       0,
+       244,
+       176,
+       116,
+       114,
+       56,
+       94
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 0,
+      "persistent": 0,
+      "changes": 14,
+      "rescues": 14,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 14,
+      "carriers": 4,
+      "single": 2242,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 1.70375,
+      "histogram": [
+       0,
+       2242,
+       1123,
+       344,
+       184,
+       83,
+       24
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 102,
+      "carriers": 13,
+      "single": 3224,
+      "false_single": 57,
+      "empty": 22,
+      "mean_size": 1.2305,
+      "histogram": [
+       22,
+       3224,
+       609,
+       120,
+       15,
+       0,
+       10
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 29,
+      "carriers": 12,
+      "single": 4000,
+      "false_single": 29,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 150,
+      "carriers": 15,
+      "single": 1220,
+      "false_single": 80,
+      "empty": 0,
+      "mean_size": 2.805,
+      "histogram": [
+       0,
+       1220,
+       880,
+       580,
+       570,
+       280,
+       470
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 29,
+      "persistent": 13,
+      "changes": 117,
+      "rescues": 104,
+      "harms": 8,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 123,
+      "persistent": 60,
+      "changes": 6,
+      "rescues": 4,
+      "harms": 2,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 15,
+     "learned_single": 13,
+     "learned_joint": 12
+    }
+   },
+   "deterministic": {
+    "total": 4000,
+    "excluded": 0,
+    "carriers": 0,
+    "single": 11,
+    "false_single": 0,
+    "empty": 0,
+    "mean_size": 5.19325,
+    "histogram": [
+     0,
+     11,
+     399,
+     53,
+     656,
+     105,
+     2776
+    ]
+   },
+   "premise_true": 3320,
+   "premise_failures": 0
+  }
+ },
+ "J": {
+  "released": {
+   "carriers": 360,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 33,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.926388888888889,
+      "histogram": [
+       0,
+       33,
+       188,
+       113,
+       83,
+       71,
+       232
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 111,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 2.8513888888888888,
+      "histogram": [
+       0,
+       111,
+       283,
+       121,
+       92,
+       33,
+       80
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 14,
+      "carriers": 7,
+      "single": 720,
+      "false_single": 14,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 22,
+      "carriers": 11,
+      "single": 72,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.052777777777778,
+      "histogram": [
+       0,
+       72,
+       132,
+       80,
+       90,
+       94,
+       252
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 126,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.308333333333334,
+      "histogram": [
+       0,
+       126,
+       732,
+       484,
+       356,
+       368,
+       1534
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 6,
+      "carriers": 1,
+      "single": 668,
+      "false_single": 6,
+      "empty": 0,
+      "mean_size": 2.891388888888889,
+      "histogram": [
+       0,
+       668,
+       1323,
+       506,
+       419,
+       203,
+       481
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 113,
+      "carriers": 30,
+      "single": 3600,
+      "false_single": 113,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 110,
+      "carriers": 11,
+      "single": 360,
+      "false_single": 20,
+      "empty": 0,
+      "mean_size": 4.052777777777778,
+      "histogram": [
+       0,
+       360,
+       660,
+       400,
+       450,
+       470,
+       1260
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 113,
+      "persistent": 56,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 113,
+      "persistent": 56,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 11,
+     "dp_single": 1,
+     "dp_joint": 30
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 105,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.223611111111111,
+      "histogram": [
+       0,
+       105,
+       174,
+       146,
+       166,
+       8,
+       121
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 13,
+      "carriers": 7,
+      "single": 212,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 2.279166666666667,
+      "histogram": [
+       0,
+       212,
+       294,
+       103,
+       66,
+       2,
+       43
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 12,
+      "carriers": 6,
+      "single": 619,
+      "false_single": 12,
+      "empty": 0,
+      "mean_size": 1.1680555555555556,
+      "histogram": [
+       0,
+       619,
+       91,
+       4,
+       4,
+       0,
+       2
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 18,
+      "carriers": 9,
+      "single": 18,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.6305555555555555,
+      "histogram": [
+       0,
+       18,
+       56,
+       96,
+       192,
+       0,
+       358
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 46,
+      "persistent": 22,
+      "changes": 60,
+      "rescues": 14,
+      "harms": 46,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 484,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.2725,
+      "histogram": [
+       0,
+       484,
+       843,
+       754,
+       863,
+       39,
+       617
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 64,
+      "carriers": 8,
+      "single": 1085,
+      "false_single": 26,
+      "empty": 0,
+      "mean_size": 2.2894444444444444,
+      "histogram": [
+       0,
+       1085,
+       1395,
+       541,
+       355,
+       20,
+       204
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 60,
+      "carriers": 15,
+      "single": 3014,
+      "false_single": 53,
+      "empty": 0,
+      "mean_size": 1.2025,
+      "histogram": [
+       0,
+       3014,
+       502,
+       45,
+       29,
+       0,
+       10
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 90,
+      "carriers": 9,
+      "single": 90,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 4.6305555555555555,
+      "histogram": [
+       0,
+       90,
+       280,
+       480,
+       960,
+       0,
+       1790
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 291,
+      "persistent": 139,
+      "changes": 374,
+      "rescues": 92,
+      "harms": 270,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 111,
+      "persistent": 55,
+      "changes": 2,
+      "rescues": 2,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 9,
+     "physical_single": 8,
+     "physical_joint": 15
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 217,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.3583333333333334,
+      "histogram": [
+       0,
+       217,
+       264,
+       94,
+       89,
+       21,
+       35
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 381,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.6625,
+      "histogram": [
+       0,
+       381,
+       249,
+       54,
+       30,
+       0,
+       6
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 720,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 26,
+      "carriers": 13,
+      "single": 228,
+      "false_single": 12,
+      "empty": 0,
+      "mean_size": 2.7777777777777777,
+      "histogram": [
+       0,
+       228,
+       148,
+       110,
+       108,
+       42,
+       84
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 0,
+      "persistent": 0,
+      "changes": 14,
+      "rescues": 14,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 820,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.642777777777778,
+      "histogram": [
+       0,
+       820,
+       1239,
+       634,
+       499,
+       130,
+       278
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 10,
+      "carriers": 1,
+      "single": 1905,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.7022222222222223,
+      "histogram": [
+       0,
+       1905,
+       1192,
+       288,
+       148,
+       19,
+       48
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 35,
+      "carriers": 13,
+      "single": 3600,
+      "false_single": 35,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 130,
+      "carriers": 13,
+      "single": 1140,
+      "false_single": 60,
+      "empty": 0,
+      "mean_size": 2.7777777777777777,
+      "histogram": [
+       0,
+       1140,
+       740,
+       550,
+       540,
+       210,
+       420
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 35,
+      "persistent": 16,
+      "changes": 104,
+      "rescues": 90,
+      "harms": 12,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 113,
+      "persistent": 56,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 13,
+     "learned_single": 1,
+     "learned_joint": 13
+    }
+   },
+   "deterministic": {
+    "total": 3600,
+    "excluded": 0,
+    "carriers": 0,
+    "single": 14,
+    "false_single": 0,
+    "empty": 0,
+    "mean_size": 5.216944444444445,
+    "histogram": [
+     0,
+     14,
+     318,
+     49,
+     611,
+     108,
+     2500
+    ]
+   },
+   "premise_true": 0,
+   "premise_failures": 0
+  },
+  "all": {
+   "carriers": 400,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 37,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.95375,
+      "histogram": [
+       0,
+       37,
+       196,
+       137,
+       87,
+       83,
+       260
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 119,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 2.86375,
+      "histogram": [
+       0,
+       119,
+       317,
+       137,
+       96,
+       43,
+       88
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 14,
+      "carriers": 7,
+      "single": 800,
+      "false_single": 14,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 26,
+      "carriers": 13,
+      "single": 78,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.1,
+      "histogram": [
+       0,
+       78,
+       142,
+       90,
+       92,
+       108,
+       290
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 134,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.34625,
+      "histogram": [
+       0,
+       134,
+       778,
+       546,
+       384,
+       427,
+       1731
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 6,
+      "carriers": 1,
+      "single": 716,
+      "false_single": 6,
+      "empty": 0,
+      "mean_size": 2.9165,
+      "histogram": [
+       0,
+       716,
+       1465,
+       578,
+       453,
+       254,
+       534
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 123,
+      "carriers": 34,
+      "single": 4000,
+      "false_single": 123,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 130,
+      "carriers": 13,
+      "single": 390,
+      "false_single": 20,
+      "empty": 0,
+      "mean_size": 4.1,
+      "histogram": [
+       0,
+       390,
+       710,
+       450,
+       460,
+       540,
+       1450
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 123,
+      "persistent": 61,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 123,
+      "persistent": 61,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 13,
+     "dp_single": 1,
+     "dp_joint": 34
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 113,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.25375,
+      "histogram": [
+       0,
+       113,
+       200,
+       156,
+       178,
+       8,
+       145
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 13,
+      "carriers": 7,
+      "single": 230,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 2.29375,
+      "histogram": [
+       0,
+       230,
+       328,
+       111,
+       84,
+       2,
+       45
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 12,
+      "carriers": 6,
+      "single": 690,
+      "false_single": 12,
+      "empty": 0,
+      "mean_size": 1.1625,
+      "histogram": [
+       0,
+       690,
+       100,
+       4,
+       4,
+       0,
+       2
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 18,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.615,
+      "histogram": [
+       0,
+       18,
+       70,
+       106,
+       210,
+       0,
+       396
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 49,
+      "persistent": 23,
+      "changes": 63,
+      "rescues": 14,
+      "harms": 49,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 528,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.29775,
+      "histogram": [
+       0,
+       528,
+       959,
+       814,
+       923,
+       45,
+       731
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 64,
+      "carriers": 8,
+      "single": 1178,
+      "false_single": 26,
+      "empty": 0,
+      "mean_size": 2.30975,
+      "histogram": [
+       0,
+       1178,
+       1556,
+       595,
+       419,
+       24,
+       228
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 62,
+      "carriers": 16,
+      "single": 3357,
+      "false_single": 55,
+      "empty": 0,
+      "mean_size": 1.197,
+      "histogram": [
+       0,
+       3357,
+       558,
+       45,
+       30,
+       0,
+       10
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 100,
+      "carriers": 10,
+      "single": 90,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 4.615,
+      "histogram": [
+       0,
+       90,
+       350,
+       530,
+       1050,
+       0,
+       1980
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 309,
+      "persistent": 147,
+      "changes": 402,
+      "rescues": 102,
+      "harms": 288,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 121,
+      "persistent": 60,
+      "changes": 2,
+      "rescues": 2,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 10,
+     "physical_single": 8,
+     "physical_joint": 16
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 229,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.38125,
+      "histogram": [
+       0,
+       229,
+       297,
+       115,
+       97,
+       23,
+       39
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 417,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.66625,
+      "histogram": [
+       0,
+       417,
+       281,
+       66,
+       30,
+       0,
+       6
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 800,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 30,
+      "carriers": 15,
+      "single": 244,
+      "false_single": 16,
+      "empty": 0,
+      "mean_size": 2.805,
+      "histogram": [
+       0,
+       244,
+       176,
+       116,
+       114,
+       56,
+       94
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 0,
+      "persistent": 0,
+      "changes": 14,
+      "rescues": 14,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 14,
+      "persistent": 7,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 878,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.6645,
+      "histogram": [
+       0,
+       878,
+       1381,
+       727,
+       548,
+       151,
+       315
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 10,
+      "carriers": 1,
+      "single": 2085,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.70575,
+      "histogram": [
+       0,
+       2085,
+       1354,
+       329,
+       165,
+       19,
+       48
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 37,
+      "carriers": 14,
+      "single": 4000,
+      "false_single": 37,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 150,
+      "carriers": 15,
+      "single": 1220,
+      "false_single": 80,
+      "empty": 0,
+      "mean_size": 2.805,
+      "histogram": [
+       0,
+       1220,
+       880,
+       580,
+       570,
+       280,
+       470
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 37,
+      "persistent": 17,
+      "changes": 112,
+      "rescues": 98,
+      "harms": 12,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 123,
+      "persistent": 61,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 15,
+     "learned_single": 1,
+     "learned_joint": 14
+    }
+   },
+   "deterministic": {
+    "total": 4000,
+    "excluded": 0,
+    "carriers": 0,
+    "single": 14,
+    "false_single": 0,
+    "empty": 0,
+    "mean_size": 5.18675,
+    "histogram": [
+     0,
+     14,
+     394,
+     53,
+     669,
+     110,
+     2760
+    ]
+   },
+   "premise_true": 0,
+   "premise_failures": 0
+  }
+ },
+ "H": {
+  "released": {
+   "carriers": 360,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 14,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 5.066666666666666,
+      "histogram": [
+       0,
+       14,
+       48,
+       55,
+       87,
+       71,
+       445
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 19,
+      "carriers": 10,
+      "single": 341,
+      "false_single": 9,
+      "empty": 0,
+      "mean_size": 1.9333333333333333,
+      "histogram": [
+       0,
+       341,
+       233,
+       57,
+       51,
+       18,
+       20
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 350,
+      "carriers": 179,
+      "single": 720,
+      "false_single": 350,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 22,
+      "carriers": 11,
+      "single": 72,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.052777777777778,
+      "histogram": [
+       0,
+       72,
+       132,
+       80,
+       90,
+       94,
+       252
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 350,
+      "persistent": 171,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 350,
+      "persistent": 171,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 8,
+      "carriers": 3,
+      "single": 66,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 5.121666666666667,
+      "histogram": [
+       0,
+       66,
+       251,
+       258,
+       373,
+       308,
+       2344
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 103,
+      "carriers": 20,
+      "single": 1720,
+      "false_single": 47,
+      "empty": 2,
+      "mean_size": 1.9597222222222221,
+      "histogram": [
+       2,
+       1720,
+       1098,
+       325,
+       223,
+       120,
+       112
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 1888,
+      "carriers": 317,
+      "single": 3600,
+      "false_single": 1888,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 110,
+      "carriers": 11,
+      "single": 360,
+      "false_single": 20,
+      "empty": 0,
+      "mean_size": 4.052777777777778,
+      "histogram": [
+       0,
+       360,
+       660,
+       400,
+       450,
+       470,
+       1260
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 1888,
+      "persistent": 937,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 1888,
+      "persistent": 937,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 11,
+     "dp_single": 20,
+     "dp_joint": 317
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 11,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.9222222222222225,
+      "histogram": [
+       0,
+       11,
+       60,
+       67,
+       132,
+       16,
+       434
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 36,
+      "carriers": 18,
+      "single": 184,
+      "false_single": 8,
+      "empty": 0,
+      "mean_size": 2.4583333333333335,
+      "histogram": [
+       0,
+       184,
+       255,
+       150,
+       79,
+       2,
+       50
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 242,
+      "carriers": 122,
+      "single": 315,
+      "false_single": 134,
+      "empty": 0,
+      "mean_size": 2.1083333333333334,
+      "histogram": [
+       0,
+       315,
+       254,
+       15,
+       82,
+       2,
+       52
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 18,
+      "carriers": 9,
+      "single": 18,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.6305555555555555,
+      "histogram": [
+       0,
+       18,
+       56,
+       96,
+       192,
+       0,
+       358
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 400,
+      "persistent": 196,
+      "changes": 342,
+      "rescues": 89,
+      "harms": 139,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 350,
+      "persistent": 171,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 4,
+      "carriers": 1,
+      "single": 70,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.953055555555555,
+      "histogram": [
+       0,
+       70,
+       269,
+       360,
+       607,
+       49,
+       2245
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 194,
+      "carriers": 44,
+      "single": 915,
+      "false_single": 54,
+      "empty": 2,
+      "mean_size": 2.4586111111111113,
+      "histogram": [
+       2,
+       915,
+       1262,
+       730,
+       451,
+       22,
+       218
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 1106,
+      "carriers": 252,
+      "single": 1285,
+      "false_single": 537,
+      "empty": 0,
+      "mean_size": 2.4505555555555554,
+      "histogram": [
+       0,
+       1285,
+       1187,
+       225,
+       450,
+       30,
+       423
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 90,
+      "carriers": 9,
+      "single": 90,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 4.6305555555555555,
+      "histogram": [
+       0,
+       90,
+       280,
+       480,
+       960,
+       0,
+       1790
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 2080,
+      "persistent": 1023,
+      "changes": 1811,
+      "rescues": 446,
+      "harms": 638,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 1882,
+      "persistent": 934,
+      "changes": 6,
+      "rescues": 6,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 9,
+     "physical_single": 44,
+     "physical_joint": 252
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 57,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.019444444444445,
+      "histogram": [
+       0,
+       57,
+       113,
+       114,
+       139,
+       69,
+       228
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 45,
+      "carriers": 23,
+      "single": 528,
+      "false_single": 15,
+      "empty": 18,
+      "mean_size": 1.2944444444444445,
+      "histogram": [
+       18,
+       528,
+       133,
+       28,
+       11,
+       2,
+       0
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 320,
+      "carriers": 162,
+      "single": 720,
+      "false_single": 320,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 26,
+      "carriers": 13,
+      "single": 228,
+      "false_single": 12,
+      "empty": 0,
+      "mean_size": 2.7777777777777777,
+      "histogram": [
+       0,
+       228,
+       148,
+       110,
+       108,
+       42,
+       84
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 320,
+      "persistent": 158,
+      "changes": 179,
+      "rescues": 73,
+      "harms": 43,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 349,
+      "persistent": 170,
+      "changes": 1,
+      "rescues": 1,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 8,
+      "carriers": 4,
+      "single": 239,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.267777777777778,
+      "histogram": [
+       0,
+       239,
+       536,
+       505,
+       553,
+       276,
+       1491
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 249,
+      "carriers": 63,
+      "single": 2560,
+      "false_single": 87,
+      "empty": 111,
+      "mean_size": 1.3205555555555555,
+      "histogram": [
+       111,
+       2560,
+       697,
+       146,
+       72,
+       10,
+       4
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 1746,
+      "carriers": 307,
+      "single": 3600,
+      "false_single": 1746,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 130,
+      "carriers": 13,
+      "single": 1140,
+      "false_single": 60,
+      "empty": 0,
+      "mean_size": 2.7777777777777777,
+      "histogram": [
+       0,
+       1140,
+       740,
+       550,
+       540,
+       210,
+       420
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 1746,
+      "persistent": 866,
+      "changes": 967,
+      "rescues": 369,
+      "harms": 227,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 1878,
+      "persistent": 931,
+      "changes": 10,
+      "rescues": 10,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 13,
+     "learned_single": 63,
+     "learned_joint": 307
+    }
+   },
+   "deterministic": {
+    "total": 3600,
+    "excluded": 327,
+    "carriers": 95,
+    "single": 24,
+    "false_single": 18,
+    "empty": 170,
+    "mean_size": 4.915,
+    "histogram": [
+     170,
+     24,
+     309,
+     66,
+     625,
+     82,
+     2324
+    ]
+   },
+   "premise_true": 0,
+   "premise_failures": 0
+  },
+  "all": {
+   "carriers": 400,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 14,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 5.0925,
+      "histogram": [
+       0,
+       14,
+       52,
+       57,
+       99,
+       79,
+       499
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 19,
+      "carriers": 10,
+      "single": 369,
+      "false_single": 9,
+      "empty": 0,
+      "mean_size": 1.94375,
+      "histogram": [
+       0,
+       369,
+       267,
+       64,
+       60,
+       20,
+       20
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 392,
+      "carriers": 200,
+      "single": 800,
+      "false_single": 392,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 26,
+      "carriers": 13,
+      "single": 78,
+      "false_single": 4,
+      "empty": 0,
+      "mean_size": 4.1,
+      "histogram": [
+       0,
+       78,
+       142,
+       90,
+       92,
+       108,
+       290
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 392,
+      "persistent": 192,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 392,
+      "persistent": 192,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 8,
+      "carriers": 3,
+      "single": 66,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 5.14525,
+      "histogram": [
+       0,
+       66,
+       265,
+       278,
+       427,
+       341,
+       2623
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 117,
+      "carriers": 24,
+      "single": 1857,
+      "false_single": 49,
+      "empty": 6,
+      "mean_size": 1.9705,
+      "histogram": [
+       6,
+       1857,
+       1258,
+       377,
+       252,
+       130,
+       120
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 2134,
+      "carriers": 355,
+      "single": 4000,
+      "false_single": 2134,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 130,
+      "carriers": 13,
+      "single": 390,
+      "false_single": 20,
+      "empty": 0,
+      "mean_size": 4.1,
+      "histogram": [
+       0,
+       390,
+       710,
+       450,
+       460,
+       540,
+       1450
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 2134,
+      "persistent": 1060,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 2134,
+      "persistent": 1060,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 13,
+     "dp_single": 24,
+     "dp_joint": 355
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 11,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.9075,
+      "histogram": [
+       0,
+       11,
+       72,
+       73,
+       146,
+       20,
+       478
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 44,
+      "carriers": 22,
+      "single": 200,
+      "false_single": 8,
+      "empty": 0,
+      "mean_size": 2.48125,
+      "histogram": [
+       0,
+       200,
+       283,
+       167,
+       90,
+       2,
+       58
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 276,
+      "carriers": 139,
+      "single": 353,
+      "false_single": 148,
+      "empty": 0,
+      "mean_size": 2.09,
+      "histogram": [
+       0,
+       353,
+       284,
+       15,
+       90,
+       2,
+       56
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 18,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 4.615,
+      "histogram": [
+       0,
+       18,
+       70,
+       106,
+       210,
+       0,
+       396
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 446,
+      "persistent": 219,
+      "changes": 378,
+      "rescues": 97,
+      "harms": 151,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 392,
+      "persistent": 192,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 4,
+      "carriers": 1,
+      "single": 76,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.96,
+      "histogram": [
+       0,
+       76,
+       307,
+       384,
+       669,
+       62,
+       2502
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 232,
+      "carriers": 53,
+      "single": 1004,
+      "false_single": 62,
+      "empty": 2,
+      "mean_size": 2.49025,
+      "histogram": [
+       2,
+       1004,
+       1403,
+       797,
+       489,
+       26,
+       279
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 1221,
+      "carriers": 280,
+      "single": 1409,
+      "false_single": 581,
+      "empty": 0,
+      "mean_size": 2.451,
+      "histogram": [
+       0,
+       1409,
+       1352,
+       241,
+       493,
+       34,
+       471
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 100,
+      "carriers": 10,
+      "single": 90,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 4.615,
+      "histogram": [
+       0,
+       90,
+       350,
+       530,
+       1050,
+       0,
+       1980
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 2326,
+      "persistent": 1144,
+      "changes": 2013,
+      "rescues": 493,
+      "harms": 685,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 2128,
+      "persistent": 1057,
+      "changes": 6,
+      "rescues": 6,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 10,
+     "physical_single": 53,
+     "physical_joint": 280
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 2,
+      "carriers": 1,
+      "single": 63,
+      "false_single": 2,
+      "empty": 0,
+      "mean_size": 3.98875,
+      "histogram": [
+       0,
+       63,
+       133,
+       120,
+       164,
+       74,
+       246
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 55,
+      "carriers": 28,
+      "single": 582,
+      "false_single": 19,
+      "empty": 24,
+      "mean_size": 1.2825,
+      "histogram": [
+       24,
+       582,
+       153,
+       28,
+       11,
+       2,
+       0
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 358,
+      "carriers": 181,
+      "single": 800,
+      "false_single": 358,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 30,
+      "carriers": 15,
+      "single": 244,
+      "false_single": 16,
+      "empty": 0,
+      "mean_size": 2.805,
+      "histogram": [
+       0,
+       244,
+       176,
+       116,
+       114,
+       56,
+       94
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 358,
+      "persistent": 177,
+      "changes": 205,
+      "rescues": 85,
+      "harms": 51,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 391,
+      "persistent": 191,
+      "changes": 1,
+      "rescues": 1,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 12,
+      "carriers": 5,
+      "single": 270,
+      "false_single": 8,
+      "empty": 0,
+      "mean_size": 4.25675,
+      "histogram": [
+       0,
+       270,
+       591,
+       566,
+       625,
+       311,
+       1637
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 291,
+      "carriers": 72,
+      "single": 2827,
+      "false_single": 111,
+      "empty": 129,
+      "mean_size": 1.31975,
+      "histogram": [
+       129,
+       2827,
+       792,
+       160,
+       76,
+       12,
+       4
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 1957,
+      "carriers": 343,
+      "single": 4000,
+      "false_single": 1957,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 150,
+      "carriers": 15,
+      "single": 1220,
+      "false_single": 80,
+      "empty": 0,
+      "mean_size": 2.805,
+      "histogram": [
+       0,
+       1220,
+       880,
+       580,
+       570,
+       280,
+       470
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 1957,
+      "persistent": 971,
+      "changes": 1078,
+      "rescues": 420,
+      "harms": 243,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 2124,
+      "persistent": 1054,
+      "changes": 10,
+      "rescues": 10,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 15,
+     "learned_single": 72,
+     "learned_joint": 343
+    }
+   },
+   "deterministic": {
+    "total": 4000,
+    "excluded": 373,
+    "carriers": 109,
+    "single": 26,
+    "false_single": 20,
+    "empty": 200,
+    "mean_size": 4.8755,
+    "histogram": [
+     200,
+     26,
+     365,
+     82,
+     689,
+     84,
+     2554
+    ]
+   },
+   "premise_true": 0,
+   "premise_failures": 0
+  }
+ },
+ "S": {
+  "released": {
+   "carriers": 360,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 63,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.984722222222222,
+      "histogram": [
+       0,
+       63,
+       313,
+       106,
+       122,
+       42,
+       74
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 9,
+      "carriers": 5,
+      "single": 263,
+      "false_single": 5,
+      "empty": 4,
+      "mean_size": 1.8805555555555555,
+      "histogram": [
+       4,
+       263,
+       327,
+       83,
+       31,
+       8,
+       4
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 19,
+      "carriers": 10,
+      "single": 720,
+      "false_single": 19,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 52,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 3.8361111111111112,
+      "histogram": [
+       0,
+       52,
+       138,
+       140,
+       126,
+       74,
+       190
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 19,
+      "persistent": 9,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 19,
+      "persistent": 9,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 310,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.106388888888889,
+      "histogram": [
+       0,
+       310,
+       1389,
+       612,
+       613,
+       249,
+       427
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 37,
+      "carriers": 5,
+      "single": 1339,
+      "false_single": 27,
+      "empty": 6,
+      "mean_size": 1.903888888888889,
+      "histogram": [
+       6,
+       1339,
+       1621,
+       377,
+       173,
+       54,
+       30
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 150,
+      "carriers": 43,
+      "single": 3600,
+      "false_single": 150,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 100,
+      "carriers": 10,
+      "single": 260,
+      "false_single": 50,
+      "empty": 0,
+      "mean_size": 3.8361111111111112,
+      "histogram": [
+       0,
+       260,
+       690,
+       700,
+       630,
+       370,
+       950
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 150,
+      "persistent": 70,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 150,
+      "persistent": 70,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 10,
+     "dp_single": 5,
+     "dp_joint": 43
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 124,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.783333333333333,
+      "histogram": [
+       0,
+       124,
+       259,
+       148,
+       102,
+       12,
+       75
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 4,
+      "carriers": 2,
+      "single": 372,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.6430555555555555,
+      "histogram": [
+       0,
+       372,
+       265,
+       61,
+       17,
+       0,
+       5
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 3,
+      "carriers": 2,
+      "single": 652,
+      "false_single": 3,
+      "empty": 0,
+      "mean_size": 1.1055555555555556,
+      "histogram": [
+       0,
+       652,
+       64,
+       0,
+       4,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 14,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.194444444444445,
+      "histogram": [
+       0,
+       14,
+       122,
+       146,
+       152,
+       0,
+       286
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 22,
+      "persistent": 11,
+      "changes": 39,
+      "rescues": 17,
+      "harms": 20,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 19,
+      "persistent": 9,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 582,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.8655555555555554,
+      "histogram": [
+       0,
+       582,
+       1262,
+       743,
+       526,
+       45,
+       442
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 24,
+      "carriers": 3,
+      "single": 1860,
+      "false_single": 6,
+      "empty": 0,
+      "mean_size": 1.678611111111111,
+      "histogram": [
+       0,
+       1860,
+       1252,
+       343,
+       110,
+       0,
+       35
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 19,
+      "carriers": 6,
+      "single": 3209,
+      "false_single": 19,
+      "empty": 0,
+      "mean_size": 1.118611111111111,
+      "histogram": [
+       0,
+       3209,
+       368,
+       10,
+       13,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 70,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.194444444444445,
+      "histogram": [
+       0,
+       70,
+       610,
+       730,
+       760,
+       0,
+       1430
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 109,
+      "persistent": 51,
+      "changes": 238,
+      "rescues": 136,
+      "harms": 95,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 150,
+      "persistent": 70,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 0,
+     "physical_single": 3,
+     "physical_joint": 6
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 377,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.6208333333333333,
+      "histogram": [
+       0,
+       377,
+       283,
+       31,
+       18,
+       7,
+       4
+      ]
+     },
+     "intersect": {
+      "total": 720,
+      "excluded": 14,
+      "carriers": 7,
+      "single": 608,
+      "false_single": 2,
+      "empty": 10,
+      "mean_size": 1.15,
+      "histogram": [
+       10,
+       608,
+       92,
+       6,
+       2,
+       2,
+       0
+      ]
+     },
+     "joint": {
+      "total": 720,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 720,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       720,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 720,
+      "excluded": 22,
+      "carriers": 11,
+      "single": 280,
+      "false_single": 16,
+      "empty": 0,
+      "mean_size": 2.238888888888889,
+      "histogram": [
+       0,
+       280,
+       218,
+       96,
+       62,
+       24,
+       40
+      ]
+     },
+     "forced": {
+      "total": 720,
+      "errors": 0,
+      "persistent": 0,
+      "changes": 19,
+      "rescues": 19,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 720,
+      "errors": 19,
+      "persistent": 9,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 3600,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 1761,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.7113888888888888,
+      "histogram": [
+       0,
+       1761,
+       1417,
+       244,
+       102,
+       30,
+       46
+      ]
+     },
+     "intersect": {
+      "total": 3600,
+      "excluded": 58,
+      "carriers": 7,
+      "single": 3044,
+      "false_single": 16,
+      "empty": 34,
+      "mean_size": 1.1577777777777778,
+      "histogram": [
+       34,
+       3044,
+       476,
+       24,
+       10,
+       12,
+       0
+      ]
+     },
+     "joint": {
+      "total": 3600,
+      "excluded": 19,
+      "carriers": 10,
+      "single": 3600,
+      "false_single": 19,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       3600,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 3600,
+      "excluded": 110,
+      "carriers": 11,
+      "single": 1400,
+      "false_single": 80,
+      "empty": 0,
+      "mean_size": 2.238888888888889,
+      "histogram": [
+       0,
+       1400,
+       1090,
+       480,
+       310,
+       120,
+       200
+      ]
+     },
+     "forced": {
+      "total": 3600,
+      "errors": 19,
+      "persistent": 8,
+      "changes": 144,
+      "rescues": 137,
+      "harms": 6,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 3600,
+      "errors": 140,
+      "persistent": 65,
+      "changes": 10,
+      "rescues": 10,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 11,
+     "learned_single": 7,
+     "learned_joint": 10
+    }
+   },
+   "deterministic": {
+    "total": 3600,
+    "excluded": 0,
+    "carriers": 0,
+    "single": 26,
+    "false_single": 0,
+    "empty": 0,
+    "mean_size": 5.213611111111111,
+    "histogram": [
+     0,
+     26,
+     341,
+     46,
+     541,
+     117,
+     2529
+    ]
+   },
+   "premise_true": 2960,
+   "premise_failures": 0
+  },
+  "all": {
+   "carriers": 400,
+   "anchor_warnings": 0,
+   "dp": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 73,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.98875,
+      "histogram": [
+       0,
+       73,
+       345,
+       112,
+       142,
+       44,
+       84
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 9,
+      "carriers": 5,
+      "single": 294,
+      "false_single": 5,
+      "empty": 4,
+      "mean_size": 1.89625,
+      "histogram": [
+       4,
+       294,
+       360,
+       86,
+       41,
+       9,
+       6
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 27,
+      "carriers": 14,
+      "single": 800,
+      "false_single": 27,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 20,
+      "carriers": 10,
+      "single": 58,
+      "false_single": 10,
+      "empty": 0,
+      "mean_size": 3.86,
+      "histogram": [
+       0,
+       58,
+       150,
+       152,
+       138,
+       90,
+       212
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 27,
+      "persistent": 13,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 27,
+      "persistent": 13,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 344,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 3.11925,
+      "histogram": [
+       0,
+       344,
+       1539,
+       653,
+       707,
+       274,
+       483
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 37,
+      "carriers": 5,
+      "single": 1473,
+      "false_single": 27,
+      "empty": 6,
+      "mean_size": 1.92075,
+      "histogram": [
+       6,
+       1473,
+       1799,
+       409,
+       216,
+       61,
+       36
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 191,
+      "carriers": 51,
+      "single": 4000,
+      "false_single": 191,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 100,
+      "carriers": 10,
+      "single": 290,
+      "false_single": 50,
+      "empty": 0,
+      "mean_size": 3.86,
+      "histogram": [
+       0,
+       290,
+       750,
+       760,
+       690,
+       450,
+       1060
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 191,
+      "persistent": 90,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 191,
+      "persistent": 90,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "dp_outer": 10,
+     "dp_single": 5,
+     "dp_joint": 51
+    }
+   },
+   "physical": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 133,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.80125,
+      "histogram": [
+       0,
+       133,
+       292,
+       166,
+       108,
+       12,
+       89
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 4,
+      "carriers": 2,
+      "single": 404,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.67625,
+      "histogram": [
+       0,
+       404,
+       293,
+       75,
+       21,
+       0,
+       7
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 3,
+      "carriers": 2,
+      "single": 728,
+      "false_single": 3,
+      "empty": 0,
+      "mean_size": 1.1,
+      "histogram": [
+       0,
+       728,
+       68,
+       0,
+       4,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 14,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.2025,
+      "histogram": [
+       0,
+       14,
+       132,
+       160,
+       180,
+       0,
+       314
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 22,
+      "persistent": 11,
+      "changes": 47,
+      "rescues": 25,
+      "harms": 20,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 27,
+      "persistent": 13,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 624,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 2.8725,
+      "histogram": [
+       0,
+       624,
+       1434,
+       827,
+       562,
+       49,
+       504
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 24,
+      "carriers": 3,
+      "single": 2012,
+      "false_single": 6,
+      "empty": 0,
+      "mean_size": 1.70375,
+      "histogram": [
+       0,
+       2012,
+       1424,
+       391,
+       128,
+       0,
+       45
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 19,
+      "carriers": 6,
+      "single": 3578,
+      "false_single": 19,
+      "empty": 0,
+      "mean_size": 1.1155,
+      "histogram": [
+       0,
+       3578,
+       395,
+       14,
+       13,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 70,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 4.2025,
+      "histogram": [
+       0,
+       70,
+       660,
+       800,
+       900,
+       0,
+       1570
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 119,
+      "persistent": 56,
+      "changes": 289,
+      "rescues": 177,
+      "harms": 105,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 191,
+      "persistent": 90,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "physical_outer": 0,
+     "physical_single": 3,
+     "physical_joint": 6
+    }
+   },
+   "learned": {
+    "primary": {
+     "union": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 417,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.62375,
+      "histogram": [
+       0,
+       417,
+       317,
+       31,
+       24,
+       7,
+       4
+      ]
+     },
+     "intersect": {
+      "total": 800,
+      "excluded": 14,
+      "carriers": 7,
+      "single": 674,
+      "false_single": 2,
+      "empty": 10,
+      "mean_size": 1.1525,
+      "histogram": [
+       10,
+       674,
+       106,
+       6,
+       2,
+       2,
+       0
+      ]
+     },
+     "joint": {
+      "total": 800,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 800,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       800,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 800,
+      "excluded": 24,
+      "carriers": 12,
+      "single": 304,
+      "false_single": 18,
+      "empty": 0,
+      "mean_size": 2.2425,
+      "histogram": [
+       0,
+       304,
+       250,
+       110,
+       66,
+       24,
+       46
+      ]
+     },
+     "forced": {
+      "total": 800,
+      "errors": 0,
+      "persistent": 0,
+      "changes": 27,
+      "rescues": 27,
+      "harms": 0,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 800,
+      "errors": 27,
+      "persistent": 13,
+      "changes": 0,
+      "rescues": 0,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "menu": {
+     "union": {
+      "total": 4000,
+      "excluded": 0,
+      "carriers": 0,
+      "single": 1949,
+      "false_single": 0,
+      "empty": 0,
+      "mean_size": 1.71575,
+      "histogram": [
+       0,
+       1949,
+       1579,
+       266,
+       122,
+       34,
+       50
+      ]
+     },
+     "intersect": {
+      "total": 4000,
+      "excluded": 58,
+      "carriers": 7,
+      "single": 3374,
+      "false_single": 16,
+      "empty": 34,
+      "mean_size": 1.161,
+      "histogram": [
+       34,
+       3374,
+       542,
+       26,
+       12,
+       12,
+       0
+      ]
+     },
+     "joint": {
+      "total": 4000,
+      "excluded": 19,
+      "carriers": 10,
+      "single": 4000,
+      "false_single": 19,
+      "empty": 0,
+      "mean_size": 1.0,
+      "histogram": [
+       0,
+       4000,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     "outer": {
+      "total": 4000,
+      "excluded": 120,
+      "carriers": 12,
+      "single": 1520,
+      "false_single": 90,
+      "empty": 0,
+      "mean_size": 2.2425,
+      "histogram": [
+       0,
+       1520,
+       1250,
+       550,
+       330,
+       120,
+       230
+      ]
+     },
+     "forced": {
+      "total": 4000,
+      "errors": 19,
+      "persistent": 8,
+      "changes": 185,
+      "rescues": 178,
+      "harms": 6,
+      "missing": 0
+     },
+     "corrected": {
+      "total": 4000,
+      "errors": 179,
+      "persistent": 84,
+      "changes": 12,
+      "rescues": 12,
+      "harms": 0,
+      "missing": 0
+     }
+    },
+    "pieces": {
+     "learned_outer": 12,
+     "learned_single": 7,
+     "learned_joint": 10
+    }
+   },
+   "deterministic": {
+    "total": 4000,
+    "excluded": 0,
+    "carriers": 0,
+    "single": 26,
+    "false_single": 0,
+    "empty": 0,
+    "mean_size": 5.20125,
+    "histogram": [
+     0,
+     26,
+     388,
+     52,
+     614,
+     129,
+     2791
+    ]
+   },
+   "premise_true": 3280,
+   "premise_failures": 0
+  }
+ },
+ "pathwise": {
+  "dp": {
+   "clean_single_misses": 14,
+   "attacked_union_misses": 3,
+   "violations": 0
+  },
+  "physical": {
+   "clean_single_misses": 9,
+   "attacked_union_misses": 1,
+   "violations": 0
+  },
+  "learned": {
+   "clean_single_misses": 13,
+   "attacked_union_misses": 5,
+   "violations": 0
+  }
+ },
+ "primary": {
+  "carriers": 360,
+  "union_exclusions": 3,
+  "joint_exclusions": 317,
+  "saved": 314,
+  "lost": 0,
+  "diff_pp": -87.22222222222223,
+  "ci95_pp": [
+   -90.55555555555556,
+   -83.61111111111111
+  ],
+  "p": 5.992545734006014e-95,
+  "primary_singletons": 14,
+  "passes": false
+ }
+}
