@@ -76,14 +76,14 @@ def setup(seed,n,shift,hom):
     return np.array(views),poly
 
 
-def images(seed,p,perm,h,poly,noisy):
+def images(seed,p,perm,h,poly,noisy,trajectory=path):
     rng = np.random.default_rng(seed+2000000)
     repeats = 4 if noisy else 1
     times = np.r_[VIDEO,np.tile([5/8,6/8],repeats)]
     drift = rng.uniform(-2,2,(2,2)) if noisy else np.zeros((2,2))
     width = rng.uniform(.02,.066,len(times)) if noisy else np.zeros(len(times))
     sample = times[:,None]+width[:,None]*(np.array([-.5,0,.5]) if noisy else np.array([0.]))
-    xyz = path(sample.ravel(),p,perm).reshape(*sample.shape,len(perm),2)
+    xyz = trajectory(sample.ravel(),p,perm).reshape(*sample.shape,len(perm),2)
     corners = xyz[...,None,:]+poly
     frames = np.zeros((len(times),2,H,W),np.uint8)
     for j,view in enumerate(h):

@@ -89,3 +89,25 @@ class Verify(unittest.TestCase):
                 chosen = np.take_along_axis(f['pred'],f[k][:,:,None,None],axis=3)[...,0]
                 self.assertEqual((chosen[keep]!=f['truth'][keep,None]).sum(),row['errors'])
                 self.assertEqual(row['rescued']-row['harmed'],report['all']['results']['fixed']['errors']-row['errors'])
+
+    def test_matched(self):
+        from b41_matched import stream as matched
+        from b41_audit import audit
+        report = json.loads((ROOT/'matched.json').read_text())
+        with np.load(ROOT/'matched_policy.npz') as f,np.load(ROOT/'follow_policy.npz') as original:
+            for key in ('seed','truth','common'):
+                np.testing.assert_array_equal(f[key],original[key])
+            for key in ('pred','centers','b402','distance'):
+                np.testing.assert_array_equal(f[key][:,80:160],original[key][:,80:160])
+            for j in range(RUNS):
+                seed,truth,c = matched(j)
+                np.testing.assert_array_equal(outcomes(c),f['pred'][j])
+                with np.load(ROOT/f'matched_{j:02d}.npz') as s:
+                    i = j*7
+                    x,ok = extract(s['frames'][i],s['hom'][i],3)
+                    np.testing.assert_allclose(x,s['centers'][i])
+                    np.testing.assert_array_equal(ok,s['valid'][i])
+            self.assertEqual(audit(f,report['bounds']),report['audit'])
+            for k,row in report['all']['results'].items():
+                chosen = np.take_along_axis(f['pred'],f[k][:,:,None,None],axis=3)[...,0]
+                self.assertEqual(((chosen!=f['truth'][:,:,None])*f['common'][:,:,None]).sum(),row['errors'])

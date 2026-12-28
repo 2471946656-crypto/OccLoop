@@ -36,8 +36,8 @@ def stream(j):
         return splice(s['seed'],t['seed']),splice(s['label'],t['truth']),splice(coords,t['centers'])
 
 
-def run(j,ref,cut,bounds):
-    seed,truth,c = stream(j)
+def run(j,ref,cut,bounds,source=stream):
+    seed,truth,c = source(j)
     actions,valid,d,forecast = decide(c[:,:5],c[:,10],ref,cut)
     med,veto = monitor(d,*bounds)
     shuffle = np.random.default_rng(412000+j).permutation(len(d))

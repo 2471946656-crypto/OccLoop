@@ -1,0 +1,578 @@
+{
+  "bounds": [
+    13.921476594273749,
+    19.44745690532794
+  ],
+  "audit": {
+    "geometry": {
+      "errors": 1516,
+      "saved_by_model": [
+        3,
+        -21.0,
+        31.0
+      ]
+    },
+    "tree": {
+      "errors": 1524,
+      "saved_by_model": [
+        11,
+        -11.0,
+        34.0
+      ]
+    },
+    "raw": {
+      "errors": 1513,
+      "saved_by_model": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "b402": {
+      "errors": 1513,
+      "saved_by_model": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "first_only": [
+      2,
+      -7.0,
+      11.0
+    ],
+    "shuffled_vs_fixed": [
+      -45,
+      -81.0,
+      -7.0
+    ],
+    "1": {
+      "errors": 1532,
+      "saved": [
+        -13,
+        -41.0,
+        14.0
+      ]
+    },
+    "2": {
+      "errors": 1530,
+      "saved": [
+        -11,
+        -39.0,
+        15.0
+      ]
+    },
+    "4": {
+      "errors": 1540,
+      "saved": [
+        -21,
+        -50.0,
+        9.0
+      ]
+    },
+    "8": {
+      "errors": 1543,
+      "saved": [
+        -24,
+        -63.0,
+        11.0
+      ]
+    },
+    "16": {
+      "errors": 1540,
+      "saved": [
+        -21,
+        -60.0,
+        17.0
+      ]
+    },
+    "20": {
+      "errors": 1544,
+      "saved": [
+        -25,
+        -67.0,
+        18.012500000000728
+      ]
+    },
+    "40": {
+      "errors": 1536,
+      "saved": [
+        -17,
+        -48.0,
+        5.0
+      ]
+    },
+    "80": {
+      "errors": 1513,
+      "saved": [
+        6,
+        -25.0,
+        39.0
+      ]
+    }
+  },
+  "all": {
+    "released": 3456,
+    "flagged": 2071,
+    "changed": 664,
+    "rescued": 145,
+    "harmed": 44,
+    "random_veto_net": 52.3919211261218,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 1519,
+        "switches": 0,
+        "first": 392,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 3137,
+        "switches": 3456,
+        "first": 780,
+        "rescued": 492,
+        "harmed": 2110
+      },
+      "geometry": {
+        "errors": 1561,
+        "switches": 589,
+        "first": 398,
+        "rescued": 67,
+        "harmed": 109
+      },
+      "tree": {
+        "errors": 1612,
+        "switches": 826,
+        "first": 415,
+        "rescued": 29,
+        "harmed": 122
+      },
+      "raw": {
+        "errors": 1616,
+        "switches": 1120,
+        "first": 413,
+        "rescued": 75,
+        "harmed": 172
+      },
+      "b402": {
+        "errors": 1614,
+        "switches": 1111,
+        "first": 413,
+        "rescued": 74,
+        "harmed": 169
+      },
+      "gate": {
+        "errors": 1610,
+        "switches": 1094,
+        "first": 413,
+        "rescued": 74,
+        "harmed": 165
+      },
+      "rolling": {
+        "errors": 1513,
+        "switches": 447,
+        "first": 390,
+        "rescued": 30,
+        "harmed": 24
+      },
+      "shuffled": {
+        "errors": 1564,
+        "switches": 378,
+        "first": 402,
+        "rescued": 29,
+        "harmed": 74
+      }
+    },
+    "saved": {
+      "fixed": [
+        6,
+        -25.0,
+        39.0
+      ],
+      "late": [
+        1624,
+        1386.0,
+        1843.0125000000007
+      ],
+      "geometry": [
+        48,
+        -16.0,
+        117.01250000000073
+      ],
+      "tree": [
+        99,
+        43.0,
+        155.0
+      ],
+      "raw": [
+        103,
+        43.0,
+        150.0
+      ],
+      "b402": [
+        101,
+        43.98750000000001,
+        146.0
+      ],
+      "gate": [
+        97,
+        40.0,
+        143.0
+      ],
+      "shuffled": [
+        51,
+        18.0,
+        82.0
+      ]
+    }
+  },
+  "before": {
+    "released": 1152,
+    "flagged": 340,
+    "changed": 107,
+    "rescued": 3,
+    "harmed": 20,
+    "random_veto_net": -12.915880776189447,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 559,
+        "switches": 0,
+        "first": 150,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 582,
+        "switches": 1152,
+        "first": 148,
+        "rescued": 265,
+        "harmed": 288
+      },
+      "geometry": {
+        "errors": 525,
+        "switches": 214,
+        "first": 139,
+        "rescued": 45,
+        "harmed": 11
+      },
+      "tree": {
+        "errors": 545,
+        "switches": 252,
+        "first": 146,
+        "rescued": 14,
+        "harmed": 0
+      },
+      "raw": {
+        "errors": 523,
+        "switches": 371,
+        "first": 137,
+        "rescued": 40,
+        "harmed": 4
+      },
+      "b402": {
+        "errors": 524,
+        "switches": 368,
+        "first": 138,
+        "rescued": 39,
+        "harmed": 4
+      },
+      "gate": {
+        "errors": 524,
+        "switches": 360,
+        "first": 138,
+        "rescued": 39,
+        "harmed": 4
+      },
+      "rolling": {
+        "errors": 541,
+        "switches": 261,
+        "first": 145,
+        "rescued": 19,
+        "harmed": 1
+      },
+      "shuffled": {
+        "errors": 548,
+        "switches": 124,
+        "first": 146,
+        "rescued": 13,
+        "harmed": 2
+      }
+    },
+    "saved": {
+      "fixed": [
+        18,
+        2.0,
+        41.0
+      ],
+      "late": [
+        41,
+        -47.0,
+        141.0
+      ],
+      "geometry": [
+        -16,
+        -46.0,
+        15.0
+      ],
+      "tree": [
+        4,
+        -10.012499999999989,
+        18.0
+      ],
+      "raw": [
+        -18,
+        -45.0,
+        -1.0
+      ],
+      "b402": [
+        -17,
+        -42.0,
+        -1.0
+      ],
+      "gate": [
+        -17,
+        -42.0,
+        -1.0
+      ],
+      "shuffled": [
+        7,
+        -1.0,
+        19.0
+      ]
+    }
+  },
+  "novel": {
+    "released": 1152,
+    "flagged": 1090,
+    "changed": 366,
+    "rescued": 135,
+    "harmed": 3,
+    "random_veto_net": 133.44586124115537,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 506,
+        "switches": 0,
+        "first": 128,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 2035,
+        "switches": 1152,
+        "first": 506,
+        "rescued": 29,
+        "harmed": 1558
+      },
+      "geometry": {
+        "errors": 585,
+        "switches": 153,
+        "first": 147,
+        "rescued": 0,
+        "harmed": 79
+      },
+      "tree": {
+        "errors": 625,
+        "switches": 334,
+        "first": 158,
+        "rescued": 3,
+        "harmed": 122
+      },
+      "raw": {
+        "errors": 652,
+        "switches": 390,
+        "first": 166,
+        "rescued": 3,
+        "harmed": 149
+      },
+      "b402": {
+        "errors": 649,
+        "switches": 387,
+        "first": 165,
+        "rescued": 3,
+        "harmed": 146
+      },
+      "gate": {
+        "errors": 649,
+        "switches": 387,
+        "first": 165,
+        "rescued": 3,
+        "harmed": 146
+      },
+      "rolling": {
+        "errors": 517,
+        "switches": 21,
+        "first": 131,
+        "rescued": 0,
+        "harmed": 11
+      },
+      "shuffled": {
+        "errors": 567,
+        "switches": 130,
+        "first": 144,
+        "rescued": 3,
+        "harmed": 64
+      }
+    },
+    "saved": {
+      "fixed": [
+        -11,
+        -25.0,
+        0.0
+      ],
+      "late": [
+        1518,
+        1387.0,
+        1624.0
+      ],
+      "geometry": [
+        68,
+        26.0,
+        112.0
+      ],
+      "tree": [
+        108,
+        61.0,
+        155.0
+      ],
+      "raw": [
+        135,
+        97.0,
+        171.0
+      ],
+      "b402": [
+        132,
+        94.0,
+        168.0
+      ],
+      "gate": [
+        132,
+        94.0,
+        168.0
+      ],
+      "shuffled": [
+        50,
+        24.0,
+        78.0
+      ]
+    }
+  },
+  "after": {
+    "released": 1152,
+    "flagged": 641,
+    "changed": 191,
+    "rescued": 7,
+    "harmed": 21,
+    "random_veto_net": -11.488935631007243,
+    "passed": false,
+    "results": {
+      "fixed": {
+        "errors": 454,
+        "switches": 0,
+        "first": 114,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 520,
+        "switches": 1152,
+        "first": 126,
+        "rescued": 198,
+        "harmed": 264
+      },
+      "geometry": {
+        "errors": 451,
+        "switches": 222,
+        "first": 112,
+        "rescued": 22,
+        "harmed": 19
+      },
+      "tree": {
+        "errors": 442,
+        "switches": 240,
+        "first": 111,
+        "rescued": 12,
+        "harmed": 0
+      },
+      "raw": {
+        "errors": 441,
+        "switches": 359,
+        "first": 110,
+        "rescued": 32,
+        "harmed": 19
+      },
+      "b402": {
+        "errors": 441,
+        "switches": 356,
+        "first": 110,
+        "rescued": 32,
+        "harmed": 19
+      },
+      "gate": {
+        "errors": 437,
+        "switches": 347,
+        "first": 110,
+        "rescued": 32,
+        "harmed": 15
+      },
+      "rolling": {
+        "errors": 455,
+        "switches": 165,
+        "first": 114,
+        "rescued": 11,
+        "harmed": 12
+      },
+      "shuffled": {
+        "errors": 449,
+        "switches": 124,
+        "first": 112,
+        "rescued": 13,
+        "harmed": 8
+      }
+    },
+    "saved": {
+      "fixed": [
+        -1,
+        -17.0,
+        14.0
+      ],
+      "late": [
+        65,
+        -34.0,
+        161.0
+      ],
+      "geometry": [
+        -4,
+        -21.0,
+        15.0
+      ],
+      "tree": [
+        -13,
+        -34.0,
+        8.0
+      ],
+      "raw": [
+        -14,
+        -32.01249999999999,
+        3.0
+      ],
+      "b402": [
+        -14,
+        -32.01249999999999,
+        3.0
+      ],
+      "gate": [
+        -18,
+        -35.0,
+        -5.0
+      ],
+      "shuffled": [
+        -6,
+        -26.0,
+        16.0
+      ]
+    }
+  }
+}
