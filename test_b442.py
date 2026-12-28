@@ -126,7 +126,7 @@ class Recorded(unittest.TestCase):
             y = b['truth'][idx][keep,None]
             j = b['joint'][idx][keep]
             stats = results[tag]
-            for k in stats['names']:
+            for k in results['names']:
                 a = b[k][idx][keep]
                 m = stats['metrics'][k]
                 self.assertEqual((y!=a).sum(),m['errors'])
@@ -136,6 +136,22 @@ class Recorded(unittest.TestCase):
                 self.assertEqual(((a!=y).all(1)).sum(),m['persistent'])
                 self.assertEqual((a<0).sum(),(~b['ok'][idx][keep]).sum())
         self.assertEqual(results['unseen']['trials'],27648)
+
+    def test_intervention(self):
+        from b442_audit import report
+        from b44_evidence import RULES
+        with np.load(OUT/'policy.npz') as f:
+            b = {k:f[k] for k in [*RULES,'b44','joint','joint_solo','truth','common','ok','prob']}
+        with np.load(OUT/'audit.npz') as f:
+            a = {k:f[k] for k in f.files}
+        with np.load(OUT/'residual.npz') as f:
+            y = f['prediction']
+        np.testing.assert_array_equal(y[-1],b['joint_solo'])
+        for name,idx in [('unseen',TEST),('repeat',RECHECK)]:
+            self.assertEqual(json.loads((OUT/'audit.json').read_text())[name],report(b,a,idx))
+            errors = ((y[:,idx]!=b['truth'][idx][None,:,:,None])&b['common'][idx][None,:,:,None])
+            self.assertEqual(json.loads((OUT/'residual.json').read_text())[name]['errors'],
+                             errors.sum((1,2,3)).tolist())
 
     def test_tracks(self):
         for j in TEST:

@@ -1,5 +1,7 @@
 # B44 多运动假设与自主改判
 
+[第二轮跨运动失败及原因](joint/report.md) · [路径方法与复现](joint/README.md) · [新名单和测试统计](joint/results.json)
+
 [首轮结论、机制消融和逐族结果](round1.md) · [预设方案](plan.md) · [相关工作](related.md) · [历史诊断](historical.json)
 
 ## 首轮复现
