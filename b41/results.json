@@ -1,0 +1,717 @@
+{
+  "cutoff": 29.322433440531626,
+  "disc": {
+    "released": 1152,
+    "trials": 1152,
+    "repeats": 1,
+    "missing_input": 60,
+    "results": {
+      "fixed": {
+        "errors": 272,
+        "all_errors": 307,
+        "failed": 193,
+        "first": 272,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 500,
+        "all_errors": 550,
+        "failed": 60,
+        "first": 500,
+        "switches": 1152,
+        "rescued": 39,
+        "harmed": 267
+      },
+      "geometry": {
+        "errors": 295,
+        "all_errors": 331,
+        "failed": 191,
+        "first": 295,
+        "switches": 155,
+        "rescued": 0,
+        "harmed": 23
+      },
+      "tree": {
+        "errors": 268,
+        "all_errors": 303,
+        "failed": 171,
+        "first": 268,
+        "switches": 363,
+        "rescued": 7,
+        "harmed": 3
+      },
+      "raw": {
+        "errors": 275,
+        "all_errors": 311,
+        "failed": 162,
+        "first": 275,
+        "switches": 439,
+        "rescued": 8,
+        "harmed": 11
+      },
+      "b402": {
+        "errors": 275,
+        "all_errors": 311,
+        "failed": 164,
+        "first": 275,
+        "switches": 432,
+        "rescued": 8,
+        "harmed": 11
+      },
+      "gate": {
+        "errors": 275,
+        "all_errors": 311,
+        "failed": 164,
+        "first": 275,
+        "switches": 432,
+        "rescued": 8,
+        "harmed": 11
+      }
+    },
+    "gate_saved": {
+      "fixed": [
+        -3,
+        -12.0,
+        5.0
+      ],
+      "late": [
+        225,
+        208.0,
+        242.0
+      ],
+      "geometry": [
+        20,
+        8.0,
+        35.0
+      ],
+      "tree": [
+        -7,
+        -13.0,
+        -2.0
+      ],
+      "raw": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "gate_passes": false,
+    "b402_saved": {
+      "fixed": [
+        -3,
+        -12.0,
+        5.0
+      ],
+      "late": [
+        225,
+        208.0,
+        242.0
+      ],
+      "geometry": [
+        20,
+        8.0,
+        35.0
+      ],
+      "tree": [
+        -7,
+        -13.0,
+        -2.0
+      ],
+      "raw": [
+        0,
+        0.0,
+        0.0
+      ],
+      "gate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "b402_passes": false,
+    "fallback_passes": false,
+    "diagnostics": {
+      "flagged": 3,
+      "changed": 0,
+      "rescued": 0,
+      "harmed": 0,
+      "random_veto_mean": 0.0,
+      "random_veto_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "in_range": {
+      "switched": 432,
+      "net": -3,
+      "forecast": 12.47647685278207,
+      "saved_first": -3
+    },
+    "outside": {
+      "switched": 0,
+      "net": 0,
+      "forecast": 0.0,
+      "saved_first": 0
+    }
+  },
+  "disc_noise": {
+    "released": 1152,
+    "trials": 4608,
+    "repeats": 4,
+    "missing_input": 182,
+    "results": {
+      "fixed": {
+        "errors": 1744,
+        "all_errors": 1953,
+        "failed": 1469,
+        "first": 429,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 2384,
+        "all_errors": 2632,
+        "failed": 732,
+        "first": 594,
+        "switches": 1152,
+        "rescued": 167,
+        "harmed": 807
+      },
+      "geometry": {
+        "errors": 1820,
+        "all_errors": 2027,
+        "failed": 1436,
+        "first": 450,
+        "switches": 152,
+        "rescued": 6,
+        "harmed": 82
+      },
+      "tree": {
+        "errors": 1722,
+        "all_errors": 1929,
+        "failed": 1373,
+        "first": 423,
+        "switches": 359,
+        "rescued": 29,
+        "harmed": 7
+      },
+      "raw": {
+        "errors": 1732,
+        "all_errors": 1941,
+        "failed": 1361,
+        "first": 425,
+        "switches": 390,
+        "rescued": 30,
+        "harmed": 18
+      },
+      "b402": {
+        "errors": 1732,
+        "all_errors": 1941,
+        "failed": 1365,
+        "first": 425,
+        "switches": 386,
+        "rescued": 30,
+        "harmed": 18
+      },
+      "gate": {
+        "errors": 1732,
+        "all_errors": 1941,
+        "failed": 1365,
+        "first": 425,
+        "switches": 386,
+        "rescued": 30,
+        "harmed": 18
+      }
+    },
+    "gate_saved": {
+      "fixed": [
+        12,
+        -14.0,
+        43.0
+      ],
+      "late": [
+        652,
+        569.0,
+        735.0
+      ],
+      "geometry": [
+        88,
+        37.0,
+        144.0
+      ],
+      "tree": [
+        -10,
+        -33.0,
+        15.0
+      ],
+      "raw": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "gate_passes": false,
+    "b402_saved": {
+      "fixed": [
+        12,
+        -14.0,
+        43.0
+      ],
+      "late": [
+        652,
+        569.0,
+        735.0
+      ],
+      "geometry": [
+        88,
+        37.0,
+        144.0
+      ],
+      "tree": [
+        -10,
+        -33.0,
+        15.0
+      ],
+      "raw": [
+        0,
+        0.0,
+        0.0
+      ],
+      "gate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "b402_passes": false,
+    "fallback_passes": false,
+    "diagnostics": {
+      "flagged": 6,
+      "changed": 0,
+      "rescued": 0,
+      "harmed": 0,
+      "random_veto_mean": 0.0,
+      "random_veto_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "in_range": {
+      "switched": 386,
+      "net": 12,
+      "forecast": 46.1548773124814,
+      "saved_first": 4
+    },
+    "outside": {
+      "switched": 0,
+      "net": 0,
+      "forecast": 0.0,
+      "saved_first": 0
+    }
+  },
+  "shifted": {
+    "released": 1152,
+    "trials": 1152,
+    "repeats": 1,
+    "missing_input": 2,
+    "results": {
+      "fixed": {
+        "errors": 90,
+        "all_errors": 98,
+        "failed": 6,
+        "first": 90,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 476,
+        "all_errors": 522,
+        "failed": 2,
+        "first": 476,
+        "switches": 1152,
+        "rescued": 2,
+        "harmed": 388
+      },
+      "geometry": {
+        "errors": 116,
+        "all_errors": 125,
+        "failed": 6,
+        "first": 116,
+        "switches": 158,
+        "rescued": 0,
+        "harmed": 26
+      },
+      "tree": {
+        "errors": 110,
+        "all_errors": 120,
+        "failed": 4,
+        "first": 110,
+        "switches": 365,
+        "rescued": 0,
+        "harmed": 20
+      },
+      "raw": {
+        "errors": 115,
+        "all_errors": 130,
+        "failed": 5,
+        "first": 115,
+        "switches": 429,
+        "rescued": 0,
+        "harmed": 25
+      },
+      "b402": {
+        "errors": 115,
+        "all_errors": 130,
+        "failed": 5,
+        "first": 115,
+        "switches": 428,
+        "rescued": 0,
+        "harmed": 25
+      },
+      "gate": {
+        "errors": 115,
+        "all_errors": 130,
+        "failed": 5,
+        "first": 115,
+        "switches": 428,
+        "rescued": 0,
+        "harmed": 25
+      }
+    },
+    "gate_saved": {
+      "fixed": [
+        -25,
+        -35.0,
+        -15.0
+      ],
+      "late": [
+        361,
+        327.0,
+        394.0
+      ],
+      "geometry": [
+        1,
+        -13.0,
+        14.0
+      ],
+      "tree": [
+        -5,
+        -13.0,
+        3.0
+      ],
+      "raw": [
+        0,
+        0.0,
+        0.0
+      ],
+      "b402": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "gate_passes": false,
+    "b402_saved": {
+      "fixed": [
+        -25,
+        -35.0,
+        -15.0
+      ],
+      "late": [
+        361,
+        327.0,
+        394.0
+      ],
+      "geometry": [
+        1,
+        -13.0,
+        14.0
+      ],
+      "tree": [
+        -5,
+        -13.0,
+        3.0
+      ],
+      "raw": [
+        0,
+        0.0,
+        0.0
+      ],
+      "gate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "b402_passes": false,
+    "fallback_passes": false,
+    "diagnostics": {
+      "flagged": 7,
+      "changed": 0,
+      "rescued": 0,
+      "harmed": 0,
+      "random_veto_mean": 0.0,
+      "random_veto_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "in_range": {
+      "switched": 428,
+      "net": -25,
+      "forecast": 11.980373065918684,
+      "saved_first": -25
+    },
+    "outside": {
+      "switched": 0,
+      "net": 0,
+      "forecast": 0.0,
+      "saved_first": 0
+    }
+  },
+  "combined": {
+    "released": 1152,
+    "trials": 4608,
+    "repeats": 4,
+    "missing_input": 30,
+    "results": {
+      "fixed": {
+        "errors": 576,
+        "all_errors": 625,
+        "failed": 239,
+        "first": 142,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 1960,
+        "all_errors": 2153,
+        "failed": 120,
+        "first": 491,
+        "switches": 1152,
+        "rescued": 39,
+        "harmed": 1423
+      },
+      "geometry": {
+        "errors": 667,
+        "all_errors": 720,
+        "failed": 236,
+        "first": 164,
+        "switches": 158,
+        "rescued": 0,
+        "harmed": 91
+      },
+      "tree": {
+        "errors": 636,
+        "all_errors": 693,
+        "failed": 220,
+        "first": 157,
+        "switches": 362,
+        "rescued": 4,
+        "harmed": 64
+      },
+      "raw": {
+        "errors": 702,
+        "all_errors": 770,
+        "failed": 212,
+        "first": 172,
+        "switches": 436,
+        "rescued": 5,
+        "harmed": 131
+      },
+      "b402": {
+        "errors": 698,
+        "all_errors": 766,
+        "failed": 212,
+        "first": 171,
+        "switches": 432,
+        "rescued": 5,
+        "harmed": 127
+      },
+      "gate": {
+        "errors": 698,
+        "all_errors": 766,
+        "failed": 212,
+        "first": 171,
+        "switches": 432,
+        "rescued": 5,
+        "harmed": 127
+      }
+    },
+    "gate_saved": {
+      "fixed": [
+        -122,
+        -162.0,
+        -86.0
+      ],
+      "late": [
+        1262,
+        1166.9875,
+        1345.0
+      ],
+      "geometry": [
+        -31,
+        -76.0,
+        22.0
+      ],
+      "tree": [
+        -62,
+        -93.0,
+        -33.0
+      ],
+      "raw": [
+        4,
+        0.0,
+        16.0
+      ],
+      "b402": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "gate_passes": false,
+    "b402_saved": {
+      "fixed": [
+        -122,
+        -162.0,
+        -86.0
+      ],
+      "late": [
+        1262,
+        1166.9875,
+        1345.0
+      ],
+      "geometry": [
+        -31,
+        -76.0,
+        22.0
+      ],
+      "tree": [
+        -62,
+        -93.0,
+        -33.0
+      ],
+      "raw": [
+        4,
+        0.0,
+        16.0
+      ],
+      "gate": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "b402_passes": false,
+    "fallback_passes": false,
+    "diagnostics": {
+      "flagged": 3,
+      "changed": 0,
+      "rescued": 0,
+      "harmed": 0,
+      "random_veto_mean": 0.0,
+      "random_veto_range": [
+        0.0,
+        0.0
+      ]
+    },
+    "in_range": {
+      "switched": 432,
+      "net": -122,
+      "forecast": 48.237630208954215,
+      "saved_first": -29
+    },
+    "outside": {
+      "switched": 0,
+      "net": 0,
+      "forecast": 0.0,
+      "saved_first": 0
+    }
+  },
+  "two": {
+    "released": 288,
+    "trials": 1152,
+    "repeats": 4,
+    "missing_input": 3,
+    "results": {
+      "fixed": {
+        "errors": 30,
+        "all_errors": 30,
+        "failed": 30,
+        "first": 8,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 208,
+        "all_errors": 220,
+        "failed": 12,
+        "first": 52,
+        "switches": 288,
+        "rescued": 5,
+        "harmed": 183
+      },
+      "structural": {
+        "errors": 30,
+        "all_errors": 30,
+        "failed": 30,
+        "first": 8,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      }
+    }
+  },
+  "four": {
+    "released": 288,
+    "trials": 1152,
+    "repeats": 4,
+    "missing_input": 39,
+    "results": {
+      "fixed": {
+        "errors": 541,
+        "all_errors": 595,
+        "failed": 289,
+        "first": 136,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      },
+      "late": {
+        "errors": 836,
+        "all_errors": 930,
+        "failed": 158,
+        "first": 209,
+        "switches": 288,
+        "rescued": 27,
+        "harmed": 322
+      },
+      "structural": {
+        "errors": 541,
+        "all_errors": 595,
+        "failed": 289,
+        "first": 136,
+        "switches": 0,
+        "rescued": 0,
+        "harmed": 0
+      }
+    }
+  }
+}
