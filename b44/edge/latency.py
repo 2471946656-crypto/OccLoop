@@ -2,6 +2,7 @@
 from time import perf_counter_ns
 import platform
 import sys
+import argparse
 import csv
 import json
 import cv2
@@ -13,9 +14,14 @@ def stats(x):
     return dict(zip(('p50','p90','p95','p99'),np.percentile(x,[50,90,95,99]).tolist()))
 
 
-def benchmark():
+def benchmark(history=False):
     cv2.setNumThreads(1)
-    model = OccLoop()
+    if history:
+        from occ_stream import OccLoopStream
+        model = OccLoopStream()
+    else:
+        model = OccLoop()
+    stem = 'history_latency' if history else 'latency'
     inputs = []
     for j in (0,24,48,72):
         with np.load(ROOT.parent/'check'/f'run{j:03d}.npz') as f:
@@ -24,6 +30,8 @@ def benchmark():
     rng = np.random.default_rng(444456)
     for j in rng.permutation(len(inputs))[:32]:
         model.frames(*inputs[j][1:])
+    if history:
+        model.reset()
     rows = []
     for i in rng.permutation(len(inputs)):
         seed,images,h = inputs[i]
@@ -33,7 +41,7 @@ def benchmark():
         result = model.predict(c)
         t2 = perf_counter_ns()
         rows.append((int(seed),int(result['valid']),(t1-t0)*1.e-6,(t2-t1)*1.e-6,(t2-t0)*1.e-6))
-    with (ROOT/'latency.csv').open('w',newline='') as f:
+    with (ROOT/(stem+'.csv')).open('w',newline='') as f:
         w = csv.writer(f)
         w.writerow(['development_seed','valid','perception_ms','association_ms','total_ms'])
         w.writerows(rows)
@@ -42,9 +50,11 @@ def benchmark():
                    opencv=cv2.__version__,numpy=np.__version__,device='cpu',batch=1,warmup=32,
                    runs=len(rows),valid=int(cols[1].sum()),torch='torch' in sys.modules,
                    perception_ms=stats(cols[2]),association_ms=stats(cols[3]),total_ms=stats(cols[4]))
-    (ROOT/'latency.json').write_text(json.dumps(summary,indent=2)+'\n')
+    (ROOT/(stem+'.json')).write_text(json.dumps(summary,indent=2)+'\n')
     print(summary)
 
 
 if __name__=='__main__':
-    benchmark()
+    cli = argparse.ArgumentParser()
+    cli.add_argument('--history',action='store_true')
+    benchmark(cli.parse_args().history)

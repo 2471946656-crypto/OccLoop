@@ -1,0 +1,32 @@
+{
+  "jobs": 20480,
+  "raw_grayscale_frames": 614400,
+  "max_center_difference": 0.0,
+  "stable": {
+    "decisions": 81920,
+    "missing": 0,
+    "memory_changes": 0,
+    "prior_pool_changes": 0,
+    "prob_max_difference": 8.667662882988481e-07,
+    "mixture_max_difference": 1.5277985611072964e-06,
+    "forget_2_changes": 0
+  },
+  "switch16": {
+    "decisions": 40960,
+    "missing": 0,
+    "memory_changes": 0,
+    "prior_pool_changes": 0,
+    "prob_max_difference": 9.529650417117175e-07,
+    "mixture_max_difference": 1.245928972770649e-06,
+    "forget_2_changes": 0
+  },
+  "switch1": {
+    "decisions": 40960,
+    "missing": 0,
+    "memory_changes": 0,
+    "prior_pool_changes": 0,
+    "prob_max_difference": 1.2504053426565243e-06,
+    "mixture_max_difference": 1.5361785343226408e-06,
+    "forget_2_changes": 0
+  }
+}

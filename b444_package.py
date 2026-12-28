@@ -12,7 +12,9 @@ ROOT = Path(__file__).resolve().parent
 EDGE = ROOT/'b44/edge'
 ZIP = ROOT/'b44/OccLoop-B44-edge.zip'
 FILES = ['README.md','occ_edge.py','kernels.py','perception.py','weights.npz','config.json',
-         'sample.npz','test_edge.py','verification.json','physical.json','latency.csv','latency.json']
+         'sample.npz','test_edge.py','verification.json','physical.json','latency.csv','latency.json',
+         'occ_stream.py','stream_features.py','history_weights.npz','history_check.json',
+         'history_latency.csv','history_latency.json']
 
 
 def package():
@@ -25,8 +27,8 @@ def package():
             if key=='README.md':
                 doc = data.decode('utf-8').replace('../mixture/README.md',
                     'https://github.com/2471946656-crypto/OccLoop/blob/main/b44/mixture/README.md')
-                data = doc.replace('verify.py、check_physics.py 和 latency.py',
-                    '[整库核对脚本](https://github.com/2471946656-crypto/OccLoop/tree/main/b44/edge)中的 verify.py、check_physics.py 和 latency.py').encode('utf-8')
+                data = doc.replace('../history/README.md',
+                    'https://github.com/2471946656-crypto/OccLoop/blob/main/b44/history/README.md').encode('utf-8')
             if key.endswith(('.py','.md','.json')) or key=='LICENSE':
                 data = data.replace(b'\r\n',b'\n')
             entry = zipfile.ZipInfo(name,(2026,12,28,0,0,0))
@@ -38,8 +40,9 @@ def package():
             archive.extractall(folder)
         work = Path(folder)/'OccLoop-B44-edge'
         subprocess.run([sys.executable,'test_edge.py'],cwd=work,check=True)
-        for name in ['physical','learned']:
-            output = subprocess.check_output([sys.executable,'occ_edge.py','--policy',name],cwd=work)
+        for name in ['physical','learned','memory','forget_2']:
+            script = 'occ_edge.py' if name in ('physical','learned') else 'occ_stream.py'
+            output = subprocess.check_output([sys.executable,script,'--policy',name],cwd=work)
             d = json.loads(output)
             assert d['exit_to_entry']==[3,1,2] and d['policy']==name
     ZIP.write_bytes(payload)
