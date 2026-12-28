@@ -1,0 +1,7 @@
+# B33 protocol before test scoring
+
+B32.2 smooth lateral excursions, identical unmarked disks, new 410000 train (1200 mixed), 420000 regular and 430000 shifted (600 each). Frames generated before freeze. All approaches see the same exposed positions and pay for all attempted synchronized pairs. At three or five attempts drop one uniformly by slot, add independent Gaussian xy center errors with known sensor setting sigma .012 regular / .024 shifted, same noise by scene and tick, same lost slot across methods. Additional clean and jitter without loss controls. No other labels or simulator state at inference.
+
+Fixed [2,4,6] or [0,2,4,6,8]. Learn selection among fixed and two shifted schedules from entry data before acquiring any windows. Retain all six identity permutations through exit, learn temporal scores and heteroscedastic residual scale. Compare greedy velocity, strengthened two-sided cubic assignment, learned fixed and learned adaptive, including cubic on learned schedules. Use 90% offline release separately per method by confidence, ties by seed order, also report forced errors. No claim of online risk guarantee.
+
+Primary three attempts with loss. Require fewer wrong releases for adaptive learned than BOTH fixed rules with positive lower paired 97.5% bootstrap bounds in both banks (10000 scene resamples of locked decisions). Separately require gain over learned fixed to credit timing. Five and ablations descriptive. One training seed, no deployment or novelty claim.
