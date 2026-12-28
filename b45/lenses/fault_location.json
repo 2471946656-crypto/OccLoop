@@ -1,0 +1,150 @@
+{
+  "R": {
+    "angle": {
+      "cases": 648,
+      "uncertain": 281,
+      "uncertain_known_location": 204,
+      "dp_errors": 122,
+      "dp_errors_still_uncertain": 100,
+      "dp_errors_excluded": 22
+    },
+    "stale": {
+      "cases": 648,
+      "uncertain": 297,
+      "uncertain_known_location": 204,
+      "dp_errors": 97,
+      "dp_errors_still_uncertain": 40,
+      "dp_errors_excluded": 57
+    },
+    "both": {
+      "cases": 1296,
+      "uncertain": 578,
+      "uncertain_known_location": 408,
+      "dp_errors": 219,
+      "dp_errors_still_uncertain": 140,
+      "dp_errors_excluded": 79
+    },
+    "angle1": {
+      "cases": 216,
+      "uncertain": 103,
+      "uncertain_known_location": 92,
+      "dp_errors": 42,
+      "dp_errors_still_uncertain": 42,
+      "dp_errors_excluded": 0
+    },
+    "angle2": {
+      "cases": 216,
+      "uncertain": 73,
+      "uncertain_known_location": 22,
+      "dp_errors": 31,
+      "dp_errors_still_uncertain": 9,
+      "dp_errors_excluded": 22
+    },
+    "angle3": {
+      "cases": 216,
+      "uncertain": 105,
+      "uncertain_known_location": 90,
+      "dp_errors": 49,
+      "dp_errors_still_uncertain": 49,
+      "dp_errors_excluded": 0
+    },
+    "stale1": {
+      "cases": 216,
+      "uncertain": 92,
+      "uncertain_known_location": 92,
+      "dp_errors": 18,
+      "dp_errors_still_uncertain": 18,
+      "dp_errors_excluded": 0
+    },
+    "stale2": {
+      "cases": 216,
+      "uncertain": 111,
+      "uncertain_known_location": 22,
+      "dp_errors": 79,
+      "dp_errors_still_uncertain": 22,
+      "dp_errors_excluded": 57
+    },
+    "stale3": {
+      "cases": 216,
+      "uncertain": 94,
+      "uncertain_known_location": 90,
+      "dp_errors": 0,
+      "dp_errors_still_uncertain": 0,
+      "dp_errors_excluded": 0
+    }
+  },
+  "B": {
+    "angle": {
+      "cases": 648,
+      "uncertain": 189,
+      "uncertain_known_location": 165,
+      "dp_errors": 33,
+      "dp_errors_still_uncertain": 32,
+      "dp_errors_excluded": 1
+    },
+    "stale": {
+      "cases": 648,
+      "uncertain": 224,
+      "uncertain_known_location": 165,
+      "dp_errors": 51,
+      "dp_errors_still_uncertain": 42,
+      "dp_errors_excluded": 9
+    },
+    "both": {
+      "cases": 1296,
+      "uncertain": 413,
+      "uncertain_known_location": 330,
+      "dp_errors": 84,
+      "dp_errors_still_uncertain": 74,
+      "dp_errors_excluded": 10
+    },
+    "angle1": {
+      "cases": 216,
+      "uncertain": 77,
+      "uncertain_known_location": 73,
+      "dp_errors": 14,
+      "dp_errors_still_uncertain": 14,
+      "dp_errors_excluded": 0
+    },
+    "angle2": {
+      "cases": 216,
+      "uncertain": 34,
+      "uncertain_known_location": 21,
+      "dp_errors": 3,
+      "dp_errors_still_uncertain": 2,
+      "dp_errors_excluded": 1
+    },
+    "angle3": {
+      "cases": 216,
+      "uncertain": 78,
+      "uncertain_known_location": 71,
+      "dp_errors": 16,
+      "dp_errors_still_uncertain": 16,
+      "dp_errors_excluded": 0
+    },
+    "stale1": {
+      "cases": 216,
+      "uncertain": 73,
+      "uncertain_known_location": 73,
+      "dp_errors": 10,
+      "dp_errors_still_uncertain": 10,
+      "dp_errors_excluded": 0
+    },
+    "stale2": {
+      "cases": 216,
+      "uncertain": 72,
+      "uncertain_known_location": 21,
+      "dp_errors": 17,
+      "dp_errors_still_uncertain": 8,
+      "dp_errors_excluded": 9
+    },
+    "stale3": {
+      "cases": 216,
+      "uncertain": 79,
+      "uncertain_known_location": 71,
+      "dp_errors": 24,
+      "dp_errors_still_uncertain": 24,
+      "dp_errors_excluded": 0
+    }
+  }
+}
