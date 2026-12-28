@@ -1,0 +1,818 @@
+{
+  "helpful": {
+    "dp": {
+      "errors": 171,
+      "wrong90": 127,
+      "saved": [
+        90,
+        72.0,
+        108.0
+      ]
+    },
+    "cubic": {
+      "errors": 176,
+      "wrong90": 135,
+      "saved": [
+        95,
+        76.0,
+        114.0
+      ]
+    },
+    "ridge": {
+      "errors": 189,
+      "wrong90": 147,
+      "saved": [
+        108,
+        88.0,
+        128.0
+      ]
+    },
+    "blend": {
+      "errors": 141,
+      "wrong90": 101,
+      "saved": [
+        60,
+        40.0,
+        78.0
+      ]
+    },
+    "b34": {
+      "errors": 77,
+      "wrong90": 43,
+      "saved": [
+        -4,
+        -13.0,
+        6.0
+      ]
+    },
+    "b35": {
+      "errors": 174,
+      "wrong90": 134,
+      "saved": [
+        93,
+        67.0,
+        119.0
+      ]
+    },
+    "equal": {
+      "errors": 75,
+      "wrong90": 46,
+      "saved": [
+        -6,
+        -14.0,
+        1.0
+      ]
+    },
+    "b36": {
+      "errors": 75,
+      "wrong90": 44,
+      "saved": [
+        -6,
+        -13.0,
+        1.0
+      ]
+    },
+    "rolling": {
+      "errors": 73,
+      "wrong90": 42,
+      "saved": [
+        -8,
+        -16.0,
+        0.0
+      ]
+    },
+    "memoryless": {
+      "errors": 90,
+      "wrong90": 55,
+      "saved": [
+        9,
+        0.0,
+        18.0
+      ]
+    },
+    "single": {
+      "errors": 74,
+      "wrong90": 45,
+      "saved": [
+        -7,
+        -15.0,
+        1.0
+      ]
+    },
+    "temporal_rule": {
+      "errors": 85,
+      "wrong90": 60,
+      "saved": [
+        4,
+        -13.0,
+        21.0
+      ]
+    },
+    "b37": {
+      "errors": 76,
+      "wrong90": 43,
+      "saved": [
+        -5,
+        -12.0,
+        2.0
+      ]
+    },
+    "b372": {
+      "errors": 81,
+      "wrong90": 44,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "utility": {
+      "retained": 450,
+      "helped": 19,
+      "harmed": 10,
+      "skipped_help": 13,
+      "avoided_harm": 5,
+      "lag_correlation": -0.017232217479301173
+    }
+  },
+  "misleading": {
+    "dp": {
+      "errors": 291,
+      "wrong90": 242,
+      "saved": [
+        83,
+        53.98750000000001,
+        111.0
+      ]
+    },
+    "cubic": {
+      "errors": 185,
+      "wrong90": 147,
+      "saved": [
+        -23,
+        -42.0,
+        -4.0
+      ]
+    },
+    "ridge": {
+      "errors": 183,
+      "wrong90": 147,
+      "saved": [
+        -25,
+        -44.0,
+        -8.0
+      ]
+    },
+    "blend": {
+      "errors": 279,
+      "wrong90": 239,
+      "saved": [
+        71,
+        43.0,
+        99.0
+      ]
+    },
+    "b34": {
+      "errors": 434,
+      "wrong90": 386,
+      "saved": [
+        226,
+        187.0,
+        260.0
+      ]
+    },
+    "b35": {
+      "errors": 171,
+      "wrong90": 126,
+      "saved": [
+        -37,
+        -54.0,
+        -20.0
+      ]
+    },
+    "equal": {
+      "errors": 337,
+      "wrong90": 286,
+      "saved": [
+        129,
+        99.0,
+        160.0
+      ]
+    },
+    "b36": {
+      "errors": 261,
+      "wrong90": 215,
+      "saved": [
+        53,
+        34.0,
+        71.0
+      ]
+    },
+    "rolling": {
+      "errors": 195,
+      "wrong90": 149,
+      "saved": [
+        -13,
+        -28.0,
+        3.0
+      ]
+    },
+    "memoryless": {
+      "errors": 231,
+      "wrong90": 184,
+      "saved": [
+        23,
+        14.0,
+        31.0
+      ]
+    },
+    "single": {
+      "errors": 222,
+      "wrong90": 177,
+      "saved": [
+        14,
+        5.0,
+        24.0
+      ]
+    },
+    "temporal_rule": {
+      "errors": 305,
+      "wrong90": 273,
+      "saved": [
+        97,
+        60.0,
+        138.0
+      ]
+    },
+    "b37": {
+      "errors": 224,
+      "wrong90": 178,
+      "saved": [
+        16,
+        5.0,
+        28.0
+      ]
+    },
+    "b372": {
+      "errors": 208,
+      "wrong90": 164,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "utility": {
+      "retained": 384,
+      "helped": 28,
+      "harmed": 5,
+      "skipped_help": 23,
+      "avoided_harm": 10,
+      "lag_correlation": 0.06080477669467039
+    }
+  },
+  "drift": {
+    "dp": {
+      "errors": 443,
+      "wrong90": 358,
+      "saved": [
+        142,
+        98.0,
+        189.0
+      ]
+    },
+    "cubic": {
+      "errors": 352,
+      "wrong90": 276,
+      "saved": [
+        51,
+        8.0,
+        96.0
+      ]
+    },
+    "ridge": {
+      "errors": 362,
+      "wrong90": 290,
+      "saved": [
+        61,
+        20.0,
+        102.0
+      ]
+    },
+    "blend": {
+      "errors": 409,
+      "wrong90": 327,
+      "saved": [
+        108,
+        74.0,
+        145.0
+      ]
+    },
+    "b34": {
+      "errors": 516,
+      "wrong90": 428,
+      "saved": [
+        215,
+        176.0,
+        253.0
+      ]
+    },
+    "b35": {
+      "errors": 336,
+      "wrong90": 260,
+      "saved": [
+        35,
+        -3.0,
+        71.01250000000073
+      ]
+    },
+    "equal": {
+      "errors": 420,
+      "wrong90": 332,
+      "saved": [
+        119,
+        92.0,
+        148.0
+      ]
+    },
+    "b36": {
+      "errors": 340,
+      "wrong90": 274,
+      "saved": [
+        39,
+        18.0,
+        57.0
+      ]
+    },
+    "rolling": {
+      "errors": 271,
+      "wrong90": 203,
+      "saved": [
+        -30,
+        -54.0,
+        -6.0
+      ]
+    },
+    "memoryless": {
+      "errors": 323,
+      "wrong90": 248,
+      "saved": [
+        22,
+        10.0,
+        35.0
+      ]
+    },
+    "single": {
+      "errors": 309,
+      "wrong90": 236,
+      "saved": [
+        8,
+        -10.0,
+        26.0
+      ]
+    },
+    "temporal_rule": {
+      "errors": 417,
+      "wrong90": 349,
+      "saved": [
+        116,
+        81.0,
+        153.0
+      ]
+    },
+    "b37": {
+      "errors": 310,
+      "wrong90": 236,
+      "saved": [
+        9,
+        -6.0,
+        23.0
+      ]
+    },
+    "b372": {
+      "errors": 301,
+      "wrong90": 234,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "utility": {
+      "retained": 679,
+      "helped": 30,
+      "harmed": 8,
+      "skipped_help": 51,
+      "avoided_harm": 21,
+      "lag_correlation": 0.026192132256749913
+    }
+  },
+  "abrupt": {
+    "dp": {
+      "errors": 462,
+      "wrong90": 364,
+      "saved": [
+        148,
+        113.0,
+        182.0
+      ]
+    },
+    "cubic": {
+      "errors": 361,
+      "wrong90": 283,
+      "saved": [
+        47,
+        19.0,
+        74.0
+      ]
+    },
+    "ridge": {
+      "errors": 372,
+      "wrong90": 294,
+      "saved": [
+        58,
+        34.0,
+        81.0
+      ]
+    },
+    "blend": {
+      "errors": 420,
+      "wrong90": 340,
+      "saved": [
+        106,
+        68.0,
+        142.0
+      ]
+    },
+    "b34": {
+      "errors": 511,
+      "wrong90": 424,
+      "saved": [
+        197,
+        161.0,
+        230.01250000000073
+      ]
+    },
+    "b35": {
+      "errors": 345,
+      "wrong90": 262,
+      "saved": [
+        31,
+        2.0,
+        59.0
+      ]
+    },
+    "equal": {
+      "errors": 412,
+      "wrong90": 328,
+      "saved": [
+        98,
+        71.0,
+        127.0
+      ]
+    },
+    "b36": {
+      "errors": 336,
+      "wrong90": 256,
+      "saved": [
+        22,
+        4.0,
+        38.0
+      ]
+    },
+    "rolling": {
+      "errors": 294,
+      "wrong90": 215,
+      "saved": [
+        -20,
+        -35.0,
+        -5.0
+      ]
+    },
+    "memoryless": {
+      "errors": 321,
+      "wrong90": 236,
+      "saved": [
+        7,
+        -5.0,
+        20.0
+      ]
+    },
+    "single": {
+      "errors": 300,
+      "wrong90": 222,
+      "saved": [
+        -14,
+        -24.0,
+        -2.0
+      ]
+    },
+    "temporal_rule": {
+      "errors": 413,
+      "wrong90": 347,
+      "saved": [
+        99,
+        63.0,
+        134.0
+      ]
+    },
+    "b37": {
+      "errors": 311,
+      "wrong90": 227,
+      "saved": [
+        -3,
+        -15.0,
+        11.0
+      ]
+    },
+    "b372": {
+      "errors": 314,
+      "wrong90": 229,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "utility": {
+      "retained": 595,
+      "helped": 24,
+      "harmed": 17,
+      "skipped_help": 51,
+      "avoided_harm": 31,
+      "lag_correlation": -0.04374099406631197
+    }
+  },
+  "rapid": {
+    "dp": {
+      "errors": 462,
+      "wrong90": 364,
+      "saved": [
+        138,
+        102.0,
+        175.0
+      ]
+    },
+    "cubic": {
+      "errors": 361,
+      "wrong90": 283,
+      "saved": [
+        37,
+        12.0,
+        62.0
+      ]
+    },
+    "ridge": {
+      "errors": 372,
+      "wrong90": 294,
+      "saved": [
+        48,
+        24.0,
+        73.0
+      ]
+    },
+    "blend": {
+      "errors": 420,
+      "wrong90": 340,
+      "saved": [
+        96,
+        57.0,
+        135.0
+      ]
+    },
+    "b34": {
+      "errors": 511,
+      "wrong90": 424,
+      "saved": [
+        187,
+        150.0,
+        225.0
+      ]
+    },
+    "b35": {
+      "errors": 345,
+      "wrong90": 262,
+      "saved": [
+        21,
+        -2.0,
+        46.0
+      ]
+    },
+    "equal": {
+      "errors": 412,
+      "wrong90": 328,
+      "saved": [
+        88,
+        57.0,
+        122.0
+      ]
+    },
+    "b36": {
+      "errors": 336,
+      "wrong90": 256,
+      "saved": [
+        12,
+        -8.0,
+        28.0
+      ]
+    },
+    "rolling": {
+      "errors": 366,
+      "wrong90": 286,
+      "saved": [
+        42,
+        19.0,
+        67.0
+      ]
+    },
+    "memoryless": {
+      "errors": 321,
+      "wrong90": 236,
+      "saved": [
+        -3,
+        -7.0,
+        0.0
+      ]
+    },
+    "single": {
+      "errors": 322,
+      "wrong90": 240,
+      "saved": [
+        -2,
+        -18.0,
+        11.0
+      ]
+    },
+    "temporal_rule": {
+      "errors": 465,
+      "wrong90": 387,
+      "saved": [
+        141,
+        104.98750000000001,
+        179.0
+      ]
+    },
+    "b37": {
+      "errors": 335,
+      "wrong90": 247,
+      "saved": [
+        11,
+        -4.0,
+        23.0
+      ]
+    },
+    "b372": {
+      "errors": 324,
+      "wrong90": 240,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "utility": {
+      "retained": 136,
+      "helped": 0,
+      "harmed": 3,
+      "skipped_help": 39,
+      "avoided_harm": 81,
+      "lag_correlation": -0.06614218803841515
+    }
+  },
+  "stable": {
+    "dp": {
+      "errors": 462,
+      "wrong90": 369,
+      "saved": [
+        173,
+        135.0,
+        210.0
+      ]
+    },
+    "cubic": {
+      "errors": 361,
+      "wrong90": 282,
+      "saved": [
+        72,
+        48.0,
+        96.0
+      ]
+    },
+    "ridge": {
+      "errors": 372,
+      "wrong90": 294,
+      "saved": [
+        83,
+        60.0,
+        105.0
+      ]
+    },
+    "blend": {
+      "errors": 420,
+      "wrong90": 340,
+      "saved": [
+        131,
+        90.0,
+        170.0
+      ]
+    },
+    "b34": {
+      "errors": 511,
+      "wrong90": 429,
+      "saved": [
+        222,
+        181.0,
+        260.0
+      ]
+    },
+    "b35": {
+      "errors": 345,
+      "wrong90": 260,
+      "saved": [
+        56,
+        27.0,
+        83.0
+      ]
+    },
+    "equal": {
+      "errors": 412,
+      "wrong90": 332,
+      "saved": [
+        123,
+        91.0,
+        156.0
+      ]
+    },
+    "b36": {
+      "errors": 336,
+      "wrong90": 259,
+      "saved": [
+        47,
+        26.0,
+        66.0
+      ]
+    },
+    "rolling": {
+      "errors": 268,
+      "wrong90": 191,
+      "saved": [
+        -21,
+        -32.0,
+        -8.0
+      ]
+    },
+    "memoryless": {
+      "errors": 321,
+      "wrong90": 239,
+      "saved": [
+        32,
+        19.0,
+        44.0
+      ]
+    },
+    "single": {
+      "errors": 296,
+      "wrong90": 222,
+      "saved": [
+        7,
+        -4.0,
+        20.0
+      ]
+    },
+    "temporal_rule": {
+      "errors": 390,
+      "wrong90": 333,
+      "saved": [
+        101,
+        64.0,
+        138.01250000000073
+      ]
+    },
+    "b37": {
+      "errors": 300,
+      "wrong90": 221,
+      "saved": [
+        11,
+        -4.0,
+        26.0
+      ]
+    },
+    "b372": {
+      "errors": 289,
+      "wrong90": 208,
+      "saved": [
+        0,
+        0.0,
+        0.0
+      ]
+    },
+    "utility": {
+      "retained": 834,
+      "helped": 47,
+      "harmed": 15,
+      "skipped_help": 36,
+      "avoided_harm": 15,
+      "lag_correlation": 0.017037586655683362
+    }
+  }
+}
