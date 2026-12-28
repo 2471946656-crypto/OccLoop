@@ -80,7 +80,7 @@ def sample(seed,kind,shift):
     raise ValueError((seed,kind))
 
 
-def render(seed,params,perm,twin,hom,shift=False):
+def render(seed,params,perm,twin,hom,shift=False,windows=None):
     rng = np.random.default_rng(seed+880000)
     # Shared machined pattern plus fine variation. No tags or identity colors.
     base = rng.normal(size=(5,5))
@@ -90,16 +90,18 @@ def render(seed,params,perm,twin,hom,shift=False):
         texture[:] = texture[0]
     tex = np.clip(166+28*texture,96,232)
     gain = rng.uniform(.83,1.14,(2,2))
-    path = motion(T,params,perm)
-    frames = np.full((len(T),2,H,W),19,np.uint8)
+    if windows is not None: rng = np.random.default_rng(seed+1770000)
+    times = T if windows is None else np.asarray(windows)
+    path = motion(times,params,perm)
+    frames = np.full((len(times),2,H,W),19,np.uint8)
     # The mask is an opaque projected strip immediately above the working plane.
     yy,xx = np.indices((H,W),dtype=np.float32)
     for j,h in enumerate(hom):
         plane = cv2.perspectiveTransform(np.stack([xx,yy],-1),np.linalg.inv(h))
-        tunnel = abs(plane[:,:,1])<=COVER
+        tunnel = (abs(plane[:,:,1])<=COVER) & (windows is None)
         frames[:,j,tunnel] = 43
-        uv = cv2.perspectiveTransform(path.reshape(-1,1,2),h).reshape(len(T),3,2)
-        for t in np.where((T<0)|(T>1))[0]:
+        uv = cv2.perspectiveTransform(path.reshape(-1,1,2),h).reshape(len(times),3,2)
+        for t in (np.where((T<0)|(T>1))[0] if windows is None else range(len(times))):
             # Draw in spatial order so sensor noise never carries identity.
             for i in np.argsort(path[t,:,0]):
                 x,y = np.rint(uv[t,i]).astype(int)
@@ -109,9 +111,9 @@ def render(seed,params,perm,twin,hom,shift=False):
                 if not visible.any():
                     continue
                 vals = cv2.remap(tex[i].astype('f'),np.float32(7.5*(delta+1)),None,cv2.INTER_LINEAR)
-                spec = (42 if not shift else 80)*np.exp(-8*(delta[:,:,0]-.3*j-.1*np.sin(3*T[t]))**2)
+                spec = (42 if not shift else 80)*np.exp(-8*(delta[:,:,0]-.3*j-.1*np.sin(3*times[t]))**2)
                 noise = rng.normal(0,4 if not shift else 7,vals.shape)
-                vals = vals*gain[int(T[t]>1),j]+spec+noise
+                vals = vals*gain[int(times[t]>.5),j]+spec+noise
                 frames[t,j][box][visible] = vals[visible].clip(71,255)
     return frames
 
