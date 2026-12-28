@@ -1,5 +1,7 @@
 # B44 多运动假设与自主改判
 
+[第四轮运动假设组合与失败复核](mixture/report.md) · [轻量版说明](edge/README.md) · [下载独立示例](OccLoop-B44-edge.zip)
+
 [第三轮物理核查与限幅改判](check/report.md) · [同像素四种历史与取图时刻干预](check/twins/README.md) · [复现](check/README.md)
 
 [第二轮跨运动失败及原因](joint/report.md) · [路径方法与复现](joint/README.md) · [新名单和测试统计](joint/results.json)

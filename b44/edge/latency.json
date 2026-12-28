@@ -1,0 +1,31 @@
+{
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "platform": "Windows",
+  "python": "3.12.14",
+  "opencv": "4.11.0",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "batch": 1,
+  "warmup": 32,
+  "runs": 320,
+  "valid": 320,
+  "torch": false,
+  "perception_ms": {
+    "p50": 2.263,
+    "p90": 3.03951,
+    "p95": 3.359325,
+    "p99": 4.266667000000001
+  },
+  "association_ms": {
+    "p50": 3.6242,
+    "p90": 4.43346,
+    "p95": 5.03891,
+    "p99": 8.389509000000002
+  },
+  "total_ms": {
+    "p50": 5.98235,
+    "p90": 7.3781099999999995,
+    "p95": 7.949495,
+    "p99": 11.239783000000001
+  }
+}

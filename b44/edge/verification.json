@@ -1,0 +1,12 @@
+{
+  "scenes": 15360,
+  "raw_grayscale_frames": 460800,
+  "decisions": 61440,
+  "missing": 0,
+  "max_center_difference": 0.0,
+  "initial_changes": 0,
+  "label_changes": 0,
+  "max_probability_difference": 1.9920424193520248e-06,
+  "max_weight_difference": 2.6399439952973225e-06,
+  "changes": []
+}
