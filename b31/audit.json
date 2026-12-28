@@ -1,0 +1,70 @@
+{
+  "330000": {
+    "n": 2400,
+    "crossings": 2018,
+    "min_distance": 0.12007486394553127,
+    "max_speed": 1.3493946959429428,
+    "max_accel": 6.672228355554185,
+    "x_error_median": 0.0010340143254206624,
+    "x_error_max": 0.005784971224278901
+  },
+  "340000": {
+    "n": 600,
+    "crossings": 499,
+    "min_distance": 0.12005509898944013,
+    "max_speed": 1.3380662423680154,
+    "max_accel": 6.491820717309849,
+    "x_error_median": 0.001018119464640893,
+    "x_error_max": 0.005545065953903805
+  },
+  "350000": {
+    "n": 1200,
+    "crossings": 999,
+    "min_distance": 0.12010608345929594,
+    "max_speed": 1.3445663350153194,
+    "max_accel": 6.724779066875411,
+    "x_error_median": 0.0010080067339978127,
+    "x_error_max": 0.005833247643781292,
+    "regular_twin": {
+      "feasible_histogram": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        59,
+        236
+      ],
+      "ambiguous": 300,
+      "high_with_witness": 114.0,
+      "high_wrong_with_witness": 2.0,
+      "committed_first_wrong": 2.0,
+      "later_repaired": 0.0
+    }
+  },
+  "360000": {
+    "n": 1200,
+    "crossings": 990,
+    "min_distance": 0.12017796785139392,
+    "max_speed": 1.367619423396676,
+    "max_accel": 6.859290446009065,
+    "x_error_median": 0.001025078622769654,
+    "x_error_max": 0.006196914789775132,
+    "regular_twin": {
+      "feasible_histogram": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        54,
+        238
+      ],
+      "ambiguous": 300,
+      "high_with_witness": 116.66666666666667,
+      "high_wrong_with_witness": 18.333333333333332,
+      "committed_first_wrong": 18.333333333333332,
+      "later_repaired": 2.0
+    }
+  }
+}
