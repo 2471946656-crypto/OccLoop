@@ -12,7 +12,7 @@ LIGHTS = np.array([[-.37,.38,1],[.37,.38,1],[0,.34,1],
                    [-.32,.06,1],[.32,.06,1],[-.32,.68,1],[.32,.68,1]])
 
 
-def episode(seed,start,twin,bg,maps,eye,independent=False,repeat=0):
+def latent(seed,start,twin,independent=False,repeat=0):
     g = np.random.default_rng(seed)
     perm = np.random.default_rng(seed+900000).permutation(3)
     rotated = start in (233000,234000,236000,238000,239000)
@@ -36,6 +36,11 @@ def episode(seed,start,twin,bg,maps,eye,independent=False,repeat=0):
     if repeat:
         assert independent
         noise[3:] = np.random.default_rng([seed,repeat,24]).normal(0,2.5,noise[3:].shape)
+    return material,perm,a,tilt,power,gain,shift,noise
+
+
+def episode(seed,start,twin,bg,maps,eye,independent=False,repeat=0):
+    material,perm,a,tilt,power,gain,shift,noise = latent(seed,start,twin,independent,repeat)
     frames = bg[[0,1,0,1]+[4,5]*5].copy().reshape(7,2,H,W,3)
     for f,light in enumerate(LIGHTS):
         t = int(f>=2)
