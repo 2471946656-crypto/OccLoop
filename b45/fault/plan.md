@@ -1,0 +1,15 @@
+# B45.5 | How many timestamps protect an exit assignment against a bad frame?
+
+Exploratory extension following [the minimum-budget study](../budget/plan.md). The clean budget results and previous predictions on these archives have already been seen. No new held-out performance claim. Test the mathematical construction exhaustively before scoring fault budgets.
+
+## Conjecture to test
+
+Use a finite grid of simultaneous anonymous sets with a known hard speed cap admitting at least one full dense path. Both endpoints are reliable. Paths are continuous labeled points with unrestricted turns and intersections. A lost frame has a known timestamp. A replacement can supply any unordered position set at an interior timestamp without an indicator. No repeated observations at a single timestamp. Ask for the same complete endpoint permutation under **every** allowed corruption of the scheduled frames of this clean record, even for a competing explanation of the outcome with a different set of suspect frames.
+
+For h known losses and b unknown replacements, hypothesize that an offline schedule is sufficient exactly when each open interval with two or more possible endpoint matchings contains at least 1+h+2b selected timestamps. Compute a minimum-cardinality schedule by right-endpoint greedy multicover. Compare to brute-force enumeration of all schedules and suppressed positions on small continuous records, and construct conflicting corrupted outputs when the criterion fails. Verify a linear scan of offending intervals against the full time graph. Independently check a live bounded-skip dynamic program against enumerating every set of potentially invalid frames. With bounded measurement errors test only the one-sided guarantee of a physically valid assignment. An exact minimum for the noisy case is out of scope.
+
+## Frozen evaluations
+
+On the existing released 11,664 trio windows and 161 3D-ZeF windows, use the same reference cap and anonymous dense minimum separately. Evaluate no faults, one known loss, one unknown replacement, and one of each. Count minimum exposures, impossibility with the full grid, and the effect of budgets 0, 1, 2, 3, 4, 8, 16 and the full grid. Compare original fixed pairs and a nested refinement with the offline optimum. Do not use these oracle schedules for online error comparisons. For the two-exposure case with one arbitrary replacement, test the prediction that worst-case recovery adds no windows over the two endpoint sets alone.
+
+On W and T from B45.2, keep both paid-for images at ticks 5 and 11 on all six paired conditions, using the existing 360/400 masks. Compare ordinary selected-frame checking to tolerating one unknown replacement, hard cap 0.65, position errors of 0 and 0.030. Include an evaluator-only known-loss control which removes the injected side before checking. Count how often single assignments exist, how many are wrong, and any violation with the actual assumptions satisfied. Report the distinction between a guarantee over all possible corruptions and favorable specific observations. No production thresholds or learned model changes.
