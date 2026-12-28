@@ -1,0 +1,3 @@
+# B29.2 independent follow-up
+
+B29 auto switched 1, 0 and 159 times across three training heads. Test shared calibration without changing weights, observations, schedule, thresholds, fixed samples or scoring. Fit the same ridge map on the pooled B28 scheduled B29 proposals, with each of the three heads weighted 1/3. Do not use B29 test data for fitting. Repeat original primary criteria on new domains 313000–315000, also compare per-head spread and the original seed-specific gate on these same domains. Pooling improves stability only if the action-count range decreases, each head intervenes and fixed-cohort outcomes are reported regardless of sign. No tuning or combination with first-round test results.
