@@ -1,0 +1,86 @@
+{
+  "all": {
+    "trials": 10368,
+    "errors": 564,
+    "old_oracle": 153,
+    "new_oracle": 122,
+    "coverage": 31,
+    "recurring_orig": 35,
+    "recurring_more": 28,
+    "dp": {
+      "errors": 1203,
+      "rescued": 259,
+      "harmed": 898,
+      "new_correct": 25
+    },
+    "fitted": {
+      "errors": 1196,
+      "rescued": 262,
+      "harmed": 894,
+      "new_correct": 31
+    }
+  },
+  "cycloid": {
+    "trials": 3456,
+    "errors": 54,
+    "old_oracle": 0,
+    "new_oracle": 0,
+    "coverage": 0,
+    "recurring_orig": 0,
+    "recurring_more": 0,
+    "dp": {
+      "errors": 367,
+      "rescued": 43,
+      "harmed": 356,
+      "new_correct": 0
+    },
+    "fitted": {
+      "errors": 357,
+      "rescued": 43,
+      "harmed": 346,
+      "new_correct": 0
+    }
+  },
+  "slow": {
+    "trials": 3456,
+    "errors": 326,
+    "old_oracle": 118,
+    "new_oracle": 113,
+    "coverage": 5,
+    "recurring_orig": 27,
+    "recurring_more": 26,
+    "dp": {
+      "errors": 765,
+      "rescued": 66,
+      "harmed": 505,
+      "new_correct": 5
+    },
+    "fitted": {
+      "errors": 783,
+      "rescued": 61,
+      "harmed": 518,
+      "new_correct": 5
+    }
+  },
+  "mix": {
+    "trials": 3456,
+    "errors": 184,
+    "old_oracle": 35,
+    "new_oracle": 9,
+    "coverage": 26,
+    "recurring_orig": 8,
+    "recurring_more": 2,
+    "dp": {
+      "errors": 71,
+      "rescued": 150,
+      "harmed": 37,
+      "new_correct": 20
+    },
+    "fitted": {
+      "errors": 56,
+      "rescued": 158,
+      "harmed": 30,
+      "new_correct": 26
+    }
+  }
+}
