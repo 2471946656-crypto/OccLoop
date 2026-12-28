@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.12 · 带定位误差的遮挡恢复](b45/lenses/README.md) · 1,728 次主判定中，联合检查比逐对检查多确定 9 次身份，三帧检查也能解决这 9 次。与删帧二阶动态规划搭配后仍错 188 次。把入口前四帧纳入位置约束后，全部 643 次歧义仍有两种可行身份。[判据与反例](b45/lenses/proof.md) · [双相机数据](b45/lenses/bank) · [逐条复算](b45/lenses/audit.md)
+
 [B45.11 · 遮挡前能判断后续运动是否满足恢复条件吗](b45/forecast/README.md) · 十段未用于开发的双目标外部记录，九段排序改善。轻量预测器与几何对照的平均 AUROC 分别为 0.9345 和 0.9276。提前标记未达到可靠性目标，删帧二阶动态规划的身份恢复优于三路投票。[冻结方案](b45/forecast/plan.md) · [完整结果](b45/forecast/results.json) · [整数复核](b45/forecast/precision.json)
 
 [B45.10 · 遮挡后何时能确定工件身份](b45/paper.md) · 给定连续间距、速度和定位误差界，推导保证身份恢复所需的最少拍摄次数。一个三工件仿真例子中补拍从五次减至三次，删帧动态规划同样全对。时钟失准导致 60 次错答，提前给出一位模拟时钟信号并重新选时后恢复。[证明](b45/noise/proof.md) · [时钟与错误分析](b45/clock/README.md) · [下载 CPU 复核包](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/OccLoop-B45-CPU.zip)

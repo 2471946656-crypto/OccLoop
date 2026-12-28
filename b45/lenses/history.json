@@ -1,0 +1,85 @@
+{
+  "valid_prefix_groups": {
+    "R": 216,
+    "B": 216
+  },
+  "unique_prefix_groups": {
+    "R": 216,
+    "B": 216
+  },
+  "sha256": "24a8b19a92b08311015ed21079ee4123e1a34bdecde80a3d21283daf20c05b21",
+  "assignments": 5694,
+  "constructive_tracks": 11388,
+  "separated_tracks": 0,
+  "unverified_tracks": 0,
+  "stats": {
+    "R": {
+      "primary": {
+        "ambiguous_before": 375,
+        "verified_both": 375,
+        "singleton": 0,
+        "empty": 0,
+        "unresolved": 0,
+        "wrong_singleton": 0,
+        "invalid_assumptions": 0,
+        "true_excluded": 0,
+        "dp_errors": 139,
+        "dp_errors_with_both": 139,
+        "dp_errors_unresolved": 0,
+        "fixed_helped": 0,
+        "fixed_harmed": 0,
+        "changes": []
+      },
+      "stale": {
+        "ambiguous_before": 297,
+        "verified_both": 297,
+        "singleton": 0,
+        "empty": 0,
+        "unresolved": 0,
+        "wrong_singleton": 0,
+        "invalid_assumptions": 0,
+        "true_excluded": 0,
+        "dp_errors": 97,
+        "dp_errors_with_both": 97,
+        "dp_errors_unresolved": 0,
+        "fixed_helped": 0,
+        "fixed_harmed": 0,
+        "changes": []
+      }
+    },
+    "B": {
+      "primary": {
+        "ambiguous_before": 268,
+        "verified_both": 268,
+        "singleton": 0,
+        "empty": 0,
+        "unresolved": 0,
+        "wrong_singleton": 0,
+        "invalid_assumptions": 0,
+        "true_excluded": 0,
+        "dp_errors": 49,
+        "dp_errors_with_both": 49,
+        "dp_errors_unresolved": 0,
+        "fixed_helped": 0,
+        "fixed_harmed": 0,
+        "changes": []
+      },
+      "stale": {
+        "ambiguous_before": 224,
+        "verified_both": 224,
+        "singleton": 0,
+        "empty": 0,
+        "unresolved": 0,
+        "wrong_singleton": 0,
+        "invalid_assumptions": 0,
+        "true_excluded": 0,
+        "dp_errors": 51,
+        "dp_errors_with_both": 51,
+        "dp_errors_unresolved": 0,
+        "fixed_helped": 0,
+        "fixed_harmed": 0,
+        "changes": []
+      }
+    }
+  }
+}
