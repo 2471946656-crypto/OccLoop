@@ -1,0 +1,224 @@
+{
+  "A": {
+    "fixed": {
+      "common": 72,
+      "own": 28,
+      "fixed_list": 28,
+      "forced": 80,
+      "switches": 0,
+      "rescued": 0,
+      "harmed": 0
+    },
+    "geometry": {
+      "common": 86,
+      "own": 34,
+      "fixed_list": 42,
+      "forced": 96,
+      "switches": 345,
+      "rescued": 4,
+      "harmed": 20
+    },
+    "original": {
+      "common": 75,
+      "own": 30,
+      "fixed_list": 42,
+      "forced": 87,
+      "switches": 626,
+      "rescued": 16,
+      "harmed": 23
+    },
+    "conservative": {
+      "common": 70,
+      "own": 26,
+      "fixed_list": 27,
+      "forced": 78,
+      "switches": 133,
+      "rescued": 2,
+      "harmed": 0
+    },
+    "forecast": {
+      "help": 13.816449165344238,
+      "harm": 2.1222119331359863
+    },
+    "saved": {
+      "fixed": [
+        [
+          2,
+          0.0,
+          5.0
+        ],
+        [
+          2,
+          0.0,
+          5.0
+        ],
+        [
+          1,
+          0.0,
+          4.0
+        ],
+        [
+          2,
+          0.0,
+          5.0
+        ]
+      ],
+      "geometry": [
+        [
+          16,
+          5.0,
+          30.0
+        ],
+        [
+          8,
+          1.0,
+          15.0
+        ],
+        [
+          15,
+          4.0,
+          30.0
+        ],
+        [
+          18,
+          7.0,
+          32.0
+        ]
+      ],
+      "original": [
+        [
+          5,
+          -9.0,
+          19.0
+        ],
+        [
+          4,
+          -7.0,
+          14.0
+        ],
+        [
+          15,
+          1.0,
+          29.0
+        ],
+        [
+          9,
+          -6.0,
+          24.0
+        ]
+      ]
+    },
+    "passed": false
+  },
+  "B": {
+    "fixed": {
+      "common": 121,
+      "own": 61,
+      "fixed_list": 61,
+      "forced": 132,
+      "switches": 0,
+      "rescued": 0,
+      "harmed": 0
+    },
+    "geometry": {
+      "common": 123,
+      "own": 65,
+      "fixed_list": 71,
+      "forced": 135,
+      "switches": 306,
+      "rescued": 24,
+      "harmed": 27
+    },
+    "original": {
+      "common": 110,
+      "own": 58,
+      "fixed_list": 69,
+      "forced": 119,
+      "switches": 660,
+      "rescued": 46,
+      "harmed": 33
+    },
+    "conservative": {
+      "common": 115,
+      "own": 54,
+      "fixed_list": 57,
+      "forced": 123,
+      "switches": 171,
+      "rescued": 16,
+      "harmed": 7
+    },
+    "forecast": {
+      "help": 19.221975326538086,
+      "harm": 3.3692381381988525
+    },
+    "saved": {
+      "fixed": [
+        [
+          6,
+          -2.0,
+          13.0
+        ],
+        [
+          7,
+          0.0,
+          14.0
+        ],
+        [
+          4,
+          -1.0,
+          8.0
+        ],
+        [
+          9,
+          0.0,
+          16.0
+        ]
+      ],
+      "geometry": [
+        [
+          8,
+          -5.0,
+          22.0
+        ],
+        [
+          11,
+          0.0,
+          24.0
+        ],
+        [
+          14,
+          2.0,
+          26.0
+        ],
+        [
+          12,
+          -4.0,
+          30.0
+        ]
+      ],
+      "original": [
+        [
+          -5,
+          -16.0,
+          4.0
+        ],
+        [
+          4,
+          -14.0,
+          19.0
+        ],
+        [
+          12,
+          -3.0,
+          26.0
+        ],
+        [
+          -4,
+          -15.0,
+          6.0
+        ]
+      ]
+    },
+    "passed": false
+  }
+}

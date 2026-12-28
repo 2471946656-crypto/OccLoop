@@ -10,14 +10,14 @@ TRAIN = range(36,58)
 CAL = range(58,64)
 
 
-def load(runs):
+def load(runs,rep=0):
     rows = []
     for j in runs:
-        root = ROOT if j in TEST else Path('b38')
+        root = ROOT if j>=64 else Path('b38')
         with np.load(root/f'run{j}.npz') as f:
             z = f['observed'][...,:2].mean(2).astype(float)
             x = f['centers']
-            rng = np.random.default_rng(39000000+j)
+            rng = np.random.default_rng(39000000+j+rep*1000)
             noise = rng.normal(size=x.shape)*rng.uniform(.012,.036,(len(x),1,1,1))
             drift = rng.uniform(-.055,.055,(len(x),1,1,2))*GRID[None,:,None,None]
             rows.append((z,x+noise+drift,f['label'],f['seed']))

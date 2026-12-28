@@ -43,8 +43,8 @@ class Value(nn.Module):
         return self.net((x-self.mean)/self.scale)
 
 
-def train(x,target):
-    torch.manual_seed(39)
+def train(x,target,seed=39):
+    torch.manual_seed(seed)
     model = Value(x.shape[1],target.shape[1])
     x,y = torch.Tensor(x),torch.Tensor(target)
     model.mean.copy_(x.mean(0))
