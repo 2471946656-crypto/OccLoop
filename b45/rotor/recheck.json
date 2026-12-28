@@ -1,0 +1,42 @@
+{
+ "X": {
+  "carriers": 240,
+  "stereo_pairs": 3360,
+  "events": 1920,
+  "forced_decisions": 9600,
+  "conditional_returned": 480,
+  "conditional_premise_violations": 0,
+  "wrong_conditional_within_premises": 0,
+  "identity_changes": 240
+ },
+ "R": {
+  "carriers": 240,
+  "stereo_pairs": 5040,
+  "events": 3360,
+  "forced_decisions": 16800,
+  "conditional_returned": 1680,
+  "conditional_premise_violations": 0,
+  "wrong_conditional_within_premises": 0,
+  "identity_changes": 0
+ },
+ "I": {
+  "carriers": 240,
+  "stereo_pairs": 5040,
+  "events": 3360,
+  "forced_decisions": 16800,
+  "conditional_returned": 1680,
+  "conditional_premise_violations": 0,
+  "wrong_conditional_within_premises": 0,
+  "identity_changes": 0
+ },
+ "G": {
+  "carriers": 240,
+  "stereo_pairs": 5040,
+  "events": 3360,
+  "forced_decisions": 16800,
+  "conditional_returned": 68,
+  "conditional_premise_violations": 1680,
+  "wrong_conditional_within_premises": 0,
+  "identity_changes": 0
+ }
+}

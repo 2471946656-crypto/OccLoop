@@ -1,0 +1,2823 @@
+{
+ "X": {
+  "equal_two_shot_pixels": {
+   "planned": 240,
+   "spread": 240
+  },
+  "planned_two": {
+   "released": {
+    "carriers": 216,
+    "events": 432,
+    "premise": 432,
+    "missing_reference": 0,
+    "vote_fallback": 432,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "dp": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "trim_speed": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "trim_dp": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "vote": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 432,
+     "failures": 432,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 432,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 480,
+    "premise": 480,
+    "missing_reference": 0,
+    "vote_fallback": 480,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "dp": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "trim_speed": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "trim_dp": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "vote": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 480,
+     "failures": 480,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 480,
+     "wrong_premise": 0
+    }
+   },
+   "identical_two_shot_predictions": 240
+  },
+  "planned_three": {
+   "released": {
+    "carriers": 216,
+    "events": 432,
+    "premise": 432,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 480,
+    "premise": 480,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_two": {
+   "released": {
+    "carriers": 216,
+    "events": 432,
+    "premise": 432,
+    "missing_reference": 0,
+    "vote_fallback": 432,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "dp": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "trim_speed": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "trim_dp": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "vote": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 216,
+     "wrong_premise": 216
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 432,
+     "failures": 432,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 432,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 480,
+    "premise": 480,
+    "missing_reference": 0,
+    "vote_fallback": 480,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "dp": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "trim_speed": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "trim_dp": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "vote": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 240,
+     "wrong_premise": 240
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 480,
+     "failures": 480,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 480,
+     "wrong_premise": 0
+    }
+   },
+   "identical_two_shot_predictions": 240
+  },
+  "spread_three": {
+   "released": {
+    "carriers": 216,
+    "events": 432,
+    "premise": 432,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 432,
+     "failures": 432,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 432,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 480,
+    "premise": 480,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 480,
+     "failures": 480,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 480,
+     "wrong_premise": 0
+    }
+   }
+  }
+ },
+ "R": {
+  "planned_clean": {
+   "released": {
+    "carriers": 216,
+    "events": 216,
+    "premise": 216,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 240,
+    "premise": 240,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "planned_ghost": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 101,
+     "abstain": 0,
+     "failures": 101,
+     "any_failure": 87,
+     "always_failure": 1,
+     "failure_premise": 101,
+     "wrong_premise": 101
+    },
+    "dp": {
+     "wrong_returned": 295,
+     "abstain": 0,
+     "failures": 295,
+     "any_failure": 190,
+     "always_failure": 18,
+     "failure_premise": 295,
+     "wrong_premise": 295
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 109,
+     "abstain": 0,
+     "failures": 109,
+     "any_failure": 95,
+     "always_failure": 1,
+     "failure_premise": 109,
+     "wrong_premise": 109
+    },
+    "dp": {
+     "wrong_returned": 322,
+     "abstain": 0,
+     "failures": 322,
+     "any_failure": 209,
+     "always_failure": 19,
+     "failure_premise": 322,
+     "wrong_premise": 322
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "planned_spin": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 310,
+     "abstain": 0,
+     "failures": 310,
+     "any_failure": 216,
+     "always_failure": 46,
+     "failure_premise": 310,
+     "wrong_premise": 310
+    },
+    "dp": {
+     "wrong_returned": 448,
+     "abstain": 0,
+     "failures": 448,
+     "any_failure": 216,
+     "always_failure": 17,
+     "failure_premise": 448,
+     "wrong_premise": 448
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 344,
+     "abstain": 0,
+     "failures": 344,
+     "any_failure": 240,
+     "always_failure": 51,
+     "failure_premise": 344,
+     "wrong_premise": 344
+    },
+    "dp": {
+     "wrong_returned": 499,
+     "abstain": 0,
+     "failures": 499,
+     "any_failure": 240,
+     "always_failure": 20,
+     "failure_premise": 499,
+     "wrong_premise": 499
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_clean": {
+   "released": {
+    "carriers": 216,
+    "events": 216,
+    "premise": 216,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 216,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 216,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 240,
+    "premise": 240,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 240,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 240,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_ghost": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 124,
+     "abstain": 0,
+     "failures": 124,
+     "any_failure": 101,
+     "always_failure": 1,
+     "failure_premise": 124,
+     "wrong_premise": 124
+    },
+    "dp": {
+     "wrong_returned": 149,
+     "abstain": 0,
+     "failures": 149,
+     "any_failure": 115,
+     "always_failure": 3,
+     "failure_premise": 149,
+     "wrong_premise": 149
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 648,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 648,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 137,
+     "abstain": 0,
+     "failures": 137,
+     "any_failure": 112,
+     "always_failure": 1,
+     "failure_premise": 137,
+     "wrong_premise": 137
+    },
+    "dp": {
+     "wrong_returned": 164,
+     "abstain": 0,
+     "failures": 164,
+     "any_failure": 127,
+     "always_failure": 3,
+     "failure_premise": 164,
+     "wrong_premise": 164
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 720,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 720,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_spin": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 612,
+     "abstain": 0,
+     "failures": 612,
+     "any_failure": 216,
+     "always_failure": 180,
+     "failure_premise": 612,
+     "wrong_premise": 612
+    },
+    "dp": {
+     "wrong_returned": 637,
+     "abstain": 0,
+     "failures": 637,
+     "any_failure": 216,
+     "always_failure": 207,
+     "failure_premise": 637,
+     "wrong_premise": 637
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 648,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 648,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 684,
+     "abstain": 0,
+     "failures": 684,
+     "any_failure": 240,
+     "always_failure": 204,
+     "failure_premise": 684,
+     "wrong_premise": 684
+    },
+    "dp": {
+     "wrong_returned": 709,
+     "abstain": 0,
+     "failures": 709,
+     "any_failure": 240,
+     "always_failure": 231,
+     "failure_premise": 709,
+     "wrong_premise": 709
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 720,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 720,
+     "wrong_premise": 0
+    }
+   }
+  }
+ },
+ "I": {
+  "planned_clean": {
+   "released": {
+    "carriers": 216,
+    "events": 216,
+    "premise": 216,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 240,
+    "premise": 240,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "planned_ghost": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 52,
+     "abstain": 0,
+     "failures": 52,
+     "any_failure": 47,
+     "always_failure": 0,
+     "failure_premise": 52,
+     "wrong_premise": 52
+    },
+    "dp": {
+     "wrong_returned": 312,
+     "abstain": 0,
+     "failures": 312,
+     "any_failure": 183,
+     "always_failure": 24,
+     "failure_premise": 312,
+     "wrong_premise": 312
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 59,
+     "abstain": 0,
+     "failures": 59,
+     "any_failure": 53,
+     "always_failure": 0,
+     "failure_premise": 59,
+     "wrong_premise": 59
+    },
+    "dp": {
+     "wrong_returned": 347,
+     "abstain": 0,
+     "failures": 347,
+     "any_failure": 205,
+     "always_failure": 26,
+     "failure_premise": 347,
+     "wrong_premise": 347
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "planned_spin": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 282,
+     "abstain": 0,
+     "failures": 282,
+     "any_failure": 216,
+     "always_failure": 31,
+     "failure_premise": 282,
+     "wrong_premise": 282
+    },
+    "dp": {
+     "wrong_returned": 456,
+     "abstain": 0,
+     "failures": 456,
+     "any_failure": 216,
+     "always_failure": 24,
+     "failure_premise": 456,
+     "wrong_premise": 456
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 314,
+     "abstain": 0,
+     "failures": 314,
+     "any_failure": 240,
+     "always_failure": 35,
+     "failure_premise": 314,
+     "wrong_premise": 314
+    },
+    "dp": {
+     "wrong_returned": 507,
+     "abstain": 0,
+     "failures": 507,
+     "any_failure": 240,
+     "always_failure": 27,
+     "failure_premise": 507,
+     "wrong_premise": 507
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_clean": {
+   "released": {
+    "carriers": 216,
+    "events": 216,
+    "premise": 216,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 216,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 216,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 240,
+    "premise": 240,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 240,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 240,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_ghost": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 89,
+     "abstain": 0,
+     "failures": 89,
+     "any_failure": 77,
+     "always_failure": 0,
+     "failure_premise": 89,
+     "wrong_premise": 89
+    },
+    "dp": {
+     "wrong_returned": 116,
+     "abstain": 0,
+     "failures": 116,
+     "any_failure": 94,
+     "always_failure": 1,
+     "failure_premise": 116,
+     "wrong_premise": 116
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 648,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 648,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 97,
+     "abstain": 0,
+     "failures": 97,
+     "any_failure": 85,
+     "always_failure": 0,
+     "failure_premise": 97,
+     "wrong_premise": 97
+    },
+    "dp": {
+     "wrong_returned": 132,
+     "abstain": 0,
+     "failures": 132,
+     "any_failure": 107,
+     "always_failure": 1,
+     "failure_premise": 132,
+     "wrong_premise": 132
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 720,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 720,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_spin": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 648,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 445,
+     "abstain": 0,
+     "failures": 445,
+     "any_failure": 163,
+     "always_failure": 126,
+     "failure_premise": 445,
+     "wrong_premise": 445
+    },
+    "dp": {
+     "wrong_returned": 544,
+     "abstain": 0,
+     "failures": 544,
+     "any_failure": 192,
+     "always_failure": 174,
+     "failure_premise": 544,
+     "wrong_premise": 544
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 648,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 648,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 720,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 487,
+     "abstain": 0,
+     "failures": 487,
+     "any_failure": 178,
+     "always_failure": 138,
+     "failure_premise": 487,
+     "wrong_premise": 487
+    },
+    "dp": {
+     "wrong_returned": 592,
+     "abstain": 0,
+     "failures": 592,
+     "any_failure": 209,
+     "always_failure": 189,
+     "failure_premise": 592,
+     "wrong_premise": 592
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 720,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 720,
+     "wrong_premise": 0
+    }
+   }
+  }
+ },
+ "G": {
+  "planned_clean": {
+   "released": {
+    "carriers": 216,
+    "events": 216,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 202,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 202,
+     "failures": 202,
+     "any_failure": 202,
+     "always_failure": 202,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 240,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 224,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 224,
+     "failures": 224,
+     "any_failure": 224,
+     "always_failure": 224,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "planned_ghost": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 626,
+    "squared": {
+     "wrong_returned": 180,
+     "abstain": 0,
+     "failures": 180,
+     "any_failure": 137,
+     "always_failure": 4,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 319,
+     "abstain": 0,
+     "failures": 319,
+     "any_failure": 199,
+     "always_failure": 18,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 626,
+     "failures": 626,
+     "any_failure": 212,
+     "always_failure": 202,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 694,
+    "squared": {
+     "wrong_returned": 198,
+     "abstain": 0,
+     "failures": 198,
+     "any_failure": 151,
+     "always_failure": 5,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 350,
+     "abstain": 0,
+     "failures": 350,
+     "any_failure": 218,
+     "always_failure": 19,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 694,
+     "failures": 694,
+     "any_failure": 235,
+     "always_failure": 224,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "planned_spin": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 626,
+    "squared": {
+     "wrong_returned": 339,
+     "abstain": 0,
+     "failures": 339,
+     "any_failure": 216,
+     "always_failure": 60,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 236,
+     "abstain": 0,
+     "failures": 236,
+     "any_failure": 216,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 626,
+     "failures": 626,
+     "any_failure": 212,
+     "always_failure": 202,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 694,
+    "squared": {
+     "wrong_returned": 379,
+     "abstain": 0,
+     "failures": 379,
+     "any_failure": 240,
+     "always_failure": 67,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 263,
+     "abstain": 0,
+     "failures": 263,
+     "any_failure": 240,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 694,
+     "failures": 694,
+     "any_failure": 235,
+     "always_failure": 224,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_clean": {
+   "released": {
+    "carriers": 216,
+    "events": 216,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 216,
+     "abstain": 0,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 216,
+     "failures": 216,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 240,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 240,
+     "abstain": 0,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 240,
+     "failures": 240,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_ghost": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 30,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 139,
+     "abstain": 0,
+     "failures": 139,
+     "any_failure": 111,
+     "always_failure": 3,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 165,
+     "abstain": 0,
+     "failures": 165,
+     "any_failure": 124,
+     "always_failure": 4,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 9,
+     "abstain": 0,
+     "failures": 9,
+     "any_failure": 9,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 547,
+     "abstain": 0,
+     "failures": 547,
+     "any_failure": 216,
+     "always_failure": 129,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 648,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 33,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 154,
+     "abstain": 0,
+     "failures": 154,
+     "any_failure": 123,
+     "always_failure": 3,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 181,
+     "abstain": 0,
+     "failures": 181,
+     "any_failure": 136,
+     "always_failure": 4,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 11,
+     "abstain": 0,
+     "failures": 11,
+     "any_failure": 10,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 0,
+     "abstain": 0,
+     "failures": 0,
+     "any_failure": 0,
+     "always_failure": 0,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 606,
+     "abstain": 0,
+     "failures": 606,
+     "any_failure": 240,
+     "always_failure": 143,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 720,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  },
+  "spread_spin": {
+   "released": {
+    "carriers": 216,
+    "events": 648,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 648,
+     "abstain": 0,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 648,
+     "abstain": 0,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 460,
+     "abstain": 0,
+     "failures": 460,
+     "any_failure": 216,
+     "always_failure": 28,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 417,
+     "abstain": 0,
+     "failures": 417,
+     "any_failure": 214,
+     "always_failure": 4,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 648,
+     "abstain": 0,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 648,
+     "failures": 648,
+     "any_failure": 216,
+     "always_failure": 216,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   },
+   "all": {
+    "carriers": 240,
+    "events": 720,
+    "premise": 0,
+    "missing_reference": 0,
+    "vote_fallback": 0,
+    "inconsistent": 0,
+    "squared": {
+     "wrong_returned": 720,
+     "abstain": 0,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "dp": {
+     "wrong_returned": 720,
+     "abstain": 0,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_speed": {
+     "wrong_returned": 508,
+     "abstain": 0,
+     "failures": 508,
+     "any_failure": 240,
+     "always_failure": 29,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "trim_dp": {
+     "wrong_returned": 463,
+     "abstain": 0,
+     "failures": 463,
+     "any_failure": 237,
+     "always_failure": 5,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "vote": {
+     "wrong_returned": 720,
+     "abstain": 0,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    },
+    "conditional": {
+     "wrong_returned": 0,
+     "abstain": 720,
+     "failures": 720,
+     "any_failure": 240,
+     "always_failure": 240,
+     "failure_premise": 0,
+     "wrong_premise": 0
+    }
+   }
+  }
+ },
+ "primary": {
+  "R_ghost": {
+   "n": 216,
+   "saved": 0,
+   "harmed": 0,
+   "net": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  "R_spin": {
+   "n": 216,
+   "saved": 0,
+   "harmed": 0,
+   "net": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  "I_ghost": {
+   "n": 216,
+   "saved": 0,
+   "harmed": 0,
+   "net": 0,
+   "p": 1.0,
+   "holm": 1.0
+  },
+  "I_spin": {
+   "n": 216,
+   "saved": 0,
+   "harmed": 0,
+   "net": 0,
+   "p": 1.0,
+   "holm": 1.0
+  }
+ },
+ "replace": false
+}
