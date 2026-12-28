@@ -1,0 +1,178 @@
+{
+  "A": {
+    "fixed": {
+      "wrong": 9,
+      "released": 1440,
+      "forced": 42,
+      "fixed_list": 9
+    },
+    "prior": {
+      "wrong": 9,
+      "released": 1440,
+      "forced": 42,
+      "fixed_list": 9
+    },
+    "random": {
+      "wrong": 80,
+      "released": 1440,
+      "forced": 150,
+      "fixed_list": 103
+    },
+    "entry": {
+      "wrong": 9,
+      "released": 1440,
+      "forced": 43,
+      "fixed_list": 10
+    },
+    "adaptive": {
+      "wrong": 8,
+      "released": 1440,
+      "forced": 41,
+      "fixed_list": 11
+    },
+    "uniform": {
+      "wrong": 8,
+      "released": 1440,
+      "forced": 41,
+      "fixed_list": 32
+    },
+    "saved": {
+      "fixed": [
+        1,
+        0.0,
+        4.0
+      ],
+      "prior": [
+        1,
+        0.0,
+        4.0
+      ],
+      "random": [
+        72,
+        52.0,
+        95.0
+      ],
+      "entry": [
+        1,
+        0.0,
+        4.0
+      ],
+      "adaptive": [
+        0,
+        0.0,
+        0.0
+      ],
+      "uniform": [
+        0,
+        -5.0,
+        5.0
+      ]
+    },
+    "fixed_effect": [
+      -2,
+      -5.0,
+      0.0
+    ],
+    "value": {
+      "predicted": 5.351041793823242,
+      "actual": 1,
+      "rescued": 6,
+      "harmed": 5,
+      "switches": 325,
+      "oracle_rescuable": 38,
+      "brier": 0.08812882751226425,
+      "prior_brier": 0.09053969524793387,
+      "ranking": 0.7837406567565298,
+      "prior_ranking": 0.7797933988410178
+    },
+    "passed": false
+  },
+  "B": {
+    "fixed": {
+      "wrong": 19,
+      "released": 1440,
+      "forced": 50,
+      "fixed_list": 19
+    },
+    "prior": {
+      "wrong": 19,
+      "released": 1440,
+      "forced": 50,
+      "fixed_list": 19
+    },
+    "random": {
+      "wrong": 112,
+      "released": 1440,
+      "forced": 185,
+      "fixed_list": 146
+    },
+    "entry": {
+      "wrong": 22,
+      "released": 1440,
+      "forced": 54,
+      "fixed_list": 22
+    },
+    "adaptive": {
+      "wrong": 20,
+      "released": 1440,
+      "forced": 53,
+      "fixed_list": 26
+    },
+    "uniform": {
+      "wrong": 4,
+      "released": 1440,
+      "forced": 24,
+      "fixed_list": 18
+    },
+    "saved": {
+      "fixed": [
+        -1,
+        -6.0,
+        4.0
+      ],
+      "prior": [
+        -1,
+        -6.0,
+        4.0
+      ],
+      "random": [
+        92,
+        75.0,
+        110.0
+      ],
+      "entry": [
+        2,
+        -4.0,
+        8.0
+      ],
+      "adaptive": [
+        0,
+        0.0,
+        0.0
+      ],
+      "uniform": [
+        -16,
+        -29.0,
+        -4.0
+      ]
+    },
+    "fixed_effect": [
+      -7,
+      -14.0,
+      -2.0
+    ],
+    "value": {
+      "predicted": 7.460129737854004,
+      "actual": -3,
+      "rescued": 7,
+      "harmed": 10,
+      "switches": 310,
+      "oracle_rescuable": 41,
+      "brier": 0.1003359854221344,
+      "prior_brier": 0.10321629325929751,
+      "ranking": 0.766432017717314,
+      "prior_ranking": 0.7524321759076169
+    },
+    "passed": false
+  }
+}
