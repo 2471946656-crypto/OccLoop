@@ -80,7 +80,7 @@ def sample(seed,kind,shift):
     raise ValueError((seed,kind))
 
 
-def render(seed,params,perm,twin,hom,shift=False,windows=None):
+def render(seed,params,perm,twin,hom,shift=False,windows=None,offset=None):
     rng = np.random.default_rng(seed+880000)
     # Shared machined pattern plus fine variation. No tags or identity colors.
     base = rng.normal(size=(5,5))
@@ -93,6 +93,8 @@ def render(seed,params,perm,twin,hom,shift=False,windows=None):
     if windows is not None: rng = np.random.default_rng(seed+1770000)
     times = T if windows is None else np.asarray(windows)
     path = motion(times,params,perm)
+    if offset is not None:
+        path[:,:,0] += offset
     frames = np.full((len(times),2,H,W),19,np.uint8)
     # The mask is an opaque projected strip immediately above the working plane.
     yy,xx = np.indices((H,W),dtype=np.float32)

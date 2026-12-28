@@ -1,0 +1,118 @@
+{
+  "380000": {
+    "missing": [
+      {
+        "unique": 0.0,
+        "excluded": 0
+      },
+      {
+        "unique": 0.021666666666666667,
+        "excluded": 0
+      },
+      {
+        "unique": 0.10666666666666667,
+        "excluded": 0
+      },
+      {
+        "unique": 0.195,
+        "excluded": 0
+      },
+      {
+        "unique": 0.14833333333333334,
+        "excluded": 0
+      },
+      {
+        "unique": 0.22833333333333333,
+        "excluded": 0
+      },
+      {
+        "unique": 0.13166666666666665,
+        "excluded": 0
+      },
+      {
+        "unique": 0.016666666666666666,
+        "excluded": 0
+      },
+      {
+        "unique": 0.0,
+        "excluded": 0
+      }
+    ],
+    "envelope": {
+      "1.0": {
+        "unique": 1.0,
+        "excluded": 0
+      },
+      "1.25": {
+        "unique": 0.9991666666666666,
+        "excluded": 0
+      },
+      "1.5": {
+        "unique": 0.15833333333333333,
+        "excluded": 0
+      },
+      "2.0": {
+        "unique": 0.0475,
+        "excluded": 0
+      }
+    }
+  },
+  "390000": {
+    "missing": [
+      {
+        "unique": 0.0,
+        "excluded": 0
+      },
+      {
+        "unique": 0.03,
+        "excluded": 0
+      },
+      {
+        "unique": 0.1075,
+        "excluded": 0
+      },
+      {
+        "unique": 0.20416666666666666,
+        "excluded": 0
+      },
+      {
+        "unique": 0.15916666666666668,
+        "excluded": 0
+      },
+      {
+        "unique": 0.235,
+        "excluded": 0
+      },
+      {
+        "unique": 0.11833333333333333,
+        "excluded": 0
+      },
+      {
+        "unique": 0.023333333333333334,
+        "excluded": 0
+      },
+      {
+        "unique": 0.0,
+        "excluded": 0
+      }
+    ],
+    "envelope": {
+      "1.0": {
+        "unique": 1.0,
+        "excluded": 0
+      },
+      "1.25": {
+        "unique": 0.9991666666666666,
+        "excluded": 0
+      },
+      "1.5": {
+        "unique": 0.18583333333333332,
+        "excluded": 0
+      },
+      "2.0": {
+        "unique": 0.05416666666666667,
+        "excluded": 0
+      }
+    }
+  }
+}

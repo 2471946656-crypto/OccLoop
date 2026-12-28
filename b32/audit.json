@@ -1,0 +1,366 @@
+{
+  "380000": {
+    "errors": {
+      "full_max": 0.005519174112848265,
+      "partial_max": 0.011912215384583714
+    },
+    "none": {
+      "distance_wrong": 993,
+      "velocity_wrong": 898,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "one": {
+      "distance_wrong": 992,
+      "velocity_wrong": 252,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "two": {
+      "distance_wrong": 979,
+      "velocity_wrong": 325,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "three": {
+      "distance_wrong": 447,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "five": {
+      "distance_wrong": 447,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0,
+      "speed": 0,
+      "no_clearance": 0
+    },
+    "active": {
+      "distance_wrong": 635,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "seven": {
+      "distance_wrong": 447,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 124,
+      "unique_wrong": 0,
+      "hybrid": 124,
+      "hybrid_wrong": 0
+    },
+    "eight": {
+      "distance_wrong": 258,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 274,
+      "unique_wrong": 0,
+      "hybrid": 274,
+      "hybrid_wrong": 0
+    },
+    "nine": {
+      "distance_wrong": 0,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 1200,
+      "unique_wrong": 0,
+      "hybrid": 1200,
+      "hybrid_wrong": 0,
+      "speed": 50,
+      "no_clearance": 495
+    }
+  },
+  "390000": {
+    "errors": {
+      "full_max": 0.0052727419883581384,
+      "partial_max": 0.011919021168345575
+    },
+    "none": {
+      "distance_wrong": 1017,
+      "velocity_wrong": 897,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "one": {
+      "distance_wrong": 1016,
+      "velocity_wrong": 259,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "two": {
+      "distance_wrong": 1003,
+      "velocity_wrong": 349,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "three": {
+      "distance_wrong": 442,
+      "velocity_wrong": 2,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "five": {
+      "distance_wrong": 442,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0,
+      "speed": 0,
+      "no_clearance": 0
+    },
+    "active": {
+      "distance_wrong": 629,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "seven": {
+      "distance_wrong": 442,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 153,
+      "unique_wrong": 0,
+      "hybrid": 153,
+      "hybrid_wrong": 0
+    },
+    "eight": {
+      "distance_wrong": 257,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 282,
+      "unique_wrong": 0,
+      "hybrid": 282,
+      "hybrid_wrong": 0
+    },
+    "nine": {
+      "distance_wrong": 0,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 1200,
+      "unique_wrong": 0,
+      "hybrid": 1200,
+      "hybrid_wrong": 0,
+      "speed": 63,
+      "no_clearance": 545
+    }
+  },
+  "original": {
+    "errors": {
+      "full_max": 0.006906920419068183,
+      "partial_max": 0.011826972202332394
+    },
+    "none": {
+      "distance_wrong": 507,
+      "velocity_wrong": 418,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "one": {
+      "distance_wrong": 507,
+      "velocity_wrong": 84,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "two": {
+      "distance_wrong": 484,
+      "velocity_wrong": 85,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "three": {
+      "distance_wrong": 218,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "five": {
+      "distance_wrong": 218,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0,
+      "speed": 0,
+      "no_clearance": 0
+    },
+    "active": {
+      "distance_wrong": 306,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "seven": {
+      "distance_wrong": 218,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 96,
+      "unique_wrong": 0,
+      "hybrid": 96,
+      "hybrid_wrong": 0
+    },
+    "eight": {
+      "distance_wrong": 125,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 151,
+      "unique_wrong": 0,
+      "hybrid": 151,
+      "hybrid_wrong": 0
+    },
+    "nine": {
+      "distance_wrong": 0,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 600,
+      "unique_wrong": 0,
+      "hybrid": 600,
+      "hybrid_wrong": 0,
+      "speed": 37,
+      "no_clearance": 273
+    }
+  },
+  "excursion": {
+    "errors": {
+      "full_max": 0.006906920419068183,
+      "partial_max": 0.011826972202332394
+    },
+    "none": {
+      "distance_wrong": 507,
+      "velocity_wrong": 418,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "one": {
+      "distance_wrong": 507,
+      "velocity_wrong": 220,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "two": {
+      "distance_wrong": 468,
+      "velocity_wrong": 122,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "three": {
+      "distance_wrong": 213,
+      "velocity_wrong": 3,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "five": {
+      "distance_wrong": 213,
+      "velocity_wrong": 2,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0,
+      "speed": 0,
+      "no_clearance": 0
+    },
+    "active": {
+      "distance_wrong": 303,
+      "velocity_wrong": 7,
+      "truth_removed": 0,
+      "unique": 0,
+      "unique_wrong": 0,
+      "hybrid": 0,
+      "hybrid_wrong": 0
+    },
+    "seven": {
+      "distance_wrong": 206,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 85,
+      "unique_wrong": 0,
+      "hybrid": 85,
+      "hybrid_wrong": 0
+    },
+    "eight": {
+      "distance_wrong": 117,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 148,
+      "unique_wrong": 0,
+      "hybrid": 148,
+      "hybrid_wrong": 0
+    },
+    "nine": {
+      "distance_wrong": 0,
+      "velocity_wrong": 0,
+      "truth_removed": 0,
+      "unique": 600,
+      "unique_wrong": 0,
+      "hybrid": 600,
+      "hybrid_wrong": 0,
+      "speed": 40,
+      "no_clearance": 326
+    }
+  }
+}
