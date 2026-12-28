@@ -2,7 +2,7 @@
 
 **强动态规划值得作为候选。已知规律的纠错能力尚未迁移到全新规律。** 在最后的独立补充试验中，4,419 参数的比较器用 17 路策略给出的建议决定是否推翻动态规划。已见规律的新样本净救回 58 次，四种全新运动却净多错 1,043 次。未知运动下不能据此让网络自动接管身份放行。
 
-[补充实验完整报告](axis/report.md) · [数据与复现](axis/README.md) · [离线对照与双相机案例](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/axis/explore.html) · [下载 CPU 示例](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/OccLoop-B44-edge.zip) · [原创性与先例](axis/related.md)
+[项目成果概览](overview.md) · [补充实验完整报告](axis/report.md) · [数据与复现](axis/README.md) · [离线对照与双相机案例](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/axis/explore.html) · [下载 CPU 示例](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/OccLoop-B44-edge.zip) · [原创性与先例](axis/related.md) · [三类监督与直接回归对照](axis/contrast/README.md)
 
 每组有三件同形无标记工件，已知标定和时序。仿真沿用 V003 双相机投影，常规入口与出口各五对图像，遮挡内固定 3/8、5/8 两次观察。每条流独立预抽 72/80 工件组放行。所有方法和四版成像都使用同一份名单。每个判定只用一版第二次成像。任何一件身份错或测量缺失，整组计错。比较严格匹配成像和名单，未对齐计算资源。仅在独立可辨识性反例中额外研究了改变取图时刻。
 
@@ -35,7 +35,7 @@
 
 ~~~sh
 python b44/verify_archive.py
-python -m unittest -q test_b44 test_b442 test_b443 test_b443_detour test_b443_twins test_b444 test_b445 test_b446 test_b446_intervention test_b446_explore test_b446_position
+python -m unittest -q test_b44 test_b442 test_b443 test_b443_detour test_b443_twins test_b444 test_b445 test_b446 test_b446_intervention test_b446_explore test_b446_position test_b446_contrast
 python b44/edge/test_edge.py
 ~~~
 
