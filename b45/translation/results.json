@@ -1,0 +1,5133 @@
+{
+ "W": {
+  "released": {
+   "carriers": 360,
+   "warnings": 0,
+   "clean": {
+    "dp": {
+     "errors": 11,
+     "persistent": 5,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 6
+    },
+    "direct": {
+     "errors": 10,
+     "persistent": 4,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 6
+    },
+    "center_direct": {
+     "errors": 7,
+     "persistent": 3,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 3
+    },
+    "raw_correction": {
+     "errors": 15,
+     "persistent": 7,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 10
+    },
+    "raw_cheaper": {
+     "errors": 99,
+     "persistent": 49,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 91
+    },
+    "raw_dp0": {
+     "errors": 89,
+     "persistent": 44,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 81
+    },
+    "raw_net0": {
+     "errors": 73,
+     "persistent": 36,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 69
+    },
+    "raw_dp1": {
+     "errors": 73,
+     "persistent": 36,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 71
+    },
+    "raw_net1": {
+     "errors": 44,
+     "persistent": 22,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 42
+    },
+    "raw_dp2": {
+     "errors": 11,
+     "persistent": 5,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 6
+    },
+    "raw_net2": {
+     "errors": 10,
+     "persistent": 4,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 6
+    },
+    "centered_correction": {
+     "errors": 13,
+     "persistent": 6,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 8
+    },
+    "centered_cheaper": {
+     "errors": 98,
+     "persistent": 49,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 90
+    },
+    "centered_dp0": {
+     "errors": 89,
+     "persistent": 44,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 81
+    },
+    "centered_net0": {
+     "errors": 75,
+     "persistent": 37,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 67
+    },
+    "centered_dp1": {
+     "errors": 73,
+     "persistent": 36,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 71
+    },
+    "centered_net1": {
+     "errors": 53,
+     "persistent": 26,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 51
+    },
+    "centered_dp2": {
+     "errors": 11,
+     "persistent": 5,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 6
+    },
+    "centered_net2": {
+     "errors": 7,
+     "persistent": 3,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 3
+    },
+    "classical": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 7,
+     "persistent": 3,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 3
+    },
+    "matched": {
+     "errors": 16,
+     "persistent": 8,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 6
+    },
+    "model": {
+     "errors": 11,
+     "persistent": 5,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 7
+    },
+    "classical_choice": {
+     "both": 699,
+     "single": 21
+    },
+    "model_choice": {
+     "both": 607,
+     "single": 113
+    },
+    "raw_sets": {
+     "single": 422,
+     "empty": 6,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 402,
+     "empty": 5,
+     "false_single": 2
+    },
+    "reported_oracle_errors": 2,
+    "full_oracle_errors": 0
+   },
+   "shift": {
+    "dp": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "direct": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "center_direct": {
+     "errors": 8,
+     "persistent": 4,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 4
+    },
+    "raw_correction": {
+     "errors": 14,
+     "persistent": 7,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 10
+    },
+    "raw_cheaper": {
+     "errors": 88,
+     "persistent": 42,
+     "changed": 6,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 84
+    },
+    "raw_dp0": {
+     "errors": 90,
+     "persistent": 44,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 82
+    },
+    "raw_net0": {
+     "errors": 76,
+     "persistent": 37,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 68
+    },
+    "raw_dp1": {
+     "errors": 73,
+     "persistent": 35,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 70
+    },
+    "raw_net1": {
+     "errors": 67,
+     "persistent": 33,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 62
+    },
+    "raw_dp2": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "raw_net2": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "centered_correction": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "centered_cheaper": {
+     "errors": 98,
+     "persistent": 48,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 89
+    },
+    "centered_dp0": {
+     "errors": 90,
+     "persistent": 44,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 82
+    },
+    "centered_net0": {
+     "errors": 78,
+     "persistent": 39,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 70
+    },
+    "centered_dp1": {
+     "errors": 73,
+     "persistent": 35,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 70
+    },
+    "centered_net1": {
+     "errors": 52,
+     "persistent": 26,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 49
+    },
+    "centered_dp2": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "centered_net2": {
+     "errors": 8,
+     "persistent": 4,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 4
+    },
+    "classical": {
+     "errors": 11,
+     "persistent": 5,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 8,
+     "persistent": 4,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 4
+    },
+    "matched": {
+     "errors": 17,
+     "persistent": 7,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 6
+    },
+    "model": {
+     "errors": 13,
+     "persistent": 6,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 9
+    },
+    "classical_choice": {
+     "both": 699,
+     "single": 21
+    },
+    "model_choice": {
+     "both": 600,
+     "single": 120
+    },
+    "raw_sets": {
+     "single": 270,
+     "empty": 247,
+     "false_single": 8
+    },
+    "centered_sets": {
+     "single": 400,
+     "empty": 6,
+     "false_single": 2
+    },
+    "reported_oracle_errors": 2,
+    "full_oracle_errors": 0
+   },
+   "ghost": {
+    "dp": {
+     "errors": 406,
+     "persistent": 202,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 317
+    },
+    "direct": {
+     "errors": 367,
+     "persistent": 183,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 287
+    },
+    "center_direct": {
+     "errors": 349,
+     "persistent": 174,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 269
+    },
+    "raw_correction": {
+     "errors": 143,
+     "persistent": 71,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 38,
+     "harms_vs_selected": 72
+    },
+    "raw_cheaper": {
+     "errors": 88,
+     "persistent": 44,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 40,
+     "harms_vs_selected": 19
+    },
+    "raw_dp0": {
+     "errors": 267,
+     "persistent": 133,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 186
+    },
+    "raw_net0": {
+     "errors": 264,
+     "persistent": 131,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 180
+    },
+    "raw_dp1": {
+     "errors": 278,
+     "persistent": 139,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 44,
+     "harms_vs_selected": 213
+    },
+    "raw_net1": {
+     "errors": 252,
+     "persistent": 126,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 49,
+     "harms_vs_selected": 192
+    },
+    "raw_dp2": {
+     "errors": 406,
+     "persistent": 202,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 317
+    },
+    "raw_net2": {
+     "errors": 367,
+     "persistent": 183,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 287
+    },
+    "centered_correction": {
+     "errors": 169,
+     "persistent": 83,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 96
+    },
+    "centered_cheaper": {
+     "errors": 92,
+     "persistent": 46,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 40,
+     "harms_vs_selected": 23
+    },
+    "centered_dp0": {
+     "errors": 267,
+     "persistent": 133,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 186
+    },
+    "centered_net0": {
+     "errors": 296,
+     "persistent": 148,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 207
+    },
+    "centered_dp1": {
+     "errors": 278,
+     "persistent": 139,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 44,
+     "harms_vs_selected": 213
+    },
+    "centered_net1": {
+     "errors": 267,
+     "persistent": 133,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 45,
+     "harms_vs_selected": 203
+    },
+    "centered_dp2": {
+     "errors": 406,
+     "persistent": 202,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 317
+    },
+    "centered_net2": {
+     "errors": 349,
+     "persistent": 174,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 269
+    },
+    "classical": {
+     "errors": 109,
+     "persistent": 54,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 104,
+     "persistent": 51,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 11
+    },
+    "matched": {
+     "errors": 95,
+     "persistent": 47,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 9
+    },
+    "model": {
+     "errors": 83,
+     "persistent": 41,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 10
+    },
+    "classical_choice": {
+     "both": 129,
+     "single": 591,
+     "dropped_fault": 579,
+     "kept_only_fault": 12
+    },
+    "model_choice": {
+     "both": 38,
+     "single": 682,
+     "dropped_fault": 664,
+     "kept_only_fault": 18
+    },
+    "raw_sets": {
+     "single": 483,
+     "empty": 14,
+     "false_single": 6
+    },
+    "centered_sets": {
+     "single": 433,
+     "empty": 15,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 24,
+    "full_oracle_errors": 12
+   },
+   "both": {
+    "dp": {
+     "errors": 408,
+     "persistent": 204,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 317
+    },
+    "direct": {
+     "errors": 364,
+     "persistent": 181,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 280
+    },
+    "center_direct": {
+     "errors": 348,
+     "persistent": 173,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 266
+    },
+    "raw_correction": {
+     "errors": 310,
+     "persistent": 154,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 229
+    },
+    "raw_cheaper": {
+     "errors": 115,
+     "persistent": 57,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 41,
+     "harms_vs_selected": 45
+    },
+    "raw_dp0": {
+     "errors": 266,
+     "persistent": 132,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 185
+    },
+    "raw_net0": {
+     "errors": 272,
+     "persistent": 136,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 191
+    },
+    "raw_dp1": {
+     "errors": 278,
+     "persistent": 138,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 45,
+     "harms_vs_selected": 212
+    },
+    "raw_net1": {
+     "errors": 276,
+     "persistent": 138,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 208
+    },
+    "raw_dp2": {
+     "errors": 408,
+     "persistent": 204,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 317
+    },
+    "raw_net2": {
+     "errors": 364,
+     "persistent": 181,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 280
+    },
+    "centered_correction": {
+     "errors": 168,
+     "persistent": 83,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 93
+    },
+    "centered_cheaper": {
+     "errors": 90,
+     "persistent": 44,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 22
+    },
+    "centered_dp0": {
+     "errors": 266,
+     "persistent": 132,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 185
+    },
+    "centered_net0": {
+     "errors": 296,
+     "persistent": 148,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 207
+    },
+    "centered_dp1": {
+     "errors": 278,
+     "persistent": 138,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 45,
+     "harms_vs_selected": 212
+    },
+    "centered_net1": {
+     "errors": 266,
+     "persistent": 133,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 45,
+     "harms_vs_selected": 200
+    },
+    "centered_dp2": {
+     "errors": 408,
+     "persistent": 204,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 317
+    },
+    "centered_net2": {
+     "errors": 348,
+     "persistent": 173,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 266
+    },
+    "classical": {
+     "errors": 111,
+     "persistent": 55,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 103,
+     "persistent": 51,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 8
+    },
+    "matched": {
+     "errors": 96,
+     "persistent": 48,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 9
+    },
+    "model": {
+     "errors": 82,
+     "persistent": 41,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 38,
+     "harms_vs_selected": 9
+    },
+    "classical_choice": {
+     "both": 131,
+     "single": 589,
+     "dropped_fault": 577,
+     "kept_only_fault": 12
+    },
+    "model_choice": {
+     "both": 40,
+     "single": 680,
+     "dropped_fault": 662,
+     "kept_only_fault": 18
+    },
+    "raw_sets": {
+     "single": 199,
+     "empty": 387,
+     "false_single": 12
+    },
+    "centered_sets": {
+     "single": 433,
+     "empty": 16,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 22,
+    "full_oracle_errors": 12
+   },
+   "stale": {
+    "dp": {
+     "errors": 60,
+     "persistent": 29,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 11
+    },
+    "direct": {
+     "errors": 44,
+     "persistent": 21,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 34,
+     "harms_vs_selected": 6
+    },
+    "center_direct": {
+     "errors": 46,
+     "persistent": 23,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 4
+    },
+    "raw_correction": {
+     "errors": 60,
+     "persistent": 29,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 11
+    },
+    "raw_cheaper": {
+     "errors": 92,
+     "persistent": 46,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 14,
+     "harms_vs_selected": 34
+    },
+    "raw_dp0": {
+     "errors": 96,
+     "persistent": 48,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 40
+    },
+    "raw_net0": {
+     "errors": 79,
+     "persistent": 39,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 30
+    },
+    "raw_dp1": {
+     "errors": 107,
+     "persistent": 53,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 60
+    },
+    "raw_net1": {
+     "errors": 82,
+     "persistent": 40,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 33
+    },
+    "raw_dp2": {
+     "errors": 60,
+     "persistent": 29,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 11
+    },
+    "raw_net2": {
+     "errors": 44,
+     "persistent": 21,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 34,
+     "harms_vs_selected": 6
+    },
+    "centered_correction": {
+     "errors": 61,
+     "persistent": 30,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 11
+    },
+    "centered_cheaper": {
+     "errors": 88,
+     "persistent": 44,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 14,
+     "harms_vs_selected": 30
+    },
+    "centered_dp0": {
+     "errors": 96,
+     "persistent": 48,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 40
+    },
+    "centered_net0": {
+     "errors": 98,
+     "persistent": 49,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 46
+    },
+    "centered_dp1": {
+     "errors": 107,
+     "persistent": 53,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 60
+    },
+    "centered_net1": {
+     "errors": 113,
+     "persistent": 56,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 67
+    },
+    "centered_dp2": {
+     "errors": 60,
+     "persistent": 29,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 11
+    },
+    "centered_net2": {
+     "errors": 46,
+     "persistent": 23,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 4
+    },
+    "classical": {
+     "errors": 72,
+     "persistent": 36,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 65,
+     "persistent": 32,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 10,
+     "harms_vs_selected": 3
+    },
+    "matched": {
+     "errors": 71,
+     "persistent": 35,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 12,
+     "harms_vs_selected": 11
+    },
+    "model": {
+     "errors": 66,
+     "persistent": 32,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 12
+    },
+    "classical_choice": {
+     "both": 600,
+     "single": 120,
+     "dropped_fault": 65,
+     "kept_only_fault": 55
+    },
+    "model_choice": {
+     "both": 394,
+     "single": 326,
+     "dropped_fault": 202,
+     "kept_only_fault": 124
+    },
+    "raw_sets": {
+     "single": 423,
+     "empty": 10,
+     "false_single": 10
+    },
+    "centered_sets": {
+     "single": 402,
+     "empty": 9,
+     "false_single": 12
+    },
+    "reported_oracle_errors": 14,
+    "full_oracle_errors": 6
+   },
+   "near": {
+    "dp": {
+     "errors": 59,
+     "persistent": 29,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 20
+    },
+    "direct": {
+     "errors": 34,
+     "persistent": 16,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 6
+    },
+    "center_direct": {
+     "errors": 36,
+     "persistent": 17,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 5
+    },
+    "raw_correction": {
+     "errors": 45,
+     "persistent": 22,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 12
+    },
+    "raw_cheaper": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 64
+    },
+    "raw_dp0": {
+     "errors": 113,
+     "persistent": 56,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 77
+    },
+    "raw_net0": {
+     "errors": 85,
+     "persistent": 42,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 54
+    },
+    "raw_dp1": {
+     "errors": 108,
+     "persistent": 53,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 73
+    },
+    "raw_net1": {
+     "errors": 85,
+     "persistent": 42,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 51
+    },
+    "raw_dp2": {
+     "errors": 59,
+     "persistent": 29,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 20
+    },
+    "raw_net2": {
+     "errors": 34,
+     "persistent": 16,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 6
+    },
+    "centered_correction": {
+     "errors": 55,
+     "persistent": 27,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 19
+    },
+    "centered_cheaper": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 66
+    },
+    "centered_dp0": {
+     "errors": 113,
+     "persistent": 56,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 77
+    },
+    "centered_net0": {
+     "errors": 109,
+     "persistent": 54,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 74
+    },
+    "centered_dp1": {
+     "errors": 108,
+     "persistent": 53,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 73
+    },
+    "centered_net1": {
+     "errors": 90,
+     "persistent": 44,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 31,
+     "harms_vs_selected": 60
+    },
+    "centered_dp2": {
+     "errors": 59,
+     "persistent": 29,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 20
+    },
+    "centered_net2": {
+     "errors": 36,
+     "persistent": 17,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 5
+    },
+    "classical": {
+     "errors": 61,
+     "persistent": 29,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 41,
+     "persistent": 20,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 4
+    },
+    "matched": {
+     "errors": 86,
+     "persistent": 42,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 32
+    },
+    "model": {
+     "errors": 70,
+     "persistent": 34,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 34
+    },
+    "classical_choice": {
+     "both": 594,
+     "single": 126,
+     "dropped_fault": 95,
+     "kept_only_fault": 31
+    },
+    "model_choice": {
+     "both": 317,
+     "single": 403,
+     "dropped_fault": 302,
+     "kept_only_fault": 101
+    },
+    "raw_sets": {
+     "single": 382,
+     "empty": 12,
+     "false_single": 0
+    },
+    "centered_sets": {
+     "single": 382,
+     "empty": 13,
+     "false_single": 4
+    },
+    "reported_oracle_errors": 10,
+    "full_oracle_errors": 2
+   }
+  },
+  "all": {
+   "carriers": 400,
+   "warnings": 0,
+   "clean": {
+    "dp": {
+     "errors": 12,
+     "persistent": 5,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 6
+    },
+    "direct": {
+     "errors": 12,
+     "persistent": 5,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 8
+    },
+    "center_direct": {
+     "errors": 8,
+     "persistent": 3,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 3
+    },
+    "raw_correction": {
+     "errors": 16,
+     "persistent": 7,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 10
+    },
+    "raw_cheaper": {
+     "errors": 117,
+     "persistent": 58,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 107
+    },
+    "raw_dp0": {
+     "errors": 105,
+     "persistent": 52,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 95
+    },
+    "raw_net0": {
+     "errors": 85,
+     "persistent": 42,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 79
+    },
+    "raw_dp1": {
+     "errors": 85,
+     "persistent": 42,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 81
+    },
+    "raw_net1": {
+     "errors": 48,
+     "persistent": 24,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 10,
+     "harms_vs_selected": 46
+    },
+    "raw_dp2": {
+     "errors": 12,
+     "persistent": 5,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 6
+    },
+    "raw_net2": {
+     "errors": 12,
+     "persistent": 5,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 8
+    },
+    "centered_correction": {
+     "errors": 14,
+     "persistent": 6,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 8
+    },
+    "centered_cheaper": {
+     "errors": 118,
+     "persistent": 59,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 108
+    },
+    "centered_dp0": {
+     "errors": 105,
+     "persistent": 52,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 95
+    },
+    "centered_net0": {
+     "errors": 87,
+     "persistent": 43,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 77
+    },
+    "centered_dp1": {
+     "errors": 85,
+     "persistent": 42,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 81
+    },
+    "centered_net1": {
+     "errors": 59,
+     "persistent": 29,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 55
+    },
+    "centered_dp2": {
+     "errors": 12,
+     "persistent": 5,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 6
+    },
+    "centered_net2": {
+     "errors": 8,
+     "persistent": 3,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 3
+    },
+    "classical": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 8,
+     "persistent": 3,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 3
+    },
+    "matched": {
+     "errors": 22,
+     "persistent": 11,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 10
+    },
+    "model": {
+     "errors": 14,
+     "persistent": 6,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 9
+    },
+    "classical_choice": {
+     "both": 777,
+     "single": 23
+    },
+    "model_choice": {
+     "both": 675,
+     "single": 125
+    },
+    "raw_sets": {
+     "single": 460,
+     "empty": 8,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 440,
+     "empty": 5,
+     "false_single": 2
+    },
+    "reported_oracle_errors": 2,
+    "full_oracle_errors": 0
+   },
+   "shift": {
+    "dp": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "direct": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 9,
+     "harms_vs_selected": 8
+    },
+    "center_direct": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 4
+    },
+    "raw_correction": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 12
+    },
+    "raw_cheaper": {
+     "errors": 100,
+     "persistent": 48,
+     "changed": 6,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 94
+    },
+    "raw_dp0": {
+     "errors": 106,
+     "persistent": 52,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 96
+    },
+    "raw_net0": {
+     "errors": 92,
+     "persistent": 45,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 82
+    },
+    "raw_dp1": {
+     "errors": 85,
+     "persistent": 41,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 80
+    },
+    "raw_net1": {
+     "errors": 70,
+     "persistent": 34,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 65
+    },
+    "raw_dp2": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "raw_net2": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 9,
+     "harms_vs_selected": 8
+    },
+    "centered_correction": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "centered_cheaper": {
+     "errors": 118,
+     "persistent": 58,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 2,
+     "harms_vs_selected": 107
+    },
+    "centered_dp0": {
+     "errors": 106,
+     "persistent": 52,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 96
+    },
+    "centered_net0": {
+     "errors": 90,
+     "persistent": 45,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 80
+    },
+    "centered_dp1": {
+     "errors": 85,
+     "persistent": 41,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 80
+    },
+    "centered_net1": {
+     "errors": 58,
+     "persistent": 29,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 53
+    },
+    "centered_dp2": {
+     "errors": 12,
+     "persistent": 6,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 6
+    },
+    "centered_net2": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 4
+    },
+    "classical": {
+     "errors": 13,
+     "persistent": 6,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 10,
+     "persistent": 5,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 4
+    },
+    "matched": {
+     "errors": 23,
+     "persistent": 10,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 10
+    },
+    "model": {
+     "errors": 17,
+     "persistent": 8,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 11
+    },
+    "classical_choice": {
+     "both": 777,
+     "single": 23
+    },
+    "model_choice": {
+     "both": 667,
+     "single": 133
+    },
+    "raw_sets": {
+     "single": 296,
+     "empty": 277,
+     "false_single": 10
+    },
+    "centered_sets": {
+     "single": 439,
+     "empty": 6,
+     "false_single": 2
+    },
+    "reported_oracle_errors": 2,
+    "full_oracle_errors": 0
+   },
+   "ghost": {
+    "dp": {
+     "errors": 454,
+     "persistent": 226,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 349
+    },
+    "direct": {
+     "errors": 401,
+     "persistent": 200,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 307
+    },
+    "center_direct": {
+     "errors": 385,
+     "persistent": 192,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 289
+    },
+    "raw_correction": {
+     "errors": 165,
+     "persistent": 82,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 44,
+     "harms_vs_selected": 80
+    },
+    "raw_cheaper": {
+     "errors": 104,
+     "persistent": 52,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 44,
+     "harms_vs_selected": 19
+    },
+    "raw_dp0": {
+     "errors": 305,
+     "persistent": 152,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 206
+    },
+    "raw_net0": {
+     "errors": 302,
+     "persistent": 150,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 202
+    },
+    "raw_dp1": {
+     "errors": 304,
+     "persistent": 152,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 227
+    },
+    "raw_net1": {
+     "errors": 280,
+     "persistent": 140,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 59,
+     "harms_vs_selected": 210
+    },
+    "raw_dp2": {
+     "errors": 454,
+     "persistent": 226,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 349
+    },
+    "raw_net2": {
+     "errors": 401,
+     "persistent": 200,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 307
+    },
+    "centered_correction": {
+     "errors": 193,
+     "persistent": 95,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 42,
+     "harms_vs_selected": 106
+    },
+    "centered_cheaper": {
+     "errors": 108,
+     "persistent": 54,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 44,
+     "harms_vs_selected": 23
+    },
+    "centered_dp0": {
+     "errors": 305,
+     "persistent": 152,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 206
+    },
+    "centered_net0": {
+     "errors": 333,
+     "persistent": 166,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 228
+    },
+    "centered_dp1": {
+     "errors": 304,
+     "persistent": 152,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 227
+    },
+    "centered_net1": {
+     "errors": 297,
+     "persistent": 148,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 55,
+     "harms_vs_selected": 223
+    },
+    "centered_dp2": {
+     "errors": 454,
+     "persistent": 226,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 349
+    },
+    "centered_net2": {
+     "errors": 385,
+     "persistent": 192,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 289
+    },
+    "classical": {
+     "errors": 129,
+     "persistent": 64,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 120,
+     "persistent": 59,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 11
+    },
+    "matched": {
+     "errors": 115,
+     "persistent": 57,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 11
+    },
+    "model": {
+     "errors": 99,
+     "persistent": 49,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 42,
+     "harms_vs_selected": 12
+    },
+    "classical_choice": {
+     "both": 149,
+     "single": 651,
+     "dropped_fault": 639,
+     "kept_only_fault": 12
+    },
+    "model_choice": {
+     "both": 42,
+     "single": 758,
+     "dropped_fault": 740,
+     "kept_only_fault": 18
+    },
+    "raw_sets": {
+     "single": 529,
+     "empty": 18,
+     "false_single": 6
+    },
+    "centered_sets": {
+     "single": 475,
+     "empty": 15,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 32,
+    "full_oracle_errors": 14
+   },
+   "both": {
+    "dp": {
+     "errors": 454,
+     "persistent": 227,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 347
+    },
+    "direct": {
+     "errors": 398,
+     "persistent": 197,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 300
+    },
+    "center_direct": {
+     "errors": 382,
+     "persistent": 190,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 286
+    },
+    "raw_correction": {
+     "errors": 343,
+     "persistent": 170,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 247
+    },
+    "raw_cheaper": {
+     "errors": 130,
+     "persistent": 64,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 47,
+     "harms_vs_selected": 46
+    },
+    "raw_dp0": {
+     "errors": 303,
+     "persistent": 150,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 32,
+     "harms_vs_selected": 204
+    },
+    "raw_net0": {
+     "errors": 312,
+     "persistent": 156,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 32,
+     "harms_vs_selected": 213
+    },
+    "raw_dp1": {
+     "errors": 303,
+     "persistent": 150,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 53,
+     "harms_vs_selected": 225
+    },
+    "raw_net1": {
+     "errors": 305,
+     "persistent": 152,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 54,
+     "harms_vs_selected": 228
+    },
+    "raw_dp2": {
+     "errors": 454,
+     "persistent": 227,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 347
+    },
+    "raw_net2": {
+     "errors": 398,
+     "persistent": 197,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 300
+    },
+    "centered_correction": {
+     "errors": 189,
+     "persistent": 93,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 42,
+     "harms_vs_selected": 100
+    },
+    "centered_cheaper": {
+     "errors": 106,
+     "persistent": 52,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 47,
+     "harms_vs_selected": 22
+    },
+    "centered_dp0": {
+     "errors": 303,
+     "persistent": 150,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 32,
+     "harms_vs_selected": 204
+    },
+    "centered_net0": {
+     "errors": 332,
+     "persistent": 166,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 227
+    },
+    "centered_dp1": {
+     "errors": 303,
+     "persistent": 150,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 53,
+     "harms_vs_selected": 225
+    },
+    "centered_net1": {
+     "errors": 296,
+     "persistent": 148,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 55,
+     "harms_vs_selected": 220
+    },
+    "centered_dp2": {
+     "errors": 454,
+     "persistent": 227,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 347
+    },
+    "centered_net2": {
+     "errors": 382,
+     "persistent": 190,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 286
+    },
+    "classical": {
+     "errors": 131,
+     "persistent": 65,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 117,
+     "persistent": 58,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 8
+    },
+    "matched": {
+     "errors": 116,
+     "persistent": 58,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 11
+    },
+    "model": {
+     "errors": 96,
+     "persistent": 48,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 46,
+     "harms_vs_selected": 11
+    },
+    "classical_choice": {
+     "both": 151,
+     "single": 649,
+     "dropped_fault": 637,
+     "kept_only_fault": 12
+    },
+    "model_choice": {
+     "both": 44,
+     "single": 756,
+     "dropped_fault": 738,
+     "kept_only_fault": 18
+    },
+    "raw_sets": {
+     "single": 226,
+     "empty": 425,
+     "false_single": 14
+    },
+    "centered_sets": {
+     "single": 476,
+     "empty": 16,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 27,
+    "full_oracle_errors": 14
+   },
+   "stale": {
+    "dp": {
+     "errors": 68,
+     "persistent": 33,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 14
+    },
+    "direct": {
+     "errors": 51,
+     "persistent": 24,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 39,
+     "harms_vs_selected": 9
+    },
+    "center_direct": {
+     "errors": 52,
+     "persistent": 26,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 34,
+     "harms_vs_selected": 5
+    },
+    "raw_correction": {
+     "errors": 68,
+     "persistent": 33,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 14
+    },
+    "raw_cheaper": {
+     "errors": 104,
+     "persistent": 52,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 39
+    },
+    "raw_dp0": {
+     "errors": 110,
+     "persistent": 55,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 47
+    },
+    "raw_net0": {
+     "errors": 93,
+     "persistent": 46,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 37
+    },
+    "raw_dp1": {
+     "errors": 119,
+     "persistent": 59,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 68
+    },
+    "raw_net1": {
+     "errors": 90,
+     "persistent": 44,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 39
+    },
+    "raw_dp2": {
+     "errors": 68,
+     "persistent": 33,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 14
+    },
+    "raw_net2": {
+     "errors": 51,
+     "persistent": 24,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 39,
+     "harms_vs_selected": 9
+    },
+    "centered_correction": {
+     "errors": 71,
+     "persistent": 35,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 14
+    },
+    "centered_cheaper": {
+     "errors": 100,
+     "persistent": 50,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 17,
+     "harms_vs_selected": 36
+    },
+    "centered_dp0": {
+     "errors": 110,
+     "persistent": 55,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 47
+    },
+    "centered_net0": {
+     "errors": 112,
+     "persistent": 56,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 53
+    },
+    "centered_dp1": {
+     "errors": 119,
+     "persistent": 59,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 68
+    },
+    "centered_net1": {
+     "errors": 129,
+     "persistent": 64,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 77
+    },
+    "centered_dp2": {
+     "errors": 68,
+     "persistent": 33,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 14
+    },
+    "centered_net2": {
+     "errors": 52,
+     "persistent": 26,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 34,
+     "harms_vs_selected": 5
+    },
+    "classical": {
+     "errors": 81,
+     "persistent": 40,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 73,
+     "persistent": 36,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 12,
+     "harms_vs_selected": 4
+    },
+    "matched": {
+     "errors": 84,
+     "persistent": 41,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 12,
+     "harms_vs_selected": 15
+    },
+    "model": {
+     "errors": 78,
+     "persistent": 38,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 17
+    },
+    "classical_choice": {
+     "both": 662,
+     "single": 138,
+     "dropped_fault": 71,
+     "kept_only_fault": 67
+    },
+    "model_choice": {
+     "both": 435,
+     "single": 365,
+     "dropped_fault": 216,
+     "kept_only_fault": 149
+    },
+    "raw_sets": {
+     "single": 473,
+     "empty": 10,
+     "false_single": 10
+    },
+    "centered_sets": {
+     "single": 452,
+     "empty": 9,
+     "false_single": 14
+    },
+    "reported_oracle_errors": 14,
+    "full_oracle_errors": 6
+   },
+   "near": {
+    "dp": {
+     "errors": 69,
+     "persistent": 34,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 23
+    },
+    "direct": {
+     "errors": 40,
+     "persistent": 19,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 42,
+     "harms_vs_selected": 8
+    },
+    "center_direct": {
+     "errors": 42,
+     "persistent": 20,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 5
+    },
+    "raw_correction": {
+     "errors": 55,
+     "persistent": 27,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 34,
+     "harms_vs_selected": 15
+    },
+    "raw_cheaper": {
+     "errors": 123,
+     "persistent": 61,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 76
+    },
+    "raw_dp0": {
+     "errors": 135,
+     "persistent": 67,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 89
+    },
+    "raw_net0": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 62
+    },
+    "raw_dp1": {
+     "errors": 128,
+     "persistent": 63,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 84
+    },
+    "raw_net1": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 60
+    },
+    "raw_dp2": {
+     "errors": 69,
+     "persistent": 34,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 23
+    },
+    "raw_net2": {
+     "errors": 40,
+     "persistent": 19,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 42,
+     "harms_vs_selected": 8
+    },
+    "centered_correction": {
+     "errors": 65,
+     "persistent": 32,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 31,
+     "harms_vs_selected": 22
+    },
+    "centered_cheaper": {
+     "errors": 123,
+     "persistent": 61,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 29,
+     "harms_vs_selected": 78
+    },
+    "centered_dp0": {
+     "errors": 135,
+     "persistent": 67,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 89
+    },
+    "centered_net0": {
+     "errors": 127,
+     "persistent": 63,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 31,
+     "harms_vs_selected": 84
+    },
+    "centered_dp1": {
+     "errors": 128,
+     "persistent": 63,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 84
+    },
+    "centered_net1": {
+     "errors": 108,
+     "persistent": 53,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 69
+    },
+    "centered_dp2": {
+     "errors": 69,
+     "persistent": 34,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 23
+    },
+    "centered_net2": {
+     "errors": 42,
+     "persistent": 20,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 5
+    },
+    "classical": {
+     "errors": 74,
+     "persistent": 35,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 4
+    },
+    "matched": {
+     "errors": 100,
+     "persistent": 49,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 11,
+     "harms_vs_selected": 37
+    },
+    "model": {
+     "errors": 82,
+     "persistent": 40,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 31,
+     "harms_vs_selected": 39
+    },
+    "classical_choice": {
+     "both": 656,
+     "single": 144,
+     "dropped_fault": 112,
+     "kept_only_fault": 32
+    },
+    "model_choice": {
+     "both": 351,
+     "single": 449,
+     "dropped_fault": 342,
+     "kept_only_fault": 107
+    },
+    "raw_sets": {
+     "single": 416,
+     "empty": 14,
+     "false_single": 0
+    },
+    "centered_sets": {
+     "single": 416,
+     "empty": 13,
+     "false_single": 6
+    },
+    "reported_oracle_errors": 10,
+    "full_oracle_errors": 2
+   }
+  },
+  "comparisons": [
+   {
+    "scene": "shift",
+    "candidate": "centered_correction",
+    "reference": "raw_correction",
+    "diff_pp": -0.5555555555555556,
+    "ci95_pp": [
+     -1.6666666666666667,
+     0.5555555555555556
+    ],
+    "p": 0.625,
+    "saved": 6,
+    "lost": 2,
+    "carrier_wins": 3,
+    "carrier_losses": 1,
+    "persistent_diff": -2,
+    "holm": 0.625
+   },
+   {
+    "scene": "both",
+    "candidate": "model",
+    "reference": "classical",
+    "diff_pp": -4.027777777777778,
+    "ci95_pp": [
+     -6.666666666666667,
+     -1.5277777777777777
+    ],
+    "p": 0.002599477767944336,
+    "saved": 38,
+    "lost": 9,
+    "carrier_wins": 19,
+    "carrier_losses": 5,
+    "persistent_diff": -14,
+    "holm": 0.007798433303833008
+   },
+   {
+    "scene": "both",
+    "candidate": "model",
+    "reference": "matched",
+    "diff_pp": -1.9444444444444444,
+    "ci95_pp": [
+     -3.888888888888889,
+     0.0
+    ],
+    "p": 0.09228515625,
+    "saved": 20,
+    "lost": 6,
+    "carrier_wins": 10,
+    "carrier_losses": 3,
+    "persistent_diff": -7,
+    "holm": 0.1845703125
+   }
+  ]
+ },
+ "T": {
+  "released": {
+   "carriers": 360,
+   "warnings": 0,
+   "clean": {
+    "dp": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 3
+    },
+    "direct": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "center_direct": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "raw_correction": {
+     "errors": 22,
+     "persistent": 11,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "raw_cheaper": {
+     "errors": 209,
+     "persistent": 104,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 189
+    },
+    "raw_dp0": {
+     "errors": 149,
+     "persistent": 74,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 129
+    },
+    "raw_net0": {
+     "errors": 77,
+     "persistent": 38,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 65
+    },
+    "raw_dp1": {
+     "errors": 152,
+     "persistent": 76,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 132
+    },
+    "raw_net1": {
+     "errors": 79,
+     "persistent": 39,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 1,
+     "harms_vs_selected": 60
+    },
+    "raw_dp2": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 3
+    },
+    "raw_net2": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "centered_correction": {
+     "errors": 24,
+     "persistent": 12,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 9
+    },
+    "centered_cheaper": {
+     "errors": 207,
+     "persistent": 103,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 187
+    },
+    "centered_dp0": {
+     "errors": 149,
+     "persistent": 74,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 129
+    },
+    "centered_net0": {
+     "errors": 81,
+     "persistent": 38,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 66
+    },
+    "centered_dp1": {
+     "errors": 152,
+     "persistent": 76,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 132
+    },
+    "centered_net1": {
+     "errors": 91,
+     "persistent": 45,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 1,
+     "harms_vs_selected": 72
+    },
+    "centered_dp2": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 3
+    },
+    "centered_net2": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "classical": {
+     "errors": 20,
+     "persistent": 9,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "matched": {
+     "errors": 33,
+     "persistent": 16,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 13
+    },
+    "model": {
+     "errors": 13,
+     "persistent": 6,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 9
+    },
+    "classical_choice": {
+     "both": 720,
+     "single": 0
+    },
+    "model_choice": {
+     "both": 703,
+     "single": 17
+    },
+    "raw_sets": {
+     "single": 436,
+     "empty": 18,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 455,
+     "empty": 16,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 0,
+    "full_oracle_errors": 0
+   },
+   "shift": {
+    "dp": {
+     "errors": 20,
+     "persistent": 10,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "direct": {
+     "errors": 1,
+     "persistent": 0,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 1
+    },
+    "center_direct": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 0
+    },
+    "raw_correction": {
+     "errors": 33,
+     "persistent": 16,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 20
+    },
+    "raw_cheaper": {
+     "errors": 162,
+     "persistent": 80,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 144
+    },
+    "raw_dp0": {
+     "errors": 151,
+     "persistent": 75,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 133
+    },
+    "raw_net0": {
+     "errors": 79,
+     "persistent": 39,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 67
+    },
+    "raw_dp1": {
+     "errors": 152,
+     "persistent": 75,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 134
+    },
+    "raw_net1": {
+     "errors": 86,
+     "persistent": 42,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 4,
+     "harms_vs_selected": 72
+    },
+    "raw_dp2": {
+     "errors": 20,
+     "persistent": 10,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "raw_net2": {
+     "errors": 1,
+     "persistent": 0,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 1
+    },
+    "centered_correction": {
+     "errors": 26,
+     "persistent": 13,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 13
+    },
+    "centered_cheaper": {
+     "errors": 209,
+     "persistent": 103,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 191
+    },
+    "centered_dp0": {
+     "errors": 151,
+     "persistent": 75,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 133
+    },
+    "centered_net0": {
+     "errors": 78,
+     "persistent": 38,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 65
+    },
+    "centered_dp1": {
+     "errors": 152,
+     "persistent": 75,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 134
+    },
+    "centered_net1": {
+     "errors": 91,
+     "persistent": 45,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 4,
+     "harms_vs_selected": 77
+    },
+    "centered_dp2": {
+     "errors": 20,
+     "persistent": 10,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "centered_net2": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 0
+    },
+    "classical": {
+     "errors": 18,
+     "persistent": 8,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 0
+    },
+    "matched": {
+     "errors": 33,
+     "persistent": 16,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 15
+    },
+    "model": {
+     "errors": 15,
+     "persistent": 7,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 14,
+     "harms_vs_selected": 11
+    },
+    "classical_choice": {
+     "both": 720,
+     "single": 0
+    },
+    "model_choice": {
+     "both": 701,
+     "single": 19
+    },
+    "raw_sets": {
+     "single": 300,
+     "empty": 124,
+     "false_single": 17
+    },
+    "centered_sets": {
+     "single": 456,
+     "empty": 16,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 0,
+    "full_oracle_errors": 0
+   },
+   "ghost": {
+    "dp": {
+     "errors": 384,
+     "persistent": 191,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 255
+    },
+    "direct": {
+     "errors": 350,
+     "persistent": 174,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 54,
+     "harms_vs_selected": 238
+    },
+    "center_direct": {
+     "errors": 332,
+     "persistent": 165,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 55,
+     "harms_vs_selected": 221
+    },
+    "raw_correction": {
+     "errors": 160,
+     "persistent": 79,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 63,
+     "harms_vs_selected": 57
+    },
+    "raw_cheaper": {
+     "errors": 162,
+     "persistent": 81,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 31
+    },
+    "raw_dp0": {
+     "errors": 291,
+     "persistent": 144,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 161
+    },
+    "raw_net0": {
+     "errors": 256,
+     "persistent": 128,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 75,
+     "harms_vs_selected": 165
+    },
+    "raw_dp1": {
+     "errors": 322,
+     "persistent": 161,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 183
+    },
+    "raw_net1": {
+     "errors": 249,
+     "persistent": 124,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 70,
+     "harms_vs_selected": 153
+    },
+    "raw_dp2": {
+     "errors": 384,
+     "persistent": 191,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 255
+    },
+    "raw_net2": {
+     "errors": 350,
+     "persistent": 174,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 54,
+     "harms_vs_selected": 238
+    },
+    "centered_correction": {
+     "errors": 197,
+     "persistent": 97,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 60,
+     "harms_vs_selected": 91
+    },
+    "centered_cheaper": {
+     "errors": 164,
+     "persistent": 82,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 31
+    },
+    "centered_dp0": {
+     "errors": 291,
+     "persistent": 144,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 161
+    },
+    "centered_net0": {
+     "errors": 253,
+     "persistent": 125,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 71,
+     "harms_vs_selected": 158
+    },
+    "centered_dp1": {
+     "errors": 322,
+     "persistent": 161,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 183
+    },
+    "centered_net1": {
+     "errors": 264,
+     "persistent": 132,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 68,
+     "harms_vs_selected": 166
+    },
+    "centered_dp2": {
+     "errors": 384,
+     "persistent": 191,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 255
+    },
+    "centered_net2": {
+     "errors": 332,
+     "persistent": 165,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 55,
+     "harms_vs_selected": 221
+    },
+    "classical": {
+     "errors": 166,
+     "persistent": 82,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 107,
+     "persistent": 52,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 82,
+     "harms_vs_selected": 23
+    },
+    "matched": {
+     "errors": 153,
+     "persistent": 76,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 7
+    },
+    "model": {
+     "errors": 91,
+     "persistent": 44,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 102,
+     "harms_vs_selected": 27
+    },
+    "classical_choice": {
+     "both": 89,
+     "single": 631,
+     "dropped_fault": 629,
+     "kept_only_fault": 2
+    },
+    "model_choice": {
+     "both": 25,
+     "single": 695,
+     "dropped_fault": 691,
+     "kept_only_fault": 4
+    },
+    "raw_sets": {
+     "single": 443,
+     "empty": 24,
+     "false_single": 8
+    },
+    "centered_sets": {
+     "single": 396,
+     "empty": 18,
+     "false_single": 14
+    },
+    "reported_oracle_errors": 42,
+    "full_oracle_errors": 24
+   },
+   "both": {
+    "dp": {
+     "errors": 388,
+     "persistent": 194,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 259
+    },
+    "direct": {
+     "errors": 354,
+     "persistent": 176,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 244
+    },
+    "center_direct": {
+     "errors": 336,
+     "persistent": 168,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 226
+    },
+    "raw_correction": {
+     "errors": 259,
+     "persistent": 128,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 140
+    },
+    "raw_cheaper": {
+     "errors": 175,
+     "persistent": 87,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 43
+    },
+    "raw_dp0": {
+     "errors": 292,
+     "persistent": 146,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 166
+    },
+    "raw_net0": {
+     "errors": 262,
+     "persistent": 129,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 67,
+     "harms_vs_selected": 167
+    },
+    "raw_dp1": {
+     "errors": 321,
+     "persistent": 160,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 182
+    },
+    "raw_net1": {
+     "errors": 273,
+     "persistent": 136,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 59,
+     "harms_vs_selected": 170
+    },
+    "raw_dp2": {
+     "errors": 388,
+     "persistent": 194,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 259
+    },
+    "raw_net2": {
+     "errors": 354,
+     "persistent": 176,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 244
+    },
+    "centered_correction": {
+     "errors": 199,
+     "persistent": 99,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 54,
+     "harms_vs_selected": 91
+    },
+    "centered_cheaper": {
+     "errors": 163,
+     "persistent": 81,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 31
+    },
+    "centered_dp0": {
+     "errors": 292,
+     "persistent": 146,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 166
+    },
+    "centered_net0": {
+     "errors": 252,
+     "persistent": 125,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 70,
+     "harms_vs_selected": 160
+    },
+    "centered_dp1": {
+     "errors": 321,
+     "persistent": 160,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 182
+    },
+    "centered_net1": {
+     "errors": 263,
+     "persistent": 131,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 63,
+     "harms_vs_selected": 164
+    },
+    "centered_dp2": {
+     "errors": 388,
+     "persistent": 194,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 259
+    },
+    "centered_net2": {
+     "errors": 336,
+     "persistent": 168,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 226
+    },
+    "classical": {
+     "errors": 162,
+     "persistent": 79,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 106,
+     "persistent": 51,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 79,
+     "harms_vs_selected": 23
+    },
+    "matched": {
+     "errors": 149,
+     "persistent": 74,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 7
+    },
+    "model": {
+     "errors": 90,
+     "persistent": 44,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 99,
+     "harms_vs_selected": 27
+    },
+    "classical_choice": {
+     "both": 91,
+     "single": 629,
+     "dropped_fault": 627,
+     "kept_only_fault": 2
+    },
+    "model_choice": {
+     "both": 26,
+     "single": 694,
+     "dropped_fault": 690,
+     "kept_only_fault": 4
+    },
+    "raw_sets": {
+     "single": 301,
+     "empty": 194,
+     "false_single": 17
+    },
+    "centered_sets": {
+     "single": 400,
+     "empty": 18,
+     "false_single": 14
+    },
+    "reported_oracle_errors": 41,
+    "full_oracle_errors": 25
+   },
+   "stale": {
+    "dp": {
+     "errors": 100,
+     "persistent": 50,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 53,
+     "harms_vs_selected": 34
+    },
+    "direct": {
+     "errors": 97,
+     "persistent": 48,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 68,
+     "harms_vs_selected": 46
+    },
+    "center_direct": {
+     "errors": 95,
+     "persistent": 47,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 64,
+     "harms_vs_selected": 40
+    },
+    "raw_correction": {
+     "errors": 92,
+     "persistent": 46,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 59,
+     "harms_vs_selected": 32
+    },
+    "raw_cheaper": {
+     "errors": 165,
+     "persistent": 82,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 70
+    },
+    "raw_dp0": {
+     "errors": 204,
+     "persistent": 101,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 21,
+     "harms_vs_selected": 106
+    },
+    "raw_net0": {
+     "errors": 184,
+     "persistent": 92,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 50,
+     "harms_vs_selected": 115
+    },
+    "raw_dp1": {
+     "errors": 171,
+     "persistent": 84,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 95
+    },
+    "raw_net1": {
+     "errors": 76,
+     "persistent": 38,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 66,
+     "harms_vs_selected": 23
+    },
+    "raw_dp2": {
+     "errors": 100,
+     "persistent": 50,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 53,
+     "harms_vs_selected": 34
+    },
+    "raw_net2": {
+     "errors": 97,
+     "persistent": 48,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 68,
+     "harms_vs_selected": 46
+    },
+    "centered_correction": {
+     "errors": 105,
+     "persistent": 52,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 47,
+     "harms_vs_selected": 33
+    },
+    "centered_cheaper": {
+     "errors": 165,
+     "persistent": 82,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 70
+    },
+    "centered_dp0": {
+     "errors": 204,
+     "persistent": 101,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 21,
+     "harms_vs_selected": 106
+    },
+    "centered_net0": {
+     "errors": 172,
+     "persistent": 84,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 41,
+     "harms_vs_selected": 94
+    },
+    "centered_dp1": {
+     "errors": 171,
+     "persistent": 84,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 95
+    },
+    "centered_net1": {
+     "errors": 97,
+     "persistent": 48,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 61,
+     "harms_vs_selected": 39
+    },
+    "centered_dp2": {
+     "errors": 100,
+     "persistent": 50,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 53,
+     "harms_vs_selected": 34
+    },
+    "centered_net2": {
+     "errors": 95,
+     "persistent": 47,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 64,
+     "harms_vs_selected": 40
+    },
+    "classical": {
+     "errors": 119,
+     "persistent": 58,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 90,
+     "persistent": 43,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 47,
+     "harms_vs_selected": 18
+    },
+    "matched": {
+     "errors": 147,
+     "persistent": 73,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 13,
+     "harms_vs_selected": 41
+    },
+    "model": {
+     "errors": 93,
+     "persistent": 45,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 46,
+     "harms_vs_selected": 20
+    },
+    "classical_choice": {
+     "both": 403,
+     "single": 317,
+     "dropped_fault": 310,
+     "kept_only_fault": 7
+    },
+    "model_choice": {
+     "both": 185,
+     "single": 535,
+     "dropped_fault": 525,
+     "kept_only_fault": 10
+    },
+    "raw_sets": {
+     "single": 346,
+     "empty": 24,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 356,
+     "empty": 14,
+     "false_single": 11
+    },
+    "reported_oracle_errors": 17,
+    "full_oracle_errors": 6
+   },
+   "near": {
+    "dp": {
+     "errors": 42,
+     "persistent": 20,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 10
+    },
+    "direct": {
+     "errors": 27,
+     "persistent": 13,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 13
+    },
+    "center_direct": {
+     "errors": 29,
+     "persistent": 14,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 16
+    },
+    "raw_correction": {
+     "errors": 42,
+     "persistent": 20,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 10
+    },
+    "raw_cheaper": {
+     "errors": 176,
+     "persistent": 88,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 133
+    },
+    "raw_dp0": {
+     "errors": 176,
+     "persistent": 87,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 9,
+     "harms_vs_selected": 135
+    },
+    "raw_net0": {
+     "errors": 106,
+     "persistent": 53,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 25,
+     "harms_vs_selected": 81
+    },
+    "raw_dp1": {
+     "errors": 172,
+     "persistent": 86,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 125
+    },
+    "raw_net1": {
+     "errors": 100,
+     "persistent": 50,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 17,
+     "harms_vs_selected": 67
+    },
+    "raw_dp2": {
+     "errors": 42,
+     "persistent": 20,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 10
+    },
+    "raw_net2": {
+     "errors": 27,
+     "persistent": 13,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 13
+    },
+    "centered_correction": {
+     "errors": 40,
+     "persistent": 19,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 12
+    },
+    "centered_cheaper": {
+     "errors": 181,
+     "persistent": 90,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 138
+    },
+    "centered_dp0": {
+     "errors": 176,
+     "persistent": 87,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 9,
+     "harms_vs_selected": 135
+    },
+    "centered_net0": {
+     "errors": 107,
+     "persistent": 52,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 81
+    },
+    "centered_dp1": {
+     "errors": 172,
+     "persistent": 86,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 125
+    },
+    "centered_net1": {
+     "errors": 104,
+     "persistent": 52,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 17,
+     "harms_vs_selected": 71
+    },
+    "centered_dp2": {
+     "errors": 42,
+     "persistent": 20,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 10
+    },
+    "centered_net2": {
+     "errors": 29,
+     "persistent": 14,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 16
+    },
+    "classical": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 33,
+     "persistent": 16,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 16
+    },
+    "matched": {
+     "errors": 81,
+     "persistent": 40,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 1,
+     "harms_vs_selected": 32
+    },
+    "model": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 28,
+     "harms_vs_selected": 28
+    },
+    "classical_choice": {
+     "both": 660,
+     "single": 60,
+     "dropped_fault": 60,
+     "kept_only_fault": 0
+    },
+    "model_choice": {
+     "both": 522,
+     "single": 198,
+     "dropped_fault": 196,
+     "kept_only_fault": 2
+    },
+    "raw_sets": {
+     "single": 361,
+     "empty": 24,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 394,
+     "empty": 18,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 7,
+    "full_oracle_errors": 7
+   }
+  },
+  "all": {
+   "carriers": 400,
+   "warnings": 0,
+   "clean": {
+    "dp": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 3
+    },
+    "direct": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "center_direct": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "raw_correction": {
+     "errors": 22,
+     "persistent": 11,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "raw_cheaper": {
+     "errors": 233,
+     "persistent": 116,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 213
+    },
+    "raw_dp0": {
+     "errors": 167,
+     "persistent": 83,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 147
+    },
+    "raw_net0": {
+     "errors": 79,
+     "persistent": 39,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 8,
+     "harms_vs_selected": 67
+    },
+    "raw_dp1": {
+     "errors": 176,
+     "persistent": 88,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 156
+    },
+    "raw_net1": {
+     "errors": 89,
+     "persistent": 44,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 1,
+     "harms_vs_selected": 70
+    },
+    "raw_dp2": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 3
+    },
+    "raw_net2": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "centered_correction": {
+     "errors": 24,
+     "persistent": 12,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 9
+    },
+    "centered_cheaper": {
+     "errors": 231,
+     "persistent": 115,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 211
+    },
+    "centered_dp0": {
+     "errors": 167,
+     "persistent": 83,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 147
+    },
+    "centered_net0": {
+     "errors": 85,
+     "persistent": 40,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 70
+    },
+    "centered_dp1": {
+     "errors": 176,
+     "persistent": 88,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 156
+    },
+    "centered_net1": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 1,
+     "harms_vs_selected": 82
+    },
+    "centered_dp2": {
+     "errors": 18,
+     "persistent": 9,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 3
+    },
+    "centered_net2": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "classical": {
+     "errors": 20,
+     "persistent": 9,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 0
+    },
+    "matched": {
+     "errors": 33,
+     "persistent": 16,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 13
+    },
+    "model": {
+     "errors": 13,
+     "persistent": 6,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 16,
+     "harms_vs_selected": 9
+    },
+    "classical_choice": {
+     "both": 800,
+     "single": 0
+    },
+    "model_choice": {
+     "both": 783,
+     "single": 17
+    },
+    "raw_sets": {
+     "single": 480,
+     "empty": 20,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 501,
+     "empty": 18,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 0,
+    "full_oracle_errors": 0
+   },
+   "shift": {
+    "dp": {
+     "errors": 20,
+     "persistent": 10,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "direct": {
+     "errors": 1,
+     "persistent": 0,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 1
+    },
+    "center_direct": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 0
+    },
+    "raw_correction": {
+     "errors": 35,
+     "persistent": 17,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 22
+    },
+    "raw_cheaper": {
+     "errors": 182,
+     "persistent": 90,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 164
+    },
+    "raw_dp0": {
+     "errors": 169,
+     "persistent": 84,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 151
+    },
+    "raw_net0": {
+     "errors": 89,
+     "persistent": 44,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 6,
+     "harms_vs_selected": 77
+    },
+    "raw_dp1": {
+     "errors": 174,
+     "persistent": 86,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 156
+    },
+    "raw_net1": {
+     "errors": 96,
+     "persistent": 47,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 4,
+     "harms_vs_selected": 82
+    },
+    "raw_dp2": {
+     "errors": 20,
+     "persistent": 10,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "raw_net2": {
+     "errors": 1,
+     "persistent": 0,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 1
+    },
+    "centered_correction": {
+     "errors": 26,
+     "persistent": 13,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 13
+    },
+    "centered_cheaper": {
+     "errors": 233,
+     "persistent": 115,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 215
+    },
+    "centered_dp0": {
+     "errors": 169,
+     "persistent": 84,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 151
+    },
+    "centered_net0": {
+     "errors": 82,
+     "persistent": 40,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 69
+    },
+    "centered_dp1": {
+     "errors": 174,
+     "persistent": 86,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 156
+    },
+    "centered_net1": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 4,
+     "harms_vs_selected": 87
+    },
+    "centered_dp2": {
+     "errors": 20,
+     "persistent": 10,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 5,
+     "harms_vs_selected": 7
+    },
+    "centered_net2": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 0
+    },
+    "classical": {
+     "errors": 18,
+     "persistent": 8,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 0,
+     "persistent": 0,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 0
+    },
+    "matched": {
+     "errors": 33,
+     "persistent": 16,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 15
+    },
+    "model": {
+     "errors": 15,
+     "persistent": 7,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 14,
+     "harms_vs_selected": 11
+    },
+    "classical_choice": {
+     "both": 800,
+     "single": 0
+    },
+    "model_choice": {
+     "both": 781,
+     "single": 19
+    },
+    "raw_sets": {
+     "single": 340,
+     "empty": 130,
+     "false_single": 19
+    },
+    "centered_sets": {
+     "single": 501,
+     "empty": 18,
+     "false_single": 8
+    },
+    "reported_oracle_errors": 0,
+    "full_oracle_errors": 0
+   },
+   "ghost": {
+    "dp": {
+     "errors": 424,
+     "persistent": 210,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 287
+    },
+    "direct": {
+     "errors": 385,
+     "persistent": 191,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 58,
+     "harms_vs_selected": 263
+    },
+    "center_direct": {
+     "errors": 366,
+     "persistent": 182,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 59,
+     "harms_vs_selected": 245
+    },
+    "raw_correction": {
+     "errors": 174,
+     "persistent": 86,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 73,
+     "harms_vs_selected": 67
+    },
+    "raw_cheaper": {
+     "errors": 184,
+     "persistent": 92,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 35,
+     "harms_vs_selected": 39
+    },
+    "raw_dp0": {
+     "errors": 325,
+     "persistent": 161,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 181
+    },
+    "raw_net0": {
+     "errors": 280,
+     "persistent": 140,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 79,
+     "harms_vs_selected": 179
+    },
+    "raw_dp1": {
+     "errors": 362,
+     "persistent": 181,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 209
+    },
+    "raw_net1": {
+     "errors": 277,
+     "persistent": 138,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 74,
+     "harms_vs_selected": 171
+    },
+    "raw_dp2": {
+     "errors": 424,
+     "persistent": 210,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 287
+    },
+    "raw_net2": {
+     "errors": 385,
+     "persistent": 191,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 58,
+     "harms_vs_selected": 263
+    },
+    "centered_correction": {
+     "errors": 214,
+     "persistent": 105,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 68,
+     "harms_vs_selected": 102
+    },
+    "centered_cheaper": {
+     "errors": 186,
+     "persistent": 93,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 33,
+     "harms_vs_selected": 39
+    },
+    "centered_dp0": {
+     "errors": 325,
+     "persistent": 161,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 181
+    },
+    "centered_net0": {
+     "errors": 279,
+     "persistent": 138,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 75,
+     "harms_vs_selected": 174
+    },
+    "centered_dp1": {
+     "errors": 362,
+     "persistent": 181,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 209
+    },
+    "centered_net1": {
+     "errors": 292,
+     "persistent": 146,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 72,
+     "harms_vs_selected": 184
+    },
+    "centered_dp2": {
+     "errors": 424,
+     "persistent": 210,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 287
+    },
+    "centered_net2": {
+     "errors": 366,
+     "persistent": 182,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 59,
+     "harms_vs_selected": 245
+    },
+    "classical": {
+     "errors": 180,
+     "persistent": 89,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 113,
+     "persistent": 55,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 90,
+     "harms_vs_selected": 23
+    },
+    "matched": {
+     "errors": 167,
+     "persistent": 83,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 7
+    },
+    "model": {
+     "errors": 97,
+     "persistent": 47,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 110,
+     "harms_vs_selected": 27
+    },
+    "classical_choice": {
+     "both": 92,
+     "single": 708,
+     "dropped_fault": 706,
+     "kept_only_fault": 2
+    },
+    "model_choice": {
+     "both": 25,
+     "single": 775,
+     "dropped_fault": 771,
+     "kept_only_fault": 4
+    },
+    "raw_sets": {
+     "single": 495,
+     "empty": 26,
+     "false_single": 8
+    },
+    "centered_sets": {
+     "single": 448,
+     "empty": 20,
+     "false_single": 16
+    },
+    "reported_oracle_errors": 46,
+    "full_oracle_errors": 26
+   },
+   "both": {
+    "dp": {
+     "errors": 429,
+     "persistent": 214,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 39,
+     "harms_vs_selected": 292
+    },
+    "direct": {
+     "errors": 388,
+     "persistent": 193,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 56,
+     "harms_vs_selected": 268
+    },
+    "center_direct": {
+     "errors": 371,
+     "persistent": 185,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 56,
+     "harms_vs_selected": 251
+    },
+    "raw_correction": {
+     "errors": 285,
+     "persistent": 141,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 49,
+     "harms_vs_selected": 158
+    },
+    "raw_cheaper": {
+     "errors": 197,
+     "persistent": 98,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 51
+    },
+    "raw_dp0": {
+     "errors": 326,
+     "persistent": 163,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 186
+    },
+    "raw_net0": {
+     "errors": 290,
+     "persistent": 143,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 71,
+     "harms_vs_selected": 185
+    },
+    "raw_dp1": {
+     "errors": 359,
+     "persistent": 179,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 206
+    },
+    "raw_net1": {
+     "errors": 303,
+     "persistent": 151,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 63,
+     "harms_vs_selected": 190
+    },
+    "raw_dp2": {
+     "errors": 429,
+     "persistent": 214,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 39,
+     "harms_vs_selected": 292
+    },
+    "raw_net2": {
+     "errors": 388,
+     "persistent": 193,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 56,
+     "harms_vs_selected": 268
+    },
+    "centered_correction": {
+     "errors": 216,
+     "persistent": 107,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 62,
+     "harms_vs_selected": 102
+    },
+    "centered_cheaper": {
+     "errors": 183,
+     "persistent": 91,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 30,
+     "harms_vs_selected": 37
+    },
+    "centered_dp0": {
+     "errors": 326,
+     "persistent": 163,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 36,
+     "harms_vs_selected": 186
+    },
+    "centered_net0": {
+     "errors": 278,
+     "persistent": 138,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 74,
+     "harms_vs_selected": 176
+    },
+    "centered_dp1": {
+     "errors": 359,
+     "persistent": 179,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 23,
+     "harms_vs_selected": 206
+    },
+    "centered_net1": {
+     "errors": 291,
+     "persistent": 145,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 67,
+     "harms_vs_selected": 182
+    },
+    "centered_dp2": {
+     "errors": 429,
+     "persistent": 214,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 39,
+     "harms_vs_selected": 292
+    },
+    "centered_net2": {
+     "errors": 371,
+     "persistent": 185,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 56,
+     "harms_vs_selected": 251
+    },
+    "classical": {
+     "errors": 176,
+     "persistent": 86,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 112,
+     "persistent": 54,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 87,
+     "harms_vs_selected": 23
+    },
+    "matched": {
+     "errors": 163,
+     "persistent": 81,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 20,
+     "harms_vs_selected": 7
+    },
+    "model": {
+     "errors": 96,
+     "persistent": 47,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 107,
+     "harms_vs_selected": 27
+    },
+    "classical_choice": {
+     "both": 93,
+     "single": 707,
+     "dropped_fault": 705,
+     "kept_only_fault": 2
+    },
+    "model_choice": {
+     "both": 26,
+     "single": 774,
+     "dropped_fault": 770,
+     "kept_only_fault": 4
+    },
+    "raw_sets": {
+     "single": 331,
+     "empty": 218,
+     "false_single": 17
+    },
+    "centered_sets": {
+     "single": 450,
+     "empty": 20,
+     "false_single": 16
+    },
+    "reported_oracle_errors": 45,
+    "full_oracle_errors": 27
+   },
+   "stale": {
+    "dp": {
+     "errors": 107,
+     "persistent": 53,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 60,
+     "harms_vs_selected": 38
+    },
+    "direct": {
+     "errors": 103,
+     "persistent": 51,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 74,
+     "harms_vs_selected": 48
+    },
+    "center_direct": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 70,
+     "harms_vs_selected": 42
+    },
+    "raw_correction": {
+     "errors": 97,
+     "persistent": 48,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 66,
+     "harms_vs_selected": 34
+    },
+    "raw_cheaper": {
+     "errors": 189,
+     "persistent": 94,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 84
+    },
+    "raw_dp0": {
+     "errors": 228,
+     "persistent": 113,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 21,
+     "harms_vs_selected": 120
+    },
+    "raw_net0": {
+     "errors": 196,
+     "persistent": 98,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 56,
+     "harms_vs_selected": 123
+    },
+    "raw_dp1": {
+     "errors": 195,
+     "persistent": 96,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 109
+    },
+    "raw_net1": {
+     "errors": 86,
+     "persistent": 43,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 66,
+     "harms_vs_selected": 23
+    },
+    "raw_dp2": {
+     "errors": 107,
+     "persistent": 53,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 60,
+     "harms_vs_selected": 38
+    },
+    "raw_net2": {
+     "errors": 103,
+     "persistent": 51,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 74,
+     "harms_vs_selected": 48
+    },
+    "centered_correction": {
+     "errors": 114,
+     "persistent": 56,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 52,
+     "harms_vs_selected": 37
+    },
+    "centered_cheaper": {
+     "errors": 189,
+     "persistent": 94,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 24,
+     "harms_vs_selected": 84
+    },
+    "centered_dp0": {
+     "errors": 228,
+     "persistent": 113,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 21,
+     "harms_vs_selected": 120
+    },
+    "centered_net0": {
+     "errors": 182,
+     "persistent": 89,
+     "changed": 4,
+     "missing": 0,
+     "saves_vs_selected": 47,
+     "harms_vs_selected": 100
+    },
+    "centered_dp1": {
+     "errors": 195,
+     "persistent": 96,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 43,
+     "harms_vs_selected": 109
+    },
+    "centered_net1": {
+     "errors": 107,
+     "persistent": 53,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 61,
+     "harms_vs_selected": 39
+    },
+    "centered_dp2": {
+     "errors": 107,
+     "persistent": 53,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 60,
+     "harms_vs_selected": 38
+    },
+    "centered_net2": {
+     "errors": 101,
+     "persistent": 50,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 70,
+     "harms_vs_selected": 42
+    },
+    "classical": {
+     "errors": 129,
+     "persistent": 63,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 96,
+     "persistent": 46,
+     "changed": 5,
+     "missing": 0,
+     "saves_vs_selected": 51,
+     "harms_vs_selected": 18
+    },
+    "matched": {
+     "errors": 163,
+     "persistent": 81,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 13,
+     "harms_vs_selected": 47
+    },
+    "model": {
+     "errors": 101,
+     "persistent": 49,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 50,
+     "harms_vs_selected": 22
+    },
+    "classical_choice": {
+     "both": 440,
+     "single": 360,
+     "dropped_fault": 353,
+     "kept_only_fault": 7
+    },
+    "model_choice": {
+     "both": 195,
+     "single": 605,
+     "dropped_fault": 593,
+     "kept_only_fault": 12
+    },
+    "raw_sets": {
+     "single": 391,
+     "empty": 26,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 395,
+     "empty": 16,
+     "false_single": 13
+    },
+    "reported_oracle_errors": 17,
+    "full_oracle_errors": 6
+   },
+   "near": {
+    "dp": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 12
+    },
+    "direct": {
+     "errors": 29,
+     "persistent": 14,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 40,
+     "harms_vs_selected": 13
+    },
+    "center_direct": {
+     "errors": 31,
+     "persistent": 15,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 41,
+     "harms_vs_selected": 16
+    },
+    "raw_correction": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 12
+    },
+    "raw_cheaper": {
+     "errors": 200,
+     "persistent": 100,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 151
+    },
+    "raw_dp0": {
+     "errors": 196,
+     "persistent": 97,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 9,
+     "harms_vs_selected": 149
+    },
+    "raw_net0": {
+     "errors": 118,
+     "persistent": 59,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 27,
+     "harms_vs_selected": 89
+    },
+    "raw_dp1": {
+     "errors": 198,
+     "persistent": 99,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 145
+    },
+    "raw_net1": {
+     "errors": 112,
+     "persistent": 56,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 21,
+     "harms_vs_selected": 77
+    },
+    "raw_dp2": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 12
+    },
+    "raw_net2": {
+     "errors": 29,
+     "persistent": 14,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 40,
+     "harms_vs_selected": 13
+    },
+    "centered_correction": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 22,
+     "harms_vs_selected": 16
+    },
+    "centered_cheaper": {
+     "errors": 205,
+     "persistent": 102,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 7,
+     "harms_vs_selected": 156
+    },
+    "centered_dp0": {
+     "errors": 196,
+     "persistent": 97,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 9,
+     "harms_vs_selected": 149
+    },
+    "centered_net0": {
+     "errors": 119,
+     "persistent": 58,
+     "changed": 3,
+     "missing": 0,
+     "saves_vs_selected": 26,
+     "harms_vs_selected": 89
+    },
+    "centered_dp1": {
+     "errors": 198,
+     "persistent": 99,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 3,
+     "harms_vs_selected": 145
+    },
+    "centered_net1": {
+     "errors": 114,
+     "persistent": 57,
+     "changed": 0,
+     "missing": 0,
+     "saves_vs_selected": 21,
+     "harms_vs_selected": 79
+    },
+    "centered_dp2": {
+     "errors": 50,
+     "persistent": 24,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 18,
+     "harms_vs_selected": 12
+    },
+    "centered_net2": {
+     "errors": 31,
+     "persistent": 15,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 41,
+     "harms_vs_selected": 16
+    },
+    "classical": {
+     "errors": 56,
+     "persistent": 27,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 0,
+     "harms_vs_selected": 0
+    },
+    "net_on_classical": {
+     "errors": 35,
+     "persistent": 17,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 37,
+     "harms_vs_selected": 16
+    },
+    "matched": {
+     "errors": 91,
+     "persistent": 45,
+     "changed": 1,
+     "missing": 0,
+     "saves_vs_selected": 1,
+     "harms_vs_selected": 36
+    },
+    "model": {
+     "errors": 54,
+     "persistent": 26,
+     "changed": 2,
+     "missing": 0,
+     "saves_vs_selected": 32,
+     "harms_vs_selected": 30
+    },
+    "classical_choice": {
+     "both": 736,
+     "single": 64,
+     "dropped_fault": 64,
+     "kept_only_fault": 0
+    },
+    "model_choice": {
+     "both": 578,
+     "single": 222,
+     "dropped_fault": 220,
+     "kept_only_fault": 2
+    },
+    "raw_sets": {
+     "single": 397,
+     "empty": 26,
+     "false_single": 4
+    },
+    "centered_sets": {
+     "single": 429,
+     "empty": 20,
+     "false_single": 10
+    },
+    "reported_oracle_errors": 9,
+    "full_oracle_errors": 9
+   }
+  },
+  "comparisons": [
+   {
+    "scene": "shift",
+    "candidate": "centered_correction",
+    "reference": "raw_correction",
+    "diff_pp": -0.9722222222222222,
+    "ci95_pp": [
+     -2.638888888888889,
+     0.6944444444444444
+    ],
+    "p": 0.34375,
+    "saved": 13,
+    "lost": 6,
+    "carrier_wins": 7,
+    "carrier_losses": 3,
+    "persistent_diff": -3
+   },
+   {
+    "scene": "both",
+    "candidate": "model",
+    "reference": "classical",
+    "diff_pp": -10.0,
+    "ci95_pp": [
+     -14.166666666666666,
+     -5.833333333333333
+    ],
+    "p": 3.320223284329247e-06,
+    "saved": 99,
+    "lost": 27,
+    "carrier_wins": 52,
+    "carrier_losses": 14,
+    "persistent_diff": -35
+   },
+   {
+    "scene": "both",
+    "candidate": "model",
+    "reference": "matched",
+    "diff_pp": -8.194444444444445,
+    "ci95_pp": [
+     -12.222222222222221,
+     -4.305555555555555
+    ],
+    "p": 5.2094472007935266e-05,
+    "saved": 84,
+    "lost": 25,
+    "carrier_wins": 43,
+    "carrier_losses": 13,
+    "persistent_diff": -30
+   }
+  ]
+ }
+}

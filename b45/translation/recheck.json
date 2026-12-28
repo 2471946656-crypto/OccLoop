@@ -1,0 +1,56 @@
+{
+ "W": {
+  "verified_stereo_frames": 13600,
+  "measurement_discrepancies": 0,
+  "checked_choices": 9600,
+  "translation_changes": {
+   "model": [
+    2,
+    3
+   ],
+   "matched": [
+    3,
+    2
+   ],
+   "classical": [
+    1,
+    4
+   ],
+   "raw_correction": [
+    9,
+    183
+   ],
+   "centered_correction": [
+    3,
+    10
+   ]
+  }
+ },
+ "T": {
+  "verified_stereo_frames": 13600,
+  "measurement_discrepancies": 0,
+  "checked_choices": 9600,
+  "translation_changes": {
+   "model": [
+    2,
+    5
+   ],
+   "matched": [
+    4,
+    4
+   ],
+   "classical": [
+    10,
+    8
+   ],
+   "raw_correction": [
+    21,
+    143
+   ],
+   "centered_correction": [
+    2,
+    21
+   ]
+  }
+ }
+}
