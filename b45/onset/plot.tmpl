@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OccLoop · 从成对比较到一次选时</title>
+<style>
+:root{--ink:#132e3e;--muted:#546977;--green:#08645e;--red:#aa402d;--sand:#955913;--paper:#f3f4ef;--line:#cfdbd8}
+*{box-sizing:border-box}
+body{font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);margin:0}
+main{width:min(1120px,94vw);margin:28px auto 46px}
+header{max-width:880px}
+.eyebrow{letter-spacing:.16em;color:var(--green);font-size:.84rem;font-weight:700}
+h1{font-size:clamp(1.55rem,3.6vw,2.55rem);margin:.2em 0;line-height:1.24}
+h2{font-size:1.1rem;margin:0 0 .55em}
+p{margin:.4em 0 .8em}
+a{color:var(--green)}
+.card{padding:clamp(13px,2.3vw,24px);border:1px solid var(--line);border-radius:14px;background:#fff}
+.inputs,.metrics,.grid,.keys,.legend,.spread{display:grid;gap:14px}
+.inputs,.keys,.legend{grid-template-columns:1fr 1fr}
+.grid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start;margin:15px 0}
+.inputs{margin-top:18px}
+.inputs label{font-weight:600;color:var(--muted);font-size:.92rem}
+select,button{font:inherit;border:1px solid #a3b8b4;color:var(--ink);background:white;border-radius:7px;padding:8px 10px;cursor:pointer}
+select{display:block;width:100%;margin-top:5px}
+button:hover,select:hover{border-color:var(--green);background:#f5faf8}
+button:disabled{color:var(--muted);opacity:.6;cursor:default}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #097c92}
+.metrics{margin-top:16px;grid-template-columns:repeat(3,1fr)}
+.metrics div{padding:12px 16px;background:#e2eeeb;border-radius:9px}
+.metrics b{display:block;font-size:clamp(1.45rem,3vw,2rem);line-height:1.3;font-variant-numeric:tabular-nums}
+small,.caption,footer{font-size:.88rem;color:var(--muted)}
+.metrics div:nth-child(3){background:#f2e8d7}
+.spread{gap:12px}
+canvas{width:100%;aspect-ratio:1/1;display:block;cursor:crosshair;touch-action:pan-y}
+.legend{gap:4px 9px;font-size:.9rem}
+.legend span{padding:6px 10px;border-radius:6px}
+.good{background:#e1f3ed;color:#075d50}
+.bad{background:#fae7e2;color:#8f3027}
+.some{background:#f8f0df;color:#7c4b0c}
+.hint{border-left:3px solid var(--green);padding:7px 11px;background:#f3f8f6;font-size:.95rem}
+#pair{font-variant-numeric:tabular-nums}
+#pair>div,.row{display:flex;justify-content:space-between;gap:6px;padding:6px 0;border-bottom:1px solid #e1e8e6}
+#pair b,.row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.keys{gap:8px}
+.keys button{font-size:.88rem}
+#example{grid-column:1/-1;color:white;background:var(--green)}
+#example:disabled{background:var(--muted)}
+@media(max-width:790px){.grid{grid-template-columns:1fr}.inputs{grid-template-columns:1fr;gap:8px}main{margin-top:16px}.metrics{gap:6px}.metrics div{padding:9px 7px}.metrics b{font-size:1.33rem}.metrics small{font-size:.76rem}.legend{font-size:.82rem}.legend span{padding:5px 4px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="eyebrow">OCCLOOP　/　B45.15i　/　双目仿真</div>
+<h1>排对了早晚，为何仍会选错补拍时刻？</h1>
+<p>一个点是一组工件在两种工况下的入口评分。横轴是应该早拍的工况，纵轴是应该晚拍的工况。实际决策一次只能看到其中一个分数，必须单独和固定阈值比较。</p>
+</header>
+<div class="inputs">
+<label>样本与工况<select id="cohort">
+<option value="FD">FD　入口位置匹配</option>
+<option value="T">T　位置匹配，成像退化</option>
+<option value="ED">ED　保留入口位置提示</option>
+<option value="EZ">EZ　入口图像相同</option>
+<option value="development">开发集　仅用于拟合</option></select></label>
+<label>使用的选时分数<select id="method">
+<option value="paired">成对训练的八权重模型</option>
+<option value="point">逐条训练的八权重模型</option>
+<option value="fisher">传统 Fisher 判别</option>
+<option value="aligned_fit">按历史方向校正的学习测量</option>
+<option value="abs_fit">学习测量绝对值</option>
+<option value="aligned_clip">按历史方向校正的截断测量</option>
+<option value="abs_clip">截断测量绝对值</option>
+<option value="position">历史位置外推</option></select></label>
+</div>
+<div class="metrics" aria-live="polite">
+<div><small>两种工况排序正确</small><b id="ordered"></b><small id="n1"></small></div>
+<div><small>两次单独选时都对</small><b id="both"></b><small id="n2"></small></div>
+<div><small>单次选时失误率</small><b id="errors"></b><small id="n3"></small></div>
+</div>
+<div class="grid">
+<section class="card">
+<h2>01　每组的两个分数</h2>
+<div class="caption" id="axis"></div>
+<canvas id="plot" width="1080" height="1080" tabindex="0" aria-label="两种工况的分数散点图。点击选择组，左右键逐组检查"></canvas>
+<div class="legend">
+<span class="good" id="leg0"></span><span class="some" id="leg2"></span>
+<span class="some" id="leg1"></span><span class="bad" id="leg3"></span>
+</div>
+<p class="caption">斜虚线上方表示早拍分数低于晚拍分数。横竖实线是同一个阈值。只有左上区的组两次选时都对。阈值从独立开发组确定，切换图表不会重新拟合。不同分数的尺度不同。</p>
+</section>
+<div class="spread">
+<section class="card">
+<h2>02　查看一个点</h2>
+<div class="caption" id="id"></div>
+<div id="pair"></div>
+<p class="hint" id="explain"></p>
+<div class="keys"><button id="prev">上一组</button><button id="next">下一组</button>
+<button id="example">查看排序正确但选错的组</button></div>
+</section>
+<section class="card">
+<h2>03　选时与最终错认</h2>
+<div id="risk"></div>
+<p class="caption" id="scope"></p>
+</section>
+</div>
+</div>
+<footer>每次实际恢复保留九对双目图和一位准确回复。两种身份等权。一次补拍没有命中分离时段，就有一对同图异身份输入，必须给出单一答案时其中一次必错。均匀曝光和方向颠倒只检验选时，未额外提供给解码器。<a href="https://github.com/2471946656-crypto/OccLoop/tree/main/b45/onset">数据与复算</a></footer>
+</main>
+<script type="application/json" id="repo">__DATA__</script>
+<script>
+'use strict';
+const get=k=>document.getElementById(k),set=(k,v)=>{get(k).textContent=v};
+const d=JSON.parse(get('repo').textContent),groups={ED:['E','D'],FD:['F','D'],EZ:['E','Z'],T:['FT','DT'],development:['train0','train1']};
+const data=Object.fromEntries(Object.entries(d.values).map(([k,v])=>{
+ const b=Uint8Array.from(atob(v),ch=>ch.charCodeAt(0)),a=new DataView(b.buffer);
+ return [k,Array.from({length:b.length/8},(_,i)=>a.getFloat64(8*i,true))];
+}));
+const pct=(v,n)=>(100*v/n).toFixed(2)+'%', fmt=x=>x.toFixed(4);
+const canvas=get('plot'),ctx=canvas.getContext('2d'),colors=['#087568','#b6731c','#b6731c','#b33829'];
+const add=(place,k,v)=>{
+ const div=document.createElement('div'),label=document.createElement('span'),num=document.createElement('b');
+ label.textContent=k;num.textContent=v;div.className='row';div.append(label,num);get(place).append(div);
+};
+let points=[],selected=0,cut=0,domain=0,lo=0,hi=0;
+const origin=139,right=1035,bottom=929,topY=33,span=right-origin;
+const X=x=>origin+span*(x-lo)/domain,Y=y=>bottom-span*(y-lo)/domain;
+function draw(){
+ const x=X(cut),y=Y(cut);
+ ctx.clearRect(0,0,1080,1080);
+ ctx.fillStyle='#faf7ee';ctx.fillRect(origin,topY,span,span);
+ ctx.fillStyle='#e0f3ed';ctx.fillRect(origin,topY,x-origin,y-topY);
+ ctx.fillStyle='#faeae6';ctx.fillRect(x,y,right-x,bottom-y);
+ function line(a,b,c,e,style,w=2){
+  ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,e);ctx.strokeStyle=style;ctx.lineWidth=w;ctx.stroke();
+ }
+ ctx.font='23px system-ui';ctx.fillStyle='#435a67';
+ for(let i=0;i<=4;i++){
+  const z=lo+domain*i/4,label=z.toFixed(2);
+  line(X(z),topY,X(z),bottom,'#c8dad7',1.5);line(origin,Y(z),right,Y(z),'#c8dad7',1.5);
+  ctx.textAlign='center';ctx.fillText(label,X(z),bottom+38);
+  ctx.textAlign='right';ctx.fillText(label,origin-10,Y(z)+8);
+ }
+ ctx.setLineDash([12,9]);line(origin,bottom,right,topY,'#405c6b',3);ctx.setLineDash([]);
+ line(x,topY,x,bottom,'#194252',3);line(origin,y,right,y,'#194252',3);
+ ctx.globalAlpha=.65;
+ for(const p of points){
+  ctx.beginPath();ctx.arc(X(p.e),Y(p.l),5.4,0,Math.PI*2);ctx.fillStyle=colors[p.code];ctx.fill();
+ }
+ ctx.globalAlpha=1;
+ const p=points[selected];ctx.beginPath();ctx.arc(X(p.e),Y(p.l),13,0,Math.PI*2);
+ ctx.strokeStyle='#0b2234';ctx.lineWidth=5;ctx.stroke();
+ ctx.font='bold 32px system-ui';ctx.textAlign='center';ctx.fillStyle='#132e3e';
+ ctx.fillText('应该早拍时的分数',(origin+right)/2,1044);
+ ctx.save();ctx.translate(25,(topY+bottom)/2);ctx.rotate(-Math.PI/2);ctx.fillText('应该晚拍时的分数',0,0);ctx.restore();
+}
+function choose(i){
+ selected=(i+points.length)%points.length;
+ const p=points[selected];
+ set('id','第 '+(selected+1)+' / '+points.length+' 组　·　编号 '+p.seed);
+ get('pair').replaceChildren();
+ add('pair','固定阈值',fmt(cut));
+ const text=v=>fmt(v)+(v<cut?'　选早拍':'　选晚拍');
+ add('pair','应早拍',text(p.e));add('pair','应晚拍',text(p.l));
+ set('explain',p.code===0?'阈值落在两分之间。给出任一工况，都能选中有差异的时刻。':
+  p.e<p.l?'早晚顺序正确，但两个分数在阈值同一侧。看到其中一个分数时，有一种工况会选错。':
+  p.e===p.l?'两个分数完全相同，只能作出相同选择。两种工况中有一次选错。':
+  p.code===3?'两分顺序颠倒，且落在阈值两侧，两次都选错。':'分数高低与期望顺序相反，当前阈值下只能选对一次。');
+ draw();
+}
+function reload(){
+ const m=get('method').value,c=get('cohort').value,j=d.names.indexOf(m),[e,l]=groups[c];
+ cut=d.cuts[m];
+ points=(c==='development'?d.train:d.test).map((seed,i)=>{
+  const a=data[e][i*d.names.length+j],b=data[l][i*d.names.length+j];
+  return {seed,e:a,l:b,code:2*Number(a>=cut)+Number(b<cut)};
+ });
+ const n=points.length,ordered=points.filter(p=>p.e<p.l).length,counts=[0,1,2,3].map(k=>points.filter(p=>p.code===k).length);
+ const missed=counts[1]+counts[2]+2*counts[3];
+ set('ordered',pct(ordered,n));set('n1',ordered+' / '+n+' 组');
+ set('both',pct(counts[0],n));set('n2',counts[0]+' / '+n+' 组');
+ set('errors',pct(missed,2*n));set('n3',missed+' / '+(2*n)+' 次');
+ set('axis','阈值 '+fmt(cut)+'　·　分数低于阈值选早拍，其余选晚拍');
+ ['两次都对','只对早拍','只对晚拍','两次都错'].forEach((v,i)=>set('leg'+i,v+'　'+counts[i]+' 组'));
+ const values=[cut,...points.flatMap(p=>[p.e,p.l])],a=Math.min(...values),b=Math.max(...values);
+ lo=a-.05*(b-a);hi=b+.05*(b-a);domain=hi-lo;
+ get('risk').replaceChildren();
+ if(c==='development'){
+  set('scope','开发组只采集入口及之前的画面。没有拍摄出口，也没有身份恢复结果。');
+ }else{
+  const [attempts,miss,flat,reverse,hidden,other]=d.timing[c][m];
+  if(attempts!==2*n||miss!==missed||hidden!==missed)throw Error('Score mismatch');
+  add('risk','均匀曝光选时失误',pct(flat,2*n));
+  add('risk','方向符号颠倒时失误',pct(reverse,2*n));
+  add('risk','未拍中造成的错认',hidden+' 次');
+  add('risk','拍中后仍有的错认',other+' 次');
+  add('risk','增强动态规划错认率',pct(hidden+other,4*n));
+  set('scope','同一批 '+n+' 组、每组四次身份判定。解码使用带一次转向约束的残差动态规划。左上区只保证选时正确，不能保证解码一定正确。');
+ }
+ const idx=points.findIndex(p=>p.e<p.l&&p.code!==0);
+ get('example').disabled=idx<0;choose(idx>=0?idx:0);
+}
+get('cohort').onchange=get('method').onchange=reload;
+get('prev').onclick=()=>choose(selected-1);get('next').onclick=()=>choose(selected+1);
+get('example').onclick=()=>{
+ for(let step=1;step<=points.length;step++){
+  const i=(selected+step)%points.length,p=points[i];if(p.e<p.l&&p.code!==0){choose(i);break}
+ }
+};
+canvas.onclick=ev=>{
+ const box=canvas.getBoundingClientRect(),x=1080*(ev.clientX-box.left)/box.width,y=1080*(ev.clientY-box.top)/box.height;
+ const dist=points.map(p=>(x-X(p.e))**2+(y-Y(p.l))**2);choose(dist.indexOf(Math.min(...dist)));
+};
+canvas.onkeydown=ev=>{
+ if(ev.key==='ArrowRight'||ev.key==='ArrowLeft'){ev.preventDefault();choose(selected+(ev.key==='ArrowRight'?1:-1))}
+};
+reload();
+</script>
+</body>
+</html>
