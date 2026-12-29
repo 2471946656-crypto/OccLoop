@@ -1,0 +1,18 @@
+{
+  "exact_twins": 864,
+  "strictly_larger_stereo_margin": 768,
+  "projections": 1024,
+  "largest_projection_error": 1.587618925213974e-14,
+  "cases": 640,
+  "largest_error": {
+    "current": 2.842170943040401e-14,
+    "entry_fit": 3.126388037344441e-13,
+    "last": 5.044853423896711e-13,
+    "plug": 4.263256414560601e-14,
+    "memory": 6.181721801112872e-13,
+    "reversed": 7.389644451905042e-13,
+    "commit": 6.110667527536862e-13,
+    "profile": 6.181721801112872e-13,
+    "paired": 6.181721801112872e-13
+  }
+}
