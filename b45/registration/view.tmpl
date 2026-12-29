@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OccLoop · 相机偏转与补拍时刻</title>
+<style>
+:root{--paper:#f5f4ee;--ink:#102f32;--muted:#536564;--line:#cdd6d1;--teal:#146257;--orange:#9b411e;--white:#fffefa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:0 auto;padding:24px 28px 30px}
+header{display:flex;justify-content:space-between;align-items:baseline;letter-spacing:.09em;font-size:12px;font-weight:650;border-bottom:1px solid var(--line);padding:0 0 12px;color:var(--teal)}
+h1{text-wrap:balance;font-size:clamp(25px,4vw,39px);font-weight:740;letter-spacing:-.026em;line-height:1.3;margin:22px 0 6px}
+p,h2,figure{margin:0}
+p,figcaption,.note{color:var(--muted)}
+h2{font-size:19px;margin-bottom:5px}
+.controls{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 22px}
+label{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:14px}
+select,button{font:inherit;color:var(--ink);cursor:pointer}
+select{border-radius:5px;padding:7px 26px 7px 10px;background:var(--white);border:1px solid #afbebb}
+select:focus-visible,button:focus-visible{outline:3px solid #b8612e;outline-offset:3px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--white)}
+.grid{display:grid;grid-template-columns:1.28fr 1fr;gap:16px;align-items:stretch}
+.matrix{display:grid;gap:8px;grid-template-columns:1fr 1fr;margin-top:12px}
+.mode{border:1px solid var(--line);position:relative;padding:11px 13px 12px;text-align:left;border-radius:7px;background:#fafbf7;min-width:0}
+.mode[aria-pressed=true]{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);background:#e8f4ee}
+.mode:hover{border-color:var(--teal)}
+.mode strong,.mode span,.mode small{display:block}
+.mode strong{font-size:14px}
+.mode span{font-size:30px;line-height:1.38;font-weight:680}
+.mode small,.note,figcaption{font-size:13px}
+.mode small{color:#415c5b}
+.mode .neg{color:var(--orange)}
+.mode .pos{color:var(--teal)}
+.rule{border:0;border-top:1px solid var(--line);margin:16px 0}
+#overview{font-size:15px;margin:5px 0 10px}
+.bar{height:11px;display:flex;overflow:hidden;border-radius:3px;background:#e6e9e3;margin:10px 0 12px}
+#latebar{background:#bc5e31}
+#restbar{background:#386e76}
+dt:before{content:'';display:inline-block;width:9px;height:9px;background:#bc5e31;margin-right:8px}
+dt:nth-of-type(2):before{background:#386e76}
+dl{display:grid;grid-template-columns:1fr auto;gap:4px;font-size:14px;margin:0}
+dd{margin:0;font-weight:700}
+#meaning{min-height:48px;margin-top:10px;font-size:14px}
+.example{margin-top:16px}
+.line{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.example .controls{margin:12px 0 15px;gap:10px 18px}
+.example select{padding-top:3px;padding-bottom:3px}
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+figure{min-width:0}
+canvas{width:100%;aspect-ratio:4/3;max-height:228px;display:block;background:#0d151a;border-radius:5px;image-rendering:pixelated;object-fit:contain}
+figcaption{margin:5px 0 2px}
+#selection{font-size:15px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+#exampleInfo{font-size:14px;margin-top:4px}
+footer{margin-top:15px}
+@media(max-width:830px){.grid{grid-template-columns:1fr}main{padding:16px}.controls{gap:10px}label{font-size:13px}.panel{padding:15px}}
+@media(max-width:500px){.mode{padding:10px 8px}.mode strong{font-size:13px}.mode span{font-size:24px}.frames{grid-template-columns:1fr 1fr}.frames figure:last-child{grid-column:1/-1}header{font-size:11px}.controls label{flex:1 1 100%;justify-content:space-between;min-width:0;white-space:nowrap}.example .controls label{flex-basis:155px}.example .controls{gap:8px 12px}select{max-width:73%;padding-right:10px}.example select{padding-left:6px;padding-right:4px}.grid>section{min-width:0}main{padding:12px}.mode small{font-size:12px}.matrix{gap:6px}.panel{padding:13px}h2{font-size:17px}.note{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>OCCLOOP　/　B45.15K</span><span>V003　双相机仿真</span></header>
+<h1>相机偏转后，旧观测还能帮助选时吗？</h1>
+<p>先看四对历史图和一对入口图，决定把一次补拍移到 0.375 秒或 1.625 秒。每条轨迹总计九对图。</p>
+<div class="controls">
+<label>成像<select id="optic"><option value="FD">常规</option><option value="T">退化</option></select></label>
+<label>选时策略<select id="head"><option value="mix">四状态混合</option><option value="fisher16">原 Fisher 16</option><option value="linear">单协方差判别</option><option value="instant">忽略历史偏差</option><option value="persistent">只考虑稳定状态</option><option value="fitted">拟合偏差校正</option><option value="median">中位数校正</option><option value="mean">均值校正</option><option value="point16">逐条逻辑回归</option><option value="center16">中点约束 16</option></select></label>
+<label>身份判定<select id="rule"><option value="one_guard_dp">强化动态规划</option><option value="one_pair">学习解码</option><option value="one_blind">忽略答复的学习解码</option></select></label>
+</div>
+<div class="grid">
+<section class="panel">
+<h2>四种工况的身份错认率</h2>
+<p class="note">历史 → 入口及之后。每格为相同 720 组的 2,880 次判定。点选任一格查看细节。</p>
+<div class="matrix" aria-label="工况选择">
+<button type="button" class="mode" id="C"><strong>C　对准 → 对准</strong><span id="vC"></span><small id="dC"></small></button>
+<button type="button" class="mode" id="J"><strong>J　对准 → 偏转</strong><span id="vJ"></span><small id="dJ"></small></button>
+<button type="button" class="mode" id="R"><strong>R　偏转 → 对准</strong><span id="vR"></span><small id="dR"></small></button>
+<button type="button" class="mode" id="S"><strong>S　偏转 → 偏转</strong><span id="vS"></span><small id="dS"></small></button>
+</div>
+<p class="note" style="margin-top:10px">格内差值均与同一身份判定方法下的原 Fisher 16 比较。图中展示计数，显著性按登记的 88 项检验判断。</p>
+</section>
+<section class="panel" aria-live="polite">
+<h2 id="title"></h2>
+<p class="note" id="explain"></p>
+<div id="overview"></div>
+<div class="bar" aria-hidden="true"><span id="latebar"></span><span id="restbar"></span></div>
+<dl><dt>错过窗口，两个身份观测相同</dt><dd id="miss"></dd><dt>拍到差异后仍然判错</dt><dd id="other"></dd></dl>
+<p id="meaning"></p>
+<hr class="rule">
+<p class="note" id="aggregate"></p>
+</section>
+</div>
+<section class="panel example">
+<div class="line"><h2>同一工件组的相机原图</h2><span class="note" id="id"></span></div>
+<p class="note">按编号表取第一个放行组。同一时刻分别渲染对准与偏转图，策略按工况只读其中一个版本。局部模式覆盖两图全部非零像素，差值增强仅用于显示。</p>
+<div class="controls">
+<label>窗口<select id="law"><option value="F">F · 早拍</option><option value="D">D · 晚拍</option></select></label>
+<label>相机<select id="cam"><option value="0">0 号</option><option value="1">1 号</option></select></label>
+<label>显示<select id="zoom"><option value="roi">工件局部</option><option value="full">整幅原图</option></select></label>
+<label>差值增强<select id="gain"><option value="64">× 64</option><option value="12">× 12</option><option value="1">× 1</option></select></label>
+<label>时刻<select id="time"><option value="4">入口 0 秒</option><option value="3">历史 −0.25 秒</option><option value="2">历史 −0.50 秒</option><option value="1">历史 −0.75 秒</option><option value="0">历史 −1 秒</option></select></label>
+</div>
+<div class="frames">
+<figure><canvas id="img0" width="160" height="120" role="img" aria-label="相机对准时的灰度观测"></canvas><figcaption id="cap0"></figcaption></figure>
+<figure><canvas id="img1" width="160" height="120" role="img" aria-label="相机偏转时的灰度观测"></canvas><figcaption id="cap1"></figcaption></figure>
+<figure><canvas id="diff" width="160" height="120" role="img" aria-label="两次模拟观测对应像素的灰度绝对差"></canvas><figcaption id="cap2"></figcaption></figure>
+</div>
+<div id="selection"></div>
+<p id="exampleInfo"></p>
+</section>
+<footer class="note">图像为 160 × 120 的模拟积分灰度图。示例中的工况和正确时刻只用于说明。分组名单事前固定，强制错认率与物理候选误排率分别计算。全程离线，无上传或阈值调节。</footer>
+</main>
+<script id="repo" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k);
+const db=JSON.parse(el('repo').textContent);
+const states=['C','J','R','S'];
+const title={C:'一直对准',S:'持续偏转',J:'刚发生偏转',R:'刚恢复对准'};
+const notes={C:'历史和入口均使用标称相机位置。校正过度可能引入额外误差。',S:'从第一对图开始就有同一偏转。历史有机会测出偏差。',J:'前四对图全部对准，入口才偏转。上一时刻没有这个新偏差。',R:'前四对图都存在偏转，到入口时已恢复。沿用旧的校正量可能误导调度。'};
+let current='S';
+const pct=(x,n=1)=>(100*x/n).toFixed(2)+'%';
+function count(h,s){
+ return db.counts[[el('optic').value,h,el('rule').value,s].join('/')];
+}
+function decompress(raw){
+ const a=atob(raw),z=new Uint8Array(19200);
+ for(let i=0;i<a.length;i+=3)z[160*a.charCodeAt(i+1)+a.charCodeAt(i)]=a.charCodeAt(i+2);
+ return z;
+}
+function region(a,b){
+ if(el('zoom').value==='full')return [0,0,160,120];
+ let l=159,r=0,t=119,u=0;
+ a.forEach((v,i)=>{
+  if(v+b[i]===0)return;
+  const x=i%160,y=Math.floor(i/160);
+  l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);u=Math.max(u,y);
+ });
+ const z=Math.max(9,Math.ceil((r-l+9)/4),Math.ceil((u-t+9)/3));
+ const w=4*z,h=3*z;
+ if(w>=160)return [0,0,160,120];
+ return [Math.max(0,Math.min(160-w,Math.floor((l+r+1-w)/2))),Math.max(0,Math.min(120-h,Math.floor((t+u+1-h)/2))),w,h];
+}
+function put(key,raw,box){
+ const [x0,y0,w,h]=box;
+ const canvas=el(key);canvas.width=w;canvas.height=h;
+ const ctx=canvas.getContext('2d'),pix=ctx.createImageData(w,h);
+ for(let i=0;i<w*h;++i){
+  const x=raw[160*(y0+Math.floor(i/w))+x0+i%w];
+  pix.data[4*i]=x;pix.data[4*i+1]=x;pix.data[4*i+2]=x;pix.data[4*i+3]=255;
+ }
+ ctx.putImageData(pix,0,0);
+}
+function draw(){
+ const code=el('law').value+(el('optic').value==='T'?'T':'');
+ const now=Number(el('time').value);
+ const use=(now===4?'JS':'SR').includes(current);
+ const key=s=>[code,s,now,el('cam').value].join('/');
+ const a=decompress(db.images[key(0)]),b=decompress(db.images[key(1)]);
+ const gain=Number(el('gain').value),box=region(a,b);
+ const diff=a.map((v,i)=>Math.min(255,gain*Math.abs(v-b[i])));
+ put('img0',a,box);put('img1',b,box);put('diff',diff,box);
+ el('cap0').textContent='对准 · '+box[2]+' × '+box[3]+(use?'':' · 本次使用');
+ el('cap1').textContent='偏转 · '+box[2]+' × '+box[3]+(use?' · 本次使用':'');
+ el('cap2').textContent='绝对差 × '+gain+' · '+diff.filter(v=>v>0).length+' 个像素变化';
+ el('id').textContent='组号 '+db.seed+'　相对偏转 '+(db.beta*1000).toFixed(3)+' 毫弧度';
+ const row=db.examples[code+current],i=db.methods.indexOf(el('head').value),j=db.decoders.indexOf(el('rule').value);
+ const target=code.startsWith('F')?1:2,selected=row.clock[i],wrong=row.errors[i][j];
+ const times=['','0.375','1.625'];
+ el('selection').textContent=current+' · '+title[current]+'　选中 '+times[selected]+' 秒，信息窗口在 '+times[target]+' 秒。两条相反轨迹共错 '+wrong+' 次。';
+ el('exampleInfo').textContent='同一条历史上，四状态模型预测偏转状态发生变化的概率为 '+pct(row.posterior[2]+row.posterior[3])+'，预测需要晚拍的概率为 '+pct(row.late)+'。这两个数只描述四状态模型。';
+}
+function update(){
+ const selected=el('head').value;
+ let n=0,e=0;
+ for(let s of states){
+  const [total,err]=count(selected,s),delta=count('fisher16',s)[1]-err;
+  n+=total;e+=err;
+  el(s).setAttribute('aria-pressed',String(s===current));
+  el('v'+s).textContent=pct(err,total);
+  el('d'+s).textContent=delta===0?'与 Fisher 计数相同':(delta>0?'少错 ':'多错 ')+Math.abs(delta)+' 次';
+  el('d'+s).className=delta>0?'pos':delta<0?'neg':'';
+ }
+ const [total,err,miss,rest]=count(selected,current);
+ el('title').textContent=current+' · '+title[current];
+ el('explain').textContent=notes[current];
+ el('overview').textContent=total.toLocaleString('en-US')+' 次身份判定中的 '+err+' 次错误';
+ el('latebar').style.width=pct(miss,Math.max(1,err));
+ el('restbar').style.width=pct(rest,Math.max(1,err));
+ el('miss').textContent=miss+' 次';el('other').textContent=rest+' 次';
+ el('meaning').textContent='每组有两次选时机会。共 '+(total/2).toLocaleString('en-US')+' 次机会，错过 '+pct(miss,total/2)+'。错过一次，两条等权轨迹就有一次强制错认。';
+ el('aggregate').textContent='四种工况等权错认率为 '+pct(e,n)+'。各格重复使用同一批工件，独立单位仍为 720 组。';
+ draw();
+}
+for(let s of states)el(s).onclick=()=>{current=s;update()};
+for(let k of ['optic','head','rule'])el(k).onchange=update;
+for(let k of ['time','cam','law','gain','zoom'])el(k).onchange=draw;
+update();
+</script>
+</body>
+</html>
