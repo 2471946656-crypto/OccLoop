@@ -1,0 +1,20 @@
+{
+  "bound": "8107d4bca3e37ff12cba8d3a30e08db25c3c7c84c7136ef8cd3477450404f9f1",
+  "histories": 2880,
+  "policies": [
+    "fisher16",
+    "point16",
+    "paired16",
+    "center16"
+  ],
+  "warmup": 20,
+  "policy": "center16",
+  "commands_equal": 2880,
+  "feature_decisions_equal": 11520,
+  "feature_max_error": 4.440892098500626e-16,
+  "milliseconds": {
+    "p50": 7.60735,
+    "p95": 11.18231499999998,
+    "p99": 16.275574000000002
+  }
+}
