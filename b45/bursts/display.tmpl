@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>OccLoop · 一段遮挡会影响几次拍摄</title>
+<style>
+*{box-sizing:border-box}
+:root{--page:#f3f2ed;--fg:#14272f;--dim:#506269;--line:#d5dcd9;--card:#fff;--teal:#086d68;--tint:#e3f1ef;--gold:#a74b1a;--tanger:#f7e8de;--case:#122830}
+body{margin:0;background:var(--page);color:var(--fg);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:26px 24px 40px}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(25px,4.7vw,39px);line-height:1.24;letter-spacing:-.03em;margin:14px 0 10px}
+h2{font-size:20px;line-height:1.4}
+p{color:var(--dim)}
+.header,.row,.tags{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.header{border-bottom:1px solid #b6c4c4;padding-bottom:10px;font-weight:700;font-size:13px;letter-spacing:.08em}
+.header b{color:var(--teal);font-weight:800}
+.sub{font-size:14px;max-width:880px}
+.filters{margin:24px 0 15px;display:grid;grid-template-columns:1.45fr 1.2fr .75fr 1fr;gap:12px}
+label{font-size:13px;font-weight:600;display:block}
+select,button{font:inherit;color:inherit;font-size:14px;background:var(--card);border:1px solid #a9b8ba;border-radius:6px;min-height:39px;cursor:pointer;max-width:100%}
+select{width:100%;margin-top:4px;padding:6px 9px}
+button{padding:7px 14px}
+button:hover,select:hover{border-color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e19e31;outline-offset:3px}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:disabled{opacity:.55;cursor:default}
+input[type=range]{width:100%;margin:9px 0 3px;accent-color:var(--teal)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:16px;overflow:hidden}
+.kicker{display:block;font-size:13px;font-weight:700;color:var(--teal);margin:0 0 4px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.tile{border-left:2px solid #c9dad6;padding:0 0 0 15px}
+.tile span,.tile small{color:var(--dim);font-weight:500;font-size:13px;display:block}
+.tile b{font-size:clamp(22px,3.4vw,31px);line-height:1.4;display:block;white-space:nowrap}
+.tile:first-child{border-color:var(--teal)}.tile:first-child b{color:var(--teal)}
+.foot{padding-top:13px;border-top:1px solid var(--line);font-size:13px}
+.note{font-size:13px;margin-top:10px}
+.case{background:var(--case);color:#f4fbfb;border:none}
+.case p{color:#cae0e1}.case .kicker{color:#8ce0d4}
+.case button{background:#203b45;color:#ecf8f6;border-color:#55777d}
+.case button[aria-pressed=true]{background:#9fe0d4;color:#132d32}
+.case .tags{gap:6px}.case .tags button{font-size:13px;min-height:34px;padding:4px 12px}
+.pair{display:grid;grid-template-columns:1fr 1fr 1.22fr;gap:18px;margin:17px 0}
+.shot{display:grid;grid-template-columns:1fr;gap:8px;background:#0a1a20;padding:10px 14px;border-radius:9px}
+.shot canvas{background:#000;image-rendering:pixelated;width:100%;max-width:210px;height:auto;display:block;justify-self:center}
+.shot figcaption{font-size:13px;color:#d6e5ea;overflow-wrap:anywhere}
+.shot strong{font-weight:600;font-size:14px}
+.actual{display:flex;flex-direction:column;justify-content:center;gap:10px;min-width:0}
+.actual b{font-size:25px;line-height:1.2;color:#9fe0d4}.actual p{font-size:14px}
+.case input[type=range]{accent-color:#9fe0d4}
+.clock{display:grid;grid-template-columns:39px 1fr 39px;align-items:center;gap:14px}
+.clock button{padding:0;width:39px}
+#time{font-size:17px}.case .note{font-size:13px}
+.gap-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start;margin:20px 0 8px}
+.pill{display:inline-block;padding:3px 10px;border-radius:6px;font-weight:650;background:var(--tint);color:var(--teal);font-size:14px}
+.pill.warn{background:var(--tanger);color:var(--gold)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0}
+.fields label span{display:block;color:var(--teal);font-size:17px;margin-top:5px}
+#gap{font-weight:700;font-size:29px}
+#ruler{margin:6px 12px 13px;position:relative;height:85px}
+.axis{height:2px;position:absolute;left:0;right:0;top:43px;background:#a6b9ba}
+.block{position:absolute;top:30px;height:28px;background:#e0eeeb;border-left:1px solid #18746a;border-right:1px solid #18746a}
+.block.warn{background:#f7e3d5;border-color:#bb6224}
+.pin{box-sizing:border-box;width:12px;height:12px;position:absolute;top:38px;transform:translateX(-50%);background:var(--teal);border:2px solid #fff;border-radius:50%}
+.pin.gone{background:#f3f2ed;border:2px solid #a45020}
+.rlabel{position:absolute;top:60px;transform:translateX(-50%);font:13px/1.2 "Segoe UI",sans-serif;color:var(--dim)}
+#grid{overflow-wrap:anywhere;font-size:14px}
+footer{font-size:13px;color:var(--dim);padding:4px 6px}
+@media(max-width:735px){
+main{padding:18px 14px}
+.header{font-size:12px;letter-spacing:0}
+.filters,.tiles,.pair{grid-template-columns:1fr 1fr;gap:10px}
+.filters label,.pair figure{min-width:0}
+.tiles{row-gap:16px}.card{padding:17px 14px;border-radius:12px}
+.tile{padding-left:10px}.tile b{font-size:24px}.tile small,.tile span{font-size:12px}
+.actual{grid-column:1/-1}.pair{gap:9px}.shot{padding:8px;min-width:0}.shot strong,.shot figcaption{font-size:12px}
+.gap-grid{grid-template-columns:1fr;gap:12px}.fields{gap:12px}
+select{padding:6px 3px;font-size:13px}
+h1{margin-top:15px}h2{font-size:18px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="header"><b>OccLoop　/　B45.16</b><span>双相机仿真 · 9 对图 · 1 次状态查询</span></div>
+<h1>遇到整段遮挡，哪一刻值得拍？</h1>
+<p class="sub">两件一样的工件，出口可能保持原序，也可能彼此交换。先用同一组数据更换拍摄时刻，再看强制选择身份和只接受唯一解释各自要承担多少风险。</p>
+<div class="filters">
+<label>运动与故障<select id="law">
+<option value="E">E · 针对均匀拍摄的反例</option><option value="K">K · 针对集中拍摄的反例</option><option value="S">S · 平滑变速</option><option value="R">R · 快速转向</option><option value="L">L · 超时 300 毫秒</option>
+</select></label>
+<label>时间表<select id="plan">
+<option value="even6">六次 · 均匀</option><option value="spread6">六次 · 防整段故障</option><option value="tight6">六次 · 两轮短连拍</option><option value="center3">三次 · 四次历史</option><option value="spread7">七次 · 无历史</option>
+</select></label>
+<label>成像<select id="optic"><option value="normal">常规</option><option value="degraded">退化</option></select></label>
+<label>曝光<select id="sensor"><option value="W">双目反向</option><option value="U">同步均匀</option></select></label>
+</div>
+<section class="card" aria-live="polite">
+<div class="row"><div><span class="kicker">01　固定放行的 864 组</span><h2>哪些身份有唯一的运动解释？</h2></div><button id="compare">改为防整段故障</button></div>
+<div class="tiles">
+<div class="tile"><span>正确且唯一</span><b id="unique"></b><small id="singleRate"></small></div>
+<div class="tile"><span>正确身份被排除</span><b id="lost"></b><small id="empty"></small></div>
+<div class="tile"><span>主方案强制错认</span><b id="forced"></b><small id="base"></small></div>
+<div class="tile"><span>同图但出口相反</span><b id="twins"></b><small>工件组 / 864</small></div>
+</div>
+<p class="foot" id="verdict"></p>
+<p class="note" id="detail"></p>
+</section>
+<section class="card case">
+<div class="row"><div><span class="kicker">02　首个放行组的相机原图</span><h2>两个可能世界里，看到的画面有何不同？</h2></div>
+<div class="tags"><button id="cam0" aria-pressed="true">相机 1</button><button id="cam1" aria-pressed="false">相机 2</button></div></div>
+<div class="pair">
+<figure class="shot"><strong id="label0"></strong><canvas id="raw0" width="40" height="40" aria-label="第一条运动对应的原始灰度裁剪"></canvas><figcaption id="caption0"></figcaption></figure>
+<figure class="shot"><strong id="label1"></strong><canvas id="raw1" width="40" height="40" aria-label="第二条运动对应的原始灰度裁剪"></canvas><figcaption id="caption1"></figcaption></figure>
+<div class="actual"><b id="time"></b><p id="sample"></p><p id="judgment"></p></div>
+</div>
+<div class="clock"><button id="prev" aria-label="上一帧">←</button><input type="range" min="0" max="8" step="1" value="4" id="step" aria-label="选择九对图中的一对"><button id="next" aria-label="下一帧">→</button></div>
+<p class="note" id="where"></p>
+</section>
+<section class="card">
+<div class="row"><div><span class="kicker">03　改变假设，检查时间表</span><h2>如果遮挡更久，拍摄时刻还够用吗？</h2></div><button id="reset">恢复参数</button></div>
+<div class="gap-grid">
+<div><div id="gap"></div><p id="bound"></p></div>
+<div class="fields">
+<label>故障持续时间<span id="burstVal"></span><input id="burst" type="range" min="0" max="400" value="100" step="5"></label>
+<label>轴角误差上限<span id="alphaVal"></span><input id="alpha" type="range" min="0" max="300" value="120" step="5"></label>
+</div>
+</div>
+<div class="row"><span id="status" class="pill"></span><p>实点为共同保留的观测，空心点由两种解释分别忽略</p></div>
+<div id="ruler" aria-label="最坏共同观测间隔示意"></div>
+<p id="grid"></p><p id="diagnosis" class="note"></p>
+<p class="foot" style="margin-top:12px">这一节固定角速度界 1.70 弧度每秒、最长曝光 22 毫秒。只调整这一节的条件推导，不重算前两节的图像与判定。统一保证依赖首尾可信和真实误差满足所设上限。</p>
+</section>
+<footer>固定总量，改变时间表会改变可用的历史长度与相机最快触发频率。前两节主程序始终按 100 毫秒判定，L 用更长的实际故障检验失效。K、E、L 是有意构造的情形。结果不能代表真实生产风险。</footer>
+</main>
+<script id="data" type="application/json">N_DATA_ONCE</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const db=JSON.parse(el('data').textContent);
+const val=id=>el(id).value;
+const put=(id,value)=>{el(id).textContent=String(value)};
+const pct=(n,d)=>(100*n/d).toFixed(2)+'%';
+const sec=t=>(t/200).toFixed(3);
+const group=()=>[val('law'),val('optic'),val('sensor')].join('_');
+const row=()=>db.choices[group()+'_'+val('plan')];
+const times=()=>db.plans[val('plan')];
+const identity=i=>['原序','交换'][i];
+let selectedCamera=0;
+function summary(){
+  const z=row(),d=z.forced;
+  put('unique',z.good+' / '+z.n);
+  put('singleRate',pct(z.good,z.n)+' · 双解 '+z.both+' 次');
+  put('lost',z.lost+' 次');
+  put('empty','空集 '+z.empty+' · 错误单解 '+z.bad);
+  put('forced',d.interval_dp+' 次');
+  put('base','强化动态规划 '+d.one_dp+' 次');
+  put('twins',z.twins+' 组');
+  const all=z.twins===z.n/2;
+  const msg=all?'每组的完整图像都支持两个相反出口。任何只读这些图像的确定性方法，每组都至少会错一次。':
+    z.good===z.n?'本条件下每次都只剩一个身份，逐个核对后均与仿真真值一致。':
+    '同一画面可能允许两种不同身份。强制回答会把这种不确定性隐藏起来。';
+  put('verdict',msg);
+  put('detail','相同时间表下，三组交错投票错 '+d.majority+' 次，只用几何的动态规划错 '+d.geometry_dp+' 次。'+
+      '本条件有 '+z.violations+' 次输入超出角度或故障界限。'+(val('law')==='L'?'这一项是故意延长遮挡的越界对照。':''));
+  put('compare',val('plan')==='spread6'?'切回六次均匀':'改为防整段故障');
+}
+function image(id,code){
+  const c=el(id).getContext('2d'),p=c.createImageData(40,40),rgb=p.data;
+  for(let i=3;i<rgb.length;i+=4)rgb[i]=255;
+  const s=atob(db.frames[code]);
+  for(let j=0;j<s.length;j+=3){
+    const k=s.charCodeAt(j)+40*s.charCodeAt(j+1);
+    rgb[4*k]=rgb[4*k+1]=rgb[4*k+2]=s.charCodeAt(j+2);
+  }
+  c.putImageData(p,0,0);
+}
+function sample(){
+  const z=row(),slot=Number(val('step')),tick=times()[slot],index=db.tick.indexOf(tick);
+  const codes=db.shots[group()][index];
+  for(let i=0;i<2;i++){
+    image('raw'+i,codes[2*i+selectedCamera]);
+    put('label'+i,'世界 '+(i+1)+(z.fault[i][slot]?' · 图像被替换':' · 原观测'));
+    const output=['无解','仅原序','仅交换','双解'][z.id[i]];
+    put('caption'+i,'真值为'+identity(z.true[i])+'。区间给出'+output+'，强制选择'+identity(z.decide[i])+'。');
+    el('cam'+i).setAttribute('aria-pressed',i===selectedCamera?'true':'false');
+  }
+  put('time','第 '+(slot+1)+' 对　'+sec(tick)+' 秒');
+  put('sample','这一时刻的两台相机合计有 '+z.diff[slot]+' 个像素不同，九对图合计 '+z.diff.reduce((a,b)=>a+b,0)+' 个。');
+  const first=z.true[0]===z.true[1]?'两条轨迹的出口相同。':'两条轨迹的出口相反。';
+  put('judgment',first+(z.diff.some(a=>a)?'找到不同像素后，还需要排除故障或运动带来的其他解释。':'从这九对图中找不到区分两条轨迹的像素。'));
+  put('where','组 '+db.seed+' · 相机 '+(selectedCamera+1)+' · 160 × 120 原图，40 × 40 裁剪，左上角 ('+db.origin[selectedCamera].join(', ')+')。替换标签与真值只用于复核。');
+  el('prev').disabled=slot===0;el('next').disabled=slot===8;
+}
+function span(t,d){
+  const mid=t.slice(1,-1),sets=[[]];
+  for(const start of mid)sets.push(mid.filter(x=>x>=start && x<start+d));
+  let gap=-1,removed=[],a=0,b=0;
+  for(const first of sets)for(const second of sets){
+    const lost=first.concat(second);
+    const keep=t.filter(s=>!lost.includes(s));
+    for(let j=1;j<keep.length;j++){
+      if(keep[j]-keep[j-1]>gap){
+        gap=keep[j]-keep[j-1];a=keep[j-1];b=keep[j];
+        removed=lost.filter(x=>x>a && x<b);
+      }
+    }
+  }
+  return {gap,removed,a,b};
+}
+function timeline(){
+  const burst=Number(val('burst')),alpha=Number(val('alpha'))/1000;
+  const d=1+Math.floor((burst+22)/5);
+  const t=times().filter(x=>x>=0),s=span(t,d);
+  const max=(Math.PI/2-2*alpha)/1.7,ok=s.gap/200<max;
+  put('burstVal',burst+' 毫秒');put('alphaVal',alpha.toFixed(3)+' 弧度');
+  put('gap',sec(s.gap)+' 秒');
+  put('bound','最坏公共间隔。需要严格小于 '+max.toFixed(3)+' 秒。');
+  put('status',ok?'满足统一保证条件':'存在无法保证的情形');
+  el('status').className='pill'+(ok?'':' warn');
+  let ruler='<div class="axis"></div><span class="block'+(ok?'':' warn')+'" style="left:'+s.a/4+'%;width:'+s.gap/4+'%"></span>';
+  for(const k of t)ruler+='<span class="pin'+(s.removed.includes(k)?' gone':'')+'" style="left:'+k/4+'%"></span>';
+  for(const k of [0,100,200,300,400])ruler+='<span class="rlabel" style="left:'+k/4+'%">'+(k/200).toFixed(1)+'</span>';
+  el('ruler').innerHTML=ruler;
+  put('grid','入口后在 '+t.slice(1,-1).map(sec).join('、')+' 秒补拍。');
+  put('diagnosis','假设两种解释各自可以忽略一段不可信画面。图中最坏间隔为 '+sec(s.a)+' 至 '+sec(s.b)+' 秒。'+
+      (ok?'每次转动都能由相邻共同观测锁定。':'有可能出现出口相反、轴角记录相同的两条运动。具体图像仍可能提供额外证据。'));
+}
+function draw(){summary();sample();timeline()}
+for(const name of ['law','plan','optic','sensor'])el(name).onchange=draw;
+for(const id of ['alpha','burst'])el(id).oninput=timeline;
+el('step').oninput=sample;
+el('prev').onclick=()=>{el('step').value=String(Math.max(0,Number(val('step'))-1));sample()};
+el('next').onclick=()=>{el('step').value=String(Math.min(8,Number(val('step'))+1));sample()};
+el('cam0').onclick=()=>{selectedCamera=0;sample()};
+el('cam1').onclick=()=>{selectedCamera=1;sample()};
+el('compare').onclick=()=>{el('plan').value=val('plan')==='spread6'?'even6':'spread6';draw()};
+el('reset').onclick=()=>{el('alpha').value='120';el('burst').value='100';timeline()};
+draw();
+</script>
+</body>
+</html>
