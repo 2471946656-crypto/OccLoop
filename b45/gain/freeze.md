@@ -1,0 +1,17 @@
+# B45.15d · Lock before development acquisition
+
+[Protocol](https://github.com/2471946656-crypto/OccLoop/blob/a1880fea02de971c77b64d9a6fe35f6242563576/b45/gain/plan.md). No development or test image rendered at this point. Engineering fixtures 9969401–9969405 and artificial outcomes are separate. Nine preflight tests passed. The [grid](design.npz) SHA-256 is `afe707a6fd561f663c10cdac1d825674b17f801993d8d6ff716ed278c31df571`. Its 960 fit and 3,200 test groups have distinct IDs, with gaps, in 1454800000–1456203119. No intersection with 34,020 records (32,260 distinct) from 76 seed fields in fourteen previous B45 designs.
+
+## Inputs and model
+
+The [bank builder](../../b4515d_bank.py) uses the unchanged [B45.15c DP implementation](../../b4515c_policy.py). All methods share one address at the earliest maximum absolute fitted angular rate, plus one reply. The address is determined before the reply. There is one row per mask, world and group. Rows do not share predictor state.
+
+The [pre-reply selector](../../b4515d_policy.py) uses 35 features. Nineteen static features are four absolute fitted speeds, four population standard deviations across the eight conventional meters, four absolute cosines between successive anonymous measured axes starting at entry, three adjacent fitted sign products, two admissible path counts relative to the passive exit, the B45.15c local separation flag and the disagreement of the no-read profile DP with the passive DP. The remaining 16 features indicate, for each possible reply, whether each of eight decoders would change the passive identity. In order these are `anchor`, `direct`, `guard_dp`, `root_anchor`, `peak`, `split`, `dp32` and `dp28`. No raw identity index, timing fault label, query response, law or record ID is a predictor.
+
+All fits share the responsiveness condition. The two possible `anchor` outputs must differ. Otherwise output the original identity and a probability of one for unchanged. The `static` ablation uses the first 19 columns, `branches` uses the last 16. The mechanical eligibility test remains in both. The `responsive` selector accepts every eligible case and `mixed` further requires non-unanimous fitted signs. The original 15 decoders remain available as controls.
+
+The two [logistic heads](../../b4515d_fit.py) use 36 coefficients each including the intercept in the full model. Center and scale over weighted eligible fit rows. Use unit scale if the population standard deviation is at most 1e−8. Use deterministic double precision Newton steps with backtracking. Weighted mean cross entropy plus ridge 0.01/2 on squared slopes. The second head reweights by the probability of changing the decision. The first head affects the forecast, not the sign of the gain when corrections and harms have equal cost. A tie keeps the passive identity.
+
+## Audit
+
+[Scoring](../../b4515d_score.py) uses groups for inference, not weighted counts as extra observations. The twelve named contrasts are in the order of the plan. Seed each stratified bootstrap with the pair (451544, zero-based contrast index). Forecast order is correction, harm, unchanged. Use the expected squared distance to the realized one-hot vector under the common bit error, without dividing by three. The calibration target is adopting the responsive policy everywhere eligible. Separately record expected corrections and harms on the learned subset. Do not optimize on the released or unfiltered test data. [Tests](../../test_b4515d.py).
