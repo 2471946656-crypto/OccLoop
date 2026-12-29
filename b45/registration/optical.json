@@ -1,0 +1,14 @@
+{
+  "bound": "a4245efa39af7b8a7b14f54158ef447d14c86c2e67f3ca0d462220c53695ae3f",
+  "counts": {
+    "development": 6400,
+    "edge_centers": 1126400,
+    "diff_gap": 2.968111867396317e-15,
+    "lag_gap": 0,
+    "meter_gap": 1.745270594710746e-13,
+    "b_gap": 2.55351295663786e-15,
+    "evaluation": 281600,
+    "prefixes": 12800,
+    "gray": 5529600000
+  }
+}

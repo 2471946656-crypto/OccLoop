@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15k · 相机偏转何时让旧记忆产生误导](b45/registration/README.md) · 800 个新组。相机持续偏转时，常规成像下比原 Fisher 少错 268 次。复位后多错 255 次，四种工况等权后总计多错 1 次。没有通过全面优效检验。[相机原图与错误分解](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/registration/view.html) · [88 项比较](b45/registration/contrasts.csv) · [单角差的局限](b45/registration/scalar.md) · [复算](b45/registration/reproduction.md)
+
 [B45.15j · 单条历史选时与配对偏移](b45/centering/README.md) · 720 个新评估组，同预算同名单。中点约束让成对模型的常规错认率从 12.54% 降到 8.37%，退化成像从 21.76% 降到 19.41%。同输入 Fisher 分别为 8.18% 和 19.02%。两种非对称曝光策略在选时上都超过 43 个另行拟合的均匀曝光对照。[单次调用](b45/centering/sampler.py) · [模拟输入](b45/centering/prefix.npz) · [证据](b45/centering/contrasts.csv) · [复算](b45/centering/reproduction.md)
 
 [B45.15i · 成对排序与单次选时](b45/onset/README.md) · 320 个独立开发组，720 个全新评估组。位置匹配后，成对模型 648 组排序全对，只有 239 组两次都选中。配共同强化动态规划错认 15.78%，传统 Fisher 为 9.84%。开发后登记的历史方向校正为 7.91%，退化成像下和 Fisher 仅差一次错认。[交互图](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/onset/plot.html) · [50 项比较](b45/onset/contrasts.csv) · [方法](b45/onset/method.md) · [复算](b45/onset/reproduction.md)
