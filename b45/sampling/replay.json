@@ -1,0 +1,16 @@
+{
+  "source": "bb2af8b0f3432000ced755d709574a2ee84117151fa89cb395ddd41adb1ea6cd",
+  "bound": "f855937ed42c0554921e373fbdbf2fe3ee5610b86ce39ee5a76c87c64dc15d0b",
+  "counts": {
+    "images": 84480,
+    "gray": 1622016000,
+    "center_gap": 1.3877787807814457e-16,
+    "reading_gap": 1.8973711490843925e-13,
+    "address": 11520,
+    "signs": 23040,
+    "potential": 345600,
+    "routes": 299520,
+    "packets": 11520,
+    "paths": 276480
+  }
+}
