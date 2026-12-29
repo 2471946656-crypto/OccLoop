@@ -1,0 +1,5 @@
+*.json text eol=lf
+*.npz binary
+*.csv text eol=lf
+*.html text eol=lf
+*.tmpl text eol=lf
