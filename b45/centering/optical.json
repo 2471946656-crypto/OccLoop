@@ -1,0 +1,15 @@
+{
+  "bound": "8107d4bca3e37ff12cba8d3a30e08db25c3c7c84c7136ef8cd3477450404f9f1",
+  "counts": {
+    "edge_center_gap": 8.2826097710246705e-16,
+    "edge_rate_gap": 4.748978987834107e-13,
+    "estimated_centers": 225280,
+    "development": 6400,
+    "flat_development": 1280,
+    "features_gap": 1.8673951274195133e-13,
+    "flat_features_gap": 1.702492313793158e-13,
+    "flat": 5760,
+    "images": 126720,
+    "gray": 2691072000
+  }
+}
