@@ -51,12 +51,12 @@ def evidence(obs):
 
 
 def fit(obs):
-    """E and D share four history frames. Count each once when learning angular weights."""
+    """Equal mass per development group. Both early phases can differ within one group."""
     g,r,alpha=evidence(obs)
     assert r.shape==(2*DEV,4,16)
-    np.testing.assert_array_equal(r[:DEV],r[DEV:])
     mean=r.mean(1)
-    matrix=mean[:DEV].T@mean[:DEV]/DEV
+    # The two observed phase offsets share one group and receive half weight each.
+    matrix=(mean[:DEV].T@mean[:DEV]+mean[DEV:].T@mean[DEV:])/(2*DEV)
     v=np.linalg.solve(matrix+np.eye(16)*.1*np.trace(matrix)/16,np.ones(16))
     w=v/v.sum()
     x=alpha[:,None]*np.column_stack([obs['diff'][:,4],mean@w])

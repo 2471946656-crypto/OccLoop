@@ -53,6 +53,20 @@ class Estimators(unittest.TestCase):
         x['diff'][:,4]=10.
         close(policy.evidence(x)[1].mean(1)@w,-.005,atol=1.e-12)
 
+    def test_different_development_phases(self):
+        obs=synthetic()
+        obs['diff'][320:,:4,0]+=.007
+        a=np.array(policy.fit(obs)['weights'])
+        for key,v in obs.items():
+            obs[key]=np.roll(v,320,axis=0)
+        b=np.array(policy.fit(obs)['weights'])
+        close(a,b,rtol=0,atol=1.e-10)
+        self.assertGreater(abs(a[0]-self.fit['weights'][0]),1.e-5)
+        early=bank.DEVELOPMENT/'dev'/'prefix_00.npz'
+        with np.load(early) as f:
+            g=f['gray']
+            self.assertTrue((g[0,:,:4]!=g[1,:,:4]).any((1,2,3,4)).all())
+
     def test_marginals_against_direct_inverse(self):
         for p in [16,17]:
             a=np.array([90.,-140.,.03])
