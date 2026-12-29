@@ -1,0 +1,13 @@
+# B45.15e · Acquisition and analysis lock
+
+[Preregistered design](https://github.com/2471946656-crypto/OccLoop/blob/6faa4a9e6385a96acdba7df34dc4b1ebd15878c5/b45/value/plan.md) · [New group IDs](design.npz) · [Acquisition](../../b4515e_bank.py) · [Development-only fit](../../b4515e_fit.py) · [Policy](../../b4515e_policy.py) · [Scoring](../../b4515e_score.py) · [Preflight](../../test_b4515e.py)
+
+No B45.15e fit or evaluation image has been generated at this commit. The ten engineering tests passed using independent camera fixtures 9979501–9979505 and artificial outcomes. The export uses Windows x64, Python 3.12.14 and NumPy 2.5.5, single CPU process with numerical libraries limited to one thread.
+
+The design SHA-256 is `6626e049ec48a6ff8290f43fb6541015f16a9f87ec56ccdf985df3e81e966012`. Its 3,200 distinct new IDs are in 1457000000–1457403119, with gaps. No intersection with 38,180 entries (36,420 unique) from 84 seed fields across fifteen earlier designs. There are 2,880 preselected released groups.
+
+Use the B45.15d [fit manifest](../gain/fit/bound.json) and [model](../gain/model.json) without reading its test images or scores during fitting. Use the exact earlier local features. Fixed relative to the passive identity, the four maps output `(0,0), (1,1), (0,1), (1,0)` at received values 0 and 1. The first maximum of predicted margin wins. A bit-dependent choice is made only on strict improvement over both fixed maps for `pair`. The `bit` control always uses the higher scoring bit mapping where permitted. A `limited` comparison chooses between the passive identity and the original responsive anchor mapping with the same score and same direction guard. All proposed maps select the passive identity on singletons.
+
+Store all 31 methods under common reply values before scoring. The B45.15d five selectors and B45.15c fifteen decoders remain unchanged. Physical fields in raw camera shards serve acquisition and subsequent audit. The prediction API receives only centers, angular measurements, path-screen flags, direction verdicts and the possible outputs of the fifteen frozen decoders. Factorial tables D0/D1/A0/A1 use the same acceptance mask across all four arms. They are not four independently tuned policies. The .05 collection error applies to the returned bit only.
+
+The four-map comparison to the no-read restriction tests a learned plug-in rule, not an empirical upper bound on what all image-only methods could attain. The decision model uses the same 35 input columns and 72 coefficients as B45.15d, but the eligible fit population changes to all physically two-exit rows with nonzero design weight. This limits comparisons between training objectives. No threshold adjustment after seeing evaluation data.
