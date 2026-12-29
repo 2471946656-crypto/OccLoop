@@ -1,0 +1,20 @@
+{
+  "fit": {
+    "bound": "b782f1728048d629fa981dff97dbd42d7a70f95a9c3632a716d0f855ec6ee65d",
+    "counts": {
+      "images": 46080,
+      "gray": 884736000,
+      "pairs": 5120
+    },
+    "differences": 0
+  },
+  "test": {
+    "bound": "4e09d4aa189c97579308bb55ce63efa05f10ec0ce53ca2ee96f82a7ffec40024",
+    "counts": {
+      "images": 161280,
+      "gray": 3096576000,
+      "pairs": 20480
+    },
+    "differences": 0
+  }
+}

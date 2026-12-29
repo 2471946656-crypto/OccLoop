@@ -1,0 +1,32 @@
+{
+  "fit": {
+    "bound": "b782f1728048d629fa981dff97dbd42d7a70f95a9c3632a716d0f855ec6ee65d",
+    "counts": {
+      "max_position": 1.6653345369377348e-16,
+      "max_rate": 1.6647794254254222e-13,
+      "address": 13440,
+      "signs": 26880,
+      "potential": 403200,
+      "routes": 349440,
+      "packets": 13440,
+      "screened": 322560,
+      "retained": 37675
+    },
+    "differences": 0
+  },
+  "test": {
+    "bound": "4e09d4aa189c97579308bb55ce63efa05f10ec0ce53ca2ee96f82a7ffec40024",
+    "counts": {
+      "max_position": 1.6653345369377348e-16,
+      "max_rate": 1.9806378759312793e-13,
+      "address": 50560,
+      "signs": 101120,
+      "potential": 1516800,
+      "routes": 1314560,
+      "packets": 50560,
+      "screened": 1213440,
+      "retained": 156594
+    },
+    "differences": 0
+  }
+}
