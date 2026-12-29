@@ -1,0 +1,243 @@
+{
+  "schedules": {
+    "even6_0": {
+      "jitter_us": 0,
+      "required2": 0,
+      "from_index": 0,
+      "to_index": 3,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2
+      ]
+    },
+    "even6_1500": {
+      "jitter_us": 1500,
+      "required2": 0,
+      "from_index": 0,
+      "to_index": 3,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2
+      ]
+    },
+    "even6_8000": {
+      "jitter_us": 8000,
+      "required2": 0,
+      "from_index": 0,
+      "to_index": 3,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2
+      ]
+    },
+    "even6_8999": {
+      "jitter_us": 8999,
+      "required2": 0,
+      "from_index": 0,
+      "to_index": 3,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2
+      ]
+    },
+    "even6_9000": {
+      "jitter_us": 9000,
+      "required2": 0,
+      "from_index": 0,
+      "to_index": 3,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2
+      ]
+    },
+    "even6_10000": {
+      "jitter_us": 10000,
+      "required2": 0,
+      "from_index": 0,
+      "to_index": 3,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2
+      ]
+    },
+    "spread6_0": {
+      "jitter_us": 0,
+      "required2": 206000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "spread6_1500": {
+      "jitter_us": 1500,
+      "required2": 200000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "spread6_8000": {
+      "jitter_us": 8000,
+      "required2": 174000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "spread6_8999": {
+      "jitter_us": 8999,
+      "required2": 170004,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "spread6_9000": {
+      "jitter_us": 9000,
+      "required2": 170000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "spread6_10000": {
+      "jitter_us": 10000,
+      "required2": 166000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "reserve6_0": {
+      "jitter_us": 0,
+      "required2": 236000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "reserve6_1500": {
+      "jitter_us": 1500,
+      "required2": 230000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "reserve6_8000": {
+      "jitter_us": 8000,
+      "required2": 204000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "reserve6_8999": {
+      "jitter_us": 8999,
+      "required2": 200004,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "reserve6_9000": {
+      "jitter_us": 9000,
+      "required2": 200000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    },
+    "reserve6_10000": {
+      "jitter_us": 10000,
+      "required2": 196000,
+      "from_index": 0,
+      "to_index": 4,
+      "remove_first": [
+        1
+      ],
+      "remove_second": [
+        2,
+        3
+      ]
+    }
+  },
+  "random": {
+    "cases": 2400,
+    "subsets": 44281,
+    "critical_lengths": 5988,
+    "odd_half_units": 314,
+    "finite_by_count": [
+      180,
+      1068,
+      1152
+    ]
+  }
+}
