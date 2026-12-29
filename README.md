@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.16 · 遮挡持续一段时间时，六次补拍怎样安排](b45/bursts/README.md)　在九对图预算下，两个构造反例的强化动态规划各从 864/1,728 错认降至 0。随机运动下未显著胜过均匀拍摄。同图投票也全部答对。20 个放行组的角度误差超界，未通过风险门槛。[离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/bursts/view.html) · [测量与结论](b45/bursts/coverage.csv) · [超界明细](b45/bursts/breaches.csv)
+
 [B45.15m · 彩色照明与假转动](b45/spectrum/README.md)　同样大小的镜头色差，方向决定补拍是否有效。常规成像下，径向条件错认从 993 降至 497 次，切向条件从 997 变为 1,013 次。每项 6,912 次。未证同图学习优势。[离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/spectrum/view.html) · [推断程序](b45/spectrum/inference.md) · [原始读数](b45/spectrum/bank)
 
 [B45.15l · 在同一幅图中判断运动方向](b45/mosaic/README.md) · 880 个新组，相同九对图预算、792 组放行名单和强化动态规划。交错曝光选时把常规错认率从 13.57% 降到 3.84%，退化从 20.85% 降到 14.66%。同图 Fisher 达到 3.66% 和 14.73%。未确认逻辑回归的额外收益。需要像素级时间控制。[单条推断](b45/mosaic/inference.md) · [下载交互图](https://github.com/zhegu-sky/OccLoop/raw/main/b45/mosaic/view.html) · [64 项比较](b45/mosaic/contrasts.csv) · [物理筛选](b45/mosaic/coverage.csv) · [复算](b45/mosaic/reproduction.md)
