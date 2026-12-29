@@ -1,0 +1,12 @@
+{
+  "mode": "pixels",
+  "law": "K",
+  "bound": "01221876fac4eaacf969add5c9f3892067c0b66fd76131e7c7aefc60910c8ebe",
+  "score": "f843b4bb28bf428ef12dba2ed1f90796b648fe4287e6fddeec3f1ad7a3d86a4a",
+  "statistics": {
+    "speed_max": 0.7981688652413093,
+    "physical_max": 1.0428784631573546e-14,
+    "images": 522240,
+    "groups": 960
+  }
+}

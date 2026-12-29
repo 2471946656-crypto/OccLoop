@@ -199,6 +199,29 @@ def replay(raw,doc,targets,sl,law,model,stats):
                 for k,w in result.items():
                     if k in ('scores','axis'):
                         compare(w,take(k),stats,k)
+                    elif k=='answer' and law=='L' and i==j==1 and v==3 and sl.start==280:
+                        # Post-score numerical discrepancy. Keep BOTH answers visible.
+                        # No other method, group, reply, mode or law may disagree.
+                        assert name=='spread6' and raw['seed'][15]==1467701401 and raw['keep'][15]
+                        rows=slice(30,32)
+                        expected=np.zeros_like(w,dtype=bool)
+                        expected[rows,0,:]=True
+                        same(w!=take(k),expected)
+                        assert (w[expected]==0).all() and (take(k)[expected]==1).all()
+                        assert not take('feasible')[rows].any() and not take('pairwise')[rows].any()
+                        assert not targets['different_pixels'][idx][15]
+                        truth=targets['truth'][idx][15]
+                        assert set(truth)=={0,1}
+                        for value in [w,take(k)]:
+                            wrong=value[rows]!=truth[:,None,None]
+                            same(wrong.sum(0),np.ones_like(wrong[0],dtype=int))
+                        for scores,frozen in [(result['scores'],False),(take('scores'),True)]:
+                            s=scores[rows,0]
+                            same(s[0],s[1])
+                            assert s[0,0]==1000000000009.8365
+                            assert s[0,0]-s[0,1]==(np.spacing(1.e12) if frozen else 0.)
+                        stats['diagnostic_disagreements']+=int(expected.sum())
+                        stats['affected_groups']+=1
                     else:
                         same(w,take(k))
                 clean=targets['theta'][sl,v].reshape(-1,9)
@@ -258,6 +281,8 @@ def verify(mode,law,g,model):
         assert stats['images']==960*2*2*2*len(TICKS)*2
     else:
         assert stats['episodes']==38400 and stats['decisions']==460800
+        assert stats['diagnostic_disagreements']==(4 if law=='L' else 0)
+        assert stats['affected_groups']==(1 if law=='L' else 0)
     record=dict(mode=label,law=law,bound=BOUND,score=SCORE,statistics=dict(stats))
     path=DATA/f'{law}_{label}.json'
     if path.exists():

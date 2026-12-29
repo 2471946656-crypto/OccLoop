@@ -1,0 +1,74 @@
+{
+  "score": "f843b4bb28bf428ef12dba2ed1f90796b648fe4287e6fddeec3f1ad7a3d86a4a",
+  "bound": "01221876fac4eaacf969add5c9f3892067c0b66fd76131e7c7aefc60910c8ebe",
+  "seed": 1467701401,
+  "group_index": 295,
+  "condition": "L_degraded_W_spread6",
+  "method": "geometry_dp",
+  "spacing": 0.0001220703125,
+  "frozen": [
+    1000000000009.8365,
+    1000000000009.8364
+  ],
+  "separate": {
+    "routes": 512,
+    "best": [
+      {
+        "violations": 1,
+        "residual": 9.836571711659234,
+        "drop_index": 5,
+        "flips": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "violations": 1,
+        "residual": 9.836523190331075,
+        "drop_index": 4,
+        "flips": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "runner_up": [
+      {
+        "violations": 1,
+        "residual": 12.024639162027237,
+        "drop_index": 4,
+        "flips": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "violations": 1,
+        "residual": 12.294420418034122,
+        "drop_index": 5,
+        "flips": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "lower": 1,
+    "delta": 4.852132815793524e-05
+  }
+}

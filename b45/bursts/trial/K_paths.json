@@ -1,0 +1,15 @@
+{
+  "mode": "paths",
+  "law": "K",
+  "bound": "01221876fac4eaacf969add5c9f3892067c0b66fd76131e7c7aefc60910c8ebe",
+  "score": "f843b4bb28bf428ef12dba2ed1f90796b648fe4287e6fddeec3f1ad7a3d86a4a",
+  "statistics": {
+    "center_max": 1.2645837583359616e-16,
+    "speed_readout_max": 1.8972081062248607e-13,
+    "axis_max": 0,
+    "scores_max": 5.6673808129228116e-14,
+    "error_max": 9.814668197740928e-16,
+    "episodes": 38400,
+    "decisions": 460800
+  }
+}

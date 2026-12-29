@@ -1,0 +1,11 @@
+{
+  "source": "8f896ccd6d3e3901cc100a2939e72e008e9b402dffe7d5f749f39109528ff0b2",
+  "bound": "01221876fac4eaacf969add5c9f3892067c0b66fd76131e7c7aefc60910c8ebe",
+  "episodes": 4800,
+  "replies": 9600,
+  "timing": {
+    "calls": 120,
+    "median_ms": 7.2681000000000004,
+    "p95_ms": 9.455635
+  }
+}
