@@ -1,0 +1,15 @@
+{
+  "bound": "bf1b474e0b5c48aecce09414f185a7cc2a045d25bb8bddd3327532e2b38daab7",
+  "optical": "950df8ed0c78383c3f7eab9f4f53d01c05ab0f5935ebfb5f3f6d9dc95681637e",
+  "source": "35ed024e1153d338f2f015c4bc78181f0c4b25715e0d3cc66345e1454214a1c8",
+  "counts": {
+    "center_gap": 1.6653345369377348e-16,
+    "reading_gap": 2.1604940059205546e-13,
+    "address": 168960,
+    "signs": 337920,
+    "potential": 5068800,
+    "routes": 4392960,
+    "packets": 168960,
+    "paths": 4055040
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "bound": "bf1b474e0b5c48aecce09414f185a7cc2a045d25bb8bddd3327532e2b38daab7",
+  "counts": {
+    "development": 8960,
+    "edge_centers": 1177600,
+    "local_centers": 737280,
+    "local_b_gap": 1.6227506659839141e-15,
+    "local_between_gap": 4.283134556374166e-13,
+    "local_level_gap": 3.392624036575347e-13,
+    "local_precision_gap": 1.2399542797419523e-13,
+    "local_raw_gap": 3.125833888631661e-13,
+    "local_raw_precision_gap": 1.2633331504271665e-13,
+    "prefixes": 44160,
+    "evaluation": 337920,
+    "lag_gap": 0,
+    "diff_gap": 3.041547981024292e-15,
+    "meter_gap": 1.1359012486794505e-13,
+    "b_gap": 1.6227506659839141e-15,
+    "gray": 6660096000
+  }
+}

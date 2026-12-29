@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15l · 在同一幅图中判断运动方向](b45/mosaic/README.md) · 880 个新组，相同九对图预算、792 组放行名单和强化动态规划。交错曝光选时把常规错认率从 13.57% 降到 3.84%，退化从 20.85% 降到 14.66%。同图 Fisher 达到 3.66% 和 14.73%。未确认逻辑回归的额外收益。需要像素级时间控制。[单条推断](b45/mosaic/inference.md) · [下载交互图](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/mosaic/view.html) · [64 项比较](b45/mosaic/contrasts.csv) · [物理筛选](b45/mosaic/coverage.csv) · [复算](b45/mosaic/reproduction.md)
+
 [B45.15k · 相机偏转何时让旧记忆产生误导](b45/registration/README.md) · 800 个新组。相机持续偏转时，常规成像下比原 Fisher 少错 268 次。复位后多错 255 次，四种工况等权后总计多错 1 次。没有通过全面优效检验。[相机原图与错误分解](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/registration/view.html) · [88 项比较](b45/registration/contrasts.csv) · [单角差的局限](b45/registration/scalar.md) · [复算](b45/registration/reproduction.md)
 
 [B45.15j · 单条历史选时与配对偏移](b45/centering/README.md) · 720 个新评估组，同预算同名单。中点约束让成对模型的常规错认率从 12.54% 降到 8.37%，退化成像从 21.76% 降到 19.41%。同输入 Fisher 分别为 8.18% 和 19.02%。两种非对称曝光策略在选时上都超过 43 个另行拟合的均匀曝光对照。[单次调用](b45/centering/sampler.py) · [模拟输入](b45/centering/prefix.npz) · [证据](b45/centering/contrasts.csv) · [复算](b45/centering/reproduction.md)
