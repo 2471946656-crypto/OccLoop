@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OccLoop · 一幅图里的时间方向</title>
+<style>
+:root{--ink:#122d36;--tint:#48626a;--line:#ccd9d7;--a:#9c421a;--b:#006b65;--paper:#f4f7f4;--cream:#fffefa;--cool:#deeeea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:24px 26px 36px}
+header,.spread{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+header{padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:.12em;color:var(--b);font-size:12px;font-weight:730}
+h1{margin:19px 0 4px;font-weight:760;font-size:clamp(26px,4vw,40px);letter-spacing:-.035em;line-height:1.25}
+p,h2,h3,figure{margin:0}
+p,figcaption,.note{color:var(--tint)}
+h2{font-size:19px;letter-spacing:-.012em}
+h3{font-size:15px}
+label{font-size:14px;display:grid;gap:4px;color:var(--tint)}
+.controls{display:grid;grid-template-columns:.75fr 1.2fr 1.25fr 1.2fr;gap:10px;margin:18px 0 14px}
+select,button{background:var(--cream);color:var(--ink);font:inherit;border:1px solid #aec2c1;border-radius:6px;cursor:pointer;padding:7px 9px;min-height:38px;max-width:100%}
+select{width:100%}
+button{font-weight:640;transition:background-color .15s}
+button[aria-pressed=true]{background:#133848;color:white;border-color:#133848}
+button:focus-visible,select:focus-visible{outline:3px solid #108875;outline-offset:2px}
+.card,article{background:var(--cream);border:1px solid var(--line);border-radius:12px;min-width:0}
+.card{padding:18px 20px}
+.states{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;margin:12px 0}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+article{padding:16px 18px}
+article h3{display:flex;align-items:center;gap:8px}
+article h3::before{content:"";width:10px;height:10px;border-radius:3px;background:currentColor}
+.score{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:34px;line-height:1.5;font-weight:750;letter-spacing:-.025em}
+.bar{display:flex;border-radius:4px;overflow:hidden;height:14px;background:#e0e6e6;margin:5px 0 9px}
+.bar i{display:block;background:currentColor}
+.bar b{display:block;background:currentColor;opacity:.46}
+.warm{color:var(--a)}
+.cool{color:var(--b)}
+.note,figcaption,.hint,.sample{font-size:14px}
+#verdict{font-size:16px;color:var(--ink);font-weight:650;margin-top:12px}
+#aggregate{margin-top:4px}
+.imagePanel{margin:14px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:7px;white-space:nowrap}.chips select{width:auto}
+.images{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:13px 0 8px}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1/1;image-rendering:pixelated;border-radius:6px;background:#05090e}
+figcaption{padding-top:5px}
+.legend{display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap}
+mark{padding:1px 6px;border-radius:4px}
+.plus{background:#9ce3dc;color:#063e41}
+.minus{background:#ffcc9e;color:#7b331a}
+.sample{background:var(--cool);padding:12px 14px;margin-top:10px;border-radius:7px;color:#14443e}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.bars{display:grid;gap:6px;grid-template-columns:repeat(9,1fr);height:91px;margin:12px 0 0;border-bottom:1px solid var(--line)}
+.pair{display:flex;align-items:end;justify-content:center;gap:2px}
+.pair div{width:38%;max-width:16px;border-radius:3px 3px 0 0}
+.even{background:var(--b)}
+.odd{background:var(--a)}
+#slider{width:100%;margin:10px 0 0;accent-color:var(--b)}
+.lead{font-weight:700;color:var(--ink)}
+#dose{margin-top:5px}
+#traces{margin-top:11px;padding-top:10px;border-top:1px solid var(--line)}
+#sampleLabel{margin-top:6px}
+footer{margin-top:14px;font-size:13px;color:var(--tint)}
+@media(max-width:840px){.controls{grid-template-columns:1fr 1fr}.images{grid-template-columns:1fr 1fr}.compare,.bottom{gap:10px}article,.card{padding:14px}.chips{margin-top:4px}}
+@media(max-width:620px){.compare,.bottom{grid-template-columns:1fr}main{padding:16px 12px 25px}.controls{gap:7px}.states button{flex:1;min-width:115px}.states{font-size:13px}.big{font-size:29px}header{letter-spacing:0}body{font-size:15px}.spread{gap:4px}.images{gap:8px}.note,figcaption,.sample{font-size:13px}label{min-width:0}.chips{display:grid;width:100%;gap:8px;grid-template-columns:1.1fr .8fr 1fr}.chips label{display:grid;gap:2px}.chips select{width:100%}select{padding:7px 3px}h2{font-size:17px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>OCCLOOP　/　B45.15L</span><span>V003　双相机仿真</span></header>
+<h1>从一幅图里读出时间方向</h1>
+<p>整幅曝光让两台相机分别偏重早段和晚段。交错曝光把这两种时间权重分配给同一幅图里的相邻像素。</p>
+<div class="controls">
+<label>成像条件<select id="optic"><option value="FD">常规</option><option value="T">退化</option></select></label>
+<label>整幅曝光的选时规则<select id="W"><option value="between16">双目 Fisher 16</option><option value="linear">单协方差判别</option><option value="mix">四状态模型</option><option value="fisher16">原 Fisher 16</option><option value="instant">忽略历史偏差</option></select></label>
+<label>交错曝光的选时规则<select id="M"><option value="logit48">局部逻辑回归 48</option><option value="fisher48">局部 Fisher 48</option><option value="weighted">精度加权</option><option value="fisher16">局部 Fisher 16</option><option value="unprojected">去掉局部投影</option><option value="view0">视角 0 的局部读数</option><option value="view1">视角 1 的局部读数</option></select></label>
+<label>身份判定<select id="rule"><option value="one_guard_dp">强化动态规划</option><option value="one_pair">学习解码</option><option value="one_blind">忽略状态回答</option></select></label>
+</div>
+<section class="card">
+<div class="spread"><h2>同一份放行名单，错认发生在哪一步？</h2><span class="note">792 组 · 每个工况 3,168 次强制判定</span></div>
+<div class="states" aria-label="相机相对偏转">
+<button id="C" type="button">C　始终对准</button><button id="S" type="button">S　持续偏转</button><button id="J" type="button">J　刚发生偏转</button><button id="R" type="button">R　刚恢复对准</button>
+</div>
+<div class="compare">
+<article class="warm">
+<h3>整幅曝光</h3><div class="score"><span id="wPct" class="big"></span><span id="wN" class="note"></span></div>
+<div class="bar"><i id="wMiss"></i><b id="wLate"></b></div><p id="wText" class="note"></p>
+</article>
+<article class="cool">
+<h3>交错曝光</h3><div class="score"><span id="mPct" class="big"></span><span id="mN" class="note"></span></div>
+<div class="bar"><i id="mMiss"></i><b id="mLate"></b></div><p id="mText" class="note"></p>
+</article>
+</div>
+<div aria-live="polite"><p id="verdict"></p><p id="aggregate" class="note"></p></div>
+<p class="note">横条全长表示 100% 的判定。深色是补拍选错窗口后的错认，浅色是拍对时间后仍错认，灰色是正确判定。</p>
+</section>
+<section class="card imagePanel">
+<div class="spread">
+<h2>入口处的同一组工件</h2>
+<div class="chips">
+<label>时机<select id="law"><option value="D">应晚拍</option><option value="F">应早拍</option></select></label>
+<label>视角<select id="cam"><option value="0">0</option><option value="1">1</option></select></label>
+<label>差值放大<select id="gain"><option value="8">8 倍</option><option value="16">16 倍</option><option value="32">32 倍</option><option value="64" selected>64 倍</option></select></label>
+</div>
+</div>
+<p id="sampleLabel" class="note"></p>
+<div class="images">
+<figure><canvas id="uniform" width="40" height="40" aria-label="均匀曝光图像"></canvas><figcaption>均匀曝光 · 只测选时</figcaption></figure>
+<figure><canvas id="whole" width="40" height="40" aria-label="整幅曝光图像"></canvas><figcaption>整幅曝光</figcaption></figure>
+<figure><canvas id="mosaic" width="40" height="40" aria-label="交错曝光图像"></canvas><figcaption>交错曝光</figcaption></figure>
+<figure><canvas id="delta" width="40" height="40" aria-label="两张曝光的灰度差"></canvas><figcaption>交错减整幅 · 放大差值</figcaption></figure>
+</div>
+<div class="spread"><div id="pixels" class="note"></div><div class="legend note"><mark class="plus">更亮</mark><mark class="minus">更暗</mark><span>黑色为相同</span></div></div>
+<p id="example" class="sample"></p>
+</section>
+<div class="bottom">
+<section class="card">
+<h2>九个曝光瞬间如何分配权重</h2>
+<p class="note">交错曝光下，<strong class="cool">偶数格</strong>与<strong class="warm">奇数格</strong>各自的权重和都是 100%。格子奇偶由横纵坐标之和决定。</p>
+<div id="bars" class="bars"></div>
+<input id="slider" type="range" min="-4" max="4" value="3" step="1" aria-label="积分时刻">
+<div class="spread note"><span>曝光开始</span><span>中心</span><span>曝光结束</span></div>
+<p id="dose" class="lead" aria-live="polite"></p>
+</section>
+<section class="card">
+<h2>图像怎样影响身份恢复</h2>
+<p class="note">工件继续转动时，偏早与偏晚的像素会在边缘留下方向相反的亮度变化。模型用这些变化决定把一次补拍移到 0.375 秒或 1.625 秒。每次都看九对图并使用同一查询规则。</p>
+<p class="note" id="traces">上图比较共用噪声的仿真结果。实际调度每次只看到其中一种曝光。放大差值仅供观察。交错控制要求特殊快门，尚无实机验证。错认率与候选误删风险是两个指标。</p>
+</section>
+</div>
+<footer>样例固定为原始顺序中首个放行组。图中比较使用准确状态回答。切换显示不会训练模型。显著性判断请参照事前登记的 64 项比较。</footer>
+</main>
+<script id="repo" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k);
+const db=JSON.parse(el('repo').textContent);
+const val=k=>el(k).value;
+const put=(k,s)=>{el(k).textContent=s};
+const pct=x=>x.toFixed(2)+'%';
+let state='J';
+function stat(a,s){
+ const [n,wrong,miss,rest]=db.counts[[val('optic'),s,a,val(a),val('rule')].join('/')];
+ return {n,wrong,miss,rest,rate:100*wrong/n};
+}
+function panel(a){
+ const r=stat(a,state),id=a.toLowerCase();
+ put(id+'Pct',pct(r.rate));
+ put(id+'N',r.wrong+' / '+r.n+' 次');
+ el(id+'Miss').style.width=(100*r.miss/r.n)+'%';
+ el(id+'Late').style.width=(100*r.rest/r.n)+'%';
+ put(id+'Text','选错窗口后错认 '+r.miss+' 次，命中后错认 '+r.rest+' 次');
+ return r;
+}
+function picture(bytes){
+ const s=atob(bytes),data=new Uint8Array(19200);
+ for(let i=0;i<s.length;i+=3)data[160*s.charCodeAt(i+1)+s.charCodeAt(i)]=s.charCodeAt(i+2);
+ return data;
+}
+function render(id,img,other,index){
+ const ctx=el(id).getContext('2d'),im=ctx.createImageData(40,40);
+ let changed=0,peak=0;
+ for(let i=0;i<1600;i++){
+  const j=160*(index.y+Math.floor(i/40))+index.x+i%40;
+  let rgb=[img[j],img[j],img[j]];
+  if(other){
+   const diff=img[j]-other[j];
+   if(diff!==0)changed++;
+   peak=Math.max(peak,Math.abs(diff));
+   const v=Math.min(1,Math.abs(diff)*Number(val('gain'))/255);
+   rgb=(diff>0?[93,241,222]:[255,169,92]).map(k=>k*v);
+  }
+  im.data.set([...rgb,255],i*4);
+ }
+ ctx.putImageData(im,0,0);
+ return [changed,peak];
+}
+function label(a,law){
+ const example=db.examples[law+state+a],i=db.heads[a].indexOf(val(a));
+ const word=example.clock[i]===1?'早拍':'晚拍';
+ return word+'，两条身份轨迹中错认 '+example.errors[i][db.decoders.indexOf(val('rule'))]+' 次';
+}
+function images(){
+ const law=val('law')+(val('optic')==='T'?'T':'');
+ const rig='SJ'.includes(state)?1:0;
+ const record=db.images[[law,rig,val('cam')].join('/')];
+ const w=picture(record.W),m=picture(record.M);
+ render('whole',w,null,record);render('mosaic',m,null,record);
+ render('uniform',picture(record.U),null,record);
+ const [changed,peak]=render('delta',m,w,record);
+ put('pixels',changed+' 个像素改变，最大灰度差 '+peak+' / 255');
+ put('sampleLabel','组号 '+db.seed+' · 原图 160 × 120 · 裁取 40 × 40 · 入口相对偏转 '+(rig*db.beta*1000).toFixed(2)+' 毫弧度');
+ put('example','该组的整幅曝光选择'+label('W',law)+'。交错曝光选择'+label('M',law)+'。');
+}
+function dose(){
+ const tap=Number(el('slider').value);
+ const sign=db.polarity*(1-2*Number(val('cam')));
+ let html='';
+ for(let i=-4;i<=4;i++){
+  const a=40+9*i*sign,b=80-a;
+  html+='<div class="pair" style="opacity:'+(tap===i?'1':'.46')+'"><div class="even" style="height:'+a+'px"></div><div class="odd" style="height:'+b+'px"></div></div>';
+ }
+ el('bars').innerHTML=html;
+ put('dose','相对中心 '+(tap>0?'+':'')+(1000*db.width*tap/8).toFixed(2)+' 毫秒 · 偶数格 '+pct((40+9*tap*sign)/3.6)+' · 奇数格 '+pct((40-9*tap*sign)/3.6));
+}
+function update(){
+ for(const s of 'CSJR')el(s).setAttribute('aria-pressed',String(s===state));
+ const w=panel('W'),m=panel('M'),gain=w.wrong-m.wrong;
+ const outcome=gain?'交错曝光比整幅曝光'+(gain>0?'少错 ':'多错 ')+Math.abs(gain)+' 次，相差 '+Math.abs(m.rate-w.rate).toFixed(2)+' 个百分点。':'两者错认次数相同。';
+ put('verdict',outcome);
+ put('aggregate','四种状态等权时，整幅曝光错认率为 '+pct(stat('W','all').rate)+'，交错曝光为 '+pct(stat('M','all').rate)+'。');
+ images();dose();
+}
+for(const key of ['optic','W','M','rule','law','cam','gain'])el(key).onchange=update;
+for(const s of 'CSJR')el(s).onclick=()=>{state=s;update()};
+el('slider').oninput=dose;
+update();
+</script>
+</body>
+</html>
