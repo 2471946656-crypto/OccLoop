@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15f · 匀转能恢复身份，也会误导](b45/speed/README.md) · 极端反向且单次曝光反序时，学习模型与强化动态规划加入相同角度规则后都降至本批零错，只用入口和后续位置也能做到。换到变速、平滑与短时转向，有 39 个放行组收到错误建议。两类主迁移工况的模型为 4.24%，相同增强的局部方向动态规划为 4.20%，保留原策略。[反例](b45/speed/counterexamples.csv) · [交互复核](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/speed/cases.html) · [数据](b45/speed/errors.csv) · [复算说明](b45/speed/reproduction.md)
+
 [B45.15e · 同一位快门记录究竟值多少](b45/value/README.md) · 在 1,152 个新放行组上，允许同一模型按回复改变身份，期望错认率从 20.05% 降至 12.28%。局部方向优先的动态规划仍以 11.33% 领先。极端反向且时序正常时，上一轮模型即使收到准确记录也会因放宽另外三个时刻的方向多错 28 次，保留原策略。[机制与公式](b45/value/method.md) · [结果表](b45/value/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/value/viewer.html) · [复算说明](b45/value/reproduction.md)
 
 [B45.15d · 快门记录会纠错还是误伤](b45/gain/README.md) · 在未参与本轮拟合的两类双目仿真中，预测能否改判更准，但错认率为 13.99%，去掉回复分支特征为 12.98%，简单规则为 12.51%。极端反向时，即使快门记录准确，放宽其余时刻的方向仍把 21 次采信中的 20 次从对改错。保留原动态规划。[误伤与同图下界](b45/gain/mechanism.md) · [640 行数据](b45/gain/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/gain/diagnostic.html) · [复算说明](b45/gain/reproduction.md)

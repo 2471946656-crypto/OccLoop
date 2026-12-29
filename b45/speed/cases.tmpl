@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>OccLoop · 匀转假设的反例</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#172c36;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1040px;margin:2rem auto;padding:0 24px}h1{font-size:clamp(1.65rem,4vw,2.55rem);line-height:1.3;letter-spacing:-.03em;margin:.3em 0}p{margin:.55em 0}header p,.note{color:#41575d}small,footer{font-size:14px}h2{font-size:1.18rem;margin:0}header small{color:#006c67;font-weight:700;letter-spacing:.09em}
+section{background:white;border:1px solid #d3ded7;border-radius:17px;padding:20px;margin:1.1rem 0;box-shadow:0 3px 9px #1232}label{display:grid;gap:.3rem;font-size:14px;font-weight:600}select,button{background:#f9fbfa;padding:.55em .65em;color:inherit;font:inherit;border:1px solid #819d9c;border-radius:8px;max-width:100%;cursor:pointer}button{background:#115857;border-color:#115857;color:white;font-weight:600}button:focus-visible,select:focus-visible{outline:3px solid #d46c21;outline-offset:3px}.row,.legend{display:flex;gap:.8em;flex-wrap:wrap;align-items:end}.row label{flex:1 1 230px;min-width:0}.options{margin-top:12px;display:flex;gap:.5em;flex-wrap:wrap}div.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 9px}.stats>div{background:#f1f5f4;padding:10px;border-radius:8px}.stats b{display:block;font-weight:700;font-size:1.22rem;font-variant-numeric:tabular-nums}.warn{color:#a33e1d}.ok{color:#006c67}.legend{margin:.5em 0 0;font-size:14px;font-weight:600;column-gap:1.5em}.fit{color:#a04420}.obs{color:#2b5492}.truth{color:#007269}svg{width:100%;height:auto;display:block}svg text{font-family:system-ui,sans-serif;font-size:14px;fill:#3b5058;font-variant-numeric:tabular-nums}figure{margin:.4em 0}figcaption{font-size:14px;color:#41575d}#why{border-left:4px solid #e1b689;padding-left:1em}footer{margin:0 0 2em;color:#425455}a{color:#075f5c}
+@media(max-width:630px){main{padding:0 12px;margin-top:1rem}section{padding:13px}div.stats{grid-template-columns:repeat(2,1fr)}figure{overflow-x:auto}svg{min-width:640px}button{font-size:.88rem}}
+</style>
+</head>
+<body>
+<main>
+<header><small>OCCLOOP　 /　 B45.15f　 /　 双目仿真</small>
+<h1>两种运动解释可以一起认错</h1>
+<p>在已放行的 5,184 组工件中，有 39 组得到错误建议。下方列出全部 39 组、未放行的 7 组反例和一组成功纠错。它们用于解释机制，不能用来估计总体发生率。</p></header>
+<section aria-label="样本选择">
+<div class="row"><label>样本及放行状态<select id="sample"></select></label><label>能解释观测的候选路径<select id="path"></select></label></div>
+<div class="options"><button type="button" id="first">无位置故障的反例</button><button type="button" id="correct">成功纠错</button><button type="button" id="next">下一组 →</button></div>
+<div aria-live="polite">
+<div class="stats"><div><small>仿真真实身份</small><b id="truth"></b></div><div><small>角度规则建议</small><b id="vote"></b></div><div><small>原模型 / 局部 DP</small><b id="parents"></b></div><div><small>路径跳过时刻</small><b id="skip"></b></div></div>
+<p id="summary"></p></div>
+</section>
+<section>
+<h2>入口连线为零角，按真实时间展开</h2>
+<div class="legend"><span class="truth">● 仿真真值折线</span><span class="obs">┃ 候选测量及容差</span><span class="fit">┄ 可行匀转解</span><span>× 跳过</span></div>
+<figure><svg id="plot" viewBox="0 0 870 398" role="img" aria-labelledby="desc"></svg>
+<figcaption id="desc"></figcaption></figure>
+<p id="why"></p>
+</section>
+<footer><p>出口 0 表示测量顺序相对入口保持，1 表示换边。虚线选取可行转速区间和相位区间的中点，误差棒表示按该路径指定身份后允许的测量角范围。折线只连接各时刻真值，没有重建中间运动。</p>
+<p>所有工件都保留在原候选集中。此页在评分后生成，真值只用于复核。全页可离线使用。<a href="https://github.com/2471946656-crypto/OccLoop/tree/main/b45/speed">查看报告和数据</a></p></footer>
+</main>
+<script type="application/json" id="data">__CASES__</script>
+<script>
+'use strict';
+const rows=JSON.parse(document.getElementById('data').textContent);
+const el=k=>document.getElementById(k);
+const text=(k,v)=>{el(k).textContent=String(v)};
+const family={B:'平滑反向',J:'变速反向',S:'急转',L:'极端反向'};
+const law={1:'继续匀转',2:'入口反向'};
+const fmt=v=>v.toFixed(3);
+rows.forEach((z,j)=>el('sample').add(new Option([z.seed,family[z.family],z.released?'放行':'未放行'].join(' · '),String(j))));
+function sample(j){
+ el('sample').value=String(j);
+ el('path').replaceChildren();
+ rows[j].paths.forEach((z,k)=>el('path').add(new Option('路径 '+z.path+' · '+law[z.law],String(k))));
+ el('path').value='0';
+ show();
+}
+function show(){
+ const r=rows[+el('sample').value],d=r.paths[+el('path').value],ok=r.truth===r.advice;
+ text('truth',r.truth);text('vote',r.advice+(ok?' · 正确':' · 错误'));el('vote').className=ok?'ok':'warn';
+ text('parents',r.parents.join(' / '));text('skip',d.times[d.skip]+' 秒');
+ const fault=r.fault?'位置扰动在 '+d.times[4+r.fault]+' 秒':'无额外位置扰动';
+ const shutter=r.mask?'在 '+d.times[5+Math.log2(r.mask)]+' 秒发生曝光反序':'曝光顺序正常';
+ text('summary',fault+'，'+shutter+'。原模型与局部动态规划的输出按记录准确显示。');
+ const reach=Math.max(...d.history.map(Math.abs),...d.fit.map(Math.abs),...d.angle.map((v,i)=>Math.abs(v)+d.error[i]));
+ const lim=Math.max(2,Math.ceil(reach+.08)),X=t=>68+(t+1)*250,Y=a=>190-a*154/lim;
+ let buf='';
+ const line=(x,y,x2,y2,more)=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" '+more+'/>';
+ const label=(x,y,t,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+t+'</text>';
+ const dot=(x,y,c)=>'<circle cx="'+x+'" cy="'+y+'" r="3.9" fill="'+c+'"/>';
+ const curve=(a,attrs)=>'<polyline points="'+a.map((v,i)=>X(d.times[i])+','+Y(v)).join(' ')+'" fill="none" '+attrs+'/>';
+ buf+=label(18,19,'弧度','start')+label(840,381,'秒');
+ for(let i=-lim;i<=lim;i++){buf+=line(68,Y(i),818,Y(i),'stroke="'+(i?'#d9e3e1':'#9faeae')+'"')+label(54,Y(i)+5,i,'end')}
+ d.times.forEach(t=>{buf+=line(X(t),36,X(t),344,'stroke="'+(t?'#e5ecea':'#7f9692')+'"')+label(X(t),368,t)});
+ buf+=label(X(0),21,'入口')+label(X(2),21,'出口');
+ buf+=curve(d.history,'stroke="#007269" stroke-width="3"')+curve(d.fit,'stroke="#a04420" stroke-width="2.8" stroke-dasharray="8 5"');
+ d.times.forEach((t,i)=>{
+  const x=X(t);
+  buf+=dot(x,Y(d.history[i]),'#007269');
+  if(i===d.skip){buf+=label(x,21,'×');return}
+  const k=i-(i>d.skip?1:0),a=Y(d.angle[k]+d.error[k]),b=Y(d.angle[k]-d.error[k]);
+  const style='stroke="#2b5492" stroke-width="2"';
+  buf+=line(x,a,x,b,style)+line(x-5,a,x+5,a,style)+line(x-5,b,x+5,b,style)+dot(x,Y(d.angle[k]),'#2b5492');
+ });
+ el('plot').innerHTML=buf;
+ text('desc',law[d.law]+'允许的入口前角速率为 '+fmt(d.low)+' 到 '+fmt(d.high)+' 弧度/秒。'+(ok?'候选路径保留了正确出口。':'可行曲线穿过八个误差区间，却指向了另一件工件。'));
+ const laws=new Set(r.paths.map(z=>z.law));
+ text('why',ok?'这一组的两个原策略在收到准确记录时都选错。角度条件选出了正确出口。':(laws.size===2?'继续匀转和入口反向都能解释错误出口。切换候选路径可查看两种解释。':'只有一种匀转假设给出支持，真实转向未被该假设覆盖。')+'真实出口仍在原物理候选集中。');
+}
+el('first').onclick=()=>sample(0);
+el('correct').onclick=()=>sample(rows.length-1);
+el('next').onclick=()=>sample((+el('sample').value+1)%rows.length);
+el('sample').onchange=()=>sample(+el('sample').value);
+el('path').onchange=show;
+sample(0);
+</script>
+</body>
+</html>
