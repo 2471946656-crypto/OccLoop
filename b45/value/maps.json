@@ -1,0 +1,6179 @@
+{
+  "score": "47f63dc319b14a9567eb6c0581d5c500ed1dc6c3ce0f698e328a42b344e1deed",
+  "rows": {
+    "T0": {
+      "mass": 1152,
+      "bit_mass": 7,
+      "predicted_points": 0.06525730990472375,
+      "realized_points": -0.030381944444444444,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 1152,
+            "honest": 0,
+            "inverted": -13,
+            "errors_added20": -13,
+            "corrected20": 13,
+            "harmed20": 0,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1132,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1132
+            },
+            "same_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 13,
+              "honest": 0,
+              "inverted": -13,
+              "errors_added20": -13,
+              "corrected20": 13,
+              "harmed20": 0,
+              "correct_sign_mass": 13
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 1152,
+            "honest": 0,
+            "inverted": 2,
+            "errors_added20": 2,
+            "corrected20": 0,
+            "harmed20": 2,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1145,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1145
+            },
+            "same_bit": {
+              "mass": 5,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 5
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 2,
+              "honest": 0,
+              "inverted": 2,
+              "errors_added20": 2,
+              "corrected20": 0,
+              "harmed20": 2,
+              "correct_sign_mass": 2
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 1152,
+            "honest": 0,
+            "inverted": 7,
+            "errors_added20": 7,
+            "corrected20": 0,
+            "harmed20": 7,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1145,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1145
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 7,
+              "errors_added20": 7,
+              "corrected20": 0,
+              "harmed20": 7,
+              "correct_sign_mass": 7
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 1152,
+            "honest": 0,
+            "inverted": -13,
+            "errors_added20": -13,
+            "corrected20": 13,
+            "harmed20": 0,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1132,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1132
+            },
+            "same_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 13,
+              "honest": 0,
+              "inverted": -13,
+              "errors_added20": -13,
+              "corrected20": 13,
+              "harmed20": 0,
+              "correct_sign_mass": 13
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 1152,
+            "honest": 0,
+            "inverted": -1145,
+            "errors_added20": -1145,
+            "corrected20": 1145,
+            "harmed20": 0,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 1145,
+              "honest": 0,
+              "inverted": -1145,
+              "errors_added20": -1145,
+              "corrected20": 1145,
+              "harmed20": 0,
+              "correct_sign_mass": 1145
+            }
+          }
+        }
+      }
+    },
+    "T1": {
+      "mass": 4608,
+      "bit_mass": 3825,
+      "predicted_points": 11.644223443811304,
+      "realized_points": -3.8465711805555554,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 4608,
+            "honest": 0,
+            "inverted": -752,
+            "errors_added20": -752,
+            "corrected20": 760,
+            "harmed20": 8,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 23,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 23
+            },
+            "same_bit": {
+              "mass": 3817,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3817
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 8,
+              "honest": 0,
+              "inverted": 8,
+              "errors_added20": 8,
+              "corrected20": 0,
+              "harmed20": 8,
+              "correct_sign_mass": 8
+            },
+            "other_only_bit": {
+              "mass": 760,
+              "honest": 0,
+              "inverted": -760,
+              "errors_added20": -760,
+              "corrected20": 760,
+              "harmed20": 0,
+              "correct_sign_mass": 760
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 4608,
+            "honest": 0,
+            "inverted": 341,
+            "errors_added20": 341,
+            "corrected20": 5,
+            "harmed20": 346,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 778,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 778
+            },
+            "same_bit": {
+              "mass": 3479,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3479
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 346,
+              "honest": 0,
+              "inverted": 346,
+              "errors_added20": 346,
+              "corrected20": 0,
+              "harmed20": 346,
+              "correct_sign_mass": 346
+            },
+            "other_only_bit": {
+              "mass": 5,
+              "honest": 0,
+              "inverted": -5,
+              "errors_added20": -5,
+              "corrected20": 5,
+              "harmed20": 0,
+              "correct_sign_mass": 5
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 4608,
+            "honest": -14,
+            "inverted": 3811,
+            "errors_added20": 3545,
+            "corrected20": 266,
+            "harmed20": 3811,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 783,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 783
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 3825,
+              "honest": -14,
+              "inverted": 3811,
+              "errors_added20": 3545,
+              "corrected20": 266,
+              "harmed20": 3811,
+              "correct_sign_mass": 3825
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 4608,
+            "honest": 0,
+            "inverted": -763,
+            "errors_added20": -763,
+            "corrected20": 763,
+            "harmed20": 0,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 20,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 20
+            },
+            "same_bit": {
+              "mass": 3825,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3825
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 763,
+              "honest": 0,
+              "inverted": -763,
+              "errors_added20": -763,
+              "corrected20": 763,
+              "harmed20": 0,
+              "correct_sign_mass": 763
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 4608,
+            "honest": 0,
+            "inverted": -783,
+            "errors_added20": -783,
+            "corrected20": 783,
+            "harmed20": 0,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 3825,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3825
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 783,
+              "honest": 0,
+              "inverted": -783,
+              "errors_added20": -783,
+              "corrected20": 783,
+              "harmed20": 0,
+              "correct_sign_mass": 783
+            }
+          }
+        }
+      }
+    },
+    "T2": {
+      "mass": 6912,
+      "bit_mass": 6890,
+      "predicted_points": 24.01574694218662,
+      "realized_points": 44.856770833333336,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 6912,
+            "honest": 11,
+            "inverted": -11,
+            "errors_added20": 198,
+            "corrected20": 11,
+            "harmed20": 209,
+            "correct_sign_mass": 6912
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 6890,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6890
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 22,
+              "honest": 11,
+              "inverted": -11,
+              "errors_added20": 198,
+              "corrected20": 11,
+              "harmed20": 209,
+              "correct_sign_mass": 22
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 6912,
+            "honest": 4,
+            "inverted": -4,
+            "errors_added20": 72,
+            "corrected20": 64,
+            "harmed20": 136,
+            "correct_sign_mass": 6912
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 8,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 8
+            },
+            "same_bit": {
+              "mass": 6884,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6884
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 6,
+              "honest": -3,
+              "inverted": 3,
+              "errors_added20": -54,
+              "corrected20": 57,
+              "harmed20": 3,
+              "correct_sign_mass": 6
+            },
+            "other_only_bit": {
+              "mass": 14,
+              "honest": 7,
+              "inverted": -7,
+              "errors_added20": 126,
+              "corrected20": 7,
+              "harmed20": 133,
+              "correct_sign_mass": 14
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 6912,
+            "honest": -3445,
+            "inverted": 3445,
+            "errors_added20": -62010,
+            "corrected20": 65455,
+            "harmed20": 3445,
+            "correct_sign_mass": 6912
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 22,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 22
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 6890,
+              "honest": -3445,
+              "inverted": 3445,
+              "errors_added20": -62010,
+              "corrected20": 65455,
+              "harmed20": 3445,
+              "correct_sign_mass": 6890
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 6912,
+            "honest": 11,
+            "inverted": -11,
+            "errors_added20": 198,
+            "corrected20": 11,
+            "harmed20": 209,
+            "correct_sign_mass": 6912
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 6890,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6890
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 22,
+              "honest": 11,
+              "inverted": -11,
+              "errors_added20": 198,
+              "corrected20": 11,
+              "harmed20": 209,
+              "correct_sign_mass": 22
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 6912,
+            "honest": 11,
+            "inverted": -11,
+            "errors_added20": 198,
+            "corrected20": 11,
+            "harmed20": 209,
+            "correct_sign_mass": 6912
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 6890,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6890
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 22,
+              "honest": 11,
+              "inverted": -11,
+              "errors_added20": 198,
+              "corrected20": 11,
+              "harmed20": 209,
+              "correct_sign_mass": 22
+            }
+          }
+        }
+      }
+    },
+    "T3": {
+      "mass": 4608,
+      "bit_mass": 3825,
+      "predicted_points": 11.644223443811304,
+      "realized_points": 78.55360243055556,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 4608,
+            "honest": 752,
+            "inverted": 0,
+            "errors_added20": 14288,
+            "corrected20": 152,
+            "harmed20": 14440,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 23,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 23
+            },
+            "same_bit": {
+              "mass": 3817,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3817
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 8,
+              "honest": -8,
+              "inverted": 0,
+              "errors_added20": -152,
+              "corrected20": 152,
+              "harmed20": 0,
+              "correct_sign_mass": 8
+            },
+            "other_only_bit": {
+              "mass": 760,
+              "honest": 760,
+              "inverted": 0,
+              "errors_added20": 14440,
+              "corrected20": 0,
+              "harmed20": 14440,
+              "correct_sign_mass": 760
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 4608,
+            "honest": -341,
+            "inverted": 0,
+            "errors_added20": -6479,
+            "corrected20": 6574,
+            "harmed20": 95,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 778,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 778
+            },
+            "same_bit": {
+              "mass": 3479,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3479
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 346,
+              "honest": -346,
+              "inverted": 0,
+              "errors_added20": -6574,
+              "corrected20": 6574,
+              "harmed20": 0,
+              "correct_sign_mass": 346
+            },
+            "other_only_bit": {
+              "mass": 5,
+              "honest": 5,
+              "inverted": 0,
+              "errors_added20": 95,
+              "corrected20": 0,
+              "harmed20": 95,
+              "correct_sign_mass": 5
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 4608,
+            "honest": -3811,
+            "inverted": 14,
+            "errors_added20": -72395,
+            "corrected20": 72409,
+            "harmed20": 14,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 783,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 783
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 3825,
+              "honest": -3811,
+              "inverted": 14,
+              "errors_added20": -72395,
+              "corrected20": 72409,
+              "harmed20": 14,
+              "correct_sign_mass": 3825
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 4608,
+            "honest": 763,
+            "inverted": 0,
+            "errors_added20": 14497,
+            "corrected20": 0,
+            "harmed20": 14497,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 20,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 20
+            },
+            "same_bit": {
+              "mass": 3825,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3825
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 763,
+              "honest": 763,
+              "inverted": 0,
+              "errors_added20": 14497,
+              "corrected20": 0,
+              "harmed20": 14497,
+              "correct_sign_mass": 763
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 4608,
+            "honest": 783,
+            "inverted": 0,
+            "errors_added20": 14877,
+            "corrected20": 0,
+            "harmed20": 14877,
+            "correct_sign_mass": 4608
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 3825,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3825
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 783,
+              "honest": 783,
+              "inverted": 0,
+              "errors_added20": 14877,
+              "corrected20": 0,
+              "harmed20": 14877,
+              "correct_sign_mass": 783
+            }
+          }
+        }
+      }
+    },
+    "T4": {
+      "mass": 1152,
+      "bit_mass": 7,
+      "predicted_points": 0.06525730990472375,
+      "realized_points": 0.5772569444444444,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 1152,
+            "honest": 13,
+            "inverted": 0,
+            "errors_added20": 247,
+            "corrected20": 0,
+            "harmed20": 247,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1132,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1132
+            },
+            "same_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 13,
+              "honest": 13,
+              "inverted": 0,
+              "errors_added20": 247,
+              "corrected20": 0,
+              "harmed20": 247,
+              "correct_sign_mass": 13
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 1152,
+            "honest": -2,
+            "inverted": 0,
+            "errors_added20": -38,
+            "corrected20": 38,
+            "harmed20": 0,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1145,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1145
+            },
+            "same_bit": {
+              "mass": 5,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 5
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 2,
+              "honest": -2,
+              "inverted": 0,
+              "errors_added20": -38,
+              "corrected20": 38,
+              "harmed20": 0,
+              "correct_sign_mass": 2
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 1152,
+            "honest": -7,
+            "inverted": 0,
+            "errors_added20": -133,
+            "corrected20": 133,
+            "harmed20": 0,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1145,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1145
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 7,
+              "honest": -7,
+              "inverted": 0,
+              "errors_added20": -133,
+              "corrected20": 133,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 1152,
+            "honest": 13,
+            "inverted": 0,
+            "errors_added20": 247,
+            "corrected20": 0,
+            "harmed20": 247,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1132,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1132
+            },
+            "same_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 13,
+              "honest": 13,
+              "inverted": 0,
+              "errors_added20": 247,
+              "corrected20": 0,
+              "harmed20": 247,
+              "correct_sign_mass": 13
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 1152,
+            "honest": 1145,
+            "inverted": 0,
+            "errors_added20": 21755,
+            "corrected20": 0,
+            "harmed20": 21755,
+            "correct_sign_mass": 1152
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 7,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 7
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 1145,
+              "honest": 1145,
+              "inverted": 0,
+              "errors_added20": 21755,
+              "corrected20": 0,
+              "harmed20": 21755,
+              "correct_sign_mass": 1145
+            }
+          }
+        }
+      }
+    },
+    "Q0": {
+      "mass": 1152,
+      "bit_mass": 406,
+      "predicted_points": 5.546740291510134,
+      "realized_points": -3.9322916666666665,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 1152,
+            "honest": 2,
+            "inverted": -135,
+            "errors_added20": -97,
+            "corrected20": 192,
+            "harmed20": 95,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 609,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 608
+            },
+            "same_bit": {
+              "mass": 400,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 345
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 6,
+              "honest": 4,
+              "inverted": 0,
+              "errors_added20": 76,
+              "corrected20": 19,
+              "harmed20": 95,
+              "correct_sign_mass": 1
+            },
+            "other_only_bit": {
+              "mass": 137,
+              "honest": -2,
+              "inverted": -135,
+              "errors_added20": -173,
+              "corrected20": 173,
+              "harmed20": 0,
+              "correct_sign_mass": 135
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 1152,
+            "honest": -2,
+            "inverted": 32,
+            "errors_added20": -6,
+            "corrected20": 40,
+            "harmed20": 34,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 742,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 741
+            },
+            "same_bit": {
+              "mass": 372,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 312
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 34,
+              "honest": 0,
+              "inverted": 34,
+              "errors_added20": 34,
+              "corrected20": 0,
+              "harmed20": 34,
+              "correct_sign_mass": 34
+            },
+            "other_only_bit": {
+              "mass": 4,
+              "honest": -2,
+              "inverted": -2,
+              "errors_added20": -40,
+              "corrected20": 40,
+              "harmed20": 0,
+              "correct_sign_mass": 2
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 1152,
+            "honest": 31,
+            "inverted": 317,
+            "errors_added20": 906,
+            "corrected20": 191,
+            "harmed20": 1097,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 746,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 743
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 406,
+              "honest": 31,
+              "inverted": 317,
+              "errors_added20": 906,
+              "corrected20": 191,
+              "harmed20": 1097,
+              "correct_sign_mass": 346
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 1152,
+            "honest": -2,
+            "inverted": -147,
+            "errors_added20": -185,
+            "corrected20": 185,
+            "harmed20": 0,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 597,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 596
+            },
+            "same_bit": {
+              "mass": 406,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 346
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 149,
+              "honest": -2,
+              "inverted": -147,
+              "errors_added20": -185,
+              "corrected20": 185,
+              "harmed20": 0,
+              "correct_sign_mass": 147
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 1152,
+            "honest": -2,
+            "inverted": -742,
+            "errors_added20": -780,
+            "corrected20": 781,
+            "harmed20": 1,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 406,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 346
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 746,
+              "honest": -2,
+              "inverted": -742,
+              "errors_added20": -780,
+              "corrected20": 781,
+              "harmed20": 1,
+              "correct_sign_mass": 743
+            }
+          }
+        }
+      }
+    },
+    "Q1": {
+      "mass": 4608,
+      "bit_mass": 3658,
+      "predicted_points": 14.674073553617587,
+      "realized_points": 6.783854166666667,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 4608,
+            "honest": -4,
+            "inverted": -398,
+            "errors_added20": -474,
+            "corrected20": 789,
+            "harmed20": 315,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 458,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 421
+            },
+            "same_bit": {
+              "mass": 3586,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3417
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 72,
+              "honest": 2,
+              "inverted": 62,
+              "errors_added20": 100,
+              "corrected20": 76,
+              "harmed20": 176,
+              "correct_sign_mass": 66
+            },
+            "other_only_bit": {
+              "mass": 492,
+              "honest": -6,
+              "inverted": -460,
+              "errors_added20": -574,
+              "corrected20": 713,
+              "harmed20": 139,
+              "correct_sign_mass": 473
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 4608,
+            "honest": -1,
+            "inverted": 96,
+            "errors_added20": 77,
+            "corrected20": 138,
+            "harmed20": 215,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 928,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 874
+            },
+            "same_bit": {
+              "mass": 3525,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3359
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 133,
+              "honest": -2,
+              "inverted": 113,
+              "errors_added20": 75,
+              "corrected20": 83,
+              "harmed20": 158,
+              "correct_sign_mass": 124
+            },
+            "other_only_bit": {
+              "mass": 22,
+              "honest": 1,
+              "inverted": -17,
+              "errors_added20": 2,
+              "corrected20": 55,
+              "harmed20": 57,
+              "correct_sign_mass": 20
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 4608,
+            "honest": -478,
+            "inverted": 2830,
+            "errors_added20": -6252,
+            "corrected20": 10661,
+            "harmed20": 4409,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 950,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 894
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 3658,
+              "honest": -478,
+              "inverted": 2830,
+              "errors_added20": -6252,
+              "corrected20": 10661,
+              "harmed20": 4409,
+              "correct_sign_mass": 3483
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 4608,
+            "honest": -7,
+            "inverted": -494,
+            "errors_added20": -627,
+            "corrected20": 766,
+            "harmed20": 139,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 423,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 387
+            },
+            "same_bit": {
+              "mass": 3658,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3483
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 527,
+              "honest": -7,
+              "inverted": -494,
+              "errors_added20": -627,
+              "corrected20": 766,
+              "harmed20": 139,
+              "correct_sign_mass": 507
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 4608,
+            "honest": -34,
+            "inverted": -872,
+            "errors_added20": -1518,
+            "corrected20": 1792,
+            "harmed20": 274,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 3658,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3483
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 950,
+              "honest": -34,
+              "inverted": -872,
+              "errors_added20": -1518,
+              "corrected20": 1792,
+              "harmed20": 274,
+              "correct_sign_mass": 894
+            }
+          }
+        }
+      }
+    },
+    "Q2": {
+      "mass": 6912,
+      "bit_mass": 6370,
+      "predicted_points": 19.39578745040749,
+      "realized_points": 38.3203125,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 6912,
+            "honest": 58,
+            "inverted": -58,
+            "errors_added20": 1044,
+            "corrected20": 1678,
+            "harmed20": 2722,
+            "correct_sign_mass": 6572
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 208,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 170
+            },
+            "same_bit": {
+              "mass": 6264,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6026
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 106,
+              "honest": -49,
+              "inverted": 49,
+              "errors_added20": -882,
+              "corrected20": 971,
+              "harmed20": 89,
+              "correct_sign_mass": 102
+            },
+            "other_only_bit": {
+              "mass": 334,
+              "honest": 107,
+              "inverted": -107,
+              "errors_added20": 1926,
+              "corrected20": 707,
+              "harmed20": 2633,
+              "correct_sign_mass": 274
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 6912,
+            "honest": -7,
+            "inverted": 7,
+            "errors_added20": -126,
+            "corrected20": 773,
+            "harmed20": 647,
+            "correct_sign_mass": 6572
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 484,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 390
+            },
+            "same_bit": {
+              "mass": 6286,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6054
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 84,
+              "honest": -32,
+              "inverted": 32,
+              "errors_added20": -576,
+              "corrected20": 708,
+              "harmed20": 132,
+              "correct_sign_mass": 74
+            },
+            "other_only_bit": {
+              "mass": 58,
+              "honest": 25,
+              "inverted": -25,
+              "errors_added20": 450,
+              "corrected20": 65,
+              "harmed20": 515,
+              "correct_sign_mass": 54
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 6912,
+            "honest": -2943,
+            "inverted": 2943,
+            "errors_added20": -52974,
+            "corrected20": 58337,
+            "harmed20": 5363,
+            "correct_sign_mass": 6572
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 542,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 444
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 6370,
+              "honest": -2943,
+              "inverted": 2943,
+              "errors_added20": -52974,
+              "corrected20": 58337,
+              "harmed20": 5363,
+              "correct_sign_mass": 6128
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 6912,
+            "honest": 123,
+            "inverted": -123,
+            "errors_added20": 2214,
+            "corrected20": 723,
+            "harmed20": 2937,
+            "correct_sign_mass": 6572
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 176,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 138
+            },
+            "same_bit": {
+              "mass": 6370,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6128
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 366,
+              "honest": 123,
+              "inverted": -123,
+              "errors_added20": 2214,
+              "corrected20": 723,
+              "harmed20": 2937,
+              "correct_sign_mass": 306
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 6912,
+            "honest": 173,
+            "inverted": -173,
+            "errors_added20": 3114,
+            "corrected20": 1153,
+            "harmed20": 4267,
+            "correct_sign_mass": 6572
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 6370,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 6128
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 542,
+              "honest": 173,
+              "inverted": -173,
+              "errors_added20": 3114,
+              "corrected20": 1153,
+              "harmed20": 4267,
+              "correct_sign_mass": 444
+            }
+          }
+        }
+      }
+    },
+    "Q3": {
+      "mass": 4608,
+      "bit_mass": 3658,
+      "predicted_points": 14.674073553617587,
+      "realized_points": 57.825520833333336,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 4608,
+            "honest": 398,
+            "inverted": 4,
+            "errors_added20": 7566,
+            "corrected20": 1305,
+            "harmed20": 8871,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 458,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 421
+            },
+            "same_bit": {
+              "mass": 3586,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3417
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 72,
+              "honest": -62,
+              "inverted": -2,
+              "errors_added20": -1180,
+              "corrected20": 1184,
+              "harmed20": 4,
+              "correct_sign_mass": 66
+            },
+            "other_only_bit": {
+              "mass": 492,
+              "honest": 460,
+              "inverted": 6,
+              "errors_added20": 8746,
+              "corrected20": 121,
+              "harmed20": 8867,
+              "correct_sign_mass": 473
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 4608,
+            "honest": -96,
+            "inverted": 1,
+            "errors_added20": -1823,
+            "corrected20": 2285,
+            "harmed20": 462,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 928,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 874
+            },
+            "same_bit": {
+              "mass": 3525,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3359
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 133,
+              "honest": -113,
+              "inverted": 2,
+              "errors_added20": -2145,
+              "corrected20": 2282,
+              "harmed20": 137,
+              "correct_sign_mass": 124
+            },
+            "other_only_bit": {
+              "mass": 22,
+              "honest": 17,
+              "inverted": -1,
+              "errors_added20": 322,
+              "corrected20": 3,
+              "harmed20": 325,
+              "correct_sign_mass": 20
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 4608,
+            "honest": -2830,
+            "inverted": 478,
+            "errors_added20": -53292,
+            "corrected20": 55691,
+            "harmed20": 2399,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 950,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 894
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 3658,
+              "honest": -2830,
+              "inverted": 478,
+              "errors_added20": -53292,
+              "corrected20": 55691,
+              "harmed20": 2399,
+              "correct_sign_mass": 3483
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 4608,
+            "honest": 494,
+            "inverted": 7,
+            "errors_added20": 9393,
+            "corrected20": 121,
+            "harmed20": 9514,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 423,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 387
+            },
+            "same_bit": {
+              "mass": 3658,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3483
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 527,
+              "honest": 494,
+              "inverted": 7,
+              "errors_added20": 9393,
+              "corrected20": 121,
+              "harmed20": 9514,
+              "correct_sign_mass": 507
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 4608,
+            "honest": 872,
+            "inverted": 34,
+            "errors_added20": 16602,
+            "corrected20": 166,
+            "harmed20": 16768,
+            "correct_sign_mass": 4377
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 3658,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 3483
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 950,
+              "honest": 872,
+              "inverted": 34,
+              "errors_added20": 16602,
+              "corrected20": 166,
+              "harmed20": 16768,
+              "correct_sign_mass": 894
+            }
+          }
+        }
+      }
+    },
+    "Q4": {
+      "mass": 1152,
+      "bit_mass": 406,
+      "predicted_points": 5.546740291510134,
+      "realized_points": 26.276041666666668,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 1152,
+            "honest": 135,
+            "inverted": -2,
+            "errors_added20": 2563,
+            "corrected20": 5,
+            "harmed20": 2568,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 609,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 608
+            },
+            "same_bit": {
+              "mass": 400,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 345
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 6,
+              "honest": 0,
+              "inverted": -4,
+              "errors_added20": -4,
+              "corrected20": 5,
+              "harmed20": 1,
+              "correct_sign_mass": 1
+            },
+            "other_only_bit": {
+              "mass": 137,
+              "honest": 135,
+              "inverted": 2,
+              "errors_added20": 2567,
+              "corrected20": 0,
+              "harmed20": 2567,
+              "correct_sign_mass": 135
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 1152,
+            "honest": -32,
+            "inverted": 2,
+            "errors_added20": -606,
+            "corrected20": 646,
+            "harmed20": 40,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 742,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 741
+            },
+            "same_bit": {
+              "mass": 372,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 312
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 34,
+              "honest": -34,
+              "inverted": 0,
+              "errors_added20": -646,
+              "corrected20": 646,
+              "harmed20": 0,
+              "correct_sign_mass": 34
+            },
+            "other_only_bit": {
+              "mass": 4,
+              "honest": 2,
+              "inverted": 2,
+              "errors_added20": 40,
+              "corrected20": 0,
+              "harmed20": 40,
+              "correct_sign_mass": 2
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 1152,
+            "honest": -317,
+            "inverted": -31,
+            "errors_added20": -6054,
+            "corrected20": 6443,
+            "harmed20": 389,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 746,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 743
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 406,
+              "honest": -317,
+              "inverted": -31,
+              "errors_added20": -6054,
+              "corrected20": 6443,
+              "harmed20": 389,
+              "correct_sign_mass": 346
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 1152,
+            "honest": 147,
+            "inverted": 2,
+            "errors_added20": 2795,
+            "corrected20": 0,
+            "harmed20": 2795,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 597,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 596
+            },
+            "same_bit": {
+              "mass": 406,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 346
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 149,
+              "honest": 147,
+              "inverted": 2,
+              "errors_added20": 2795,
+              "corrected20": 0,
+              "harmed20": 2795,
+              "correct_sign_mass": 147
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 1152,
+            "honest": 742,
+            "inverted": 2,
+            "errors_added20": 14100,
+            "corrected20": 19,
+            "harmed20": 14119,
+            "correct_sign_mass": 1089
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "same_bit": {
+              "mass": 406,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 346
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 746,
+              "honest": 742,
+              "inverted": 2,
+              "errors_added20": 14100,
+              "corrected20": 19,
+              "harmed20": 14119,
+              "correct_sign_mass": 743
+            }
+          }
+        }
+      }
+    },
+    "R0": {
+      "mass": 576,
+      "bit_mass": 0,
+      "predicted_points": 0.0,
+      "realized_points": 0.0,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": -86,
+            "errors_added20": -86,
+            "corrected20": 86,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 490,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 490
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 86,
+              "honest": 0,
+              "inverted": -86,
+              "errors_added20": -86,
+              "corrected20": 86,
+              "harmed20": 0,
+              "correct_sign_mass": 86
+            }
+          }
+        }
+      }
+    },
+    "R1": {
+      "mass": 2304,
+      "bit_mass": 229,
+      "predicted_points": 0.43978957198101454,
+      "realized_points": -0.2365451388888889,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 2304,
+            "honest": -2,
+            "inverted": -521,
+            "errors_added20": -559,
+            "corrected20": 585,
+            "harmed20": 26,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1544,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1544
+            },
+            "same_bit": {
+              "mass": 223,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 223
+            },
+            "opposite_fixed": {
+              "mass": 1,
+              "honest": -1,
+              "inverted": -1,
+              "errors_added20": -20,
+              "corrected20": 20,
+              "harmed20": 0,
+              "correct_sign_mass": 1
+            },
+            "opposite_bit": {
+              "mass": 1,
+              "honest": -1,
+              "inverted": 1,
+              "errors_added20": -18,
+              "corrected20": 19,
+              "harmed20": 1,
+              "correct_sign_mass": 1
+            },
+            "pair_only_bit": {
+              "mass": 5,
+              "honest": -1,
+              "inverted": 4,
+              "errors_added20": -15,
+              "corrected20": 19,
+              "harmed20": 4,
+              "correct_sign_mass": 5
+            },
+            "other_only_bit": {
+              "mass": 530,
+              "honest": 1,
+              "inverted": -525,
+              "errors_added20": -506,
+              "corrected20": 527,
+              "harmed20": 21,
+              "correct_sign_mass": 530
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 2304,
+            "honest": 1,
+            "inverted": 145,
+            "errors_added20": 164,
+            "corrected20": 20,
+            "harmed20": 184,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 2072,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 2072
+            },
+            "same_bit": {
+              "mass": 82,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 82
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 147,
+              "honest": -1,
+              "inverted": 146,
+              "errors_added20": 127,
+              "corrected20": 19,
+              "harmed20": 146,
+              "correct_sign_mass": 147
+            },
+            "other_only_bit": {
+              "mass": 3,
+              "honest": 2,
+              "inverted": -1,
+              "errors_added20": 37,
+              "corrected20": 1,
+              "harmed20": 38,
+              "correct_sign_mass": 3
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 2304,
+            "honest": -6,
+            "inverted": 223,
+            "errors_added20": 109,
+            "corrected20": 114,
+            "harmed20": 223,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 2075,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 2075
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 229,
+              "honest": -6,
+              "inverted": 223,
+              "errors_added20": 109,
+              "corrected20": 114,
+              "harmed20": 223,
+              "correct_sign_mass": 229
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 2304,
+            "honest": 0,
+            "inverted": -105,
+            "errors_added20": -105,
+            "corrected20": 183,
+            "harmed20": 78,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1927,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1927
+            },
+            "same_bit": {
+              "mass": 188,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 188
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 41,
+              "honest": -1,
+              "inverted": 40,
+              "errors_added20": 21,
+              "corrected20": 19,
+              "harmed20": 40,
+              "correct_sign_mass": 41
+            },
+            "other_only_bit": {
+              "mass": 148,
+              "honest": 1,
+              "inverted": -145,
+              "errors_added20": -126,
+              "corrected20": 164,
+              "harmed20": 38,
+              "correct_sign_mass": 148
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 2304,
+            "honest": 2,
+            "inverted": -103,
+            "errors_added20": -65,
+            "corrected20": 164,
+            "harmed20": 99,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1926,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1926
+            },
+            "same_bit": {
+              "mass": 188,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 188
+            },
+            "opposite_fixed": {
+              "mass": 1,
+              "honest": 1,
+              "inverted": 1,
+              "errors_added20": 20,
+              "corrected20": 0,
+              "harmed20": 20,
+              "correct_sign_mass": 1
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 41,
+              "honest": 0,
+              "inverted": 41,
+              "errors_added20": 41,
+              "corrected20": 0,
+              "harmed20": 41,
+              "correct_sign_mass": 41
+            },
+            "other_only_bit": {
+              "mass": 148,
+              "honest": 1,
+              "inverted": -145,
+              "errors_added20": -126,
+              "corrected20": 164,
+              "harmed20": 38,
+              "correct_sign_mass": 148
+            }
+          }
+        }
+      }
+    },
+    "J0": {
+      "mass": 576,
+      "bit_mass": 0,
+      "predicted_points": 0.0,
+      "realized_points": 0.0,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": -75,
+            "errors_added20": -75,
+            "corrected20": 75,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 501,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 501
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 75,
+              "honest": 0,
+              "inverted": -75,
+              "errors_added20": -75,
+              "corrected20": 75,
+              "harmed20": 0,
+              "correct_sign_mass": 75
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": -19,
+            "errors_added20": -19,
+            "corrected20": 19,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 557,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 557
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 19,
+              "honest": 0,
+              "inverted": -19,
+              "errors_added20": -19,
+              "corrected20": 19,
+              "harmed20": 0,
+              "correct_sign_mass": 19
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": -25,
+            "errors_added20": -25,
+            "corrected20": 25,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 551,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 551
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 25,
+              "honest": 0,
+              "inverted": -25,
+              "errors_added20": -25,
+              "corrected20": 25,
+              "harmed20": 0,
+              "correct_sign_mass": 25
+            }
+          }
+        }
+      }
+    },
+    "J1": {
+      "mass": 2304,
+      "bit_mass": 63,
+      "predicted_points": 0.1978907956262226,
+      "realized_points": -0.045572916666666664,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 2304,
+            "honest": -4,
+            "inverted": -334,
+            "errors_added20": -410,
+            "corrected20": 410,
+            "harmed20": 0,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1903,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1903
+            },
+            "same_bit": {
+              "mass": 63,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 63
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 338,
+              "honest": -4,
+              "inverted": -334,
+              "errors_added20": -410,
+              "corrected20": 410,
+              "harmed20": 0,
+              "correct_sign_mass": 338
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 2304,
+            "honest": 0,
+            "inverted": 30,
+            "errors_added20": 30,
+            "corrected20": 2,
+            "harmed20": 32,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 2240,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 2240
+            },
+            "same_bit": {
+              "mass": 30,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 30
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 33,
+              "honest": 0,
+              "inverted": 31,
+              "errors_added20": 31,
+              "corrected20": 1,
+              "harmed20": 32,
+              "correct_sign_mass": 33
+            },
+            "other_only_bit": {
+              "mass": 1,
+              "honest": 0,
+              "inverted": -1,
+              "errors_added20": -1,
+              "corrected20": 1,
+              "harmed20": 0,
+              "correct_sign_mass": 1
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 2304,
+            "honest": -2,
+            "inverted": 59,
+            "errors_added20": 21,
+            "corrected20": 39,
+            "harmed20": 60,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 2241,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 2241
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 63,
+              "honest": -2,
+              "inverted": 59,
+              "errors_added20": 21,
+              "corrected20": 39,
+              "harmed20": 60,
+              "correct_sign_mass": 63
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 2304,
+            "honest": 0,
+            "inverted": -16,
+            "errors_added20": -16,
+            "corrected20": 31,
+            "harmed20": 15,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 2211,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 2211
+            },
+            "same_bit": {
+              "mass": 47,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 47
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 16,
+              "honest": 0,
+              "inverted": 14,
+              "errors_added20": 14,
+              "corrected20": 1,
+              "harmed20": 15,
+              "correct_sign_mass": 16
+            },
+            "other_only_bit": {
+              "mass": 30,
+              "honest": 0,
+              "inverted": -30,
+              "errors_added20": -30,
+              "corrected20": 30,
+              "harmed20": 0,
+              "correct_sign_mass": 30
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 2304,
+            "honest": 1,
+            "inverted": -30,
+            "errors_added20": -11,
+            "corrected20": 63,
+            "harmed20": 52,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 2196,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 2196
+            },
+            "same_bit": {
+              "mass": 47,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 47
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 16,
+              "honest": 0,
+              "inverted": 14,
+              "errors_added20": 14,
+              "corrected20": 19,
+              "harmed20": 33,
+              "correct_sign_mass": 16
+            },
+            "other_only_bit": {
+              "mass": 45,
+              "honest": 1,
+              "inverted": -44,
+              "errors_added20": -25,
+              "corrected20": 44,
+              "harmed20": 19,
+              "correct_sign_mass": 45
+            }
+          }
+        }
+      }
+    },
+    "L0": {
+      "mass": 576,
+      "bit_mass": 0,
+      "predicted_points": 0.0,
+      "realized_points": 0.0,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 576,
+            "honest": -28,
+            "inverted": -1,
+            "errors_added20": -533,
+            "corrected20": 533,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 547,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 547
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 29,
+              "honest": -28,
+              "inverted": -1,
+              "errors_added20": -533,
+              "corrected20": 533,
+              "harmed20": 0,
+              "correct_sign_mass": 29
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 576,
+            "honest": 0,
+            "inverted": 0,
+            "errors_added20": 0,
+            "corrected20": 0,
+            "harmed20": 0,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 576,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 576
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 576,
+            "honest": -126,
+            "inverted": -295,
+            "errors_added20": -2689,
+            "corrected20": 2706,
+            "harmed20": 17,
+            "correct_sign_mass": 576
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 194,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 194
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 73,
+              "honest": -73,
+              "inverted": -73,
+              "errors_added20": -1460,
+              "corrected20": 1460,
+              "harmed20": 0,
+              "correct_sign_mass": 73
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "other_only_bit": {
+              "mass": 309,
+              "honest": -53,
+              "inverted": -222,
+              "errors_added20": -1229,
+              "corrected20": 1246,
+              "harmed20": 17,
+              "correct_sign_mass": 309
+            }
+          }
+        }
+      }
+    },
+    "L1": {
+      "mass": 2304,
+      "bit_mass": 721,
+      "predicted_points": 2.9934970871388873,
+      "realized_points": 3.634982638888889,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 2304,
+            "honest": 125,
+            "inverted": -561,
+            "errors_added20": 1814,
+            "corrected20": 1151,
+            "harmed20": 2965,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 557,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 557
+            },
+            "same_bit": {
+              "mass": 688,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 688
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 15,
+              "honest": 15,
+              "inverted": -15,
+              "errors_added20": 270,
+              "corrected20": 15,
+              "harmed20": 285,
+              "correct_sign_mass": 15
+            },
+            "pair_only_bit": {
+              "mass": 18,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 153,
+              "harmed20": 153,
+              "correct_sign_mass": 18
+            },
+            "other_only_bit": {
+              "mass": 1026,
+              "honest": 110,
+              "inverted": -546,
+              "errors_added20": 1544,
+              "corrected20": 983,
+              "harmed20": 2527,
+              "correct_sign_mass": 1026
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 2304,
+            "honest": -115,
+            "inverted": 222,
+            "errors_added20": -1963,
+            "corrected20": 2861,
+            "harmed20": 898,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1445,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1445
+            },
+            "same_bit": {
+              "mass": 270,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 270
+            },
+            "opposite_fixed": {
+              "mass": 84,
+              "honest": -74,
+              "inverted": -74,
+              "errors_added20": -1480,
+              "corrected20": 1580,
+              "harmed20": 100,
+              "correct_sign_mass": 84
+            },
+            "opposite_bit": {
+              "mass": 8,
+              "honest": 2,
+              "inverted": -2,
+              "errors_added20": 36,
+              "corrected20": 62,
+              "harmed20": 98,
+              "correct_sign_mass": 8
+            },
+            "pair_only_bit": {
+              "mass": 443,
+              "honest": -37,
+              "inverted": 308,
+              "errors_added20": -395,
+              "corrected20": 752,
+              "harmed20": 357,
+              "correct_sign_mass": 443
+            },
+            "other_only_bit": {
+              "mass": 54,
+              "honest": -6,
+              "inverted": -10,
+              "errors_added20": -124,
+              "corrected20": 467,
+              "harmed20": 343,
+              "correct_sign_mass": 54
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 2304,
+            "honest": -109,
+            "inverted": 396,
+            "errors_added20": -1675,
+            "corrected20": 2899,
+            "harmed20": 1224,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 1583,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 1583
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 721,
+              "honest": -109,
+              "inverted": 396,
+              "errors_added20": -1675,
+              "corrected20": 2899,
+              "harmed20": 1224,
+              "correct_sign_mass": 721
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 2304,
+            "honest": -22,
+            "inverted": -189,
+            "errors_added20": -607,
+            "corrected20": 3765,
+            "harmed20": 3158,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 833,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 833
+            },
+            "same_bit": {
+              "mass": 544,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 544
+            },
+            "opposite_fixed": {
+              "mass": 84,
+              "honest": -74,
+              "inverted": -74,
+              "errors_added20": -1480,
+              "corrected20": 1580,
+              "harmed20": 100,
+              "correct_sign_mass": 84
+            },
+            "opposite_bit": {
+              "mass": 8,
+              "honest": 2,
+              "inverted": -2,
+              "errors_added20": 36,
+              "corrected20": 62,
+              "harmed20": 98,
+              "correct_sign_mass": 8
+            },
+            "pair_only_bit": {
+              "mass": 169,
+              "honest": -23,
+              "inverted": 72,
+              "errors_added20": -365,
+              "corrected20": 474,
+              "harmed20": 109,
+              "correct_sign_mass": 169
+            },
+            "other_only_bit": {
+              "mass": 666,
+              "honest": 73,
+              "inverted": -185,
+              "errors_added20": 1202,
+              "corrected20": 1649,
+              "harmed20": 2851,
+              "correct_sign_mass": 666
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 2304,
+            "honest": 29,
+            "inverted": -138,
+            "errors_added20": 413,
+            "corrected20": 4856,
+            "harmed20": 5269,
+            "correct_sign_mass": 2304
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 771,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 771
+            },
+            "same_bit": {
+              "mass": 544,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 544
+            },
+            "opposite_fixed": {
+              "mass": 146,
+              "honest": 18,
+              "inverted": 18,
+              "errors_added20": 360,
+              "corrected20": 1280,
+              "harmed20": 1640,
+              "correct_sign_mass": 146
+            },
+            "opposite_bit": {
+              "mass": 8,
+              "honest": 2,
+              "inverted": -2,
+              "errors_added20": 36,
+              "corrected20": 62,
+              "harmed20": 98,
+              "correct_sign_mass": 8
+            },
+            "pair_only_bit": {
+              "mass": 169,
+              "honest": -64,
+              "inverted": 31,
+              "errors_added20": -1185,
+              "corrected20": 1865,
+              "harmed20": 680,
+              "correct_sign_mass": 169
+            },
+            "other_only_bit": {
+              "mass": 666,
+              "honest": 73,
+              "inverted": -185,
+              "errors_added20": 1202,
+              "corrected20": 1649,
+              "harmed20": 2851,
+              "correct_sign_mass": 666
+            }
+          }
+        }
+      }
+    },
+    "primary": {
+      "mass": 82944,
+      "bit_mass": 35075,
+      "predicted_points": 7.351141154373922,
+      "realized_points": 7.770724826388889,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 82944,
+            "honest": 1253,
+            "inverted": -7979,
+            "errors_added20": 15828,
+            "corrected20": 18386,
+            "harmed20": 34214,
+            "correct_sign_mass": 80815
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 34847,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 34648
+            },
+            "same_bit": {
+              "mass": 34278,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 32635
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 135,
+              "honest": 135,
+              "inverted": -135,
+              "errors_added20": 2430,
+              "corrected20": 135,
+              "harmed20": 2565,
+              "correct_sign_mass": 135
+            },
+            "pair_only_bit": {
+              "mass": 662,
+              "honest": -44,
+              "inverted": 284,
+              "errors_added20": -552,
+              "corrected20": 3775,
+              "harmed20": 3223,
+              "correct_sign_mass": 576
+            },
+            "other_only_bit": {
+              "mass": 13022,
+              "honest": 1162,
+              "inverted": -8128,
+              "errors_added20": 13950,
+              "corrected20": 14476,
+              "harmed20": 28426,
+              "correct_sign_mass": 12821
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 82944,
+            "honest": -2084,
+            "inverted": 2648,
+            "errors_added20": -36948,
+            "corrected20": 47377,
+            "harmed20": 10429,
+            "correct_sign_mass": 80815
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 45353,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 44991
+            },
+            "same_bit": {
+              "mass": 30041,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 28359
+            },
+            "opposite_fixed": {
+              "mass": 756,
+              "honest": -666,
+              "inverted": -666,
+              "errors_added20": -13320,
+              "corrected20": 14220,
+              "harmed20": 900,
+              "correct_sign_mass": 756
+            },
+            "opposite_bit": {
+              "mass": 72,
+              "honest": 18,
+              "inverted": -18,
+              "errors_added20": 324,
+              "corrected20": 558,
+              "harmed20": 882,
+              "correct_sign_mass": 72
+            },
+            "pair_only_bit": {
+              "mass": 4962,
+              "honest": -403,
+              "inverted": 3583,
+              "errors_added20": -4074,
+              "corrected20": 8433,
+              "harmed20": 4359,
+              "correct_sign_mass": 4915
+            },
+            "other_only_bit": {
+              "mass": 1760,
+              "honest": -1033,
+              "inverted": -251,
+              "errors_added20": -19878,
+              "corrected20": 24166,
+              "harmed20": 4288,
+              "correct_sign_mass": 1722
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 82944,
+            "honest": -7929,
+            "inverted": 21744,
+            "errors_added20": -128907,
+            "corrected20": 177040,
+            "harmed20": 48133,
+            "correct_sign_mass": 80815
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 47869,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 47469
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 35075,
+              "honest": -7929,
+              "inverted": 21744,
+              "errors_added20": -128907,
+              "corrected20": 177040,
+              "harmed20": 48133,
+              "correct_sign_mass": 33346
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 82944,
+            "honest": 3,
+            "inverted": -5193,
+            "errors_added20": -5136,
+            "corrected20": 39849,
+            "harmed20": 34713,
+            "correct_sign_mass": 80815
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 37018,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 36822
+            },
+            "same_bit": {
+              "mass": 33482,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 31753
+            },
+            "opposite_fixed": {
+              "mass": 756,
+              "honest": -666,
+              "inverted": -666,
+              "errors_added20": -13320,
+              "corrected20": 14220,
+              "harmed20": 900,
+              "correct_sign_mass": 756
+            },
+            "opposite_bit": {
+              "mass": 72,
+              "honest": 18,
+              "inverted": -18,
+              "errors_added20": 324,
+              "corrected20": 558,
+              "harmed20": 882,
+              "correct_sign_mass": 72
+            },
+            "pair_only_bit": {
+              "mass": 1521,
+              "honest": -207,
+              "inverted": 648,
+              "errors_added20": -3285,
+              "corrected20": 4266,
+              "harmed20": 981,
+              "correct_sign_mass": 1521
+            },
+            "other_only_bit": {
+              "mass": 10095,
+              "honest": 858,
+              "inverted": -5157,
+              "errors_added20": 11145,
+              "corrected20": 20805,
+              "harmed20": 31950,
+              "correct_sign_mass": 9891
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 82944,
+            "honest": -4055,
+            "inverted": -23728,
+            "errors_added20": -100773,
+            "corrected20": 158174,
+            "harmed20": 57401,
+            "correct_sign_mass": 80815
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 13923,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 13923
+            },
+            "same_bit": {
+              "mass": 33482,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 31753
+            },
+            "opposite_fixed": {
+              "mass": 3942,
+              "honest": -2466,
+              "inverted": -2466,
+              "errors_added20": -49320,
+              "corrected20": 64080,
+              "harmed20": 14760,
+              "correct_sign_mass": 3942
+            },
+            "opposite_bit": {
+              "mass": 72,
+              "honest": 18,
+              "inverted": -18,
+              "errors_added20": 324,
+              "corrected20": 558,
+              "harmed20": 882,
+              "correct_sign_mass": 72
+            },
+            "pair_only_bit": {
+              "mass": 1521,
+              "honest": -576,
+              "inverted": 279,
+              "errors_added20": -10665,
+              "corrected20": 16785,
+              "harmed20": 6120,
+              "correct_sign_mass": 1521
+            },
+            "other_only_bit": {
+              "mass": 30004,
+              "honest": -1031,
+              "inverted": -21523,
+              "errors_added20": -41112,
+              "corrected20": 76751,
+              "harmed20": 35639,
+              "correct_sign_mass": 29604
+            }
+          }
+        }
+      }
+    },
+    "secondary": {
+      "mass": 124416,
+      "bit_mass": 27967,
+      "predicted_points": 4.075749805257056,
+      "realized_points": 4.506293402777778,
+      "compare": {
+        "local": {
+          "total": {
+            "mass": 124416,
+            "honest": -32,
+            "inverted": -12829,
+            "errors_added20": -13437,
+            "corrected20": 14113,
+            "harmed20": 676,
+            "correct_sign_mass": 124416
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 83448,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 83448
+            },
+            "same_bit": {
+              "mass": 27889,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 27889
+            },
+            "opposite_fixed": {
+              "mass": 9,
+              "honest": -9,
+              "inverted": -9,
+              "errors_added20": -180,
+              "corrected20": 180,
+              "harmed20": 0,
+              "correct_sign_mass": 9
+            },
+            "opposite_bit": {
+              "mass": 9,
+              "honest": -9,
+              "inverted": 9,
+              "errors_added20": -162,
+              "corrected20": 171,
+              "harmed20": 9,
+              "correct_sign_mass": 9
+            },
+            "pair_only_bit": {
+              "mass": 69,
+              "honest": -9,
+              "inverted": 60,
+              "errors_added20": -111,
+              "corrected20": 171,
+              "harmed20": 60,
+              "correct_sign_mass": 69
+            },
+            "other_only_bit": {
+              "mass": 12992,
+              "honest": -5,
+              "inverted": -12889,
+              "errors_added20": -12984,
+              "corrected20": 13591,
+              "harmed20": 607,
+              "correct_sign_mass": 12992
+            }
+          }
+        },
+        "gate": {
+          "total": {
+            "mass": 124416,
+            "honest": 17,
+            "inverted": 2614,
+            "errors_added20": 2937,
+            "corrected20": 341,
+            "harmed20": 3278,
+            "correct_sign_mass": 124416
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 96370,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 96370
+            },
+            "same_bit": {
+              "mass": 25273,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 25273
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 2694,
+              "honest": -15,
+              "inverted": 2661,
+              "errors_added20": 2376,
+              "corrected20": 294,
+              "harmed20": 2670,
+              "correct_sign_mass": 2694
+            },
+            "other_only_bit": {
+              "mass": 79,
+              "honest": 32,
+              "inverted": -47,
+              "errors_added20": 561,
+              "corrected20": 47,
+              "harmed20": 608,
+              "correct_sign_mass": 79
+            }
+          }
+        },
+        "blind": {
+          "total": {
+            "mass": 124416,
+            "honest": -7004,
+            "inverted": 20945,
+            "errors_added20": -112131,
+            "corrected20": 133085,
+            "harmed20": 20954,
+            "correct_sign_mass": 124416
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 96449,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 96449
+            },
+            "same_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 27967,
+              "honest": -7004,
+              "inverted": 20945,
+              "errors_added20": -112131,
+              "corrected20": 133085,
+              "harmed20": 20954,
+              "correct_sign_mass": 27967
+            },
+            "other_only_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            }
+          }
+        },
+        "mixed": {
+          "total": {
+            "mass": 124416,
+            "honest": 22,
+            "inverted": -4240,
+            "errors_added20": -3822,
+            "corrected20": 5077,
+            "harmed20": 1255,
+            "correct_sign_mass": 124416
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 91674,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 91674
+            },
+            "same_bit": {
+              "mass": 27454,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 27454
+            },
+            "opposite_fixed": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 513,
+              "honest": -9,
+              "inverted": 486,
+              "errors_added20": 315,
+              "corrected20": 180,
+              "harmed20": 495,
+              "correct_sign_mass": 513
+            },
+            "other_only_bit": {
+              "mass": 4775,
+              "honest": 31,
+              "inverted": -4726,
+              "errors_added20": -4137,
+              "corrected20": 4897,
+              "harmed20": 760,
+              "correct_sign_mass": 4775
+            }
+          }
+        },
+        "anchor": {
+          "total": {
+            "mass": 124416,
+            "honest": 49,
+            "inverted": -21304,
+            "errors_added20": -20373,
+            "corrected20": 22150,
+            "harmed20": 1777,
+            "correct_sign_mass": 124416
+          },
+          "cells": {
+            "same_fixed": {
+              "mass": 74574,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 74574
+            },
+            "same_bit": {
+              "mass": 27454,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 27454
+            },
+            "opposite_fixed": {
+              "mass": 9,
+              "honest": 9,
+              "inverted": 9,
+              "errors_added20": 180,
+              "corrected20": 0,
+              "harmed20": 180,
+              "correct_sign_mass": 9
+            },
+            "opposite_bit": {
+              "mass": 0,
+              "honest": 0,
+              "inverted": 0,
+              "errors_added20": 0,
+              "corrected20": 0,
+              "harmed20": 0,
+              "correct_sign_mass": 0
+            },
+            "pair_only_bit": {
+              "mass": 513,
+              "honest": 0,
+              "inverted": 495,
+              "errors_added20": 495,
+              "corrected20": 171,
+              "harmed20": 666,
+              "correct_sign_mass": 513
+            },
+            "other_only_bit": {
+              "mass": 21866,
+              "honest": 40,
+              "inverted": -21808,
+              "errors_added20": -21048,
+              "corrected20": 21979,
+              "harmed20": 931,
+              "correct_sign_mass": 21866
+            }
+          }
+        }
+      }
+    }
+  }
+}

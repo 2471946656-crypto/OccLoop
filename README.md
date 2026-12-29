@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15e · 同一位快门记录究竟值多少](b45/value/README.md) · 在 1,152 个新放行组上，允许同一模型按回复改变身份，期望错认率从 20.05% 降至 12.28%。局部方向优先的动态规划仍以 11.33% 领先。极端反向且时序正常时，上一轮模型即使收到准确记录也会因放宽另外三个时刻的方向多错 28 次，保留原策略。[机制与公式](b45/value/method.md) · [结果表](b45/value/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/value/viewer.html) · [复算说明](b45/value/reproduction.md)
+
 [B45.15d · 快门记录会纠错还是误伤](b45/gain/README.md) · 在未参与本轮拟合的两类双目仿真中，预测能否改判更准，但错认率为 13.99%，去掉回复分支特征为 12.98%，简单规则为 12.51%。极端反向时，即使快门记录准确，放宽其余时刻的方向仍把 21 次采信中的 20 次从对改错。保留原动态规划。[误伤与同图下界](b45/gain/mechanism.md) · [640 行数据](b45/gain/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/gain/diagnostic.html) · [复算说明](b45/gain/reproduction.md)
 
 [B45.15c · 读对局部方向能否恢复身份](b45/local/README.md) · 共用一次快门查询、假设误码率 5%，变速反向时从原峰值法的 2.43% 降至 0.65%，仅校正残差则为 0.13%。镜像双反序时提案错 10.14%，允许其他时刻各自反序的强化动态规划错 7.10%。保留原方法。[数据表](b45/local/errors.csv) · [离线交互复算](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/local/sensitivity.html) · [复核说明](b45/local/reproduction.md)

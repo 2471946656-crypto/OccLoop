@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>OccLoop · 一位快门记录能带来多少收益</title>
+<style>
+:root{--ink:#102e40;--gray:#4c6574;--line:#ccdadd;--base:#f4f7f7;--accent:#006b62;--alert:#a43918}
+*{box-sizing:border-box}
+body{background:var(--base);color:var(--ink);margin:0;font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:990px;margin:auto;padding:28px 22px 54px}
+section{background:white;padding:18px 22px;margin:14px 0;border:1px solid var(--line);border-radius:10px}
+header{border-top:4px solid var(--ink);padding-top:10px}
+small{color:var(--accent);font-weight:bold;letter-spacing:.1em}
+h1,h2,p{margin:.32em 0}
+h1{font-size:clamp(25px,4vw,38px)}h2{font-size:21px;line-height:1.35}
+p,footer{color:var(--gray)}footer{font-size:14px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 8px}
+select,button{font:inherit;max-width:100%;min-width:0;padding:7px 9px;border-radius:6px;color:var(--ink);border:1px solid #718791;background:white}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #e99c37;outline-offset:3px}
+#case{flex:1 1 270px}
+.inline{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+#context{font-weight:600;color:var(--ink);margin:10px 0}
+.bar{display:grid;grid-template-columns:13em 1fr 5em;gap:10px;align-items:center;margin:9px 0}
+.bar b{text-align:right}
+.meter{height:15px;background:#edf2f2;border-radius:3px;overflow:hidden}
+.fill{height:100%;background:#557689}.fill.main{background:var(--accent)}
+.note{background:#f0f6f7;padding:9px 12px;margin-top:14px;border-left:3px solid #90b4bb;color:var(--ink)}
+table{width:100%;table-layout:fixed;border-collapse:collapse;margin:12px 0}
+th,td{text-align:center;border:1px solid var(--line);padding:10px}
+th{font-size:15px;color:var(--gray);background:#f4f7f7}
+td b{display:block;font-size:clamp(18px,3.5vw,26px)}
+td span{color:var(--gray);font-size:14px}
+.good{color:var(--accent)}.bad{color:var(--alert)}
+#reset{color:var(--accent);font-size:15px;text-decoration:underline;background:none;border:none}
+@media(max-width:640px){
+ main{padding:16px 12px 32px}section{padding:14px}nav{gap:6px}
+ #case{flex-basis:100%}button{font-size:14px}
+ .bar{grid-template-columns:8.3em 1fr 4.7em;font-size:14px;gap:6px}
+ td,th{padding:6px 2px}th{font-size:13px}td span{font-size:12px}
+ .inline label{font-size:14px}select{width:auto}
+}
+</style>
+</head>
+<body><main>
+<header><small>OCCLOOP　/　B45.15e　　双相机遮挡恢复</small>
+<h1>一位快门记录能带来多少收益？</h1>
+<p>观察同一批工件。先比较模型能否使用记录，再把动态规划的两项改动单独打开。所有数值均为期望错认率，越低越好。</p>
+</header>
+<noscript>本页需要在本机浏览器启用 JavaScript。逐项数据见同目录的 errors.csv 和 factors.csv。</noscript>
+<nav aria-label="工况">
+<select id="case" aria-label="选择工况"></select>
+<button data-key="primary">主比较</button><button data-key="L0">极端反向 · 正常</button>
+<button data-key="Q2">短曝光 · 两次反序</button><button data-key="L1">极端反向 · 一次反序</button>
+</nav>
+<div class="inline">
+<label>执行记录报反概率　<select id="rate"><option value="0">0%</option><option value="1">1%</option>
+<option value="5" selected>5%（预设）</option><option value="10">10%</option><option value="25">25%</option><option value="50">50%</option></select></label>
+<button id="reset">恢复预设</button></div>
+<p id="context" aria-live="polite"></p>
+<section>
+<h2>同一个模型能否从回复中受益？</h2>
+<p>各方法使用同一组图像和同一个查询地址。横条满格为 100%。</p>
+<div id="list"></div>
+<p id="contrast" class="note"></p>
+<p id="usage"></p>
+</section>
+<section>
+<div class="inline">
+<h2>把读记录与放宽方向拆开</h2>
+<label>应用范围　<select id="mask"><option value="gate">上轮模型决定采信的输入</option><option value="mixed">简单方向规则采信的输入</option><option value="all">全部输入</option></select></label>
+</div>
+<p>这四格是对冻结动态规划的独立干预。超出应用范围时都沿用原判，分母保持不变。第一列假设所查窗口按指令执行，第二列按返回值校正。</p>
+<table>
+<thead><tr><th>其余三个时刻</th><th>固定按指令</th><th>按记录校正</th></tr></thead>
+<tbody><tr><th>保持原方向</th><td><span>D0</span><b id="d0"></b></td><td><span>D1</span><b id="d1"></b></td></tr>
+<tr><th>允许各自翻转</th><td><span>A0</span><b id="a0"></b></td><td><span>A1</span><b id="a1"></b></td></tr></tbody></table>
+<p id="factor" class="note"></p>
+<p id="counts"></p>
+</section>
+<footer>每组放行机会为 90%，名单在采集前固定。记录报反与实际快门执行反序分开模拟。切换报反概率只改变两种冻结回复结果的权重。合并结果的场景权重是研究设定。各方法共享学习型选时。限于双圆盘仿真，未验证实机。</footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const store=JSON.parse(el('data').textContent);
+const choices=document.querySelectorAll('button[data-key]');
+const fmt=x=>x.toFixed(2)+'%';
+const rows=[['pair','四种映射中选择'],['blind','同模型禁用记录'],['local','局部方向优先 DP'],['guard_dp','带保护的残差 DP'],['gate','上轮采信模型'],['static_pair','移除回复分支特征']];
+function diff(a,b){
+  if(Math.abs(a-b)<1e-9) return '错认率相同';
+  return (a<b?'少错 ':'多错 ')+Math.abs(a-b).toFixed(3)+' 个百分点';
+}
+function calculate(key,mask,q){
+  const z=store.rows[key];
+  const value=k=>((100-q)*z.wrong[k][0]+q*z.wrong[k][1])/z.mass;
+  const cells=store.cells[mask].map(value);
+  return {cells,values:rows.map(t=>value(t[0])),usage:100*z.used/z.mass};
+}
+function render(){
+  const key=el('case').value,mask=el('mask').value,q=Number(el('rate').value);
+  const z=store.rows[key], v=calculate(key,mask,q);
+  for(const b of choices)b.setAttribute('aria-pressed',String(key===b.dataset.key));
+  el('context').textContent=z.label+'　·　'+z.groups.toLocaleString('en-US')+' 个放行组　·　'+(z.pooled?'各运动族等权，族内各预设反序次数等权':z.mass.toLocaleString('en-US')+' 份配对输入');
+  el('list').replaceChildren();
+  rows.forEach(([id,label],i)=>{
+    const bar=document.createElement('div');
+    bar.className='bar';
+    const title=document.createElement('span');
+    title.textContent=label;
+    const meter=document.createElement('div'),fill=document.createElement('div');
+    meter.className='meter';
+    fill.className='fill'+(i===0?' main':'');
+    fill.style.width=v.values[i]+'%';
+    meter.append(fill);
+    const result=document.createElement('b');
+    result.textContent=fmt(v.values[i]);
+    bar.append(title,meter,result);
+    el('list').append(bar);
+  });
+  const [pair,blind,local]=v.values;
+  el('contrast').textContent='四映射模型相对自身禁用记录时'+diff(pair,blind)+'，相对局部方向优先 DP '+diff(pair,local)+'。';
+  el('usage').textContent='模型有 '+fmt(v.usage)+' 的判断取决于回复值。其余判断无论收到哪一位都相同。';
+  ['d0','d1','a0','a1'].forEach((id,i)=>el(id).textContent=fmt(v.cells[i]));
+  const [d0,d1,a0,a1]=v.cells;
+  el('factor').textContent='从原 DP 出发，仅读记录'+diff(d1,d0)+'，只放宽方向'+diff(a0,d0)+'，两项同时使用'+diff(a1,d0)+'。';
+  el('counts').textContent=z.pooled?'合并口径使用权重。选择单项工况即可查看期望错数。':
+    '同一批输入中，D0、D1、A0、A1 各自期望错 '+v.cells.map(x=>(x*z.mass/100).toFixed(2)).join('、')+' 次。';
+}
+for(const [key,record] of Object.entries(store.rows))el('case').add(new Option(record.label,key));
+for(const id of ['case','rate','mask'])el(id).addEventListener('change',render);
+for(const button of choices)button.addEventListener('click',()=>{el('case').value=button.dataset.key;render()});
+el('reset').addEventListener('click',()=>{el('case').value='primary';el('mask').value='gate';el('rate').value='5';render()});
+el('case').value='primary';
+render();
+</script>
+</body></html>
