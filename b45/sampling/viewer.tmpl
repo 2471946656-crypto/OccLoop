@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OccLoop · 选时与身份歧义</title>
+<style>
+:root{color-scheme:light;--ink:#112d39;--muted:#455e68;--border:#cbd9d8;--teal:#116e68;--orange:#ae4f1a}*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1040px;margin:28px auto;padding:0 22px}header small{color:var(--teal);letter-spacing:.1em;font-weight:700}h1{font-size:clamp(1.7rem,4vw,2.55rem);margin:.25em 0;line-height:1.25}h2{font-size:1.24rem;margin:0 0 .6em}p{margin:.5em 0}.muted,footer,figcaption{color:var(--muted);font-size:.92rem}section{background:#fff;border:1px solid var(--border);border-radius:15px;padding:20px;margin:18px 0;box-shadow:0 4px 12px #162c3809}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}label{display:grid;gap:4px;font-size:.9rem;font-weight:600;flex:1 1 150px;max-width:100%}select,button{border:1px solid #82989c;background:#f6f9f8;color:inherit;border-radius:8px;padding:9px;font:inherit;max-width:100%;cursor:pointer}button{background:#115857;color:#fff;font-size:.92rem}select:focus-visible,button:focus-visible{outline:3px solid #c65c20;outline-offset:3px}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:15px 0}.stats div{padding:12px;background:#eef5f3;border-radius:8px}.stats b{display:block;font-size:1.5rem;line-height:1.3}.stats small{color:var(--muted)}b,strong,select,.metric{font-variant-numeric:tabular-nums}.times{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin:16px 0}.times button{color:var(--ink);background:#f4f6f7;padding:5px 0;font-size:.86rem;border-color:var(--border)}.times button.diff{border-color:#d26a29;background:#fff2e3}.times button[aria-pressed=true]{color:white;background:#115857;border-color:#115857}.frames{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}figure{margin:0}canvas{width:100%;height:auto;background:#000;image-rendering:pixelated;display:block;border-radius:8px}figcaption{font-size:.94rem;text-align:center;margin-top:3px}.note{background:#f5f5ed;padding:12px;border-left:4px solid #b66934;font-size:.96rem}#bars{margin-top:14px}.metric{display:grid;grid-template-columns:204px auto 84px;align-items:center;gap:12px;margin:10px 0}.metric b{text-align:right}.track{height:15px;background:#edf1f0;border-radius:4px;overflow:hidden}.fill{height:100%;background:#47847e}.metric:first-child .fill{background:#bd6024}a{color:var(--teal)}
+@media(max-width:650px){main{padding:0 10px;margin-top:12px}section{padding:13px}.times{grid-template-columns:repeat(5,1fr)}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){grid-column:span 2}.stats b{font-size:1.2rem}.frames{gap:7px}.metric{grid-template-columns:135px auto 63px;font-size:.85rem;gap:5px}figcaption{font-size:.82rem}}
+</style></head>
+<body><main>
+<header><small>OCCLOOP　/　B45.15h　/　相同预算的三种选时</small>
+<h1>换一次补拍时刻，能分清两件工件吗？</h1>
+<p>每次决策只用九对双目图和一位快门记录，主实验中记录准确。两种物理世界的正确出口相反。先比较原时刻的像素，再试试移动中间那次补拍。</p>
+</header>
+<section><h2>01　同一个工件组，两个物理世界</h2>
+<div class="row">
+<label>轨迹类型<select id="law"><option value="E">E　前段分离</option><option value="D">D　后段分离</option><option value="Z">Z　后段分离，移除提示</option></select></label>
+<label>选时策略<select id="clock"></select></label>
+<label>相机<select id="camera"><option value="0">相机 1</option><option value="1">相机 2</option></select></label>
+</div>
+<div class="row" style="margin-top:12px"><button id="baseline">原时刻</button><button id="move">移到能看见差异的时刻</button><button id="auto">按入口测量选时</button></div>
+<div class="stats" aria-live="polite">
+<div><small>入口估计角速率绝对值</small><b id="rate"></b></div>
+<div><small>可移动补拍的时刻</small><b id="stamp"></b></div>
+<div><small>九对图像中不同的像素数</small><b id="pixels"></b></div></div>
+<p class="muted">按时间选择要检查的帧，单位为秒。橙色边框表示双目画面有差异，深绿色为当前帧。</p>
+<div class="times" id="times"></div>
+<div class="frames">
+<figure><canvas id="frame0" width="160" height="120" aria-label="世界甲灰度图"></canvas><figcaption id="legend0"></figcaption></figure>
+<figure><canvas id="frame1" width="160" height="120" aria-label="世界乙灰度图"></canvas><figcaption id="legend1"></figcaption></figure></div>
+<p class="note" id="note"></p>
+<p class="muted" id="source"></p>
+</section>
+<section><h2>02　全体放行组的错认率</h2>
+<div class="row">
+<label>汇总范围<select id="scope"><option value="ED">E 与 D 等权，有提示</option><option value="EZ">E 与 Z 等权，前缀相同</option><option value="E">仅 E</option><option value="D">仅 D</option><option value="Z">仅 Z</option></select></label>
+<label>汇总使用的报告误码率<select id="q"><option value="0">0%　事前主条件</option><option value="5">5%　敏感性检查</option></select></label>
+</div>
+<p class="muted" id="caption"></p><div id="bars"></div>
+<p class="note">原时刻下两种正确身份的画面始终相同。E 与 Z 在入口及之前也完全相同。只根据此前信息在三张时间表中选择，且两类等权时，强制错认率至少为 25%。知道工况的参考策略不受这个限制。</p>
+</section>
+<footer>仅为双目仿真。上方逐帧检查固定显示准确回复下的学习解码器，下方为整批数据。每个视图呈现选定方案的相机图像，其他时刻没有提供给模型。<a href="https://github.com/2471946656-crypto/OccLoop/tree/main/b45/sampling">查看公式与完整结果</a></footer>
+</main>
+<script type="application/json" id="data">__CONTENT__</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k),show=(k,v)=>{el(k).textContent=String(v)};
+const d=JSON.parse(el('data').textContent);
+const names=['学习测量','原时刻 1 秒','固定前移','固定后移','线性','平方根','平方','减去 0.15','截断','硬阈值 0.55','软权重','强权重','八测量中位数','末段割线','已知工况，仅参考'];
+const labels=['学习解码器','局部方向 DP','残差 DP','32 路投票','一次转向＋学习','一次转向＋残差 DP','一次转向＋无记录模型'];
+names.forEach((n,i)=>el('clock').add(new Option(n,i)));
+let chosen=6;
+const pixels=s=>{
+ const v=atob(s),raw=new Uint8Array(19200);
+ for(let j=0;j<v.length;j+=3)raw[256*v.charCodeAt(j)+v.charCodeAt(j+1)]=v.charCodeAt(j+2);
+ return raw;
+};
+function chart(){
+ const a=d.charts[el('scope').value],c=+el('clock').value,q=+el('q').value;
+ show('caption',names[c]+'　·　'+a.n.toLocaleString('en-US')+' 次身份判定，576 个独立组。条长按 0–100% 绘制，越短越好。');
+ const box=el('bars');box.replaceChildren();
+ a.errors[c].forEach(([g,h],i)=>{
+  const p=((100-q)*g+q*h)/a.n;
+  const item=document.createElement('div'),title=document.createElement('span'),track=document.createElement('div'),fill=document.createElement('div'),val=document.createElement('b');
+  item.className='metric';title.textContent=labels[i];track.className='track';fill.className='fill';
+  fill.style.width=p+'%';val.textContent=p.toFixed(2)+'%';
+  track.append(fill);item.append(title,track,val);box.append(item);
+ });
+}
+function draw(reset){
+ const k=el('law').value,b=d.items[k],c=+el('clock').value,j=b.choice[c],order=d.orders[j],cam=+el('camera').value;
+ if(reset||!order.includes(chosen))chosen=[6,9,10][j];
+ show('rate',Math.abs(b.rate).toFixed(3)+' rad/s');show('stamp',d.times[[6,9,10][j]]+' 秒');
+ const total=order.reduce((n,t)=>n+b.delta[t],0);show('pixels',total);
+ const box=el('times');box.replaceChildren();
+ for(const t of order){
+  const btn=document.createElement('button');btn.type='button';btn.textContent=String(d.times[t]);
+  if(b.delta[t])btn.className='diff';
+  btn.setAttribute('aria-pressed',String(t===chosen));btn.onclick=()=>{chosen=t;draw(false)};
+  box.append(btn);
+ }
+ const raw=[];
+ for(let w=0;w<2;w++){
+  const x=pixels(b.gray[(w*11+chosen)*2+cam]);raw.push(x);
+  const ctx=el('frame'+w).getContext('2d'),img=ctx.createImageData(160,120);
+  for(let i=0;i<x.length;i++){const z=4*i;img.data[z]=img.data[z+1]=img.data[z+2]=x[i];img.data[z+3]=255}
+  ctx.putImageData(img,0,0);
+  show('legend'+w,(w?'乙':'甲')+'　真值 '+b.true[w]+'　模型 '+b.predicted[j][w][0]);
+ }
+ const n=raw[0].reduce((a,x,i)=>a+Number(x!==raw[1][i]),0);
+ show('note',d.times[chosen]+' 秒，所选相机有 '+n+' 个像素不同。'+(total===0?'两世界所有输入相同，任何同输入同输出的强制答案都会错一个。':'至少有一份图像能区分这两条轨迹。是否认对仍取决于解码。'));
+ show('source','放行名单中的第一组 '+d.seed+'。工件无标记，位置干扰固定在 '+(k==='E'?'0.75':'1.25')+' 秒。出口 0 表示相对入口保持顺序，1 表示换边。');
+ chart();
+}
+el('law').onchange=el('clock').onchange=()=>draw(true);el('camera').onchange=()=>draw(false);
+el('scope').onchange=el('q').onchange=chart;
+el('baseline').onclick=()=>{el('clock').value='1';draw(true)};
+el('move').onclick=()=>{el('clock').value=el('law').value==='E'?'2':'3';draw(true)};
+el('auto').onclick=()=>{el('clock').value='0';draw(true)};
+el('clock').value='1';draw(true);
+</script>
+</body>
+</html>

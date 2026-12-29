@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15h · 快门准确仍同图，改变补拍时刻](b45/sampling/README.md) · 640 个新组，固定九对图。入口有提示时，原模型由固定前移的 25.00% 降至学习选时的 12.85%。同选时加一次转向约束的残差动态规划为 12.46%。消去提示后原模型为 25.04%，接近三张时间表下的 25% 下界。[同图证明](b45/sampling/proof.md) · [相机演示](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/sampling/viewer.html) · [数据](b45/sampling/errors.csv) · [复算](b45/sampling/reproduction.md)
+
 [B45.15g · 转向次数如何改变证据](b45/turncount/README.md) · 转向时刻未知且只允许反向一次，极端反向并有一次曝光反序时把模型错认率从 26.81% 降至 22.32%。两次转向却使模型从 0.87% 升至 9.51%，53 个放行组被误导。允许两次转向后该工况回到 0.83%，同时放弃部分原有纠错。相同增强的局部方向动态规划仍在主迁移条件领先。[条件推导](b45/turncount/proof.md) · [数据](b45/turncount/errors.csv) · [分歧](b45/turncount/reversals.csv) · [复算](b45/turncount/reproduction.md)
 
 [B45.15f · 匀转能恢复身份，也会误导](b45/speed/README.md) · 极端反向且单次曝光反序时，学习模型与强化动态规划加入相同角度规则后都降至本批零错，只用入口和后续位置也能做到。换到变速、平滑与短时转向，有 39 个放行组收到错误建议。两类主迁移工况的模型为 4.24%，相同增强的局部方向动态规划为 4.20%，保留原策略。[反例](b45/speed/counterexamples.csv) · [交互复核](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/speed/cases.html) · [数据](b45/speed/errors.csv) · [复算说明](b45/speed/reproduction.md)
