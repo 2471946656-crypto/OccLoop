@@ -1,0 +1,19 @@
+{
+  "source": "b003c268e31b4da413272a1a9545d9c0f5c34add3f1026baf163f771e0a6c7ae",
+  "bound": "d06bffe6f488b036704905e775bf116b3b05ec065edd259d4b5bb5223eb4fa97",
+  "counts": {
+    "images": 276480,
+    "gray": 5308416000,
+    "pairs": 20480,
+    "max_position": 1.6653345369377348e-16,
+    "max_rate": 1.7918999617450027e-13,
+    "address": 66560,
+    "signs": 133120,
+    "potential": 1996800,
+    "routes": 1730560,
+    "packets": 66560,
+    "screened": 1597440,
+    "retained": 190116
+  },
+  "differences": 0
+}
