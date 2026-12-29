@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.15g · 转向次数如何改变证据](b45/turncount/README.md) · 转向时刻未知且只允许反向一次，极端反向并有一次曝光反序时把模型错认率从 26.81% 降至 22.32%。两次转向却使模型从 0.87% 升至 9.51%，53 个放行组被误导。允许两次转向后该工况回到 0.83%，同时放弃部分原有纠错。相同增强的局部方向动态规划仍在主迁移条件领先。[条件推导](b45/turncount/proof.md) · [数据](b45/turncount/errors.csv) · [分歧](b45/turncount/reversals.csv) · [复算](b45/turncount/reproduction.md)
+
 [B45.15f · 匀转能恢复身份，也会误导](b45/speed/README.md) · 极端反向且单次曝光反序时，学习模型与强化动态规划加入相同角度规则后都降至本批零错，只用入口和后续位置也能做到。换到变速、平滑与短时转向，有 39 个放行组收到错误建议。两类主迁移工况的模型为 4.24%，相同增强的局部方向动态规划为 4.20%，保留原策略。[反例](b45/speed/counterexamples.csv) · [交互复核](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/speed/cases.html) · [数据](b45/speed/errors.csv) · [复算说明](b45/speed/reproduction.md)
 
 [B45.15e · 同一位快门记录究竟值多少](b45/value/README.md) · 在 1,152 个新放行组上，允许同一模型按回复改变身份，期望错认率从 20.05% 降至 12.28%。局部方向优先的动态规划仍以 11.33% 领先。极端反向且时序正常时，上一轮模型即使收到准确记录也会因放宽另外三个时刻的方向多错 28 次，保留原策略。[机制与公式](b45/value/method.md) · [结果表](b45/value/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/value/viewer.html) · [复算说明](b45/value/reproduction.md)
