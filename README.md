@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.16a · 触发时刻偏差](b45/trigger/README.md)　允许每次曝光的实际时刻有偏差。两秒内六次内部观测，原排程允许的偏差须小于 1.5 ms，重新排时可以放宽到小于 9 ms。给出边界、反例和无须精确时钟的身份恢复程序。限定在有界角度与故障模型。[下载交互计算器](https://github.com/zhegu-sky/OccLoop/raw/main/b45/trigger/limits.html)
+
 [B45.16 · 遮挡持续一段时间时，六次补拍怎样安排](b45/bursts/README.md)　在九对图预算下，两个构造反例的强化动态规划各从 864/1,728 错认降至 0。随机运动下未显著胜过均匀拍摄。同图投票也全部答对。20 个放行组的角度误差超界，未通过风险门槛。[离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/bursts/view.html) · [测量与结论](b45/bursts/coverage.csv) · [超界明细](b45/bursts/breaches.csv)
 
 [B45.15m · 彩色照明与假转动](b45/spectrum/README.md)　同样大小的镜头色差，方向决定补拍是否有效。常规成像下，径向条件错认从 993 降至 497 次，切向条件从 997 变为 1,013 次。每项 6,912 次。未证同图学习优势。[离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/spectrum/view.html) · [推断程序](b45/spectrum/inference.md) · [原始读数](b45/spectrum/bank)

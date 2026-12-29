@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>触发能偏离多少 · OccLoop B45.16a</title>
+<style>
+:root{color-scheme:light;--ink:#182f30;--mute:#566863;--line:#cad7cf;--paper:#f3f5ee;--base:#90653b;--plan:#026c63;--warn:#983d30;--gold:#e1a753;--ok:#d8eee3;--bad:#f8e3d8}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,100%);margin:auto;padding:36px 34px 48px}header{display:flex;align-items:center;justify-content:space-between;letter-spacing:.11em;font-weight:650;font-size:12px;border-bottom:1px solid var(--line);padding-bottom:14px}header span:last-child{color:var(--mute)}
+h1,h2,p{margin:0}h1{font-size:clamp(29px,4.2vw,46px);line-height:1.23;letter-spacing:-.04em;margin:26px 0 10px;font-weight:740}h2{font-size:19px;line-height:1.4}p{color:var(--mute)}
+#lede{max-width:815px}button,select,input{font:inherit;color:inherit;accent-color:var(--plan)}
+button,select{cursor:pointer;border:1px solid var(--line);border-radius:8px;background:#fff;padding:6px 13px}
+button:hover,select:hover{border-color:var(--plan)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e1a753;outline-offset:3px}
+.switches{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 24px;font-size:14px}.switches button[aria-pressed="true"]{background:var(--ink);color:white}
+.layout{display:grid;grid-template-columns:275px minmax(0,1fr);gap:20px;align-items:start}
+aside,.mainpanel,.trace{background:#fff;border:1px solid #d6dfd8;border-radius:16px;padding:23px}aside .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+.labs{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:9px}output,select{font-weight:640;color:var(--plan)}
+label{font-size:14px;font-weight:600}output{font-size:14px}
+input[type=range]{display:block;width:100%;height:20px;margin:6px 0 24px;cursor:pointer}
+aside p{border-top:1px solid var(--line);padding-top:16px;font-size:13px}aside strong{display:block;margin-bottom:3px;color:var(--ink)}
+#state{font-weight:700;display:inline-block;border-radius:5px;padding:4px 9px;background:var(--ok);color:var(--plan);font-size:13px}#state.warn{background:var(--bad);color:var(--warn)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:16px 0 10px;gap:14px}
+.kpi span{font-size:13px;color:var(--mute)}.kpi strong{display:block;line-height:1.35;font-size:clamp(22px,2.7vw,31px);letter-spacing:-.04em;font-weight:650}
+.kpi .value strong{color:var(--plan)}#line{font-weight:600;margin:6px 0 12px;color:var(--ink);font-size:15px}
+.rule{border-top:1px solid var(--line);margin:20px 0}#early,#fresh{font-size:14px;color:var(--ink)}.rtitle{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:space-between;margin-top:11px}.rtitle b{font-size:15px}.rtitle small{font-weight:650;font-size:13px}
+#baseGap{color:var(--base)}#freshGap{color:var(--plan)}
+svg{width:100%;display:block;overflow:visible}svg text{font-family:inherit;font-size:12px;fill:#526960}
+.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap;color:var(--mute);font-size:13px;margin-top:14px}
+.legend i{display:inline-block;border-radius:50%;width:9px;height:9px;margin-right:5px}.legend span{white-space:nowrap}
+.caption{font-size:13px;margin-top:12px}.trace{margin-top:20px}.trace .head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}.head .legend{margin:0}
+.key{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;font-size:13px;line-height:1.8}.key b{color:var(--ink)}
+@media(max-width:820px){main{padding:20px 16px 28px}.layout{grid-template-columns:1fr;gap:12px}aside{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}aside p,.top{grid-column:1/-1}.trace{margin-top:12px}aside,.mainpanel,.trace{padding:18px}.kpi{gap:10px}}
+@media(max-width:510px){body{font-size:15px}.switches{gap:6px}.switches button{padding:6px 8px;font-size:13px}aside{display:block}input[type=range]{margin-bottom:15px}.kpi{gap:6px}.kpi strong{font-size:20px}.kpi span{font-size:12px}.legend{gap:9px}header{font-size:11px}#line{font-size:14px}.rtitle{margin-top:14px}aside,.mainpanel,.trace{padding:14px}.key{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header><span>OCCLOOP &nbsp; / &nbsp; 研究笔记</span><span>B45.16a &nbsp; 双目触发</span></header>
+<h1>相机晚拍几毫秒，身份还认得出吗？</h1>
+<p id="lede">两件无标记工件在两秒内转动。遮挡可让连续几次拍摄看起来合理，却指向错误身份。调节每次拍摄允许的时间偏差，比较同样张数下的两种安排。</p>
+<div class="switches" aria-label="示例参数">
+<button data-demo="8">六次 · 偏差 8 ms</button><button data-demo="1.5">原排程临界点</button><button data-demo="9">六次的极限</button><button data-demo="26.5">七次的极限</button>
+</div>
+<div class="layout">
+<aside>
+<div class="top"><label for="n">入口与出口之间补拍</label><select id="n"><option value="3">3 次</option><option value="4">4 次</option><option value="5">5 次</option><option value="6" selected>6 次</option><option value="7">7 次</option></select></div>
+<div><div class="labs"><label for="err">每次触发偏差</label><output id="oerr" for="err"></output></div><input type="range" id="err" min="0" max="30000" step="500" value="8000"></div>
+<div><div class="labs"><label for="burst">一次遮挡的时长上限</label><output id="oburst" for="burst"></output></div><input type="range" id="burst" min="65" max="160" step="1" value="100"></div>
+<div><div class="labs"><label for="rate">角速度上限</label><output id="orate" for="rate"></output></div><input type="range" id="rate" min="50" max="250" step="1" value="170"></div>
+<div><div class="labs"><label for="angle">可靠轴角误差上限</label><output id="oangle" for="angle"></output></div><input type="range" id="angle" min="0" max="30" step="1" value="12"></div>
+<p><strong>共同的成像条件</strong>入口与出口可靠，两台相机同步。每帧最多曝光 22 ms，拍摄中心相隔至少 25 ms。触发指令在 5 ms 网格上，每帧时间偏差可独立取值。</p>
+</aside>
+<section class="mainpanel" aria-live="polite">
+<span id="state"></span>
+<div class="kpi"><div><span>严格上限 · ms</span><strong id="limit"></strong></div><div><span>原间隔 · ms</span><strong id="old"></strong></div><div class="value"><span>新间隔 · ms</span><strong id="now"></strong></div></div>
+<p id="line"></p>
+<div class="rule"></div>
+<h2>两组解释共同可信的拍摄间隔</h2>
+<div class="rtitle"><b>按准时触发排程</b><small id="baseGap"></small></div>
+<svg id="before" role="img" aria-label="原时间表和可能被两种解释同时排除的图像"></svg><p id="early"></p>
+<div class="rtitle"><b>按当前偏差重新排程</b><small id="freshGap"></small></div>
+<svg id="after" role="img" aria-label="重排时间表和最坏共同间隔"></svg><p id="fresh"></p>
+<div class="legend"><span><i style="background:#026c63"></i>共同可信</span><span><i style="background:#b9722d"></i>解释甲可舍弃</span><span><i style="background:#995649"></i>解释乙可舍弃</span></div>
+<p class="caption">横条标出两种身份解释共同认可的相邻观测之间，可能出现的最长时间。圆点为标称时刻。每行只画出一种达到最坏值的情况。</p>
+</section>
+</div>
+<section class="trace">
+<div class="head"><h2>再增加一点偏差，会发生什么？</h2><div class="legend"><span><i style="background:#90653b"></i>原排程</span><span><i style="background:#026c63"></i>重新排程</span><span>虚线为识别上限</span></div></div>
+<svg id="plot" role="img" aria-label="从零到三十毫秒的触发偏差与最坏共同观测间隔"></svg>
+<p id="detail"></p>
+</section>
+<p class="key"><b>使用边界</b>　间隔单位为毫秒。只有工件角速度上限乘以最坏间隔的秒数，再加上两倍可靠轴角误差，严格小于 π/2 时，所有合法读数才都能确定身份。达到或超过界限意味着可以构造两种相反身份的相同读数，某次具体拍摄仍可能有唯一答案。所有数值是模型计算，未测量硬件。</p>
+</main>
+<script>
+'use strict';
+function grid(n,duration,e){
+ const d=Math.floor((duration*1000+22000+2*e)/5000)+1;
+ const q=Math.floor(n/3)+1;
+ const spare=400-(n+1)*d;
+ if(!Number.isInteger(n)||n<3||n>7||spare<0||d*5000-2*e<25000)throw Error('参数超出闭式排程范围');
+ const base=Math.floor(spare/q),extra=spare%q;
+ const t=[0];
+ for(let i=0;i<=n;i++){
+  const share=i%3===0?base+(i/3<extra?1:0):0;
+  t.push(t[i]+(share+d)*5000);
+ }
+ return t;
+}
+function gap(t,duration,e){
+ const reach=duration*1000+22000+2*e;
+ let best={us:0};
+ for(let i=0;i<t.length-1;i++){
+  let j=i+1;
+  const groups=[];
+  for(let k=0;k<2&&j<t.length-1;k++){
+   const first=t[j],skip=[];
+   while(j<t.length-1&&t[j]-first<=reach)skip.push(j++);
+   groups.push(skip);
+  }
+  const us=t[j]-t[i]+2*e;
+  if(us>best.us)best={us,start:i,end:j,groups,t};
+ }
+ return best;
+}
+function pair(n,duration,e){
+ const x=gap(grid(n,duration,0),duration,e);
+ const y=gap(grid(n,duration,e),duration,e);
+ if(x.us<y.us)throw Error('优化结果与可行上界冲突');
+ return [x,y];
+}
+function boundary(n,duration,limit,arm){
+ const valid=e=>pair(n,duration,e)[arm].us<limit;
+ if(!valid(0))return null;
+ if(valid(30000))return 30001;
+ let a=0,c=30000;
+ while(c-a>1){
+  const u=(a+c)>>1;
+  if(valid(u))a=u;
+  else c=u;
+ }
+ return c;
+}
+if(typeof module==='object'&&module&&module.exports)module.exports={grid,gap,pair,boundary};
+if(typeof document==='object'&&document){
+const $=id=>document.getElementById(id);
+const put=(id,s)=>{$(id).textContent=String(s)};
+function show(id,width,height,data){
+ const node=$(id);
+ node.setAttribute('viewBox','0 0 '+width+' '+height);
+ node.style.height=height+'px';
+ node.innerHTML=data;
+}
+function label(x,y,value,anchor='middle'){
+ return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+value+'</text>';
+}
+function line(x,y,a,b,ink,w=1,dash=''){
+ return '<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+ink+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+}
+function timeline(id,z,e){
+ const node=$(id),w=Math.max(220,node.clientWidth||600),h=77;
+ const xp=t=>22+(w-44)*t/2000000;
+ const p=xp(z.t[z.start]-e),q=xp(z.t[z.end]+e);
+ const chosen=id==='before'?'#90653b':'#026c63';
+ let s=line(xp(0),34,xp(2000000),34,'#b6c7bf',2);
+ s+=line(p,12,q,12,chosen,4)+line(p,9,p,20,chosen)+line(q,9,q,20,chosen);
+ for(let i=0;i<z.t.length;i++){
+  const x=xp(z.t[i]),a=z.groups.findIndex(c=>c.includes(i));
+  const color=['#026c63','#b9722d','#995649'][a+1];
+  s+='<circle cx="'+x+'" cy="34" r="5.2" fill="'+color+'" stroke="white" stroke-width="1.2"/>';
+ }
+ for(let k=0;k<=4;k++)s+=label(xp(k*500000),61,(.5*k).toFixed(1)+' s');
+ show(id,w,h,s);
+}
+function plot(n,duration,e,limit){
+ const w=Math.max(245,$('plot').clientWidth||760),h=226;
+ const a=51,b=w-13;
+ const pts=[];
+ for(let v=0;v<=30000;v+=500)pts.push(pair(n,duration,v));
+ const maxus=Math.max(limit+50000,...pts.flat().map(v=>v.us))+35000;
+ const step=Math.ceil(maxus/4/100000)*100000,top=4*step;
+ const x=q=>a+(b-a)*q/30000,y=v=>h-48-v/top*(h-74);
+ let s='';
+ for(let i=0;i<=4;i++){
+  const v=i*step,t=y(v);
+  s+=line(a,t,b,t,'#e2e9e2')+label(a-8,t+4,v/1000,'end');
+ }
+ s+=label(6,18,'ms','start');
+ for(let i=0;i<=30;i+=w<420?10:5)s+=label(x(1000*i),h-27,i);
+ s+=label((a+b)/2,h-5,'触发偏差上限（毫秒）');
+ s+=line(a,y(limit),b,y(limit),'#536461',1.5,'5 5');
+ s+=line(x(e),y(top),x(e),y(0),'#7d8c83',1,'2 3');
+ for(let c=0;c<2;c++){
+  const ink=c?'#026c63':'#90653b';
+  const points=pts.map((v,i)=>{
+   const start=i?(' L'+x(i*500)+','+y(pts[i-1][c].us+1000)):'';
+   return start+(i?' L':'M')+x(500*i)+','+y(v[c].us);
+  }).join('');
+  s+='<path d="'+points+'" stroke-width="'+(c?2.3:4)+'" stroke="'+ink+'" fill="none"/>';
+  s+='<circle cx="'+x(e)+'" cy="'+y(pts[e/500][c].us)+'" r="'+(c?4:6.5)+'" fill="'+ink+'" stroke="white"/>';
+ }
+ show('plot',w,h,s);
+}
+function threshold(v){
+ return v===null?'在准时触发时就缺少保证':v===30001?'在 30 ms 仍保有保证':'从 '+(v/1000)+' ms 起失去保证';
+}
+function refresh(){
+ const n=+$('n').value,e=+$('err').value,d=+$('burst').value,o=$('rate').value/100,a=$('angle').value/100;
+ const limit=1e6*(Math.PI/2-2*a)/o;
+ for(const btn of document.querySelectorAll('[data-demo]')){
+  const active=e===Number(btn.dataset.demo)*1000&&d===100&&o===1.7&&a===.12&&n===(btn.dataset.demo==='26.5'?7:6);
+  btn.setAttribute('aria-pressed',String(active));
+ }
+ const [initial,fresh]=pair(n,d,e);
+ const good=fresh.us<limit,old=initial.us<limit;
+ put('oerr','±'+(e/1000).toFixed(1)+' ms');
+ put('oburst',d+' ms');
+ put('orate',o.toFixed(2)+' rad/s');
+ put('oangle',a.toFixed(2)+' rad');
+ put('limit',(limit/1000).toFixed(2));
+ put('old',initial.us/1000);
+ put('now',fresh.us/1000);
+ put('state',good?'重排后满足角度模型的保证':'当前张数无法保证所有情况');
+ $('state').className=good?'':'warn';
+ const delta=(limit-fresh.us)/1000;
+ const relation=good?(old?'两种安排均有保证。':'原排程失去保证，重排可恢复。'):'存在相同轴角读数、出口身份相反的情况。';
+ put('line',relation+'重排后'+(good?'低于上限 ':'超出上限 ')+Math.abs(delta).toFixed(3)+' ms。');
+ put('baseGap',(initial.us/1000)+' ms');
+ put('freshGap',(fresh.us/1000)+' ms');
+ put('early',initial.t.slice(1,-1).map(t=>t/1000).join('、')+' ms');
+ put('fresh',fresh.t.slice(1,-1).map(t=>t/1000).join('、')+' ms');
+ timeline('before',initial,e);
+ timeline('after',fresh,e);
+ plot(n,d,e,limit);
+ put('detail','按整微秒检查，原排程'+threshold(boundary(n,d,limit,0))+'。若可按偏差上限重新排时，最优排程'+threshold(boundary(n,d,limit,1))+'。折线跳升的位置表示同一次故障开始能触及更多观测，或必须把它们排得更开。');
+}
+for(const k of ['n','err','burst','rate','angle'])$(k).addEventListener('input',refresh);
+for(const btn of document.querySelectorAll('[data-demo]'))btn.addEventListener('click',()=>{
+ $('n').value=btn.dataset.demo==='26.5'?'7':'6';
+ $('err').value=String(1000*Number(btn.dataset.demo));
+ $('burst').value='100';$('rate').value='170';$('angle').value='12';
+ refresh();
+});
+window.addEventListener('resize',refresh);
+refresh();
+}
+</script>
+</body></html>
