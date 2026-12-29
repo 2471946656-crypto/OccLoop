@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>OccLoop · 22 毫秒曝光中的短暂遮挡</title>
+<style>
+*{box-sizing:border-box}
+:root{--page:#f3f2ed;--fg:#14272f;--dim:#506269;--line:#d5dcd9;--card:#fff;--teal:#086d68;--tint:#e3f1ef;--gold:#a74b1a;--tanger:#f7e8de;--case:#122830}
+body{margin:0;background:var(--page);color:var(--fg);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:26px 24px 40px}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(25px,4.7vw,39px);line-height:1.24;letter-spacing:-.03em;margin:14px 0 10px}
+h2{font-size:20px;line-height:1.4}
+p{color:var(--dim)}
+.header,.row,.tags{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.header{border-bottom:1px solid #b6c4c4;padding-bottom:10px;font-weight:700;font-size:13px;letter-spacing:.08em}
+.header b{color:var(--teal);font-weight:800}
+.sub{font-size:14px;max-width:880px}
+.filters{margin:24px 0 15px;display:grid;grid-template-columns:1.25fr 1fr .8fr 1fr;gap:12px}
+label{font-size:13px;font-weight:600;display:block}
+select,button{font:inherit;color:inherit;font-size:14px;background:var(--card);border:1px solid #a9b8ba;border-radius:6px;min-height:39px;cursor:pointer;max-width:100%}
+select{width:100%;margin-top:4px;padding:6px 9px}
+button{padding:7px 14px}
+button:hover,select:hover{border-color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e19e31;outline-offset:3px}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:disabled{opacity:.55;cursor:default}
+input[type=range]{width:100%;margin:9px 0 3px;accent-color:var(--teal)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:16px;overflow:hidden}
+.kicker{display:block;font-size:13px;font-weight:700;color:var(--teal);margin:0 0 4px}
+.blockTitle{margin:22px 0 12px}
+.kicker{font-size:13px;letter-spacing:.025em}
+p small,.fine{font-size:13px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.split>*{min-width:0}
+.leftbar{border-left:3px solid var(--gold)}.rightbar{border-left:3px solid var(--teal)}
+.leftbar .kicker{color:var(--gold)}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:15px 0}
+.values span{display:block;color:var(--dim);font-size:13px}
+.values b{font-size:clamp(22px,3vw,28px);line-height:1.4;font-weight:660}
+.rule{border-top:1px solid var(--line);padding-top:12px;font-size:13px}
+.blurb{margin:1px 0 16px;font-size:14px;line-height:1.7}
+.band{padding:12px 16px;border-radius:9px;font-size:14px;background:var(--tint);color:#104443;margin:6px 0 15px}
+.band.warn{background:var(--tanger);color:#874019}
+.dark{background:var(--case);color:#ecf6f7;border:none}
+.dark .kicker{color:#9fe0d4}.dark p{color:#c7dcde}
+.dark button{background:#203b45;color:#ecf8f6;border-color:#55777d}
+.dark button[aria-pressed=true]{background:#9fe0d4;color:#132d32}
+.dark input[type=range]{accent-color:#9fe0d4}
+.dark button,.pick button{font-size:13px;min-height:34px;padding:4px 12px}
+.tags{gap:6px}.clock{display:grid;grid-template-columns:39px 1fr 39px;align-items:center;gap:16px;margin:10px 0}
+.clock input{margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:9px}
+.pair figure{min-width:0;background:#0b1d24;padding:10px;border-radius:8px}
+.pair canvas{background:black;display:block;image-rendering:pixelated;width:100%;height:auto;max-width:187px;margin:7px auto}
+.pair b{font-size:14px;font-weight:600}.pair figcaption{font-size:13px;color:#d5e5e9}
+.raw h3{font-size:16px;margin:15px 0 8px}
+.raw h3 span{font-size:13px;font-weight:400;color:#b3ced1;margin-left:5px}
+#readtime{font-size:14px;color:#ecf6f7;margin-top:18px}
+#readtime b{font-size:16px}
+#moments{font-size:13px;margin-top:12px}
+#explain{margin-top:13px;padding-top:13px;border-top:1px solid #38505b;font-size:14px}
+.sampleKind{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-bottom:19px}
+.slot{font-size:13px}.controls{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+.controls>label{min-width:130px;flex:1}
+.controls label[for=delay]{flex:2;min-width:215px}
+.controls output{float:right;font-size:16px;color:var(--teal)}
+.track{height:10px;border-radius:2px;background:#e6edeb;margin:5px 0 18px;position:relative}
+.track span{display:block;background:var(--teal);height:100%;border-radius:2px}
+.track i{display:block;height:20px;position:absolute;top:-5px;border-left:2px solid #64422b}
+.track i.end{border-left-color:var(--teal)}
+.risk{padding:12px 14px;background:#f1f4f1;border-radius:8px}
+.risk h3{font-size:16px;margin:0 0 12px}
+.badge{margin:5px 0 0;display:inline-block;color:var(--teal);font-weight:700}
+.risk .row{font-size:14px;color:var(--dim)}
+.risk b{color:var(--fg)}
+.range{display:flex;align-items:center;gap:10px;margin:14px 0 0;font-size:13px;color:var(--dim);flex-wrap:wrap}
+.range i{height:13px;border-left:2px solid #64422b}.range i.green{border-color:var(--teal)}
+.ruler{display:block;height:6px;margin:7px 0;border-radius:2px;background:#28434d;position:relative;overflow:hidden}
+.ruler span{height:100%;position:absolute;background:#ebac69;display:block}
+.raw p{font-size:13px}
+footer{font-size:13px;color:var(--dim);line-height:1.85}
+@media(max-width:760px){
+ main{padding:17px 14px 30px}
+ .filters{grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+ .filters label{min-width:0}
+ .header{font-size:12px;letter-spacing:0}
+ .split{grid-template-columns:1fr;gap:10px}
+ .split>.card{margin-bottom:0}
+ .card{padding:16px}
+ .values{margin:10px 0;gap:6px}
+ .values b{font-size:23px}
+ .pair{gap:10px}
+ .pair figure{padding:8px}
+ .pair figcaption{font-size:12px}
+ .raw h3{margin-top:7px}
+ .tags{gap:4px}
+ .controls>label{min-width:112px}
+ .sampleKind{margin-bottom:8px}
+ .kicker,footer,.fine{font-size:12px}
+ h2{font-size:18px}
+ .dark{margin-top:15px}
+}
+</style></head>
+<body><main>
+<div class="header"><b>OccLoop　/　B45.16b</b><span>V003 双目 · 9 对图 · 1 次状态查询</span></div>
+<h1>遮挡只碰到曝光边缘，整张图都失效吗？</h1>
+<p class="sub">两个相同的圆盘绕中点转过 90°。顺时针和逆时针的出口位置相同，工件身份却恰好相反。切换拍摄时刻，比较整帧失效和部分曝光受影响时的恢复结果。</p>
+<div class="filters">
+<label>触发偏差与干扰<select id="pair"><option value="JP">±8 ms · J 与 P</option><option value="YZ">±10 ms · Y 与 Z</option></select></label>
+<label>六次内部拍摄<select id="plan"><option value="even6">均匀</option><option value="spread6" selected>原分散时刻</option><option value="reserve6">计入时钟误差</option></select></label>
+<label>成像<select id="optic"><option value="normal">常规</option><option value="degraded" selected>退化</option></select></label>
+<label>曝光权重<select id="sensor"><option value="C">C · 对称</option><option value="W" selected>W · 双目反向</option></select></label>
+</div>
+<div class="row blockTitle">
+<div><span class="kicker">01　固定的 864 个放行组，每组两个世界</span><h2>能从图像中分辨两种转向吗？</h2></div>
+<button id="contrast"></button></div>
+<div id="band" class="band"></div>
+<div class="split" aria-live="polite"><section class="card leftbar">
+<div class="row"><h2>只要碰到就替换整帧</h2><span class="kicker" id="code0"></span></div>
+<div class="values">
+<div><span>正确且唯一</span><b id="good0"></b></div>
+<div><span>真身份被排除</span><b id="lost0"></b></div>
+<div><span>时长判定强制错认</span><b id="forced0"></b></div>
+<div><span>强化动态规划错认</span><b id="dp0"></b></div>
+</div>
+<p class="rule" id="brief0"></p><p class="fine" id="count0"></p></section>
+<section class="card rightbar">
+<div class="row"><h2>只替换重合的曝光时间</h2><span class="kicker" id="code1"></span></div>
+<div class="values">
+<div><span>正确且唯一</span><b id="good1"></b></div>
+<div><span>真身份被排除</span><b id="lost1"></b></div>
+<div><span>时长判定强制错认</span><b id="forced1"></b></div>
+<div><span>强化动态规划错认</span><b id="dp1"></b></div>
+</div>
+<p class="rule" id="brief1"></p><p class="fine" id="count1"></p></section></div>
+<p class="blurb" id="message"></p>
+<section class="card dark">
+<div class="row">
+<div><span class="kicker">02　第一个放行组的原始图像</span><h2>同一时刻，图像还剩多少差异？</h2></div>
+<div class="tags"><button id="cam0" aria-pressed="true">相机 1</button><button id="cam1" aria-pressed="false">相机 2</button></div>
+</div>
+<div id="readtime"></div>
+<div class="clock"><button id="prev" aria-label="上一对图">←</button><input type="range" min="0" max="8" step="1" value="2" id="step" aria-label="第几对图"><button id="next" aria-label="下一对图">→</button></div>
+<div class="split"><section class="raw"><h3>只要碰到就替换整帧<span id="delta0"></span></h3><div class="pair">
+<figure><b id="id00"></b><canvas width="40" height="40" id="raw00" aria-label="只要碰到就替换整帧，世界1中工件的像素"></canvas>
+<figcaption><span id="code00"></span><div class="ruler" id="ruler00"></div><span id="use00"></span></figcaption></figure>
+<figure><b id="id01"></b><canvas width="40" height="40" id="raw01" aria-label="只要碰到就替换整帧，世界2中工件的像素"></canvas>
+<figcaption><span id="code01"></span><div class="ruler" id="ruler01"></div><span id="use01"></span></figcaption></figure>
+</div><p id="summary0"></p></section>
+<section class="raw"><h3>只替换重合的曝光时间<span id="delta1"></span></h3><div class="pair">
+<figure><b id="id10"></b><canvas width="40" height="40" id="raw10" aria-label="只替换重合的曝光时间，世界1中工件的像素"></canvas>
+<figcaption><span id="code10"></span><div class="ruler" id="ruler10"></div><span id="use10"></span></figcaption></figure>
+<figure><b id="id11"></b><canvas width="40" height="40" id="raw11" aria-label="只替换重合的曝光时间，世界2中工件的像素"></canvas>
+<figcaption><span id="code11"></span><div class="ruler" id="ruler11"></div><span id="use11"></span></figcaption></figure>
+</div><p id="summary1"></p></section></div>
+<p id="moments"></p>
+<p id="explain">橙条标出 22 ms 曝光内与故障重合的时间段，左早右晚。替代权重按当前相机的快门响应计算。百分比表示被替代的积分权重，不等于像素变化率。真值和实际拍摄时刻只用于复核。</p>
+</section>
+<section class="card">
+<div class="row"><div><span class="kicker">03　只检查上面这一组</span><h2>另一个身份至少需要多少毫秒的污染？</h2></div><button id="reset">恢复试验假设</button></div>
+<p class="fine">以下计算只使用九对图对应的读数。调整允许的时间误差，看哪些解释仍符合约束。上方 864 组的结果保持不变。</p>
+<div class="controls">
+<label>所看世界<select id="world"><option value="0">世界 1</option><option value="1">世界 2</option></select></label>
+<label>估计的时钟偏差<select id="jitter"><option value="0">假设准时</option><option value="1" selected>±8 ms</option><option value="2">±10 ms</option></select></label>
+<label for="delay">允许的污染时长<output id="cap" for="delay"></output>
+<input type="range" id="delay" min="0" max="250" value="100" step="0.5"></label></div>
+<div class="split" aria-live="polite"><div class="risk"><h3>只要碰到就替换整帧</h3>
+<div class="row"><span>保持至少需要</span><b id="need00"></b></div>
+<div class="track" id="track00"></div>
+<div class="row"><span>交换至少需要</span><b id="need01"></b></div>
+<div class="track" id="track01"></div>
+<div class="badge" id="remain0"></div><p id="found0" class="fine"></p></div>
+<div class="risk"><h3>只替换重合的曝光时间</h3>
+<div class="row"><span>保持至少需要</span><b id="need10"></b></div>
+<div class="track" id="track10"></div>
+<div class="row"><span>交换至少需要</span><b id="need11"></b></div>
+<div class="track" id="track11"></div>
+<div class="badge" id="remain1"></div><p id="found1" class="fine"></p></div></div>
+<div class="range"><i></i>允许上限 <i class="green"></i>达到时保留此解释 <span id="extent"></span></div>
+<p class="fine" id="meaning"></p></section>
+<footer>只展示事前构造的四个干扰条件。随机变速、快速转向和全部检验请看结果表。每次判断只读取一套时间表，未知实际触发时刻。角速度上限为 1.70 rad/s，轴角误差上限为 0.12 rad，入口和出口须可靠。无解应检查假设，双解应保留两个身份。强制答案只供比较，仿真没有验证真实产线的放行安全性。</footer>
+</main>
+<script id="data" type="application/json">Q_DATA_ONCE</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const db=JSON.parse(el('data').textContent);
+const val=id=>el(id).value;
+const put=(id,value)=>{el(id).textContent=String(value)};
+const full=()=>val('pair')[0],partial=()=>val('pair')[1];
+const group=k=>[k,val('optic'),val('sensor')].join('_');
+const row=k=>db.choices[group(k)+'_'+val('plan')];
+const strip=()=>db.plans[val('plan')];
+const which=i=>i===0?'保持':'交换';
+const num=x=>Number(x.toFixed(3));
+let selectedCamera=0;
+function block(){
+  const plan=val('plan'),cross=val('pair')==='YZ'&&plan!=='even6';
+  put('contrast',plan==='reserve6'?'看原分散时刻':'看计入时钟误差的安排');
+  el('band').className='band'+(cross?' warn':'');
+  put('band',(cross?'故意超界。实际偏差可达 10 ms，仍按 8 ms 判定。':'本组试验的实际触发偏差在 ±8 ms 内。')+
+      '　标称时刻为 '+strip().slice(2,-1).map(t=>t*5).join('、')+' ms。');
+  for(const [n,k] of [...val('pair')].entries()){
+    const z=row(k);
+    put('code'+n,'工况 '+k);
+    put('good'+n,z.good+' / '+z.n);
+    put('lost'+n,z.lost+' 次');
+    put('forced'+n,z.forced.clock_dp+' 次');
+    put('dp'+n,z.forced.one_dp+' 次');
+    put('brief'+n,'保留两种身份 '+z.both+' 次，无解 '+z.empty+' 次，错误单解 '+z.bad+' 次。');
+    put('count'+n,'两世界逐像素相同的有 '+z.twins+' 组。角度超界 '+z.angle+' 次，输入无效 '+z.invalid+' 次。');
+  }
+  const a=row(full()),b=row(partial());
+  const note=a.twins===864?'整帧替换让所有放行组的两个世界逐像素相同。每组强制作答至少错一次。':'整帧替换下仍可能有可区分的观测。';
+  put('message',note+' 改为按重合时长混合后，'+(b.twins===0?'每组都能找到不同像素。':'仍有 '+b.twins+' 组同图异身份。')+' 图像出现差异后，仍需判断这些差异是否足以排除另一条运动轨迹。');
+}
+function image(id,code){
+  const c=el(id).getContext('2d'),p=c.createImageData(40,40),rgb=p.data;
+  for(let i=3;i<rgb.length;i+=4)rgb[i]=255;
+  const s=atob(db.frames[code]);
+  for(let j=0;j<s.length;j+=3){
+    const k=s.charCodeAt(j)+40*s.charCodeAt(j+1);
+    rgb[4*k]=rgb[4*k+1]=rgb[4*k+2]=s.charCodeAt(j+2);
+  }
+  c.putImageData(p,0,0);
+}
+function sample(){
+  const s=Number(val('step')),tick=strip()[s],index=db.tick.indexOf(tick),a=row(full());
+  el('readtime').innerHTML='<b>第 '+(s+1)+' 对</b>　标称 '+tick*5+' ms　实际 '+num(a.clock[s]/1000)+' ms';
+  for(const [n,k] of [...val('pair')].entries()){
+    const z=row(k),ids=db.shots[group(k)][index];
+    for(let v=0;v<2;v++){
+      const i=String(n)+v;
+      image('raw'+i,ids[v*2+selectedCamera]);
+      put('id'+i,'世界 '+(v+1)+' · 真值'+which(z.true[v]));
+      const left=z.left[v][s],d=z.right[v][s]-left;
+      put('code'+i,'重合 '+num(d/1000)+' ms');
+      el('ruler'+i).innerHTML='<span style="left:'+((11000+left)/220)+'%;width:'+(d/220)+'%"></span>';
+      const fraction=z.use[v][s][selectedCamera]/35200;
+      put('use'+i,'替代权重 '+num(fraction)+'%');
+    }
+    put('delta'+n,'本时刻相差 '+z.diff[s]+' 像素');
+    put('summary'+n,'九对图共相差 '+z.diff.reduce((x,y)=>x+y,0)+' 个像素。强制回答依次为'+z.decide.map(which).join('、')+'。');
+  }
+  for(let c=0;c<2;c++)el('cam'+c).setAttribute('aria-pressed',String(c===selectedCamera));
+  el('prev').disabled=s<=0;
+  el('next').disabled=s>=8;
+  put('moments','像素差计入两台相机。组 '+db.seed+'，相机 '+(selectedCamera+1)+'，从 160 × 120 原图裁出 40 × 40 区域，起点 ('+db.origin[selectedCamera].join(', ')+')。');
+}
+function bounds(){
+  const v=Number(val('world')),j=Number(val('jitter')),u=Number(val('delay'));
+  const a=row(full()),b=row(partial());
+  const top=Math.max(250,Math.ceil(Math.max(...[...a.required[v][j],...b.required[v][j]])/100000)*50);
+  put('cap',num(u)+' ms');
+  put('extent','横条按 0 至 '+top+' ms 等比例绘制。');
+  for(const [n,z] of [a,b].entries()){
+    const ok=z.valid[v];
+    let selected=0;
+    for(let i=0;i<2;i++){
+      const key=String(n)+i;
+      const ms=z.required[v][j][i]/2000;
+      const pass=ms<=u;
+      if(pass)selected|=1<<i;
+      put('need'+key,ok?num(ms)+' ms':'无有效输入');
+      el('track'+key).innerHTML=ok?'<span style="width:'+(100*ms/top)+'%;background:'+(pass?'#026c63':'#9caaab')+'"></span><i style="left:'+(100*u/top)+'%"></i><i class="end" style="left:'+(100*ms/top)+'%"></i>':'';
+    }
+    if(!ok)selected=3;
+    if(u===100&&selected!==z.sets[v][j])throw Error('储存结果和时长判定不符');
+    const correct=!!(selected&(1<<z.true[v]));
+    put('remain'+n,['没有可行身份','仅保持身份','仅交换身份','两种身份均可行'][selected]);
+    put('found'+n,ok?'仿真真值为'+which(z.true[v])+'，'+(correct?'仍在候选之内。':'已被排除。'):'前端未给出有效读数，保留两种解释。');
+  }
+  const e=[0,8,10][j];
+  const mismatch=e<Math.max(...a.clock.map((t,k)=>Math.abs(t-5000*strip()[k])))/1000;
+  put('meaning',(mismatch?'选定的时间偏差上限小于本组实际值。':'')+' 一个解释刚好达到上限时仍保留。0 ms 也允许一段故障只触及曝光边界。两个最短时长只表示可行性，不能当作身份概率。');
+}
+function redraw(){block();sample();bounds()}
+for(const k of ['pair','plan','optic','sensor'])el(k).onchange=redraw;
+for(const k of ['jitter','world'])el(k).onchange=bounds;
+el('step').oninput=sample;
+el('delay').oninput=bounds;
+el('contrast').onclick=()=>{el('plan').value=val('plan')==='reserve6'?'spread6':'reserve6';redraw()};
+el('reset').onclick=()=>{el('jitter').value='1';el('delay').value='100';bounds()};
+for(let c=0;c<2;c++)el('cam'+c).onclick=()=>{selectedCamera=c;sample()};
+for(const k of ['prev','next'])el(k).onclick=()=>{
+  el('step').value=String(Math.max(0,Math.min(8,Number(val('step'))+(k==='next'?1:-1))));
+  sample();
+};
+redraw();
+</script></body></html>
