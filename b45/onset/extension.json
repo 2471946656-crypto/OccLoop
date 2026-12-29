@@ -1,0 +1,787 @@
+{
+  "source": "65410d924578c754cf7e83e61a22e167d2cbf311626961bdcf327593b9f18538",
+  "calibration": "a411fc5429297a3a548cd260cd419d4c2b38e18bb82760c77aca6dd9c12892a5",
+  "threshold": 0.001,
+  "joint": [
+    "lower",
+    "lower",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "higher",
+    "unresolved",
+    "unresolved",
+    "unresolved",
+    "unresolved",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "higher",
+    "higher",
+    "higher",
+    "lower",
+    "lower",
+    "unresolved",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "unresolved",
+    "lower",
+    "lower",
+    "lower",
+    "lower",
+    "unresolved",
+    "unresolved",
+    "unresolved",
+    "lower",
+    "lower",
+    "unresolved",
+    "lower",
+    "lower",
+    "unresolved"
+  ],
+  "secondary": [
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "fisher",
+        "one_guard_dp"
+      ],
+      "gain_points": 1.9290123456790123,
+      "ci_points": [
+        1.0802469135802468,
+        2.816358024691358
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        255
+      ],
+      "p": "0.0000216896853908582226",
+      "tail": "1889438075538364495372453204145647776",
+      "wins": 93,
+      "losses": 43,
+      "ties": 512,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "fisher",
+        "one_guard_dp"
+      ],
+      "gain_points": 1.9290123456790123,
+      "ci_points": [
+        1.0802469135802468,
+        2.816358024691358
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        255
+      ],
+      "p": "0.0000216896853908582226",
+      "tail": "1889438075538364495372453204145647776",
+      "wins": 93,
+      "losses": 43,
+      "ties": 512,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "fisher",
+        "one_guard_dp"
+      ],
+      "gain_points": 0.038580246913580245,
+      "ci_points": [
+        -0.7330246913580246,
+        0.7725694444443603
+      ],
+      "n": 2592,
+      "errors": [
+        520,
+        521
+      ],
+      "p": "1",
+      "tail": "633825300114114700748351602688",
+      "wins": 50,
+      "losses": 49,
+      "ties": 549,
+      "passed": false,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "abs_fit",
+        "one_guard_dp"
+      ],
+      "gain_points": 3.009259259259259,
+      "ci_points": [
+        2.2762345679012346,
+        3.7808641975308643
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        283
+      ],
+      "p": "6.40455540673894198E-15",
+      "tail": "2078397057420178352",
+      "wins": 93,
+      "losses": 15,
+      "ties": 540,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "abs_fit",
+        "one_guard_dp"
+      ],
+      "gain_points": 3.009259259259259,
+      "ci_points": [
+        2.2762345679012346,
+        3.7808641975308643
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        283
+      ],
+      "p": "6.40455540673894198E-15",
+      "tail": "2078397057420178352",
+      "wins": 93,
+      "losses": 15,
+      "ties": 540,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "abs_fit",
+        "one_guard_dp"
+      ],
+      "gain_points": 5.169753086419753,
+      "ci_points": [
+        4.320987654320987,
+        6.057098765432099
+      ],
+      "n": 2592,
+      "errors": [
+        520,
+        654
+      ],
+      "p": "2.69857746588262311E-31",
+      "tail": "3081230769415416",
+      "wins": 143,
+      "losses": 10,
+      "ties": 495,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "paired",
+        "one_guard_dp"
+      ],
+      "gain_points": 7.87037037037037,
+      "ci_points": [
+        6.674382716049383,
+        9.104938271604938
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        409
+      ],
+      "p": "6.89044259074773495E-32",
+      "tail": "588715841823778034445667617554721850632231427608855018236053841784",
+      "wins": 263,
+      "losses": 59,
+      "ties": 326,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "paired",
+        "one_guard_dp"
+      ],
+      "gain_points": 7.87037037037037,
+      "ci_points": [
+        6.635802469135803,
+        9.066358024691358
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        409
+      ],
+      "p": "6.89044259074773495E-32",
+      "tail": "588715841823778034445667617554721850632231427608855018236053841784",
+      "wins": 263,
+      "losses": 59,
+      "ties": 326,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "paired",
+        "one_guard_dp"
+      ],
+      "gain_points": 3.6265432098765435,
+      "ci_points": [
+        2.6234567901234565,
+        4.62962962962963
+      ],
+      "n": 2592,
+      "errors": [
+        520,
+        614
+      ],
+      "p": "1.23651475204141631E-11",
+      "tail": "1241876623339264891216913531920722507848734001816",
+      "wins": 145,
+      "losses": 51,
+      "ties": 452,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "aligned_clip",
+        "one_guard_dp"
+      ],
+      "gain_points": 5.092592592592593,
+      "ci_points": [
+        4.012345679012346,
+        6.173804012345594
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        337
+      ],
+      "p": "3.64376704109640511E-18",
+      "tail": "6437979101297401880887940567420058288110403746889854072",
+      "wins": 186,
+      "losses": 54,
+      "ties": 408,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "aligned_clip",
+        "one_guard_dp"
+      ],
+      "gain_points": 5.092592592592593,
+      "ci_points": [
+        4.012345679012346,
+        6.211419753086419
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        337
+      ],
+      "p": "3.64376704109640511E-18",
+      "tail": "6437979101297401880887940567420058288110403746889854072",
+      "wins": 186,
+      "losses": 54,
+      "ties": 408,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "aligned_clip",
+        "one_guard_dp"
+      ],
+      "gain_points": 1.6589506172839508,
+      "ci_points": [
+        0.7716049382716049,
+        2.5848765432098766
+      ],
+      "n": 2592,
+      "errors": [
+        520,
+        563
+      ],
+      "p": "0.000489635748168463246",
+      "tail": "87353936479974448610646563661061252523328",
+      "wins": 95,
+      "losses": 52,
+      "ties": 501,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "position",
+        "one_guard_dp"
+      ],
+      "gain_points": 1.0416666666666665,
+      "ci_points": [
+        -0.23148148148148145,
+        2.314814814814815
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        232
+      ],
+      "p": "0.128636478182943319",
+      "tail": "2047165108809545027311150336454005063677769325116282676187635422986629480624850007377344",
+      "wins": 160,
+      "losses": 133,
+      "ties": 355,
+      "passed": false,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "position",
+        "one_guard_dp"
+      ],
+      "gain_points": 17.168209876543212,
+      "ci_points": [
+        16.280864197530864,
+        18.055555555555554
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        650
+      ],
+      "p": "2.20131364292758364E-134",
+      "tail": "2",
+      "wins": 445,
+      "losses": 0,
+      "ties": 203,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "position",
+        "one_guard_dp"
+      ],
+      "gain_points": 7.4074074074074066,
+      "ci_points": [
+        6.404320987654321,
+        8.449074074074074
+      ],
+      "n": 2592,
+      "errors": [
+        520,
+        712
+      ],
+      "p": "3.53291688680790648E-41",
+      "tail": "975331848681646412638461103544",
+      "wins": 213,
+      "losses": 21,
+      "ties": 414,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "ramp"
+      ],
+      "base": [
+        "aligned_fit",
+        "flat"
+      ],
+      "gain_points": 34.336419753086425,
+      "ci_points": [
+        32.56172839506173,
+        36.11111111111111
+      ],
+      "n": 1296,
+      "errors": [
+        204,
+        649
+      ],
+      "p": "2.20131364292758364E-134",
+      "tail": "2",
+      "wins": 445,
+      "losses": 0,
+      "ties": 203,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "ramp"
+      ],
+      "base": [
+        "aligned_fit",
+        "flat"
+      ],
+      "gain_points": 16.049382716049383,
+      "ci_points": [
+        14.274691358024691,
+        17.824074074074073
+      ],
+      "n": 1296,
+      "errors": [
+        441,
+        649
+      ],
+      "p": "4.86173068582901696E-63",
+      "tail": "2",
+      "wins": 208,
+      "losses": 0,
+      "ties": 440,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_pair"
+      ],
+      "base": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "gain_points": -0.07716049382716049,
+      "ci_points": [
+        -0.19290123456790123,
+        0.0
+      ],
+      "n": 2592,
+      "errors": [
+        207,
+        205
+      ],
+      "p": "0.5",
+      "tail": "2",
+      "wins": 0,
+      "losses": 2,
+      "ties": 646,
+      "passed": false,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_pair"
+      ],
+      "base": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "gain_points": -0.07716049382716049,
+      "ci_points": [
+        -0.19290123456790123,
+        0.0
+      ],
+      "n": 2592,
+      "errors": [
+        207,
+        205
+      ],
+      "p": "0.5",
+      "tail": "2",
+      "wins": 0,
+      "losses": 2,
+      "ties": 646,
+      "passed": false,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_pair"
+      ],
+      "base": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "gain_points": -0.7716049382716049,
+      "ci_points": [
+        -1.3117283950617282,
+        -0.2700617283950617
+      ],
+      "n": 2592,
+      "errors": [
+        540,
+        520
+      ],
+      "p": "0.00660044796681091839",
+      "tail": "7431443750952",
+      "wins": 15,
+      "losses": 35,
+      "ties": 598,
+      "passed": false,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_pair"
+      ],
+      "base": [
+        "fisher",
+        "one_guard_dp"
+      ],
+      "gain_points": 1.8518518518518516,
+      "ci_points": [
+        0.9645061728395061,
+        2.7391975308641974
+      ],
+      "n": 2592,
+      "errors": [
+        207,
+        255
+      ],
+      "p": "0.0000537307604726506032",
+      "tail": "18722437478497842740870261645041533504",
+      "wins": 93,
+      "losses": 45,
+      "ties": 510,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_pair"
+      ],
+      "base": [
+        "fisher",
+        "one_guard_dp"
+      ],
+      "gain_points": 1.8518518518518516,
+      "ci_points": [
+        0.9645061728395061,
+        2.7391975308641974
+      ],
+      "n": 2592,
+      "errors": [
+        207,
+        255
+      ],
+      "p": "0.0000537307604726506032",
+      "tail": "18722437478497842740870261645041533504",
+      "wins": 93,
+      "losses": 45,
+      "ties": 510,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_pair"
+      ],
+      "base": [
+        "fisher",
+        "one_guard_dp"
+      ],
+      "gain_points": -0.7330246913580246,
+      "ci_points": [
+        -1.6589506172839508,
+        0.19290123456790123
+      ],
+      "n": 2592,
+      "errors": [
+        540,
+        521
+      ],
+      "p": "0.171408903260244869",
+      "tail": "29863642784111764339180388849346241507712",
+      "wins": 60,
+      "losses": 77,
+      "ties": 511,
+      "passed": false,
+      "worse": false
+    },
+    {
+      "cohort": "ED",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "fisher",
+        "one_blind"
+      ],
+      "gain_points": 1.9290123456790123,
+      "ci_points": [
+        1.0802469135802468,
+        2.816358024691358
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        255
+      ],
+      "p": "0.0000216896853908582226",
+      "tail": "1889438075538364495372453204145647776",
+      "wins": 93,
+      "losses": 43,
+      "ties": 512,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "FD",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "fisher",
+        "one_blind"
+      ],
+      "gain_points": 1.9290123456790123,
+      "ci_points": [
+        1.0416666666666665,
+        2.7777777777777777
+      ],
+      "n": 2592,
+      "errors": [
+        205,
+        255
+      ],
+      "p": "0.0000216896853908582226",
+      "tail": "1889438075538364495372453204145647776",
+      "wins": 93,
+      "losses": 43,
+      "ties": 512,
+      "passed": true,
+      "worse": false
+    },
+    {
+      "cohort": "T",
+      "candidate": [
+        "aligned_fit",
+        "one_guard_dp"
+      ],
+      "base": [
+        "fisher",
+        "one_blind"
+      ],
+      "gain_points": -0.9259259259259258,
+      "ci_points": [
+        -1.8132716049382718,
+        -0.07716049382716049
+      ],
+      "n": 2592,
+      "errors": [
+        520,
+        496
+      ],
+      "p": "0.0504870059859719937",
+      "tail": "8589918947829069266458810612708652378",
+      "wins": 52,
+      "losses": 75,
+      "ties": 521,
+      "passed": false,
+      "worse": false
+    }
+  ]
+}

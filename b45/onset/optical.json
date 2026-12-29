@@ -1,0 +1,11 @@
+{
+  "bound": "61987765eae34c967b67c35d903d9c50c31f9a2eaa99681ec20008f1be83c399",
+  "counts": {
+    "development": 6400,
+    "features_gap": 1.7841284005726266e-13,
+    "flat_features_gap": 1.694200335577989e-13,
+    "flat": 8640,
+    "images": 190080,
+    "gray": 3938304000
+  }
+}
