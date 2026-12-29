@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>OccLoop · 彩色照明与补拍决策</title>
+<style>
+:root{--ink:#122d36;--tint:#48626a;--line:#ccd9d7;--a:#9c421a;--b:#006b65;--paper:#f4f7f4;--cream:#fffefa;--cool:#deeeea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:24px 26px 36px}
+header,.spread{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+header{padding-bottom:10px;border-bottom:1px solid var(--line);letter-spacing:.12em;color:var(--b);font-size:12px;font-weight:730}
+h1{margin:19px 0 4px;font-weight:760;font-size:clamp(26px,4vw,40px);letter-spacing:-.035em;line-height:1.25}
+p,h2,h3,figure{margin:0}
+p,figcaption,.note{color:var(--tint)}
+h2{font-size:19px;letter-spacing:-.012em}
+h3{font-size:15px}
+label{font-size:14px;display:grid;gap:4px;color:var(--tint)}
+.controls{display:grid;grid-template-columns:.72fr .9fr 1.15fr 1.35fr;gap:10px;margin:18px 0 14px}
+select,button{background:var(--cream);color:var(--ink);font:inherit;border:1px solid #aec2c1;border-radius:6px;cursor:pointer;padding:7px 9px;min-height:38px;max-width:100%}
+select{width:100%}
+button{font-weight:640;transition:background-color .15s}
+button[aria-pressed=true]{background:#133848;color:white;border-color:#133848}
+button:focus-visible,select:focus-visible{outline:3px solid #108875;outline-offset:2px}
+.card,article{background:var(--cream);border:1px solid var(--line);border-radius:12px;min-width:0}
+.card{padding:18px 20px}
+.states{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;margin:12px 0}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+article{padding:16px 18px}
+article h3{display:flex;align-items:center;gap:8px}
+article h3::before{content:"";width:10px;height:10px;border-radius:3px;background:currentColor}
+.score{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.big{font-size:34px;line-height:1.5;font-weight:750;letter-spacing:-.025em}
+.bar{display:flex;border-radius:4px;overflow:hidden;height:14px;background:#e0e6e6;margin:5px 0 9px}
+.bar i{display:block;background:currentColor}
+.bar b{display:block;background:currentColor;opacity:.46}
+.warm{color:var(--a)}
+.cool{color:var(--b)}
+.note,figcaption,.hint,.sample{font-size:14px}
+#verdict{font-size:16px;color:var(--ink);font-weight:650;margin-top:12px}
+#aggregate{margin-top:4px}
+.imagePanel{margin:14px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:flex;align-items:center;gap:7px;white-space:nowrap}.chips select{width:auto}
+.images{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:13px 0 8px}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1/1;image-rendering:pixelated;border-radius:6px;background:#05090e}
+figcaption{padding-top:5px}
+.legend{display:inline-flex;gap:12px;align-items:center;flex-wrap:wrap}
+mark{padding:1px 6px;border-radius:4px}
+.plus{background:#9ce3dc;color:#063e41}
+.minus{background:#ffcc9e;color:#7b331a}
+.sample{background:var(--cool);padding:12px 14px;margin-top:10px;border-radius:7px;color:#14443e}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.arrows{display:flex;gap:.65em;margin:8px 0 2px;align-items:center;font-size:14px}
+.arrowText{width:4.4em}.track{height:10px;flex:auto;background:#e5eceb;overflow:hidden;border-radius:4px}.track em{display:block;height:100%;background:#007369}.count{min-width:120px;text-align:right}
+#scoreline{margin-top:5px}.risk{margin-top:14px}
+.lens{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:650}
+#hint{line-height:1.55;margin-top:4px}
+footer{margin-top:14px;font-size:13px;color:var(--tint)}
+@media(max-width:840px){.controls{grid-template-columns:1fr 1fr}.images{grid-template-columns:1fr 1fr}.compare,.bottom{gap:10px}article,.card{padding:14px}.chips{margin-top:4px}}
+@media(max-width:620px){.compare,.bottom{grid-template-columns:1fr}main{padding:16px 12px 25px}.controls{gap:7px}.states button{flex:1;min-width:115px}.states{font-size:13px}.big{font-size:29px}header{letter-spacing:0}body{font-size:15px}.spread{gap:4px}.images{gap:8px}.note,figcaption,.sample{font-size:13px}label{min-width:0}.chips{display:grid;width:100%;gap:8px;grid-template-columns:1.1fr .8fr 1fr}.chips label{display:grid;gap:2px}.chips select{width:100%}select{padding:7px 3px}h2{font-size:17px}}
+@media(max-width:460px){.controls>label:nth-child(n+3){grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main>
+<header><span>OCCLOOP　/　B45.15M</span><span>V003　双相机仿真</span></header>
+<h1>颜色偏移会被误读成转动吗？</h1>
+<p>把曝光早段和晚段分给不同颜色，试着从同一幅图判断何时补拍。比较两种传感方案时，共用九对图预算、状态查询规则和强化动态规划。</p>
+<div class="controls">
+<label>成像条件<select id="optic"><option value="FD">常规</option><option value="T">退化</option></select></label>
+<label>相机相对角度<select id="rig"><option value="J">入口突偏</option><option value="C">始终对准</option></select></label>
+<label>整幅快门的选时规则<select id="W"><option value="balance_between16">通道平衡后双目 Fisher</option><option value="linear">单协方差判别</option><option value="mix">四状态模型</option><option value="raw_between16">原始双目 Fisher</option><option value="fisher16">此前冻结的 Fisher</option><option value="instant">忽略历史偏差</option></select></label>
+<label>彩色照明的选时规则<select id="L"><option value="shared_logit48">共同色差校正与逻辑回归</option><option value="balance_logit48">只做通道平衡</option><option value="raw_logit48">未经颜色校正</option><option value="shared_fisher48">共同校正与 Fisher 48</option><option value="shared_fisher16">共同校正与 Fisher 16</option><option value="shared_weighted">共同校正与精度加权</option><option value="shared_plane13">单一边缘宽度</option><option value="shared_view0">视角 0 的局部读数</option><option value="shared_view1">视角 1 的局部读数</option></select></label>
+</div>
+<section class="card">
+<div class="spread"><h2>遮挡后选错身份的比例</h2><span class="note">同一份 864 组放行名单 · 每格 3,456 次强制判断</span></div>
+<div class="states" aria-label="相邻颜色的成像位置偏差">
+<button id="G" type="button">G　共同偏移</button><button id="R" type="button">R　增加径向变化</button><button id="T" type="button">T　增加切向变化</button></div>
+<div class="compare">
+<article class="warm"><h3>恒定白光，整幅反向快门</h3><div class="score"><span id="wPct" class="big"></span><span class="note" id="wN"></span></div>
+<div class="bar"><i id="wMiss"></i><b id="wLate"></b></div><p id="wText" class="note"></p></article>
+<article class="cool"><h3>彩色照明，同步均匀快门</h3><div class="score"><span id="lPct" class="big"></span><span class="note" id="lN"></span></div>
+<div class="bar"><i id="lMiss"></i><b id="lLate"></b></div><p id="lText" class="note"></p></article>
+</div>
+<p id="verdict" aria-live="polite"></p>
+<p id="aggregate" class="note"></p>
+<p class="note">横条全长为全部判定。深色为补拍时刻选错后发生的错认，浅色为选对时刻仍错认，灰色为正确。</p>
+</section>
+<section class="card imagePanel">
+<div class="spread"><h2>同一组工件在入口的读数</h2>
+<div class="chips">
+<label>时机<select id="law"><option value="D">应晚拍</option><option value="F">应早拍</option></select></label>
+<label>视角<select id="cam"><option value="0">0</option><option value="1">1</option></select></label>
+<label>差值放大<select id="gain"><option value="64">64 倍</option><option value="32">32 倍</option><option value="16">16 倍</option><option value="8">8 倍</option></select></label>
+</div></div>
+<p class="note" id="sampleLabel"></p>
+<div class="images">
+<figure><canvas width="40" height="40" id="rawU" aria-label="恒定白光 · 均匀快门"></canvas><figcaption>恒定白光 · 均匀快门</figcaption></figure>
+<figure><canvas width="40" height="40" id="rawW" aria-label="恒定白光 · 整幅反向快门"></canvas><figcaption>恒定白光 · 整幅反向快门</figcaption></figure>
+<figure><canvas width="40" height="40" id="rawL" aria-label="彩色照明 · 均匀快门"></canvas><figcaption>彩色照明 · 均匀快门</figcaption></figure>
+<figure><canvas width="40" height="40" id="delta" aria-label="彩色照明减去均匀白光"></canvas><figcaption>彩色照明减去均匀白光</figcaption></figure>
+</div>
+<div class="spread"><span id="pixels" class="note"></span><div class="legend note"><mark class="plus">更亮</mark><mark class="minus">更暗</mark><span>黑色为相同</span></div></div>
+<p id="sample" class="sample"></p>
+<p class="note" id="hint">前三幅按灰度显示每个像素的原始读数，不做插色。差值图只用于解释照明的影响。算法每次只能看到一种曝光。</p>
+</section>
+<section class="bottom">
+<article>
+<h2>色差方向会影响选时吗？</h2>
+<p class="note">固定彩色照明主方案和上方的成像条件，两种相机状态等权。按理论上可能受横向色差误导的相机数量分组。横条表示选错补拍时刻的比例。</p>
+<div class="arrows"><span class="arrowText">0 台</span><span class="track"><em id="p0"></em></span><span class="count" id="n0"></span></div>
+<div class="arrows"><span class="arrowText">1 台</span><span class="track"><em id="p1"></em></span><span class="count" id="n1"></span></div>
+<div class="arrows"><span class="arrowText">2 台</span><span class="track"><em id="p2"></em></span><span class="count" id="n2"></span></div>
+<p id="scoreline" class="note"></p>
+</article>
+<article>
+<h2>这三种变化有什么区别？</h2>
+<p id="mechanism" class="note"></p>
+<p class="note risk">这里的相机分组依赖仿真真值，仅供评分后诊断。选时器无法查看这个分组。物理候选仍可能同时包含两个身份，错认率与候选误删率分别统计。</p>
+</article>
+</section>
+<footer>图像取原始顺序首个放行组。身份判断使用准确的状态回答。样例和分组不代替事先登记的配对检验。全部输入均为二维圆盘仿真，未在真实设备验证。</footer>
+</main>
+<script type="application/json" id="repo">__DATA__</script>
+<script>
+'use strict';
+const el=k=>document.getElementById(k);
+const db=JSON.parse(el('repo').textContent);
+const val=k=>el(k).value;
+const put=(k,s)=>{el(k).textContent=s};
+const pct=x=>x.toFixed(2)+'%';
+let field='G';
+function stats(arm,s){
+ const row=db.table[val('optic')+field+s+arm+val(arm)];
+ const [wrong,n,miss,extra]=row;
+ return {wrong,n,miss,extra,rate:100*wrong/n};
+}
+function show(arm){
+ const r=stats(arm,val('rig')),id=arm.toLowerCase();
+ put(id+'Pct',pct(r.rate));
+ put(id+'N',r.wrong+' / '+r.n+' 次');
+ el(id+'Miss').style.width=100*r.miss/r.n+'%';
+ el(id+'Late').style.width=100*r.extra/r.n+'%';
+ put(id+'Text','错过窗口后错认 '+r.miss+' 次，命中后错认 '+r.extra+' 次');
+ return r;
+}
+function picture(bytes){
+ const s=atob(bytes),data=new Uint8Array(19200);
+ for(let i=0;i<s.length;i+=3)data[160*s.charCodeAt(i+1)+s.charCodeAt(i)]=s.charCodeAt(i+2);
+ return data;
+}
+function render(id,img,other,index){
+ const ctx=el(id).getContext('2d'),im=ctx.createImageData(40,40);
+ let changed=0,peak=0;
+ for(let i=0;i<1600;i++){
+  const j=160*(index.y+Math.floor(i/40))+index.x+i%40;
+  let rgb=[img[j],img[j],img[j]];
+  if(other){
+   const diff=img[j]-other[j];
+   if(diff!==0)changed++;
+   peak=Math.max(peak,Math.abs(diff));
+   const v=Math.min(1,Math.abs(diff)*Number(val('gain'))/255);
+   rgb=(diff>0?[93,241,222]:[255,169,92]).map(k=>k*v);
+  }
+  im.data.set([...rgb,255],i*4);
+ }
+ ctx.putImageData(im,0,0);
+ return [changed,peak];
+}
+function sample(){
+ const camera=val('cam');
+ const key=val('law')+(val('optic')==='T'?'T':'')+field+val('rig');
+ const img=db.images[key+camera],z=db.cases[key];
+ const [w,y,u]=['W','L','U'].map(a=>picture(img[a]));
+ render('rawU',u,null,img);
+ render('rawW',w,null,img);
+ render('rawL',y,null,img);
+ const [count,peak]=render('delta',y,u,img);
+ put('pixels',count+' 个像素改变，最大灰度差 '+peak+' / 255');
+ const axis=(''+(val('rig')==='C'?0:(db.beta*1000).toFixed(2)))+' 毫弧度';
+ put('sampleLabel','首个放行组 '+db.seed+' · 原图 160 × 120 · 截取 40 × 40 · '+(camera==='0'?'RGGB':'GRBG')+' · 相机相对偏转 '+axis);
+ function describe(a){
+  const [t,n]=z.choice[a+val(a)];
+  return '选'+(t==='A'?'早':'晚')+'拍，两个相反世界中错认 '+n+' 次';
+ }
+ put('sample','这一组应'+(z.target==='A'?'早':'晚')+'拍。整幅快门'+describe('W')+'。彩色照明'+describe('L')+'。');
+}
+function detail(){
+ const a=val('optic')+field;
+ const labels={
+  G:'两件工件受到相同的固定颜色偏移。两件工件绕中心反向运动时，取差有机会消除共同偏移。',
+  R:'在固定偏移上，额外增加沿图像中心向外或向内的颜色偏移。两工件的额外位移差与连线平行。',
+  T:'在固定偏移上，额外增加垂直于径向的颜色偏移。它在每个位置都和径向方案一样长，却更容易与转动方向重合。'
+ };
+ put('mechanism',labels[field]);
+ for(let j=0;j<3;j++){
+  const [m,n]=db.direction[a+j];
+  el('p'+j).style.width=n?100*m/n+'%':'0%';
+  put('n'+j,n?pct(100*m/n)+' · '+m+'/'+n:'无观测');
+ }
+ const [wrong,n]=db.table[a+'allU'];
+ const r=db.table[a+'allLshared_logit48'];
+ put('scoreline','同一问题下，均匀白光的独立选时器错 '+wrong+'/'+n+' 次，彩色照明主方案错 '+r[2]+'/'+n+' 次。');
+}
+function update(){
+ for(const q of 'GRT')el(q).setAttribute('aria-pressed',q===field?'true':'false');
+ const w=show('W'),a=show('L'),z=w.wrong-a.wrong;
+ put('verdict',z===0?'两个系统的错认数相同。':'彩色照明相比整幅快门'+(z>0?'少':'多')+'错 '+Math.abs(z)+' 次，相差 '+Math.abs(w.rate-a.rate).toFixed(2)+' 个百分点。');
+ put('aggregate','两种相机状态等权，整幅快门错认率为 '+pct(stats('W','all').rate)+'，彩色照明为 '+pct(stats('L','all').rate)+'。');
+ sample();detail();
+}
+for(const q of 'GRT')el(q).onclick=()=>{field=q;update()};
+for(const id of ['optic','W','L','rig','law','cam','gain'])el(id).onchange=update;
+update();
+</script>
+</body>
+</html>
