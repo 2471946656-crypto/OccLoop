@@ -1,0 +1,9 @@
+# B45.15h · Pre-render lock
+
+[Registration](https://github.com/2471946656-crypto/OccLoop/blob/ed76fd9fab869968ce12afeb86740b410f4e8e5b/b45/sampling/plan.md) and [group IDs](design.npz), SHA-256 `5eddc6793e8a8dd56b254f4fe657d550ea40fdf3c29e5744ed0871a194f3d7e7`. This commit freezes the [constants](../../b4515h_spec.py), [generator](../../b4515h_bank.py), [controller and timestamp binding](../../b4515h_policy.py), [score](../../b4515h_score.py) and [engineering tests](../../test_b4515h.py). Eight tests passed before rendering. Camera fixtures used only 9979801 and 9979802.
+
+The prefix meter sees only the first five exposures. Four repeats of the entry image fill the inherited nine-slot API. Neither the rate threshold nor historical weights are fitted on this study. For nominal, early and late alternatives the nine chronological timestamps are bound in the time-aware code during a serial call, then restored. An isolated-render fixture also checks single-world images against the six-trajectory rendering batch.
+
+The same position fault stays at .75 in E and 1.25 in D/Z under all clocks. One slot changes time, preserving its dose, polarity and nuisance realization. All shutters execute correctly. The noisy-record check only changes the returned status, holding every action map fixed. An oracle schedule is assigned solely in scoring.
+
+Expect 48 camera shards with 84,480 unique-by-index source images (including repeated pixels across worlds), 11,520 nine-pair packets and 2,557,440 conditional identity choices, all to be bound before scoring. Inference never sees an unselected future image. The shared E/D/Z draws count as 640 independent groups, including 576 released groups. The nine condition-clock checks use a simultaneous tail of .05/9. Report every registered contrast and the diagnostic opportunity bound without deploying a replacement.
