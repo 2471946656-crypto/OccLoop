@@ -1,0 +1,18 @@
+{
+  "mode": "paths",
+  "law": "S",
+  "bound": "7797fcd3426b76685e14feba3bd6b9e6f18203bb90b822cae4b7ae57482b5694",
+  "score": "a300fcac503ec60754eb896fbc09e2bf740019072aeadc23cf8812a32a25f600",
+  "statistics": {
+    "duration_inputs": 23040,
+    "tested_subsets": 1474560,
+    "required_durations": 138240,
+    "center_max": 1.2432209692723527e-16,
+    "speed_readout_max": 1.809614279427405e-13,
+    "axis_max": 0,
+    "energy_max": 3.855761167245827e-15,
+    "error_max": 8.251410257188104e-16,
+    "episodes": 23040,
+    "decisions": 414720
+  }
+}
