@@ -1,0 +1,28 @@
+{
+  "bound": "b67e5accba01a35ff0d1284bd0497093b0669ccfce09de1b6d58abb4b0e51e6a",
+  "source": "0639754015b56a1c1a71acce3b70f66864c4547fc3316dfee546c2031e18197e",
+  "packet": "c29da91acf8d12ea8a23b325aaeb474d0b68584db5124ee7f4a1059147388ec1",
+  "checks": {
+    "prefixes": 23040,
+    "packets": 46080,
+    "replies": 92160,
+    "single_calls": 288
+  },
+  "timing": {
+    "warmup": 5,
+    "repeats": 120,
+    "units": "ms",
+    "columns": [
+      "schedule",
+      "query_including_recomputed_schedule"
+    ],
+    "median": [
+      19.80095,
+      32.6632
+    ],
+    "p95": [
+      25.906859999999998,
+      41.330205
+    ]
+  }
+}
