@@ -1,30 +1,32 @@
 # OccLoop
 
-[B45.15l · 在同一幅图中判断运动方向](b45/mosaic/README.md) · 880 个新组，相同九对图预算、792 组放行名单和强化动态规划。交错曝光选时把常规错认率从 13.57% 降到 3.84%，退化从 20.85% 降到 14.66%。同图 Fisher 达到 3.66% 和 14.73%。未确认逻辑回归的额外收益。需要像素级时间控制。[单条推断](b45/mosaic/inference.md) · [下载交互图](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/mosaic/view.html) · [64 项比较](b45/mosaic/contrasts.csv) · [物理筛选](b45/mosaic/coverage.csv) · [复算](b45/mosaic/reproduction.md)
+[B45.15m · 彩色照明与假转动](b45/spectrum/README.md)　同样大小的镜头色差，方向决定补拍是否有效。常规成像下，径向条件错认从 993 降至 497 次，切向条件从 997 变为 1,013 次。每项 6,912 次。未证同图学习优势。[离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/spectrum/view.html) · [推断程序](b45/spectrum/inference.md) · [原始读数](b45/spectrum/bank)
 
-[B45.15k · 相机偏转何时让旧记忆产生误导](b45/registration/README.md) · 800 个新组。相机持续偏转时，常规成像下比原 Fisher 少错 268 次。复位后多错 255 次，四种工况等权后总计多错 1 次。没有通过全面优效检验。[相机原图与错误分解](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/registration/view.html) · [88 项比较](b45/registration/contrasts.csv) · [单角差的局限](b45/registration/scalar.md) · [复算](b45/registration/reproduction.md)
+[B45.15l · 在同一幅图中判断运动方向](b45/mosaic/README.md) · 880 个新组，相同九对图预算、792 组放行名单和强化动态规划。交错曝光选时把常规错认率从 13.57% 降到 3.84%，退化从 20.85% 降到 14.66%。同图 Fisher 达到 3.66% 和 14.73%。未确认逻辑回归的额外收益。需要像素级时间控制。[单条推断](b45/mosaic/inference.md) · [下载交互图](https://github.com/zhegu-sky/OccLoop/raw/main/b45/mosaic/view.html) · [64 项比较](b45/mosaic/contrasts.csv) · [物理筛选](b45/mosaic/coverage.csv) · [复算](b45/mosaic/reproduction.md)
+
+[B45.15k · 相机偏转何时让旧记忆产生误导](b45/registration/README.md) · 800 个新组。相机持续偏转时，常规成像下比原 Fisher 少错 268 次。复位后多错 255 次，四种工况等权后总计多错 1 次。没有通过全面优效检验。[相机原图与错误分解](https://github.com/zhegu-sky/OccLoop/raw/main/b45/registration/view.html) · [88 项比较](b45/registration/contrasts.csv) · [单角差的局限](b45/registration/scalar.md) · [复算](b45/registration/reproduction.md)
 
 [B45.15j · 单条历史选时与配对偏移](b45/centering/README.md) · 720 个新评估组，同预算同名单。中点约束让成对模型的常规错认率从 12.54% 降到 8.37%，退化成像从 21.76% 降到 19.41%。同输入 Fisher 分别为 8.18% 和 19.02%。两种非对称曝光策略在选时上都超过 43 个另行拟合的均匀曝光对照。[单次调用](b45/centering/sampler.py) · [模拟输入](b45/centering/prefix.npz) · [证据](b45/centering/contrasts.csv) · [复算](b45/centering/reproduction.md)
 
-[B45.15i · 成对排序与单次选时](b45/onset/README.md) · 320 个独立开发组，720 个全新评估组。位置匹配后，成对模型 648 组排序全对，只有 239 组两次都选中。配共同强化动态规划错认 15.78%，传统 Fisher 为 9.84%。开发后登记的历史方向校正为 7.91%，退化成像下和 Fisher 仅差一次错认。[交互图](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/onset/plot.html) · [50 项比较](b45/onset/contrasts.csv) · [方法](b45/onset/method.md) · [复算](b45/onset/reproduction.md)
+[B45.15i · 成对排序与单次选时](b45/onset/README.md) · 320 个独立开发组，720 个全新评估组。位置匹配后，成对模型 648 组排序全对，只有 239 组两次都选中。配共同强化动态规划错认 15.78%，传统 Fisher 为 9.84%。开发后登记的历史方向校正为 7.91%，退化成像下和 Fisher 仅差一次错认。[交互图](https://github.com/zhegu-sky/OccLoop/raw/main/b45/onset/plot.html) · [50 项比较](b45/onset/contrasts.csv) · [方法](b45/onset/method.md) · [复算](b45/onset/reproduction.md)
 
-[B45.15h · 快门准确仍同图，改变补拍时刻](b45/sampling/README.md) · 640 个新组，固定九对图。入口有提示时，原模型由固定前移的 25.00% 降至学习选时的 12.85%。同选时加一次转向约束的残差动态规划为 12.46%。消去提示后原模型为 25.04%，接近三张时间表下的 25% 下界。[同图证明](b45/sampling/proof.md) · [相机演示](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/sampling/viewer.html) · [数据](b45/sampling/errors.csv) · [复算](b45/sampling/reproduction.md)
+[B45.15h · 快门准确仍同图，改变补拍时刻](b45/sampling/README.md) · 640 个新组，固定九对图。入口有提示时，原模型由固定前移的 25.00% 降至学习选时的 12.85%。同选时加一次转向约束的残差动态规划为 12.46%。消去提示后原模型为 25.04%，接近三张时间表下的 25% 下界。[同图证明](b45/sampling/proof.md) · [相机演示](https://github.com/zhegu-sky/OccLoop/raw/main/b45/sampling/viewer.html) · [数据](b45/sampling/errors.csv) · [复算](b45/sampling/reproduction.md)
 
 [B45.15g · 转向次数如何改变证据](b45/turncount/README.md) · 转向时刻未知且只允许反向一次，极端反向并有一次曝光反序时把模型错认率从 26.81% 降至 22.32%。两次转向却使模型从 0.87% 升至 9.51%，53 个放行组被误导。允许两次转向后该工况回到 0.83%，同时放弃部分原有纠错。相同增强的局部方向动态规划仍在主迁移条件领先。[条件推导](b45/turncount/proof.md) · [数据](b45/turncount/errors.csv) · [分歧](b45/turncount/reversals.csv) · [复算](b45/turncount/reproduction.md)
 
-[B45.15f · 匀转能恢复身份，也会误导](b45/speed/README.md) · 极端反向且单次曝光反序时，学习模型与强化动态规划加入相同角度规则后都降至本批零错，只用入口和后续位置也能做到。换到变速、平滑与短时转向，有 39 个放行组收到错误建议。两类主迁移工况的模型为 4.24%，相同增强的局部方向动态规划为 4.20%，保留原策略。[反例](b45/speed/counterexamples.csv) · [交互复核](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/speed/cases.html) · [数据](b45/speed/errors.csv) · [复算说明](b45/speed/reproduction.md)
+[B45.15f · 匀转能恢复身份，也会误导](b45/speed/README.md) · 极端反向且单次曝光反序时，学习模型与强化动态规划加入相同角度规则后都降至本批零错，只用入口和后续位置也能做到。换到变速、平滑与短时转向，有 39 个放行组收到错误建议。两类主迁移工况的模型为 4.24%，相同增强的局部方向动态规划为 4.20%，保留原策略。[反例](b45/speed/counterexamples.csv) · [交互复核](https://github.com/zhegu-sky/OccLoop/raw/main/b45/speed/cases.html) · [数据](b45/speed/errors.csv) · [复算说明](b45/speed/reproduction.md)
 
-[B45.15e · 同一位快门记录究竟值多少](b45/value/README.md) · 在 1,152 个新放行组上，允许同一模型按回复改变身份，期望错认率从 20.05% 降至 12.28%。局部方向优先的动态规划仍以 11.33% 领先。极端反向且时序正常时，上一轮模型即使收到准确记录也会因放宽另外三个时刻的方向多错 28 次，保留原策略。[机制与公式](b45/value/method.md) · [结果表](b45/value/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/value/viewer.html) · [复算说明](b45/value/reproduction.md)
+[B45.15e · 同一位快门记录究竟值多少](b45/value/README.md) · 在 1,152 个新放行组上，允许同一模型按回复改变身份，期望错认率从 20.05% 降至 12.28%。局部方向优先的动态规划仍以 11.33% 领先。极端反向且时序正常时，上一轮模型即使收到准确记录也会因放宽另外三个时刻的方向多错 28 次，保留原策略。[机制与公式](b45/value/method.md) · [结果表](b45/value/errors.csv) · [离线交互页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/value/viewer.html) · [复算说明](b45/value/reproduction.md)
 
-[B45.15d · 快门记录会纠错还是误伤](b45/gain/README.md) · 在未参与本轮拟合的两类双目仿真中，预测能否改判更准，但错认率为 13.99%，去掉回复分支特征为 12.98%，简单规则为 12.51%。极端反向时，即使快门记录准确，放宽其余时刻的方向仍把 21 次采信中的 20 次从对改错。保留原动态规划。[误伤与同图下界](b45/gain/mechanism.md) · [640 行数据](b45/gain/errors.csv) · [离线交互页](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/gain/diagnostic.html) · [复算说明](b45/gain/reproduction.md)
+[B45.15d · 快门记录会纠错还是误伤](b45/gain/README.md) · 在未参与本轮拟合的两类双目仿真中，预测能否改判更准，但错认率为 13.99%，去掉回复分支特征为 12.98%，简单规则为 12.51%。极端反向时，即使快门记录准确，放宽其余时刻的方向仍把 21 次采信中的 20 次从对改错。保留原动态规划。[误伤与同图下界](b45/gain/mechanism.md) · [640 行数据](b45/gain/errors.csv) · [离线交互页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/gain/diagnostic.html) · [复算说明](b45/gain/reproduction.md)
 
-[B45.15c · 读对局部方向能否恢复身份](b45/local/README.md) · 共用一次快门查询、假设误码率 5%，变速反向时从原峰值法的 2.43% 降至 0.65%，仅校正残差则为 0.13%。镜像双反序时提案错 10.14%，允许其他时刻各自反序的强化动态规划错 7.10%。保留原方法。[数据表](b45/local/errors.csv) · [离线交互复算](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/local/sensitivity.html) · [复核说明](b45/local/reproduction.md)
+[B45.15c · 读对局部方向能否恢复身份](b45/local/README.md) · 共用一次快门查询、假设误码率 5%，变速反向时从原峰值法的 2.43% 降至 0.65%，仅校正残差则为 0.13%。镜像双反序时提案错 10.14%，允许其他时刻各自反序的强化动态规划错 7.10%。保留原方法。[数据表](b45/local/errors.csv) · [离线交互复算](https://github.com/zhegu-sky/OccLoop/raw/main/b45/local/sensitivity.html) · [复核说明](b45/local/reproduction.md)
 
 [B45.15b · 只核对一次曝光执行记录](b45/readback/README.md) · 在画面相同、身份相反的双反序仿真中，额外查询一位模拟记录，假设误码率 5%，期望错认率由 50% 降至 7.94%。简单峰值法为 7.58%，两类保护工况出现退化，保留原动态规划。[原始数据](b45/readback/bank) · [只读复算](b45/readback/reproduction.md) · [失误分解](b45/readback/trace.json)
 
-[B45.15a · 双相机曝光顺序故障](b45/polarity/README.md) · 单次反序时推测故障位置，9,216 次判定由 677 错降至 627 错，未通过预定检验。极端反向且时序正常时反而多错 159 次。两次反序可产生完全相同的图像和相反身份。[成对反例与证明](b45/polarity/proof.md) · [交互演示](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/polarity/witness.html) · [原始数据](b45/polarity/bank)
+[B45.15a · 双相机曝光顺序故障](b45/polarity/README.md) · 单次反序时推测故障位置，9,216 次判定由 677 错降至 627 错，未通过预定检验。极端反向且时序正常时反而多错 159 次。两次反序可产生完全相同的图像和相反身份。[成对反例与证明](b45/polarity/proof.md) · [交互演示](https://github.com/zhegu-sky/OccLoop/raw/main/b45/polarity/witness.html) · [原始数据](b45/polarity/bank)
 
-[B45.14 · 曝光时间方向与遮挡身份恢复](b45/arrow/README.md) · 2,304 次镜像判定中，固定强化动态规划，只学习转向测量，错误从 111 次降至 20 次。再学习路径排序错 40 次。渐变曝光未胜过平均采光时刻相同的错时矩形曝光。[逐帧演示](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/arrow/evidence.html) · [双相机数据](b45/arrow/bank) · [CPU 复核包](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/arrow/OccLoop-B45.14-CPU.zip) · [查新](b45/arrow/prior.md)
+[B45.14 · 曝光时间方向与遮挡身份恢复](b45/arrow/README.md) · 2,304 次镜像判定中，固定强化动态规划，只学习转向测量，错误从 111 次降至 20 次。再学习路径排序错 40 次。渐变曝光未胜过平均采光时刻相同的错时矩形曝光。[逐帧演示](https://github.com/zhegu-sky/OccLoop/raw/main/b45/arrow/evidence.html) · [双相机数据](b45/arrow/bank) · [CPU 复核包](https://github.com/zhegu-sky/OccLoop/raw/main/b45/arrow/OccLoop-B45.14-CPU.zip) · [查新](b45/arrow/prior.md)
 
 [B45.13 · 不可互穿、运动方向和转向限制](b45/turns/README.md) · 正常工况唯一判定率由 78.43% 升至 85.79%。学习型评分器错 3 次，强化动态规划错 9 次，未通过主检验。[急反向追加验证](b45/turns/guard/README.md)中，允许一次反向的动态规划把错误从 187 次降至 31 次，极端边界却多错 40 次。[相同画面、相反身份的反例](b45/turns/twins.md) · [双相机数据](b45/turns/guard/bank) · [免训练检查接口](b4513_predict.py)
 
@@ -32,11 +34,11 @@
 
 [B45.11 · 遮挡前能判断后续运动是否满足恢复条件吗](b45/forecast/README.md) · 十段未用于开发的双目标外部记录，九段排序改善。轻量预测器与几何对照的平均 AUROC 分别为 0.9345 和 0.9276。提前标记未达到可靠性目标，删帧二阶动态规划的身份恢复优于三路投票。[冻结方案](b45/forecast/plan.md) · [完整结果](b45/forecast/results.json) · [整数复核](b45/forecast/precision.json)
 
-[B45.10 · 遮挡后何时能确定工件身份](b45/paper.md) · 给定连续间距、速度和定位误差界，推导保证身份恢复所需的最少拍摄次数。一个三工件仿真例子中补拍从五次减至三次，删帧动态规划同样全对。时钟失准导致 60 次错答，提前给出一位模拟时钟信号并重新选时后恢复。[证明](b45/noise/proof.md) · [时钟与错误分析](b45/clock/README.md) · [下载 CPU 复核包](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/OccLoop-B45-CPU.zip)
+[B45.10 · 遮挡后何时能确定工件身份](b45/paper.md) · 给定连续间距、速度和定位误差界，推导保证身份恢复所需的最少拍摄次数。一个三工件仿真例子中补拍从五次减至三次，删帧动态规划同样全对。时钟失准导致 60 次错答，提前给出一位模拟时钟信号并重新选时后恢复。[证明](b45/noise/proof.md) · [时钟与错误分析](b45/clock/README.md) · [下载 CPU 复核包](https://github.com/zhegu-sky/OccLoop/raw/main/b45/OccLoop-B45-CPU.zip)
 
-[B45 · 遮挡中两次取图何时足够](b45/README.md) · 特定交换工况下，入口选时配合几何解码使 1,728 次判定从 571 错降至 0，网络和简单公式持平。触发独立时网络错 696 次。公开真实轨迹上，预测接近时刻比等间隔取图多错 7 个窗口。[判据](b45/identifiability.md) · [双相机案例](https://github.com/2471946656-crypto/OccLoop/raw/main/b45/explore.html) · [复算与数据](b45/reproduction.md)
+[B45 · 遮挡中两次取图何时足够](b45/README.md) · 特定交换工况下，入口选时配合几何解码使 1,728 次判定从 571 错降至 0，网络和简单公式持平。触发独立时网络错 696 次。公开真实轨迹上，预测接近时刻比等间隔取图多错 7 个窗口。[判据](b45/identifiability.md) · [双相机案例](https://github.com/zhegu-sky/OccLoop/raw/main/b45/explore.html) · [复算与数据](b45/reproduction.md)
 
-[截至 B44 的项目成果概览](b44/overview.md) · [B44 多运动假设与自主改判](b44/README.md) · 强化动态规划进入 17 路候选。旧规律复测净救回 58 次，全新规律净多错 1,043 次。[对照报告](b44/axis/report.md) · [双相机案例](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/axis/explore.html) · [CPU 示例](https://github.com/2471946656-crypto/OccLoop/raw/main/b44/OccLoop-B44-edge.zip)
+[截至 B44 的项目成果概览](b44/overview.md) · [B44 多运动假设与自主改判](b44/README.md) · 强化动态规划进入 17 路候选。旧规律复测净救回 58 次，全新规律净多错 1,043 次。[对照报告](b44/axis/report.md) · [双相机案例](https://github.com/zhegu-sky/OccLoop/raw/main/b44/axis/explore.html) · [CPU 示例](https://github.com/zhegu-sky/OccLoop/raw/main/b44/OccLoop-B44-edge.zip)
 
 [B43 持续误判与多候选风险判断](b43/README.md) · 运动偏移干预、独立复验和未见运动族失效。
 

@@ -1,0 +1,16 @@
+{
+  "bound": "b67e5accba01a35ff0d1284bd0497093b0669ccfce09de1b6d58abb4b0e51e6a",
+  "law": "FT",
+  "phase": "optical",
+  "counts": {
+    "conventional": 84480,
+    "color": 34560,
+    "edge_centers": 921600,
+    "local_centers": 737280,
+    "schedules": 17280,
+    "W_margin_gap": 6.96878266543732e-13,
+    "L_margin_gap": 7.550479385653348e-13,
+    "U_margin_gap": 1.354392160576892e-14,
+    "gray": 2285568000
+  }
+}

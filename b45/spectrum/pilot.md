@@ -1,6 +1,6 @@
 # B45.15m · 开发组验证与参数锁
 
-[预先确定的方案](https://github.com/2471946656-crypto/OccLoop/blob/e8771718a8e371e8ee4a3cb735b9fce32dbc8223/b45/spectrum/pilot-plan.md) · [全部 132 个组合](pilot.csv) · [入口原始数据](development.npz) · [冻结参数](calibration.json)
+[预先确定的方案](https://github.com/zhegu-sky/OccLoop/blob/e8771718a8e371e8ee4a3cb735b9fce32dbc8223/b45/spectrum/pilot-plan.md) · [全部 132 个组合](pilot.csv) · [入口原始数据](development.npz) · [冻结参数](calibration.json)
 
 本阶段只看入口的早晚选择。320 个旧开发组，各自生成应早拍和应晚拍两种前缀。按工件组顺序模 5 分折，同一组的曝光、运动与噪声反事实始终在同一折。每折用 256 组拟合，另 64 组验证。下表为 640 次折外选时中选错的次数，越少越好。
 
