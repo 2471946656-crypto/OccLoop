@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>OccLoop · B45.15d 纠错与误伤</title>
+<style>
+:root{color-scheme:light;--ink:#152d40;--teal:#006b62;--red:#a33818;--faint:#4a6171;--line:#d0dce0;--blue:#2e5878;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f3f6f5;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:32px 28px 50px}
+header{border-top:4px solid var(--ink);padding-top:13px}
+small,p{color:var(--faint);margin:.5em 0}
+small{font-weight:650;letter-spacing:.06em}
+h1,h2,h3{margin:.25em 0;line-height:1.4}
+h1{font-size:clamp(25px,4vw,38px)}
+h2{font-size:21px}h3{font-size:17px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:22px 0 16px}
+select,button{font:inherit;max-width:100%;border:1px solid #8499a2;border-radius:6px;background:white;color:var(--ink);padding:7px 10px}
+select{min-width:0;flex:1 1 285px}button{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #ed9d2d;outline-offset:3px}
+section,details{background:var(--paper);margin:14px 0;padding:18px 22px;border:1px solid var(--line);border-radius:10px}
+#study{font-weight:700;color:var(--blue);font-size:18px}
+#caption{font-size:14px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.metric{border-left:3px solid var(--line);padding-left:12px}
+.metric b{display:block;font-size:clamp(22px,3.6vw,31px)}
+.metric span{font-size:14px;color:var(--faint)}
+.bad{color:var(--red)}.good{color:var(--teal)}
+table{font:inherit;width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:14px;color:var(--faint)}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font-weight:600}
+td:last-child{font-weight:650}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:14px 0 8px}
+.barrow{display:grid;grid-template-columns:3.3em 1fr 5em;gap:.6em;align-items:center;margin:6px 0;font-size:15px;text-align:right}
+.track{background:#edf1f1;height:13px;overflow:hidden;border-radius:2px}
+.track i{display:block;height:100%;width:0;background:var(--blue)}
+.track i.real{background:var(--teal)}.track i.risk{background:var(--red)}
+.note{border-left:3px solid #b4c8cf;padding:6px 12px;background:#f2f7f8}
+[hidden]{display:none!important}
+summary{font-weight:700;cursor:pointer}code{overflow-wrap:anywhere;font-size:13px}
+footer{margin-top:20px;font-size:14px}
+@media(max-width:680px){
+ main{padding:17px 12px 30px}section,details{padding:14px}
+ .compare{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr;gap:10px}
+ .metric:last-child{grid-column:1 / -1}.metric:last-child b{display:inline;margin-left:8px}
+ .metric{padding-left:7px}table{font-size:13px}th,td{padding:6px 2px}th{font-size:12px}
+ select{flex-basis:100%}button{flex:auto;font-size:14px}#study{font-size:16px}
+}
+@media print{body{background:white}main{padding:0}nav{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header>
+<small>OCCLOOP　/　B45.15d　　双相机仿真</small>
+<h1>采信快门记录，能纠正多少次身份误判？</h1>
+<p>同一批图像、同一次模拟查询、同一份 90% 放行名单。记录独立报反的概率固定为 5%。下方可分别查看正常执行、曝光反序和不同运动条件。</p>
+</header>
+<noscript>本页需要在本地浏览器启用 JavaScript。纯文本结果见同目录的 README.md 和 errors.csv。</noscript>
+<nav aria-label="选择工况">
+<select id="case" aria-label="显示工况"></select>
+<button data-case="primary">主比较</button>
+<button data-case="L0">极端反向 · 正常</button>
+<button data-case="Q2">短曝光 · 两次反序</button>
+</nav>
+<div aria-live="polite" aria-atomic="true">
+<div id="study"></div><p id="caption"></p>
+<section>
+<div class="metrics">
+<div class="metric"><span>完整模型错认率</span><b id="full"></b></div>
+<div class="metric"><span>移除分支特征后</span><b id="static"></b></div>
+<div class="metric"><span>错认率差值（百分点）</span><b id="gap"></b></div>
+</div>
+<p id="takeaway" class="note"></p>
+</section></div>
+<section>
+<h2>哪些判断真的被改变了？</h2>
+<p id="subset"></p>
+<div class="compare" id="bars"></div>
+<p id="trace" class="note"></p>
+<p>采信指模型在收到记录前决定使用查验结果。纠错和误伤均相对于忽略记录的原动态规划。剩下的判断保持不变。两张条形图都以 100% 为满格。</p>
+</section>
+<section>
+<h2>哪一项预测变准了？</h2>
+<p>假设只要回复可能改变出口就采信记录。评估每种方法对纠错、误伤、保持不变的概率预测。总分是三分类 Brier 分数，等于下方两项相加。越低越好。这里使用该工况全部输入。</p>
+<table><thead><tr><th>预测方式</th><th>改判与否</th><th>纠错减误伤</th><th>总分</th></tr></thead><tbody id="scores"></tbody></table>
+<p>完整模型使用 19 项观测特征和 16 项可能回复下的动态规划输出变化。移除分支特征后保留相同的资格检查。常数基准来自拟合组。</p>
+</section>
+<details><summary>查看同一工况的 20 种方法</summary>
+<table><thead><tr><th>方法</th><th>标识符</th><th>错认率</th></tr></thead><tbody id="all"></tbody></table>
+<p>按存档顺序展示。表中的差异包含描述性对照。预设统计比较仅针对主比较中的十二项。</p>
+</details>
+<footer>
+<p>研究决定仍为保留原动态规划。仿真没有观测到误删正确身份。保留正确候选不保证最终选对。各工况独立组数有限，组内重复使用同一轨迹。未验证真实设备。</p>
+<p>离线复算 · 首次评分 SHA-256<br><code id="hash"></code></p>
+</footer>
+</main>
+<script id="data" type="application/json">{"names": {"gate": "完整模型", "static": "去掉回复分支特征", "branches": "仅回复分支特征", "responsive": "只要回复可能改变结果就采信", "mixed": "再要求测速方向不全相同", "split": "有分歧时优先局部方向", "peak": "全程方向优先", "local": "局部方向优先", "split_net": "有分歧时优先全程方向", "guard_dp": "有保护的残差校正", "direct": "直接校正残差", "anchor": "允许其余方向翻转的 DP", "ignore": "原 DP", "profile": "推测一次反序的 DP", "root_split": "平方根测量与局部分歧", "median_split": "中位数测量与局部分歧", "root_peak": "平方根测量与全程方向", "root_anchor": "平方根测量与未知符号 DP", "dp32": "32 路传统 DP 投票", "dp28": "28 路拟合 DP 投票"}, "rows": {"primary": {"label": "主比较 · 未参与拟合的 Q 和 L", "pct": {"gate": 13.991608796296296, "static": 12.97996238425926, "branches": 13.9501953125, "responsive": 15.145941840277779, "mixed": 12.506691261574074, "split": 12.819372106481481, "peak": 11.664677372685185, "local": 11.102249710648149, "split_net": 12.842158564814815, "guard_dp": 13.65162037037037, "direct": 14.226888020833334, "anchor": 18.30349392361111, "ignore": 21.52777777777778, "profile": 22.89496527777778, "root_split": 15.824110243055555, "median_split": 17.970377604166668, "root_peak": 14.492006655092593, "root_anchor": 17.64033564814815, "dp32": 13.905164930555555, "dp28": 14.27463107638889}, "groups": 1152, "pooled": true, "n": 82944, "adopted": 31144, "actual": [28.507256614435033, 8.43661700488047], "prediction": [26.84111931811715, 4.19416194950809], "parts": {"gate": {"switch": 0.19854306827378684, "signed": 0.08618776584366833, "total": 0.28473083411745514}, "static": {"switch": 0.2033556831059623, "signed": 0.08461558774662825, "total": 0.28797127085259056}, "branches": {"switch": 0.20339354349969702, "signed": 0.08872921924119823, "total": 0.2921227627408952}, "constant": {"switch": 0.21760877452991528, "signed": 0.09225823589312933, "total": 0.3098670104230446}}, "branches": null}, "secondary": {"label": "次比较 · 参与拟合的 T、R、J 的新组", "pct": {"gate": 1.0427517361111112, "static": 1.1780237268518519, "branches": 1.1117139274691359, "responsive": 1.8894675925925926, "mixed": 1.2528935185185186, "split": 1.6911410108024691, "peak": 2.3777488425925926, "local": 1.7562451774691359, "split_net": 1.689332561728395, "guard_dp": 2.1223958333333335, "direct": 2.1363811728395063, "anchor": 1.8822337962962963, "ignore": 5.705054012345679, "profile": 5.5796682098765435, "root_split": 2.353395061728395, "median_split": 2.656370563271605, "root_peak": 3.1004050925925926, "root_anchor": 2.289617091049383, "dp32": 2.6668595679012346, "dp28": 2.3547212577160495}, "groups": 1728, "pooled": true, "n": 124416, "adopted": 25067, "actual": [26.733554075077404, 3.592970838153765], "prediction": [25.691592278444425, 4.014263254554162], "parts": {"gate": {"switch": 0.07288791367055467, "signed": 0.027712360990193856, "total": 0.10060027466074853}, "static": {"switch": 0.07540786262484525, "signed": 0.029009491651732094, "total": 0.10441735427657735}, "branches": {"switch": 0.07516265574111289, "signed": 0.028745641342590257, "total": 0.10390829708370314}, "constant": {"switch": 0.08536740056057475, "signed": 0.0330424449277015, "total": 0.11840984548827625}}, "branches": null}, "T0": {"label": "T0 · 常规镜像 · 0 次反序", "pct": {"gate": 0.013020833333333334, "static": 0.052083333333333336, "branches": 0.017361111111111112, "responsive": 5.0, "mixed": 0.06076388888888889, "split": 0.06076388888888889, "peak": 0.06076388888888889, "local": 0.06076388888888889, "split_net": 0.06076388888888889, "guard_dp": 0.030381944444444444, "direct": 0.13020833333333334, "anchor": 5.0, "ignore": 0.0, "profile": 0.0, "root_split": 2.365451388888889, "median_split": 2.8819444444444446, "root_peak": 2.3784722222222223, "root_anchor": 6.006944444444445, "dp32": 0.2777777777777778, "dp28": 0.05642361111111111}, "groups": 576, "pooled": false, "n": 1152, "adopted": 3, "actual": [0.0, 5.000000000000001], "prediction": [14.080913786281405, 5.736756454710872], "parts": {"gate": {"switch": 0.07153050861486865, "signed": 0.023797655892606843, "total": 0.0953281645074755}, "static": {"switch": 0.07289582999952503, "signed": 0.02386248829055038, "total": 0.0967583182900754}, "branches": {"switch": 0.07163572337269813, "signed": 0.023838994799364657, "total": 0.0954747181720628}, "constant": {"switch": 0.09934378034451173, "signed": 0.03492201063368095, "total": 0.1342657909781927}}, "branches": {"n": 3, "unanimous": 0, "passive_errors": 0, "direct_errors": [0, 3], "anchor_errors": [0, 3], "anchor_fix": [0, 0], "anchor_harm": [0, 3]}}, "T1": {"label": "T1 · 常规镜像 · 1 次反序", "pct": {"gate": 3.7727864583333335, "static": 4.938151041666667, "branches": 4.018012152777778, "responsive": 5.0, "mixed": 4.984809027777778, "split": 4.908854166666667, "peak": 4.984809027777778, "local": 4.970703125, "split_net": 4.908854166666667, "guard_dp": 2.9741753472222223, "direct": 2.9774305555555554, "anchor": 5.0, "ignore": 0.7595486111111112, "profile": 0.08680555555555555, "root_split": 5.572916666666667, "median_split": 5.846354166666667, "root_peak": 5.570746527777778, "root_anchor": 6.031901041666667, "dp32": 3.02734375, "dp28": 2.8352864583333335}, "groups": 576, "pooled": false, "n": 4608, "adopted": 3477, "actual": [0.9562841530054641, 4.949669255105116], "prediction": [19.849929839563462, 4.532959764260031], "parts": {"gate": {"switch": 0.11606414205495058, "signed": 0.040420076174679846, "total": 0.15648421822963043}, "static": {"switch": 0.11279064738474075, "signed": 0.041203634234562005, "total": 0.15399428161930276}, "branches": {"switch": 0.12506670863107922, "signed": 0.04416973415488033, "total": 0.16923644278595956}, "constant": {"switch": 0.10576570709170265, "signed": 0.03758438675491815, "total": 0.14335009384662079}}, "branches": {"n": 3477, "unanimous": 0, "passive_errors": 35, "direct_errors": [1, 2361], "anchor_errors": [0, 3477], "anchor_fix": [35, 0], "anchor_harm": [0, 3442]}}, "T2": {"label": "T2 · 常规镜像 · 2 次反序", "pct": {"gate": 5.052083333333333, "static": 5.0, "branches": 5.130208333333333, "responsive": 5.0, "mixed": 5.0, "split": 5.8203125, "peak": 5.0, "local": 5.052083333333333, "split_net": 5.8203125, "guard_dp": 14.908854166666666, "direct": 14.908854166666666, "anchor": 5.0, "ignore": 50.0, "profile": 50.0, "root_split": 6.979166666666667, "median_split": 7.4609375, "root_peak": 6.197916666666667, "root_anchor": 6.002604166666667, "dp32": 18.268229166666668, "dp28": 15.989583333333334}, "groups": 576, "pooled": false, "n": 6912, "adopted": 6904, "actual": [47.49999999999758, 2.5000000000000724], "prediction": [30.755734781782124, 3.430437948598151], "parts": {"gate": {"switch": 0.43549623359469336, "signed": 0.17453472948977017, "total": 0.6100309630844636}, "static": {"switch": 0.4607941262789271, "signed": 0.1852292603309963, "total": 0.6460233866099234}, "branches": {"switch": 0.44054709905358386, "signed": 0.17717307557360942, "total": 0.6177201746271933}, "constant": {"switch": 0.5220900439314786, "signed": 0.21018242730033657, "total": 0.7322724712318152}}, "branches": {"n": 6904, "unanimous": 0, "passive_errors": 3452, "direct_errors": [758, 6146], "anchor_errors": [0, 6904], "anchor_fix": [3452, 0], "anchor_harm": [0, 3452]}}, "T3": {"label": "T3 · 常规镜像 · 3 次反序 · 压力测试", "pct": {"gate": 28.317057291666668, "static": 6.175130208333333, "branches": 23.65776909722222, "responsive": 5.0, "mixed": 5.288628472222222, "split": 6.731770833333333, "peak": 5.288628472222222, "local": 5.556640625, "split_net": 6.731770833333333, "guard_dp": 43.88129340277778, "direct": 43.81944444444444, "anchor": 5.0, "ignore": 99.24045138888889, "profile": 99.91319444444444, "root_split": 12.083333333333334, "median_split": 13.919270833333334, "root_peak": 10.952690972222221, "root_anchor": 6.097005208333333, "dp32": 47.94921875, "dp28": 46.129557291666664}, "groups": 576, "pooled": false, "n": 4608, "adopted": 3477, "actual": [94.0437158469898, 0.05033074489502447], "prediction": [19.849929839563462, 4.532959764260031], "parts": {"gate": {"switch": 0.9091681135188158, "signed": 0.3880636813665513, "total": 1.297231794885367}, "static": {"switch": 0.905731013236684, "signed": 0.38098645089918537, "total": 1.2867174641358694}, "branches": {"switch": 0.8820557024574177, "signed": 0.37187332769291576, "total": 1.2539290301503334}, "constant": {"switch": 0.9384143807712603, "signed": 0.3827804678457545, "total": 1.3211948486170146}}, "branches": {"n": 3477, "unanimous": 0, "passive_errors": 3442, "direct_errors": [1116, 3476], "anchor_errors": [0, 3477], "anchor_fix": [3442, 0], "anchor_harm": [0, 35]}}, "T4": {"label": "T4 · 常规镜像 · 4 次反序 · 压力测试", "pct": {"gate": 99.75260416666667, "static": 99.01041666666667, "branches": 99.67013888888889, "responsive": 5.0, "mixed": 98.84548611111111, "split": 98.84548611111111, "peak": 98.84548611111111, "local": 98.84548611111111, "split_net": 98.84548611111111, "guard_dp": 99.42274305555556, "direct": 97.52604166666667, "anchor": 5.0, "ignore": 100.0, "profile": 100.0, "root_split": 78.49392361111111, "median_split": 71.80555555555556, "root_peak": 78.24652777777777, "root_anchor": 6.180555555555555, "dp32": 94.72222222222223, "dp28": 98.92795138888889}, "groups": 576, "pooled": false, "n": 1152, "adopted": 3, "actual": [94.99999999999999, 0.0], "prediction": [14.080913786281405, 5.736756454710872], "parts": {"gate": {"switch": 1.281533314900716, "signed": 0.5221985587331215, "total": 1.8037318736338375}, "static": {"switch": 1.2013715711329669, "signed": 0.5103801388415696, "total": 1.7117517099745365}, "branches": {"switch": 1.2868333777823016, "signed": 0.5199252712912832, "total": 1.8067586490735847}, "constant": {"switch": 0.9448363075184191, "signed": 0.38544284396701284, "total": 1.330279151485432}}, "branches": {"n": 3, "unanimous": 0, "passive_errors": 3, "direct_errors": [0, 3], "anchor_errors": [0, 3], "anchor_fix": [3, 0], "anchor_harm": [0, 0]}}, "Q0": {"label": "Q0 · 短曝光镜像 · 0 次反序", "pct": {"gate": 5.763888888888889, "static": 6.371527777777778, "branches": 5.902777777777778, "responsive": 9.140625, "mixed": 6.514756944444445, "split": 5.121527777777778, "peak": 6.514756944444445, "local": 6.063368055555555, "split_net": 5.121527777777778, "guard_dp": 3.381076388888889, "direct": 3.732638888888889, "anchor": 9.140625, "ignore": 1.9097222222222223, "profile": 2.6041666666666665, "root_split": 10.655381944444445, "median_split": 14.835069444444445, "root_peak": 10.9765625, "root_anchor": 12.24826388888889, "dp32": 5.381944444444445, "dp28": 3.515625}, "groups": 576, "pooled": false, "n": 1152, "adopted": 368, "actual": [1.480978260869565, 13.546195652173886], "prediction": [22.1064845461543, 4.574315894023535], "parts": {"gate": {"switch": 0.1214883125246351, "signed": 0.05302337042888228, "total": 0.17451168295351738}, "static": {"switch": 0.12044298954281334, "signed": 0.05107134266339817, "total": 0.1715143322062115}, "branches": {"switch": 0.12445651802540364, "signed": 0.05322610886134499, "total": 0.17768262688674863}, "constant": {"switch": 0.12943509424566646, "signed": 0.053156919126158185, "total": 0.18259201337182465}}, "branches": {"n": 368, "unanimous": 1, "passive_errors": 19, "direct_errors": [19, 315], "anchor_errors": [50, 318], "anchor_fix": [5, 14], "anchor_harm": [36, 313]}}, "Q1": {"label": "Q1 · 短曝光镜像 · 1 次反序", "pct": {"gate": 7.948133680555555, "static": 8.594835069444445, "branches": 8.026258680555555, "responsive": 9.70703125, "mixed": 8.684895833333334, "split": 8.715277777777779, "peak": 8.684895833333334, "local": 8.610026041666666, "split_net": 8.715277777777779, "guard_dp": 9.1015625, "direct": 9.193793402777779, "anchor": 9.70703125, "ignore": 16.18923611111111, "profile": 13.997395833333334, "root_split": 13.423394097222221, "median_split": 17.05295138888889, "root_peak": 12.24826388888889, "root_anchor": 12.249348958333334, "dp32": 11.932508680555555, "dp28": 9.358723958333334}, "groups": 576, "pooled": false, "n": 4608, "adopted": 3453, "actual": [16.74341152620907, 5.745728352157786], "prediction": [26.191350158515693, 4.021851950741271], "parts": {"gate": {"switch": 0.22128816384128444, "signed": 0.08959945380375987, "total": 0.3108876176450443}, "static": {"switch": 0.21955293333855136, "signed": 0.08936051093856036, "total": 0.3089134442771117}, "branches": {"switch": 0.2259692875679305, "signed": 0.09134225172301219, "total": 0.3173115392909427}, "constant": {"switch": 0.23383727479296054, "signed": 0.09508164017289002, "total": 0.3289189149658506}}, "branches": {"n": 3453, "unanimous": 2, "passive_errors": 709, "direct_errors": [258, 2628], "anchor_errors": [174, 3279], "anchor_fix": [603, 106], "anchor_harm": [68, 2676]}}, "Q2": {"label": "Q2 · 短曝光镜像 · 2 次反序", "pct": {"gate": 12.057291666666666, "static": 11.09375, "branches": 11.901041666666666, "responsive": 9.817708333333334, "mixed": 10.403645833333334, "split": 14.908854166666666, "peak": 10.403645833333334, "local": 11.09375, "split_net": 14.908854166666666, "guard_dp": 21.119791666666668, "direct": 20.677083333333332, "anchor": 9.817708333333334, "ignore": 50.0, "profile": 50.0, "root_split": 18.893229166666668, "median_split": 22.03125, "root_peak": 14.622395833333334, "root_anchor": 12.317708333333334, "dp32": 25.078125, "dp28": 21.497395833333332}, "groups": 576, "pooled": false, "n": 6912, "adopted": 6308, "actual": [45.78788839568659, 4.212111604312244], "prediction": [28.88598812630313, 3.740827759844583], "parts": {"gate": {"switch": 0.4632103347298404, "signed": 0.1952004494318669, "total": 0.6584107841617073}, "static": {"switch": 0.4792536599285275, "signed": 0.20051682909277332, "total": 0.6797704890213008}, "branches": {"switch": 0.46391317108070396, "signed": 0.19562605188880136, "total": 0.6595392229695053}, "constant": {"switch": 0.5220900439314796, "signed": 0.21497504340276988, "total": 0.7370650873342495}}, "branches": {"n": 6308, "unanimous": 2, "passive_errors": 3154, "direct_errors": [982, 5326], "anchor_errors": [240, 6068], "anchor_fix": [3034, 120], "anchor_harm": [120, 3034]}}, "Q3": {"label": "Q3 · 短曝光镜像 · 3 次反序 · 压力测试", "pct": {"gate": 31.407335069444443, "static": 21.073133680555557, "branches": 29.922960069444443, "responsive": 9.70703125, "mixed": 18.190104166666668, "split": 27.37847222222222, "peak": 18.190104166666668, "local": 20.393880208333332, "split_net": 27.37847222222222, "guard_dp": 41.9140625, "direct": 39.77105034722222, "anchor": 9.70703125, "ignore": 83.81076388888889, "profile": 86.00260416666667, "root_split": 29.33051215277778, "median_split": 29.90017361111111, "root_peak": 21.97048611111111, "root_anchor": 12.574869791666666, "dp32": 43.59483506944444, "dp28": 40.934244791666664}, "groups": 576, "pooled": false, "n": 4608, "adopted": 3453, "actual": [73.72140167969803, 3.7894584419345274], "prediction": [26.191350158515696, 4.021851950741271], "parts": {"gate": {"switch": 0.7825528868001123, "signed": 0.34189444007458625, "total": 1.1244473268746984}, "static": {"switch": 0.7921774642063721, "signed": 0.342047187381478, "total": 1.13422465158785}, "branches": {"switch": 0.7754116098752767, "signed": 0.33378660902764834, "total": 1.109198218902925}, "constant": {"switch": 0.8103428130699959, "signed": 0.33464824535227095, "total": 1.144991058422267}}, "branches": {"n": 3453, "unanimous": 2, "passive_errors": 2744, "direct_errors": [825, 3195], "anchor_errors": [174, 3279], "anchor_fix": [2676, 68], "anchor_harm": [106, 603]}}, "Q4": {"label": "Q4 · 短曝光镜像 · 4 次反序 · 压力测试", "pct": {"gate": 73.29861111111111, "static": 61.75347222222222, "branches": 70.65972222222223, "responsive": 9.140625, "mixed": 59.03211805555556, "split": 63.62847222222222, "peak": 59.03211805555556, "local": 59.79600694444444, "split_net": 63.62847222222222, "guard_dp": 70.13454861111111, "direct": 63.454861111111114, "anchor": 9.140625, "ignore": 98.09027777777777, "profile": 97.39583333333333, "root_split": 45.98524305555556, "median_split": 41.57118055555556, "root_peak": 38.3203125, "root_anchor": 12.59548611111111, "dp32": 64.93055555555556, "dp28": 67.578125}, "groups": 576, "pooled": false, "n": 1152, "adopted": 368, "actual": [81.29076086956479, 3.682065217391304], "prediction": [22.1064845461543, 4.574315894023535], "parts": {"gate": {"switch": 1.073238564144068, "signed": 0.46067124016108874, "total": 1.5339098043051567}, "static": {"switch": 1.0428521675924074, "signed": 0.4508532221563554, "total": 1.4937053897487629}, "branches": {"switch": 1.0670312143543368, "signed": 0.4509698122097189, "total": 1.5180010265640558}, "constant": {"switch": 0.9147449936172632, "signed": 0.3754460539641196, "total": 1.290191047581383}}, "branches": {"n": 368, "unanimous": 1, "passive_errors": 349, "direct_errors": [53, 349], "anchor_errors": [50, 318], "anchor_fix": [313, 36], "anchor_harm": [14, 5]}}, "R0": {"label": "R0 · 匀速旋转 · 0 次反序", "pct": {"gate": 0.0, "static": 0.0, "branches": 0.0, "responsive": 0.4774305555555556, "mixed": 0.0, "split": 0.0, "peak": 0.0, "local": 0.0, "split_net": 0.0, "guard_dp": 0.0, "direct": 0.052083333333333336, "anchor": 0.4774305555555556, "ignore": 0.0, "profile": 0.0, "root_split": 0.2517361111111111, "median_split": 0.4600694444444444, "root_peak": 0.46875, "root_anchor": 0.6423611111111112, "dp32": 0.0954861111111111, "dp28": 0.06076388888888889}, "groups": 576, "pooled": false, "n": 576, "adopted": 0, "actual": null, "prediction": null, "parts": {"gate": {"switch": 0.006862007443715793, "signed": 0.002284052704797844, "total": 0.009146060148513636}, "static": {"switch": 0.006808468891417939, "signed": 0.0022717548323030524, "total": 0.009080223723720991}, "branches": {"switch": 0.006927779497954137, "signed": 0.002274109690645262, "total": 0.0092018891885994}, "constant": {"switch": 0.00948595124817379, "signed": 0.003334566987591062, "total": 0.012820518235764852}}, "branches": {"n": 0, "unanimous": 0, "passive_errors": 0, "direct_errors": [0, 0], "anchor_errors": [0, 0], "anchor_fix": [0, 0], "anchor_harm": [0, 0]}}, "R1": {"label": "R1 · 匀速旋转 · 1 次反序", "pct": {"gate": 0.2560763888888889, "static": 0.2799479166666667, "branches": 0.4210069444444444, "responsive": 0.5707465277777778, "mixed": 0.5707465277777778, "split": 1.3650173611111112, "peak": 1.9835069444444444, "local": 1.6861979166666667, "split_net": 1.3650173611111112, "guard_dp": 0.5230034722222222, "direct": 0.5230034722222222, "anchor": 0.52734375, "ignore": 0.1736111111111111, "profile": 0.043402777777777776, "root_split": 1.9509548611111112, "median_split": 2.1788194444444446, "root_peak": 2.3198784722222223, "root_anchor": 0.6076388888888888, "dp32": 1.0047743055555556, "dp28": 1.0698784722222223}, "groups": 576, "pooled": false, "n": 2304, "adopted": 58, "actual": [1.6379310344827587, 4.913793103448272], "prediction": [12.213696005927165, 7.786903687953272], "parts": {"gate": {"switch": 0.009418671388868314, "signed": 0.002858945107201271, "total": 0.012277616496069586}, "static": {"switch": 0.008549249112518989, "signed": 0.0027580457788652936, "total": 0.011307294891384283}, "branches": {"switch": 0.012749421743398558, "signed": 0.0044377924364736795, "total": 0.017187214179872238}, "constant": {"switch": 0.010349239614224752, "signed": 0.0036843099123166217, "total": 0.014033549526541374}}, "branches": {"n": 58, "unanimous": 0, "passive_errors": 1, "direct_errors": [1, 50], "anchor_errors": [0, 58], "anchor_fix": [1, 0], "anchor_harm": [0, 57]}}, "J0": {"label": "J0 · 变速反向 · 0 次反序", "pct": {"gate": 0.0, "static": 0.0, "branches": 0.008680555555555556, "responsive": 0.1388888888888889, "mixed": 0.078125, "split": 0.8072916666666666, "peak": 2.9774305555555554, "local": 1.1284722222222223, "split_net": 0.8072916666666666, "guard_dp": 0.017361111111111112, "direct": 0.017361111111111112, "anchor": 0.1388888888888889, "ignore": 0.0, "profile": 0.0, "root_split": 1.0069444444444444, "median_split": 1.1892361111111112, "root_peak": 3.3246527777777777, "root_anchor": 0.20833333333333334, "dp32": 0.078125, "dp28": 0.052083333333333336}, "groups": 576, "pooled": false, "n": 576, "adopted": 0, "actual": null, "prediction": null, "parts": {"gate": {"switch": 0.0019986641064069347, "signed": 0.000664205428456332, "total": 0.0026628695348632665}, "static": {"switch": 0.002045178650921813, "signed": 0.0006622133919838767, "total": 0.0027073920429056897}, "branches": {"switch": 0.0020404921641175673, "signed": 0.0006682950977477372, "total": 0.0027087872618653044}, "constant": {"switch": 0.0027595494540141935, "signed": 0.0009700558509355816, "total": 0.003729605304949775}}, "branches": {"n": 0, "unanimous": 0, "passive_errors": 0, "direct_errors": [0, 0], "anchor_errors": [0, 0], "anchor_fix": [0, 0], "anchor_harm": [0, 0]}}, "J1": {"label": "J1 · 变速反向 · 1 次反序", "pct": {"gate": 0.10850694444444445, "static": 0.12803819444444445, "branches": 0.13020833333333334, "responsive": 0.14973958333333334, "mixed": 0.1714409722222222, "split": 0.78125, "peak": 2.6085069444444446, "local": 1.0004340277777777, "split_net": 0.7703993055555556, "guard_dp": 0.2517361111111111, "direct": 0.21484375, "anchor": 0.14973958333333334, "ignore": 0.2170138888888889, "profile": 0.043402777777777776, "root_split": 0.9657118055555556, "median_split": 1.3172743055555556, "root_peak": 3.0577256944444446, "root_anchor": 0.2517361111111111, "dp32": 0.4405381944444444, "dp28": 0.3580729166666667}, "groups": 576, "pooled": false, "n": 2304, "adopted": 30, "actual": [12.666666666666666, 4.333333333333335], "prediction": [19.995842255688753, 6.309109441436491], "parts": {"gate": {"switch": 0.0036542162413289603, "signed": 0.0012986549960029015, "total": 0.004952871237331862}, "static": {"switch": 0.004057209985416157, "signed": 0.0015013473365004474, "total": 0.005558557321916604}, "branches": {"switch": 0.004425220336292798, "signed": 0.0016391144787723925, "total": 0.00606433481506519}, "constant": {"switch": 0.004809975468594102, "signed": 0.001806520356072326, "total": 0.006616495824666428}}, "branches": {"n": 30, "unanimous": 0, "passive_errors": 4, "direct_errors": [2, 23], "anchor_errors": [0, 30], "anchor_fix": [4, 0], "anchor_harm": [0, 26]}}, "L0": {"label": "L0 · 极端反向 · 0 次反序", "pct": {"gate": 6.258680555555555, "static": 2.951388888888889, "branches": 8.14236111111111, "responsive": 11.46701388888889, "mixed": 2.951388888888889, "split": 2.951388888888889, "peak": 2.951388888888889, "local": 2.951388888888889, "split_net": 2.951388888888889, "guard_dp": 2.951388888888889, "direct": 5.251736111111111, "anchor": 26.91840277777778, "ignore": 2.951388888888889, "profile": 30.555555555555557, "root_split": 4.852430555555555, "median_split": 5.512152777777778, "root_peak": 4.644097222222222, "root_anchor": 22.93402777777778, "dp32": 2.2135416666666665, "dp28": 2.6649305555555554}, "groups": 576, "pooled": false, "n": 576, "adopted": 21, "actual": [0.0, 90.71428571428568], "prediction": [22.262603176974444, 5.512550811060783], "parts": {"gate": {"switch": 0.0987651504965214, "signed": 0.04845131631733093, "total": 0.14721646681385234}, "static": {"switch": 0.10794776266779443, "signed": 0.04042285643930847, "total": 0.14837061910710292}, "branches": {"switch": 0.0982748038618863, "signed": 0.053611889595350654, "total": 0.15188669345723696}, "constant": {"switch": 0.10855912084465326, "signed": 0.05474729208298709, "total": 0.16330641292764037}}, "branches": {"n": 21, "unanimous": 21, "passive_errors": 0, "direct_errors": [0, 14], "anchor_errors": [20, 1], "anchor_fix": [0, 0], "anchor_harm": [20, 1]}}, "L1": {"label": "L1 · 极端反向 · 1 次反序", "pct": {"gate": 32.52821180555556, "static": 31.595052083333332, "branches": 30.438368055555557, "responsive": 30.006510416666668, "mixed": 30.006510416666668, "split": 29.16232638888889, "peak": 26.63845486111111, "local": 24.27951388888889, "split_net": 29.25347222222222, "guard_dp": 29.25347222222222, "direct": 29.25347222222222, "anchor": 27.18532986111111, "ignore": 37.760416666666664, "profile": 16.62326388888889, "root_split": 29.796006944444443, "median_split": 30.423177083333332, "root_peak": 28.092447916666668, "root_anchor": 23.08376736111111, "dp32": 25.145399305555557, "dp28": 31.51909722222222}, "groups": 576, "pooled": false, "n": 2304, "adopted": 333, "actual": [43.43843843843843, 7.237237237237251], "prediction": [28.61035495239302, 5.805360353147203], "parts": {"gate": {"switch": 0.15808258186811824, "signed": 0.07108423128100179, "total": 0.22916681314912002}, "static": {"switch": 0.15930858121612637, "signed": 0.07074037275071693, "total": 0.2300489539668433}, "branches": {"switch": 0.1724067190208741, "signed": 0.07450871238733979, "total": 0.24691543140821387}, "constant": {"switch": 0.17163436862831732, "signed": 0.07214324968832513, "total": 0.24377761831664246}}, "branches": {"n": 333, "unanimous": 0, "passive_errors": 211, "direct_errors": [75, 298], "anchor_errors": [82, 251], "anchor_fix": [149, 62], "anchor_harm": [20, 102]}}}, "sha256": "9c2ced95de5fa7fd27a41b6c5c88fd2909a6cc47b4aa162b509ab088aa07dbb7"}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const model = JSON.parse(byId('data').textContent);
+const picker = byId('case');
+const buttons = document.querySelectorAll('button[data-case]');
+const fmt = x => x.toLocaleString('en-US');
+const pct = x => x.toFixed(2)+'%';
+const pm = x => (x > 0 ? '+' : '')+x.toFixed(3);
+const scoreNames = {gate:'完整模型',static:'去掉分支',branches:'仅分支',constant:'常数'};
+function cells(values) {
+  const row = document.createElement('tr');
+  for (const v of values) {
+    const el = document.createElement('td');
+    el.textContent = v;
+    row.append(el);
+  }
+  return row;
+}
+function bar(label, value, color) {
+  const row = document.createElement('div');
+  row.className = 'barrow';
+  const mark = document.createElement('span');
+  mark.textContent = label;
+  const track = document.createElement('div');
+  track.className = 'track';
+  const fill = document.createElement('i');
+  fill.className = color;
+  fill.style.width = value+'%';
+  track.append(fill);
+  const stat = document.createElement('b');
+  stat.textContent = pct(value);
+  row.append(mark,track,stat);
+  return row;
+}
+function render(key) {
+  const data = model.rows[key];
+  picker.value = key;
+  for (const btn of buttons) btn.setAttribute('aria-pressed',String(key===btn.dataset.case));
+  byId('study').textContent = data.label;
+  byId('caption').textContent = fmt(data.groups)+' 个放行组 · '+(data.pooled ?
+    '各运动族等权，族内各预设反序次数等权。只合并相应的零至两次反序或零至一次反序。' :
+    fmt(data.n)+' 次判定，同组的不同输入相互配对。');
+  const a = data.pct.gate, b = data.pct.static;
+  byId('full').textContent = pct(a);
+  byId('static').textContent = pct(b);
+  byId('gap').textContent = pm(a-b);
+  byId('gap').className = a>b ? 'bad' : a<b ? 'good' : '';
+  const note = {
+    primary:'概率总分下降，但改判的净收益更难预测。相比去掉分支特征，完整模型赢了 404 组，输了 282 组。输的组平均多错 7.66 个百分点，赢的组平均少错 2.46 个百分点。',
+    secondary:'这些运动族参与了拟合，测试组与拟合组没有重合。完整模型在这里降低了错认率，优势未能延续到主比较。',
+    L0:'这 21 次采信中，即使回复全部准确，仍有 20 次把正确身份改错。只校正查询时刻，保留其余时刻的方向，21 次全部正确。',
+    Q2:'3,456 对图像相同、身份相反的输入中，模型拒绝了 237 对本可受益的回复，也拒绝了 65 对会误导的回复。与全部采信相比，期望多错 154.8 次。'
+  };
+  byId('takeaway').textContent = note[key] || ('本工况原 DP 的错认率为 '+pct(data.pct.ignore)+'，校正所查时刻并放宽其余方向的 DP 为 '+pct(data.pct.anchor)+'。');
+  const bars = byId('bars');
+  bars.replaceChildren();
+  byId('subset').textContent = data.adopted===0 ?
+    '完整模型没有采信任何回复，无法计算采信后的条件比例。' :
+    '完整模型'+(data.pooled ? '加权采信比例为 '+pct(100*data.adopted/data.n) :
+    '采信了 '+fmt(data.adopted)+' 次，占 '+pct(100*data.adopted/data.n))+'。下图仅统计采信部分。';
+  if (data.adopted) {
+    for (let j=0;j<2;j++) {
+      const box = document.createElement('div');
+      const title = document.createElement('h3');
+      title.textContent = j===0 ? '把错的改对' : '把对的改错';
+      box.append(title,bar('预测',data.prediction[j],''),bar('复算',data.actual[j],j===0?'real':'risk'));
+      bars.append(box);
+    }
+  }
+  const trace = byId('trace'), v = data.branches;
+  trace.hidden = !(v && data.adopted);
+  if (!trace.hidden) {
+    trace.textContent = '同样的 '+fmt(v.n)+' 次采信，若记录全部准确，纠正 '+fmt(v.anchor_fix[0])+' 次、误伤 '+fmt(v.anchor_harm[0])+
+      ' 次。若记录全部报反，纠正 '+fmt(v.anchor_fix[1])+' 次、误伤 '+fmt(v.anchor_harm[1])+' 次。复算按 95% 与 5% 加权。';
+  }
+  byId('scores').replaceChildren(...Object.entries(scoreNames).map(([k,name])=>{
+    const v = data.parts[k];
+    return cells([name,v.switch.toFixed(5),v.signed.toFixed(5),v.total.toFixed(5)]);
+  }));
+  byId('all').replaceChildren(...Object.entries(model.names).map(([k,label])=>cells([label,k,pct(data.pct[k])])));
+}
+byId('hash').textContent = model.sha256;
+for (const [key, value] of Object.entries(model.rows)) picker.add(new Option(value.label,key));
+picker.addEventListener('change',()=>render(picker.value));
+for (const btn of buttons) btn.addEventListener('click',()=>render(btn.dataset.case));
+render('primary');
+</script>
+</body>
+</html>

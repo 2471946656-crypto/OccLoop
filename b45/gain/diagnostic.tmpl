@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>OccLoop · B45.15d 纠错与误伤</title>
+<style>
+:root{color-scheme:light;--ink:#152d40;--teal:#006b62;--red:#a33818;--faint:#4a6171;--line:#d0dce0;--blue:#2e5878;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f3f6f5;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:auto;padding:32px 28px 50px}
+header{border-top:4px solid var(--ink);padding-top:13px}
+small,p{color:var(--faint);margin:.5em 0}
+small{font-weight:650;letter-spacing:.06em}
+h1,h2,h3{margin:.25em 0;line-height:1.4}
+h1{font-size:clamp(25px,4vw,38px)}
+h2{font-size:21px}h3{font-size:17px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:22px 0 16px}
+select,button{font:inherit;max-width:100%;border:1px solid #8499a2;border-radius:6px;background:white;color:var(--ink);padding:7px 10px}
+select{min-width:0;flex:1 1 285px}button{cursor:pointer}
+button[aria-pressed=true],button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #ed9d2d;outline-offset:3px}
+section,details{background:var(--paper);margin:14px 0;padding:18px 22px;border:1px solid var(--line);border-radius:10px}
+#study{font-weight:700;color:var(--blue);font-size:18px}
+#caption{font-size:14px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.metric{border-left:3px solid var(--line);padding-left:12px}
+.metric b{display:block;font-size:clamp(22px,3.6vw,31px)}
+.metric span{font-size:14px;color:var(--faint)}
+.bad{color:var(--red)}.good{color:var(--teal)}
+table{font:inherit;width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:14px;color:var(--faint)}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font-weight:600}
+td:last-child{font-weight:650}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:14px 0 8px}
+.barrow{display:grid;grid-template-columns:3.3em 1fr 5em;gap:.6em;align-items:center;margin:6px 0;font-size:15px;text-align:right}
+.track{background:#edf1f1;height:13px;overflow:hidden;border-radius:2px}
+.track i{display:block;height:100%;width:0;background:var(--blue)}
+.track i.real{background:var(--teal)}.track i.risk{background:var(--red)}
+.note{border-left:3px solid #b4c8cf;padding:6px 12px;background:#f2f7f8}
+[hidden]{display:none!important}
+summary{font-weight:700;cursor:pointer}code{overflow-wrap:anywhere;font-size:13px}
+footer{margin-top:20px;font-size:14px}
+@media(max-width:680px){
+ main{padding:17px 12px 30px}section,details{padding:14px}
+ .compare{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr;gap:10px}
+ .metric:last-child{grid-column:1 / -1}.metric:last-child b{display:inline;margin-left:8px}
+ .metric{padding-left:7px}table{font-size:13px}th,td{padding:6px 2px}th{font-size:12px}
+ select{flex-basis:100%}button{flex:auto;font-size:14px}#study{font-size:16px}
+}
+@media print{body{background:white}main{padding:0}nav{display:none}section{break-inside:avoid}}
+</style>
+</head>
+<body><main>
+<header>
+<small>OCCLOOP　/　B45.15d　　双相机仿真</small>
+<h1>采信快门记录，能纠正多少次身份误判？</h1>
+<p>同一批图像、同一次模拟查询、同一份 90% 放行名单。记录独立报反的概率固定为 5%。下方可分别查看正常执行、曝光反序和不同运动条件。</p>
+</header>
+<noscript>本页需要在本地浏览器启用 JavaScript。纯文本结果见同目录的 README.md 和 errors.csv。</noscript>
+<nav aria-label="选择工况">
+<select id="case" aria-label="显示工况"></select>
+<button data-case="primary">主比较</button>
+<button data-case="L0">极端反向 · 正常</button>
+<button data-case="Q2">短曝光 · 两次反序</button>
+</nav>
+<div aria-live="polite" aria-atomic="true">
+<div id="study"></div><p id="caption"></p>
+<section>
+<div class="metrics">
+<div class="metric"><span>完整模型错认率</span><b id="full"></b></div>
+<div class="metric"><span>移除分支特征后</span><b id="static"></b></div>
+<div class="metric"><span>错认率差值（百分点）</span><b id="gap"></b></div>
+</div>
+<p id="takeaway" class="note"></p>
+</section></div>
+<section>
+<h2>哪些判断真的被改变了？</h2>
+<p id="subset"></p>
+<div class="compare" id="bars"></div>
+<p id="trace" class="note"></p>
+<p>采信指模型在收到记录前决定使用查验结果。纠错和误伤均相对于忽略记录的原动态规划。剩下的判断保持不变。两张条形图都以 100% 为满格。</p>
+</section>
+<section>
+<h2>哪一项预测变准了？</h2>
+<p>假设只要回复可能改变出口就采信记录。评估每种方法对纠错、误伤、保持不变的概率预测。总分是三分类 Brier 分数，等于下方两项相加。越低越好。这里使用该工况全部输入。</p>
+<table><thead><tr><th>预测方式</th><th>改判与否</th><th>纠错减误伤</th><th>总分</th></tr></thead><tbody id="scores"></tbody></table>
+<p>完整模型使用 19 项观测特征和 16 项可能回复下的动态规划输出变化。移除分支特征后保留相同的资格检查。常数基准来自拟合组。</p>
+</section>
+<details><summary>查看同一工况的 20 种方法</summary>
+<table><thead><tr><th>方法</th><th>标识符</th><th>错认率</th></tr></thead><tbody id="all"></tbody></table>
+<p>按存档顺序展示。表中的差异包含描述性对照。预设统计比较仅针对主比较中的十二项。</p>
+</details>
+<footer>
+<p>研究决定仍为保留原动态规划。仿真没有观测到误删正确身份。保留正确候选不保证最终选对。各工况独立组数有限，组内重复使用同一轨迹。未验证真实设备。</p>
+<p>离线复算 · 首次评分 SHA-256<br><code id="hash"></code></p>
+</footer>
+</main>
+<script id="data" type="application/json">__REPORT__</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const model = JSON.parse(byId('data').textContent);
+const picker = byId('case');
+const buttons = document.querySelectorAll('button[data-case]');
+const fmt = x => x.toLocaleString('en-US');
+const pct = x => x.toFixed(2)+'%';
+const pm = x => (x > 0 ? '+' : '')+x.toFixed(3);
+const scoreNames = {gate:'完整模型',static:'去掉分支',branches:'仅分支',constant:'常数'};
+function cells(values) {
+  const row = document.createElement('tr');
+  for (const v of values) {
+    const el = document.createElement('td');
+    el.textContent = v;
+    row.append(el);
+  }
+  return row;
+}
+function bar(label, value, color) {
+  const row = document.createElement('div');
+  row.className = 'barrow';
+  const mark = document.createElement('span');
+  mark.textContent = label;
+  const track = document.createElement('div');
+  track.className = 'track';
+  const fill = document.createElement('i');
+  fill.className = color;
+  fill.style.width = value+'%';
+  track.append(fill);
+  const stat = document.createElement('b');
+  stat.textContent = pct(value);
+  row.append(mark,track,stat);
+  return row;
+}
+function render(key) {
+  const data = model.rows[key];
+  picker.value = key;
+  for (const btn of buttons) btn.setAttribute('aria-pressed',String(key===btn.dataset.case));
+  byId('study').textContent = data.label;
+  byId('caption').textContent = fmt(data.groups)+' 个放行组 · '+(data.pooled ?
+    '各运动族等权，族内各预设反序次数等权。只合并相应的零至两次反序或零至一次反序。' :
+    fmt(data.n)+' 次判定，同组的不同输入相互配对。');
+  const a = data.pct.gate, b = data.pct.static;
+  byId('full').textContent = pct(a);
+  byId('static').textContent = pct(b);
+  byId('gap').textContent = pm(a-b);
+  byId('gap').className = a>b ? 'bad' : a<b ? 'good' : '';
+  const note = {
+    primary:'概率总分下降，但改判的净收益更难预测。相比去掉分支特征，完整模型赢了 404 组，输了 282 组。输的组平均多错 7.66 个百分点，赢的组平均少错 2.46 个百分点。',
+    secondary:'这些运动族参与了拟合，测试组与拟合组没有重合。完整模型在这里降低了错认率，优势未能延续到主比较。',
+    L0:'这 21 次采信中，即使回复全部准确，仍有 20 次把正确身份改错。只校正查询时刻，保留其余时刻的方向，21 次全部正确。',
+    Q2:'3,456 对图像相同、身份相反的输入中，模型拒绝了 237 对本可受益的回复，也拒绝了 65 对会误导的回复。与全部采信相比，期望多错 154.8 次。'
+  };
+  byId('takeaway').textContent = note[key] || ('本工况原 DP 的错认率为 '+pct(data.pct.ignore)+'，校正所查时刻并放宽其余方向的 DP 为 '+pct(data.pct.anchor)+'。');
+  const bars = byId('bars');
+  bars.replaceChildren();
+  byId('subset').textContent = data.adopted===0 ?
+    '完整模型没有采信任何回复，无法计算采信后的条件比例。' :
+    '完整模型'+(data.pooled ? '加权采信比例为 '+pct(100*data.adopted/data.n) :
+    '采信了 '+fmt(data.adopted)+' 次，占 '+pct(100*data.adopted/data.n))+'。下图仅统计采信部分。';
+  if (data.adopted) {
+    for (let j=0;j<2;j++) {
+      const box = document.createElement('div');
+      const title = document.createElement('h3');
+      title.textContent = j===0 ? '把错的改对' : '把对的改错';
+      box.append(title,bar('预测',data.prediction[j],''),bar('复算',data.actual[j],j===0?'real':'risk'));
+      bars.append(box);
+    }
+  }
+  const trace = byId('trace'), v = data.branches;
+  trace.hidden = !(v && data.adopted);
+  if (!trace.hidden) {
+    trace.textContent = '同样的 '+fmt(v.n)+' 次采信，若记录全部准确，纠正 '+fmt(v.anchor_fix[0])+' 次、误伤 '+fmt(v.anchor_harm[0])+
+      ' 次。若记录全部报反，纠正 '+fmt(v.anchor_fix[1])+' 次、误伤 '+fmt(v.anchor_harm[1])+' 次。复算按 95% 与 5% 加权。';
+  }
+  byId('scores').replaceChildren(...Object.entries(scoreNames).map(([k,name])=>{
+    const v = data.parts[k];
+    return cells([name,v.switch.toFixed(5),v.signed.toFixed(5),v.total.toFixed(5)]);
+  }));
+  byId('all').replaceChildren(...Object.entries(model.names).map(([k,label])=>cells([label,k,pct(data.pct[k])])));
+}
+byId('hash').textContent = model.sha256;
+for (const [key, value] of Object.entries(model.rows)) picker.add(new Option(value.label,key));
+picker.addEventListener('change',()=>render(picker.value));
+for (const btn of buttons) btn.addEventListener('click',()=>render(btn.dataset.case));
+render('primary');
+</script>
+</body>
+</html>

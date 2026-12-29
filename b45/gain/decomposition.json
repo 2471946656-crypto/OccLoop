@@ -1,0 +1,2412 @@
+{
+  "score": "9c2ced95de5fa7fd27a41b6c5c88fd2909a6cc47b4aa162b509ab088aa07dbb7",
+  "primary": {
+    "parts": {
+      "gate": {
+        "switch": 0.19854306827378684,
+        "signed": 0.08618776584366833,
+        "total": 0.28473083411745514
+      },
+      "static": {
+        "switch": 0.2033556831059623,
+        "signed": 0.08461558774662825,
+        "total": 0.28797127085259056
+      },
+      "branches": {
+        "switch": 0.20339354349969702,
+        "signed": 0.08872921924119823,
+        "total": 0.2921227627408952
+      },
+      "constant": {
+        "switch": 0.21760877452991528,
+        "signed": 0.09225823589312933,
+        "total": 0.3098670104230446
+      }
+    },
+    "gate": {
+      "mass": 31144,
+      "predicted": [
+        8359.398200434405,
+        1306.2297975547997
+      ],
+      "actual": [
+        8878.299999999646,
+        2627.499999999973
+      ],
+      "rate_percent": [
+        28.507256614435033,
+        8.43661700488047
+      ],
+      "predicted_percent": [
+        26.84111931811715,
+        4.19416194950809
+      ]
+    },
+    "only_gate": {
+      "mass": 2976,
+      "predicted": [
+        551.7051667740392,
+        189.18096893552593
+      ],
+      "actual": [
+        493.9500000000004,
+        913.0500000000009
+      ],
+      "rate_percent": [
+        16.597782258064527,
+        30.680443548387125
+      ],
+      "predicted_percent": [
+        18.53848006633196,
+        6.356887397027081
+      ]
+    },
+    "only_static": {
+      "mass": 5942,
+      "predicted": [
+        159.34663756348976,
+        456.73229521672914
+      ],
+      "actual": [
+        768.0499999999992,
+        348.0499999999998
+      ],
+      "rate_percent": [
+        12.925782564792984,
+        5.85745540222147
+      ],
+      "predicted_percent": [
+        2.6817003965582256,
+        7.68650782929534
+      ]
+    },
+    "gate_vs_static_points": -1.0116464120370368
+  },
+  "secondary": {
+    "parts": {
+      "gate": {
+        "switch": 0.07288791367055467,
+        "signed": 0.027712360990193856,
+        "total": 0.10060027466074853
+      },
+      "static": {
+        "switch": 0.07540786262484525,
+        "signed": 0.029009491651732094,
+        "total": 0.10441735427657735
+      },
+      "branches": {
+        "switch": 0.07516265574111289,
+        "signed": 0.028745641342590257,
+        "total": 0.10390829708370314
+      },
+      "constant": {
+        "switch": 0.08536740056057475,
+        "signed": 0.0330424449277015,
+        "total": 0.11840984548827625
+      }
+    },
+    "gate": {
+      "mass": 25067,
+      "predicted": [
+        6440.111436437664,
+        1006.2553700190917
+      ],
+      "actual": [
+        6701.299999999654,
+        900.6500000000042
+      ],
+      "rate_percent": [
+        26.733554075077404,
+        3.592970838153765
+      ],
+      "predicted_percent": [
+        25.691592278444425,
+        4.014263254554162
+      ]
+    },
+    "only_gate": {
+      "mass": 363,
+      "predicted": [
+        47.00136585227762,
+        28.931829792835156
+      ],
+      "actual": [
+        0.0,
+        18.149999999999988
+      ],
+      "rate_percent": [
+        0.0,
+        4.9999999999999964
+      ],
+      "predicted_percent": [
+        12.948034670048932,
+        7.97020104485817
+      ]
+    },
+    "only_static": {
+      "mass": 4069,
+      "predicted": [
+        119.7531421851448,
+        303.3500816204858
+      ],
+      "actual": [
+        16.15,
+        202.60000000000286
+      ],
+      "rate_percent": [
+        0.3969034160727451,
+        4.979110346522558
+      ],
+      "predicted_percent": [
+        2.943060756577655,
+        7.455150691090828
+      ]
+    },
+    "gate_vs_static_points": 0.13527199074074306
+  },
+  "gate_vs_static": {
+    "wins": {
+      "groups": 404,
+      "mean_gain_points": 2.4613242574257423,
+      "overall_points": 0.8631727430555556
+    },
+    "losses": {
+      "groups": 282,
+      "mean_gain_points": -7.658835697399528,
+      "overall_points": -1.8748191550925926
+    },
+    "ties": {
+      "groups": 466,
+      "mean_gain_points": 0.0,
+      "overall_points": 0.0
+    }
+  },
+  "mirror_pairs": {
+    "T": {
+      "pairs": 3456,
+      "accept_good": 3452,
+      "reject_good": 4,
+      "accept_bad": 0,
+      "reject_bad": 0,
+      "best_possible_error": 0.05,
+      "gate_error": 0.050520833333333334,
+      "brier_floor": 0.52375,
+      "excess": {
+        "gate": 0.08628096308446363,
+        "static": 0.12227338660992276,
+        "branches": 0.09397017462719057,
+        "constant": 0.20852247123179365
+      }
+    },
+    "Q": {
+      "pairs": 3456,
+      "accept_good": 3034,
+      "reject_good": 237,
+      "accept_bad": 120,
+      "reject_bad": 65,
+      "best_possible_error": 0.05,
+      "gate_error": 0.12057291666666667,
+      "brier_floor": 0.52375,
+      "excess": {
+        "gate": 0.13466078416170954,
+        "static": 0.15602048902130086,
+        "branches": 0.13578922296951138,
+        "constant": 0.21331508733422436
+      }
+    }
+  },
+  "by_count": {
+    "T0": {
+      "parts": {
+        "gate": {
+          "switch": 0.07153050861486865,
+          "signed": 0.023797655892606843,
+          "total": 0.0953281645074755
+        },
+        "static": {
+          "switch": 0.07289582999952503,
+          "signed": 0.02386248829055038,
+          "total": 0.0967583182900754
+        },
+        "branches": {
+          "switch": 0.07163572337269813,
+          "signed": 0.023838994799364657,
+          "total": 0.0954747181720628
+        },
+        "constant": {
+          "switch": 0.09934378034451173,
+          "signed": 0.03492201063368095,
+          "total": 0.1342657909781927
+        }
+      },
+      "gate": {
+        "mass": 3,
+        "predicted": [
+          0.42242741358844216,
+          0.17210269364132616
+        ],
+        "actual": [
+          0.0,
+          0.15000000000000002
+        ],
+        "rate_percent": [
+          0.0,
+          5.000000000000001
+        ],
+        "predicted_percent": [
+          14.080913786281405,
+          5.736756454710872
+        ]
+      },
+      "only_gate": {
+        "mass": 0
+      },
+      "only_static": {
+        "mass": 9,
+        "predicted": [
+          0.16464496906936887,
+          0.611218450762699
+        ],
+        "actual": [
+          0.0,
+          0.44999999999999996
+        ],
+        "rate_percent": [
+          0.0,
+          4.999999999999999
+        ],
+        "predicted_percent": [
+          1.8293885452152097,
+          6.791316119585544
+        ]
+      },
+      "gate_vs_static_points": 0.03906249999999999,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 1149,
+          "unanimous": 1138,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            27
+          ],
+          "anchor_errors": [
+            0,
+            1149
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            1149
+          ]
+        },
+        "accepted": {
+          "n": 3,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            3
+          ],
+          "anchor_errors": [
+            0,
+            3
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            3
+          ]
+        }
+      }
+    },
+    "T1": {
+      "parts": {
+        "gate": {
+          "switch": 0.11606414205495058,
+          "signed": 0.040420076174679846,
+          "total": 0.15648421822963043
+        },
+        "static": {
+          "switch": 0.11279064738474075,
+          "signed": 0.041203634234562005,
+          "total": 0.15399428161930276
+        },
+        "branches": {
+          "switch": 0.12506670863107922,
+          "signed": 0.04416973415488033,
+          "total": 0.16923644278595956
+        },
+        "constant": {
+          "switch": 0.10576570709170265,
+          "signed": 0.03758438675491815,
+          "total": 0.14335009384662079
+        }
+      },
+      "gate": {
+        "mass": 3477,
+        "predicted": [
+          690.1820605216217,
+          157.6110110033213
+        ],
+        "actual": [
+          33.249999999999986,
+          172.10000000000488
+        ],
+        "rate_percent": [
+          0.9562841530054641,
+          4.949669255105116
+        ],
+        "predicted_percent": [
+          19.849929839563462,
+          4.532959764260031
+        ]
+      },
+      "only_gate": {
+        "mass": 37,
+        "predicted": [
+          5.693458167073627,
+          2.3856466005561927
+        ],
+        "actual": [
+          0.0,
+          1.850000000000001
+        ],
+        "rate_percent": [
+          0.0,
+          5.000000000000003
+        ],
+        "predicted_percent": [
+          15.387724775874668,
+          6.447693515016737
+        ]
+      },
+      "only_static": {
+        "mass": 1111,
+        "predicted": [
+          30.392601049894104,
+          79.50040101364662
+        ],
+        "actual": [
+          0.0,
+          55.54999999999898
+        ],
+        "rate_percent": [
+          0.0,
+          4.9999999999999085
+        ],
+        "predicted_percent": [
+          2.735607655255995,
+          7.155751666394836
+        ]
+      },
+      "gate_vs_static_points": 1.1653645833333113,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 1131,
+          "unanimous": 14,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            364
+          ],
+          "anchor_errors": [
+            0,
+            1131
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            1131
+          ]
+        },
+        "accepted": {
+          "n": 3477,
+          "unanimous": 0,
+          "passive_errors": 35,
+          "direct_errors": [
+            1,
+            2361
+          ],
+          "anchor_errors": [
+            0,
+            3477
+          ],
+          "anchor_fix": [
+            35,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            3442
+          ]
+        }
+      }
+    },
+    "T2": {
+      "parts": {
+        "gate": {
+          "switch": 0.43549623359469336,
+          "signed": 0.17453472948977017,
+          "total": 0.6100309630844636
+        },
+        "static": {
+          "switch": 0.4607941262789271,
+          "signed": 0.1852292603309963,
+          "total": 0.6460233866099234
+        },
+        "branches": {
+          "switch": 0.44054709905358386,
+          "signed": 0.17717307557360942,
+          "total": 0.6177201746271933
+        },
+        "constant": {
+          "switch": 0.5220900439314786,
+          "signed": 0.21018242730033657,
+          "total": 0.7322724712318152
+        }
+      },
+      "gate": {
+        "mass": 6904,
+        "predicted": [
+          2123.3759293342378,
+          236.83743597121637
+        ],
+        "actual": [
+          3279.399999999833,
+          172.600000000005
+        ],
+        "rate_percent": [
+          47.49999999999758,
+          2.5000000000000724
+        ],
+        "predicted_percent": [
+          30.755734781782124,
+          3.430437948598151
+        ]
+      },
+      "only_gate": {
+        "mass": 0
+      },
+      "only_static": {
+        "mass": 8,
+        "predicted": [
+          0.539630906836973,
+          0.6990007319393055
+        ],
+        "actual": [
+          3.8,
+          0.2
+        ],
+        "rate_percent": [
+          47.5,
+          2.5
+        ],
+        "predicted_percent": [
+          6.745386335462163,
+          8.737509149241319
+        ]
+      },
+      "gate_vs_static_points": -0.05208333333333332,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 8,
+          "unanimous": 0,
+          "passive_errors": 4,
+          "direct_errors": [
+            3,
+            5
+          ],
+          "anchor_errors": [
+            0,
+            8
+          ],
+          "anchor_fix": [
+            4,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            4
+          ]
+        },
+        "accepted": {
+          "n": 6904,
+          "unanimous": 0,
+          "passive_errors": 3452,
+          "direct_errors": [
+            758,
+            6146
+          ],
+          "anchor_errors": [
+            0,
+            6904
+          ],
+          "anchor_fix": [
+            3452,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            3452
+          ]
+        }
+      }
+    },
+    "T3": {
+      "parts": {
+        "gate": {
+          "switch": 0.9091681135188158,
+          "signed": 0.3880636813665513,
+          "total": 1.297231794885367
+        },
+        "static": {
+          "switch": 0.905731013236684,
+          "signed": 0.38098645089918537,
+          "total": 1.2867174641358694
+        },
+        "branches": {
+          "switch": 0.8820557024574177,
+          "signed": 0.37187332769291576,
+          "total": 1.2539290301503334
+        },
+        "constant": {
+          "switch": 0.9384143807712603,
+          "signed": 0.3827804678457545,
+          "total": 1.3211948486170146
+        }
+      },
+      "gate": {
+        "mass": 3477,
+        "predicted": [
+          690.1820605216217,
+          157.61101100332127
+        ],
+        "actual": [
+          3269.899999999835,
+          1.7500000000000009
+        ],
+        "rate_percent": [
+          94.0437158469898,
+          0.05033074489502447
+        ],
+        "predicted_percent": [
+          19.849929839563462,
+          4.532959764260031
+        ]
+      },
+      "only_gate": {
+        "mass": 37,
+        "predicted": [
+          5.693458167073627,
+          2.3856466005561927
+        ],
+        "actual": [
+          35.14999999999999,
+          0.0
+        ],
+        "rate_percent": [
+          94.99999999999997,
+          0.0
+        ],
+        "predicted_percent": [
+          15.387724775874668,
+          6.447693515016737
+        ]
+      },
+      "only_static": {
+        "mass": 1111,
+        "predicted": [
+          30.392601049894104,
+          79.50040101364662
+        ],
+        "actual": [
+          1055.4500000000216,
+          0.0
+        ],
+        "rate_percent": [
+          95.00000000000195,
+          0.0
+        ],
+        "predicted_percent": [
+          2.735607655255995,
+          7.155751666394836
+        ]
+      },
+      "gate_vs_static_points": -22.141927083333805,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 1131,
+          "unanimous": 14,
+          "passive_errors": 1131,
+          "direct_errors": [
+            767,
+            1131
+          ],
+          "anchor_errors": [
+            0,
+            1131
+          ],
+          "anchor_fix": [
+            1131,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "accepted": {
+          "n": 3477,
+          "unanimous": 0,
+          "passive_errors": 3442,
+          "direct_errors": [
+            1116,
+            3476
+          ],
+          "anchor_errors": [
+            0,
+            3477
+          ],
+          "anchor_fix": [
+            3442,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            35
+          ]
+        }
+      }
+    },
+    "T4": {
+      "parts": {
+        "gate": {
+          "switch": 1.281533314900716,
+          "signed": 0.5221985587331215,
+          "total": 1.8037318736338375
+        },
+        "static": {
+          "switch": 1.2013715711329669,
+          "signed": 0.5103801388415696,
+          "total": 1.7117517099745365
+        },
+        "branches": {
+          "switch": 1.2868333777823016,
+          "signed": 0.5199252712912832,
+          "total": 1.8067586490735847
+        },
+        "constant": {
+          "switch": 0.9448363075184191,
+          "signed": 0.38544284396701284,
+          "total": 1.330279151485432
+        }
+      },
+      "gate": {
+        "mass": 3,
+        "predicted": [
+          0.42242741358844216,
+          0.17210269364132616
+        ],
+        "actual": [
+          2.8499999999999996,
+          0.0
+        ],
+        "rate_percent": [
+          94.99999999999999,
+          0.0
+        ],
+        "predicted_percent": [
+          14.080913786281405,
+          5.736756454710872
+        ]
+      },
+      "only_gate": {
+        "mass": 0
+      },
+      "only_static": {
+        "mass": 9,
+        "predicted": [
+          0.16464496906936887,
+          0.611218450762699
+        ],
+        "actual": [
+          8.55,
+          0.0
+        ],
+        "rate_percent": [
+          95.00000000000001,
+          0.0
+        ],
+        "predicted_percent": [
+          1.8293885452152097,
+          6.791316119585544
+        ]
+      },
+      "gate_vs_static_points": -0.7421875000000001,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 1149,
+          "unanimous": 1138,
+          "passive_errors": 1149,
+          "direct_errors": [
+            1122,
+            1149
+          ],
+          "anchor_errors": [
+            0,
+            1149
+          ],
+          "anchor_fix": [
+            1149,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "accepted": {
+          "n": 3,
+          "unanimous": 0,
+          "passive_errors": 3,
+          "direct_errors": [
+            0,
+            3
+          ],
+          "anchor_errors": [
+            0,
+            3
+          ],
+          "anchor_fix": [
+            3,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "Q0": {
+      "parts": {
+        "gate": {
+          "switch": 0.1214883125246351,
+          "signed": 0.05302337042888228,
+          "total": 0.17451168295351738
+        },
+        "static": {
+          "switch": 0.12044298954281334,
+          "signed": 0.05107134266339817,
+          "total": 0.1715143322062115
+        },
+        "branches": {
+          "switch": 0.12445651802540364,
+          "signed": 0.05322610886134499,
+          "total": 0.17768262688674863
+        },
+        "constant": {
+          "switch": 0.12943509424566646,
+          "signed": 0.053156919126158185,
+          "total": 0.18259201337182465
+        }
+      },
+      "gate": {
+        "mass": 368,
+        "predicted": [
+          81.35186312984781,
+          16.833482490006606
+        ],
+        "actual": [
+          5.449999999999999,
+          49.8499999999999
+        ],
+        "rate_percent": [
+          1.480978260869565,
+          13.546195652173886
+        ],
+        "predicted_percent": [
+          22.1064845461543,
+          4.574315894023535
+        ]
+      },
+      "only_gate": {
+        "mass": 28,
+        "predicted": [
+          4.241623168739106,
+          1.617888442356372
+        ],
+        "actual": [
+          0.0,
+          1.4000000000000006
+        ],
+        "rate_percent": [
+          0.0,
+          5.000000000000002
+        ],
+        "predicted_percent": [
+          15.148654174068236,
+          5.778173008415614
+        ]
+      },
+      "only_static": {
+        "mass": 172,
+        "predicted": [
+          3.652587425556634,
+          12.048692350899278
+        ],
+        "actual": [
+          0.1,
+          8.499999999999986
+        ],
+        "rate_percent": [
+          0.05813953488372093,
+          4.941860465116271
+        ],
+        "predicted_percent": [
+          2.1235973404399036,
+          7.005053692383301
+        ]
+      },
+      "gate_vs_static_points": 0.6076388888888877,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 784,
+          "unanimous": 606,
+          "passive_errors": 3,
+          "direct_errors": [
+            3,
+            127
+          ],
+          "anchor_errors": [
+            3,
+            781
+          ],
+          "anchor_fix": [
+            0,
+            3
+          ],
+          "anchor_harm": [
+            0,
+            781
+          ]
+        },
+        "accepted": {
+          "n": 368,
+          "unanimous": 1,
+          "passive_errors": 19,
+          "direct_errors": [
+            19,
+            315
+          ],
+          "anchor_errors": [
+            50,
+            318
+          ],
+          "anchor_fix": [
+            5,
+            14
+          ],
+          "anchor_harm": [
+            36,
+            313
+          ]
+        }
+      }
+    },
+    "Q1": {
+      "parts": {
+        "gate": {
+          "switch": 0.22128816384128444,
+          "signed": 0.08959945380375987,
+          "total": 0.3108876176450443
+        },
+        "static": {
+          "switch": 0.21955293333855136,
+          "signed": 0.08936051093856036,
+          "total": 0.3089134442771117
+        },
+        "branches": {
+          "switch": 0.2259692875679305,
+          "signed": 0.09134225172301219,
+          "total": 0.3173115392909427
+        },
+        "constant": {
+          "switch": 0.23383727479296054,
+          "signed": 0.09508164017289002,
+          "total": 0.3289189149658506
+        }
+      },
+      "gate": {
+        "mass": 3453,
+        "predicted": [
+          904.3873209735468,
+          138.87454785909608
+        ],
+        "actual": [
+          578.1499999999992,
+          198.40000000000836
+        ],
+        "rate_percent": [
+          16.74341152620907,
+          5.745728352157786
+        ],
+        "predicted_percent": [
+          26.191350158515693,
+          4.021851950741271
+        ]
+      },
+      "only_gate": {
+        "mass": 115,
+        "predicted": [
+          18.65363287437691,
+          7.285619887523745
+        ],
+        "actual": [
+          6.7,
+          8.049999999999986
+        ],
+        "rate_percent": [
+          5.826086956521739,
+          6.9999999999999885
+        ],
+        "predicted_percent": [
+          16.22055032554514,
+          6.335321641324996
+        ]
+      },
+      "only_static": {
+        "mass": 659,
+        "predicted": [
+          14.121773626089194,
+          47.8611967726465
+        ],
+        "actual": [
+          10.350000000000001,
+          41.499999999999794
+        ],
+        "rate_percent": [
+          1.5705614567526558,
+          6.297420333839119
+        ],
+        "predicted_percent": [
+          2.142909503200181,
+          7.262700572480501
+        ]
+      },
+      "gate_vs_static_points": 0.6467013888888846,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 1155,
+          "unanimous": 458,
+          "passive_errors": 37,
+          "direct_errors": [
+            35,
+            278
+          ],
+          "anchor_errors": [
+            67,
+            1088
+          ],
+          "anchor_fix": [
+            16,
+            21
+          ],
+          "anchor_harm": [
+            46,
+            1072
+          ]
+        },
+        "accepted": {
+          "n": 3453,
+          "unanimous": 2,
+          "passive_errors": 709,
+          "direct_errors": [
+            258,
+            2628
+          ],
+          "anchor_errors": [
+            174,
+            3279
+          ],
+          "anchor_fix": [
+            603,
+            106
+          ],
+          "anchor_harm": [
+            68,
+            2676
+          ]
+        }
+      }
+    },
+    "Q2": {
+      "parts": {
+        "gate": {
+          "switch": 0.4632103347298404,
+          "signed": 0.1952004494318669,
+          "total": 0.6584107841617073
+        },
+        "static": {
+          "switch": 0.4792536599285275,
+          "signed": 0.20051682909277332,
+          "total": 0.6797704890213008
+        },
+        "branches": {
+          "switch": 0.46391317108070396,
+          "signed": 0.19562605188880136,
+          "total": 0.6595392229695053
+        },
+        "constant": {
+          "switch": 0.5220900439314796,
+          "signed": 0.21497504340276988,
+          "total": 0.7370650873342495
+        }
+      },
+      "gate": {
+        "mass": 6308,
+        "predicted": [
+          1822.1281310072013,
+          235.97141509099632
+        ],
+        "actual": [
+          2888.29999999991,
+          265.70000000001636
+        ],
+        "rate_percent": [
+          45.78788839568659,
+          4.212111604312244
+        ],
+        "predicted_percent": [
+          28.88598812630313,
+          3.740827759844583
+        ]
+      },
+      "only_gate": {
+        "mass": 90,
+        "predicted": [
+          16.513619104296495,
+          5.110936665396331
+        ],
+        "actual": [
+          41.850000000000016,
+          3.149999999999997
+        ],
+        "rate_percent": [
+          46.50000000000002,
+          3.499999999999996
+        ],
+        "predicted_percent": [
+          18.34846567144055,
+          5.678818517107034
+        ]
+      },
+      "only_static": {
+        "mass": 370,
+        "predicted": [
+          10.426921653522552,
+          27.987182426511783
+        ],
+        "actual": [
+          145.15,
+          39.84999999999997
+        ],
+        "rate_percent": [
+          39.229729729729726,
+          10.770270270270263
+        ],
+        "predicted_percent": [
+          2.8180869333844734,
+          7.5641033585166975
+        ]
+      },
+      "gate_vs_static_points": -0.963541666666667,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 604,
+          "unanimous": 212,
+          "passive_errors": 302,
+          "direct_errors": [
+            222,
+            382
+          ],
+          "anchor_errors": [
+            130,
+            474
+          ],
+          "anchor_fix": [
+            237,
+            65
+          ],
+          "anchor_harm": [
+            65,
+            237
+          ]
+        },
+        "accepted": {
+          "n": 6308,
+          "unanimous": 2,
+          "passive_errors": 3154,
+          "direct_errors": [
+            982,
+            5326
+          ],
+          "anchor_errors": [
+            240,
+            6068
+          ],
+          "anchor_fix": [
+            3034,
+            120
+          ],
+          "anchor_harm": [
+            120,
+            3034
+          ]
+        }
+      }
+    },
+    "Q3": {
+      "parts": {
+        "gate": {
+          "switch": 0.7825528868001123,
+          "signed": 0.34189444007458625,
+          "total": 1.1244473268746984
+        },
+        "static": {
+          "switch": 0.7921774642063721,
+          "signed": 0.342047187381478,
+          "total": 1.13422465158785
+        },
+        "branches": {
+          "switch": 0.7754116098752767,
+          "signed": 0.33378660902764834,
+          "total": 1.109198218902925
+        },
+        "constant": {
+          "switch": 0.8103428130699959,
+          "signed": 0.33464824535227095,
+          "total": 1.144991058422267
+        }
+      },
+      "gate": {
+        "mass": 3453,
+        "predicted": [
+          904.387320973547,
+          138.8745478590961
+        ],
+        "actual": [
+          2545.599999999973,
+          130.84999999999923
+        ],
+        "rate_percent": [
+          73.72140167969803,
+          3.7894584419345274
+        ],
+        "predicted_percent": [
+          26.191350158515696,
+          4.021851950741271
+        ]
+      },
+      "only_gate": {
+        "mass": 115,
+        "predicted": [
+          18.65363287437691,
+          7.285619887523745
+        ],
+        "actual": [
+          98.95000000000017,
+          1.3000000000000003
+        ],
+        "rate_percent": [
+          86.04347826086972,
+          1.130434782608696
+        ],
+        "predicted_percent": [
+          16.22055032554514,
+          6.335321641324996
+        ]
+      },
+      "only_static": {
+        "mass": 659,
+        "predicted": [
+          14.121773626089192,
+          47.861196772646494
+        ],
+        "actual": [
+          590.4999999999995,
+          16.65
+        ],
+        "rate_percent": [
+          89.60546282245821,
+          2.5265553869499238
+        ],
+        "predicted_percent": [
+          2.1429095032001806,
+          7.262700572480499
+        ]
+      },
+      "gate_vs_static_points": -10.334201388888875,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 1155,
+          "unanimous": 458,
+          "passive_errors": 1118,
+          "direct_errors": [
+            877,
+            1120
+          ],
+          "anchor_errors": [
+            67,
+            1088
+          ],
+          "anchor_fix": [
+            1072,
+            46
+          ],
+          "anchor_harm": [
+            21,
+            16
+          ]
+        },
+        "accepted": {
+          "n": 3453,
+          "unanimous": 2,
+          "passive_errors": 2744,
+          "direct_errors": [
+            825,
+            3195
+          ],
+          "anchor_errors": [
+            174,
+            3279
+          ],
+          "anchor_fix": [
+            2676,
+            68
+          ],
+          "anchor_harm": [
+            106,
+            603
+          ]
+        }
+      }
+    },
+    "Q4": {
+      "parts": {
+        "gate": {
+          "switch": 1.073238564144068,
+          "signed": 0.46067124016108874,
+          "total": 1.5339098043051567
+        },
+        "static": {
+          "switch": 1.0428521675924074,
+          "signed": 0.4508532221563554,
+          "total": 1.4937053897487629
+        },
+        "branches": {
+          "switch": 1.0670312143543368,
+          "signed": 0.4509698122097189,
+          "total": 1.5180010265640558
+        },
+        "constant": {
+          "switch": 0.9147449936172632,
+          "signed": 0.3754460539641196,
+          "total": 1.290191047581383
+        }
+      },
+      "gate": {
+        "mass": 368,
+        "predicted": [
+          81.35186312984781,
+          16.833482490006606
+        ],
+        "actual": [
+          299.14999999999844,
+          13.549999999999999
+        ],
+        "rate_percent": [
+          81.29076086956479,
+          3.682065217391304
+        ],
+        "predicted_percent": [
+          22.1064845461543,
+          4.574315894023535
+        ]
+      },
+      "only_gate": {
+        "mass": 28,
+        "predicted": [
+          4.241623168739106,
+          1.617888442356372
+        ],
+        "actual": [
+          26.599999999999987,
+          0.0
+        ],
+        "rate_percent": [
+          94.99999999999996,
+          0.0
+        ],
+        "predicted_percent": [
+          15.148654174068236,
+          5.778173008415614
+        ]
+      },
+      "only_static": {
+        "mass": 172,
+        "predicted": [
+          3.652587425556634,
+          12.048692350899278
+        ],
+        "actual": [
+          161.49999999999986,
+          1.9
+        ],
+        "rate_percent": [
+          93.89534883720921,
+          1.1046511627906976
+        ],
+        "predicted_percent": [
+          2.1235973404399036,
+          7.005053692383301
+        ]
+      },
+      "gate_vs_static_points": -11.545138888888877,
+      "branches": {
+        "ineligible": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 784,
+          "unanimous": 606,
+          "passive_errors": 781,
+          "direct_errors": [
+            657,
+            781
+          ],
+          "anchor_errors": [
+            3,
+            781
+          ],
+          "anchor_fix": [
+            781,
+            0
+          ],
+          "anchor_harm": [
+            3,
+            0
+          ]
+        },
+        "accepted": {
+          "n": 368,
+          "unanimous": 1,
+          "passive_errors": 349,
+          "direct_errors": [
+            53,
+            349
+          ],
+          "anchor_errors": [
+            50,
+            318
+          ],
+          "anchor_fix": [
+            313,
+            36
+          ],
+          "anchor_harm": [
+            14,
+            5
+          ]
+        }
+      }
+    },
+    "R0": {
+      "parts": {
+        "gate": {
+          "switch": 0.006862007443715793,
+          "signed": 0.002284052704797844,
+          "total": 0.009146060148513636
+        },
+        "static": {
+          "switch": 0.006808468891417939,
+          "signed": 0.0022717548323030524,
+          "total": 0.009080223723720991
+        },
+        "branches": {
+          "switch": 0.006927779497954137,
+          "signed": 0.002274109690645262,
+          "total": 0.0092018891885994
+        },
+        "constant": {
+          "switch": 0.00948595124817379,
+          "signed": 0.003334566987591062,
+          "total": 0.012820518235764852
+        }
+      },
+      "gate": {
+        "mass": 0
+      },
+      "only_gate": {
+        "mass": 0
+      },
+      "only_static": {
+        "mass": 0
+      },
+      "gate_vs_static_points": 0.0,
+      "branches": {
+        "ineligible": {
+          "n": 521,
+          "unanimous": 521,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 55,
+          "unanimous": 55,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            6
+          ],
+          "anchor_errors": [
+            0,
+            55
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            55
+          ]
+        },
+        "accepted": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "R1": {
+      "parts": {
+        "gate": {
+          "switch": 0.009418671388868314,
+          "signed": 0.002858945107201271,
+          "total": 0.012277616496069586
+        },
+        "static": {
+          "switch": 0.008549249112518989,
+          "signed": 0.0027580457788652936,
+          "total": 0.011307294891384283
+        },
+        "branches": {
+          "switch": 0.012749421743398558,
+          "signed": 0.0044377924364736795,
+          "total": 0.017187214179872238
+        },
+        "constant": {
+          "switch": 0.010349239614224752,
+          "signed": 0.0036843099123166217,
+          "total": 0.014033549526541374
+        }
+      },
+      "gate": {
+        "mass": 58,
+        "predicted": [
+          7.083943683437756,
+          4.516404139012898
+        ],
+        "actual": [
+          0.95,
+          2.849999999999998
+        ],
+        "rate_percent": [
+          1.6379310344827587,
+          4.913793103448272
+        ],
+        "predicted_percent": [
+          12.213696005927165,
+          7.786903687953272
+        ]
+      },
+      "only_gate": {
+        "mass": 22,
+        "predicted": [
+          2.665686995479227,
+          1.9215535746455776
+        ],
+        "actual": [
+          0.0,
+          1.1000000000000003
+        ],
+        "rate_percent": [
+          0.0,
+          5.000000000000001
+        ],
+        "predicted_percent": [
+          12.116759070360125,
+          8.734334430207172
+        ]
+      },
+      "only_static": {
+        "mass": 53,
+        "predicted": [
+          2.3980232519602938,
+          5.09403299380527
+        ],
+        "actual": [
+          0.95,
+          2.5999999999999988
+        ],
+        "rate_percent": [
+          1.7924528301886793,
+          4.905660377358489
+        ],
+        "predicted_percent": [
+          4.524572173509989,
+          9.611383007179755
+        ]
+      },
+      "gate_vs_static_points": 0.023871527777777714,
+      "branches": {
+        "ineligible": {
+          "n": 2081,
+          "unanimous": 0,
+          "passive_errors": 2,
+          "direct_errors": [
+            2,
+            66
+          ],
+          "anchor_errors": [
+            1,
+            1
+          ],
+          "anchor_fix": [
+            1,
+            1
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 165,
+          "unanimous": 0,
+          "passive_errors": 1,
+          "direct_errors": [
+            1,
+            49
+          ],
+          "anchor_errors": [
+            0,
+            165
+          ],
+          "anchor_fix": [
+            1,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            164
+          ]
+        },
+        "accepted": {
+          "n": 58,
+          "unanimous": 0,
+          "passive_errors": 1,
+          "direct_errors": [
+            1,
+            50
+          ],
+          "anchor_errors": [
+            0,
+            58
+          ],
+          "anchor_fix": [
+            1,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            57
+          ]
+        }
+      }
+    },
+    "J0": {
+      "parts": {
+        "gate": {
+          "switch": 0.0019986641064069347,
+          "signed": 0.000664205428456332,
+          "total": 0.0026628695348632665
+        },
+        "static": {
+          "switch": 0.002045178650921813,
+          "signed": 0.0006622133919838767,
+          "total": 0.0027073920429056897
+        },
+        "branches": {
+          "switch": 0.0020404921641175673,
+          "signed": 0.0006682950977477372,
+          "total": 0.0027087872618653044
+        },
+        "constant": {
+          "switch": 0.0027595494540141935,
+          "signed": 0.0009700558509355816,
+          "total": 0.003729605304949775
+        }
+      },
+      "gate": {
+        "mass": 0
+      },
+      "only_gate": {
+        "mass": 0
+      },
+      "only_static": {
+        "mass": 0
+      },
+      "gate_vs_static_points": 0.0,
+      "branches": {
+        "ineligible": {
+          "n": 560,
+          "unanimous": 227,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 16,
+          "unanimous": 7,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            2
+          ],
+          "anchor_errors": [
+            0,
+            16
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            16
+          ]
+        },
+        "accepted": {
+          "n": 0,
+          "unanimous": 0,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            0
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "J1": {
+      "parts": {
+        "gate": {
+          "switch": 0.0036542162413289603,
+          "signed": 0.0012986549960029015,
+          "total": 0.004952871237331862
+        },
+        "static": {
+          "switch": 0.004057209985416157,
+          "signed": 0.0015013473365004474,
+          "total": 0.005558557321916604
+        },
+        "branches": {
+          "switch": 0.004425220336292798,
+          "signed": 0.0016391144787723925,
+          "total": 0.00606433481506519
+        },
+        "constant": {
+          "switch": 0.004809975468594102,
+          "signed": 0.001806520356072326,
+          "total": 0.006616495824666428
+        }
+      },
+      "gate": {
+        "mass": 30,
+        "predicted": [
+          5.998752676706626,
+          1.8927328324309474
+        ],
+        "actual": [
+          3.8,
+          1.3000000000000005
+        ],
+        "rate_percent": [
+          12.666666666666666,
+          4.333333333333335
+        ],
+        "predicted_percent": [
+          19.995842255688753,
+          6.309109441436491
+        ]
+      },
+      "only_gate": {
+        "mass": 6,
+        "predicted": [
+          0.6588675990826315,
+          0.4978786465951538
+        ],
+        "actual": [
+          0.0,
+          0.3
+        ],
+        "rate_percent": [
+          0.0,
+          5.0
+        ],
+        "predicted_percent": [
+          10.98112665137719,
+          8.297977443252563
+        ]
+      },
+      "only_static": {
+        "mass": 15,
+        "predicted": [
+          0.43756981392371574,
+          1.1411065291408522
+        ],
+        "actual": [
+          0.0,
+          0.7500000000000001
+        ],
+        "rate_percent": [
+          0.0,
+          5.000000000000001
+        ],
+        "predicted_percent": [
+          2.9171320928247715,
+          7.607376860939015
+        ]
+      },
+      "gate_vs_static_points": 0.019531250000000007,
+      "branches": {
+        "ineligible": {
+          "n": 2235,
+          "unanimous": 261,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            29
+          ],
+          "anchor_errors": [
+            0,
+            0
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            0
+          ]
+        },
+        "declined": {
+          "n": 39,
+          "unanimous": 10,
+          "passive_errors": 1,
+          "direct_errors": [
+            0,
+            9
+          ],
+          "anchor_errors": [
+            0,
+            39
+          ],
+          "anchor_fix": [
+            1,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            38
+          ]
+        },
+        "accepted": {
+          "n": 30,
+          "unanimous": 0,
+          "passive_errors": 4,
+          "direct_errors": [
+            2,
+            23
+          ],
+          "anchor_errors": [
+            0,
+            30
+          ],
+          "anchor_fix": [
+            4,
+            0
+          ],
+          "anchor_harm": [
+            0,
+            26
+          ]
+        }
+      }
+    },
+    "L0": {
+      "parts": {
+        "gate": {
+          "switch": 0.0987651504965214,
+          "signed": 0.04845131631733093,
+          "total": 0.14721646681385234
+        },
+        "static": {
+          "switch": 0.10794776266779443,
+          "signed": 0.04042285643930847,
+          "total": 0.14837061910710292
+        },
+        "branches": {
+          "switch": 0.0982748038618863,
+          "signed": 0.053611889595350654,
+          "total": 0.15188669345723696
+        },
+        "constant": {
+          "switch": 0.10855912084465326,
+          "signed": 0.05474729208298709,
+          "total": 0.16330641292764037
+        }
+      },
+      "gate": {
+        "mass": 21,
+        "predicted": [
+          4.675146667164634,
+          1.1576356703227644
+        ],
+        "actual": [
+          0.0,
+          19.049999999999994
+        ],
+        "rate_percent": [
+          0.0,
+          90.71428571428568
+        ],
+        "predicted_percent": [
+          22.262603176974444,
+          5.512550811060783
+        ]
+      },
+      "only_gate": {
+        "mass": 21,
+        "predicted": [
+          4.675146667164634,
+          1.1576356703227644
+        ],
+        "actual": [
+          0.0,
+          19.049999999999994
+        ],
+        "rate_percent": [
+          0.0,
+          90.71428571428568
+        ],
+        "predicted_percent": [
+          22.262603176974444,
+          5.512550811060783
+        ]
+      },
+      "only_static": {
+        "mass": 0
+      },
+      "gate_vs_static_points": -3.3072916666666656,
+      "branches": {
+        "ineligible": {
+          "n": 287,
+          "unanimous": 287,
+          "passive_errors": 3,
+          "direct_errors": [
+            3,
+            99
+          ],
+          "anchor_errors": [
+            92,
+            92
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            89,
+            89
+          ]
+        },
+        "declined": {
+          "n": 268,
+          "unanimous": 268,
+          "passive_errors": 14,
+          "direct_errors": [
+            14,
+            169
+          ],
+          "anchor_errors": [
+            34,
+            234
+          ],
+          "anchor_fix": [
+            0,
+            14
+          ],
+          "anchor_harm": [
+            20,
+            234
+          ]
+        },
+        "accepted": {
+          "n": 21,
+          "unanimous": 21,
+          "passive_errors": 0,
+          "direct_errors": [
+            0,
+            14
+          ],
+          "anchor_errors": [
+            20,
+            1
+          ],
+          "anchor_fix": [
+            0,
+            0
+          ],
+          "anchor_harm": [
+            20,
+            1
+          ]
+        }
+      }
+    },
+    "L1": {
+      "parts": {
+        "gate": {
+          "switch": 0.15808258186811824,
+          "signed": 0.07108423128100179,
+          "total": 0.22916681314912002
+        },
+        "static": {
+          "switch": 0.15930858121612637,
+          "signed": 0.07074037275071693,
+          "total": 0.2300489539668433
+        },
+        "branches": {
+          "switch": 0.1724067190208741,
+          "signed": 0.07450871238733979,
+          "total": 0.24691543140821387
+        },
+        "constant": {
+          "switch": 0.17163436862831732,
+          "signed": 0.07214324968832513,
+          "total": 0.24377761831664246
+        }
+      },
+      "gate": {
+        "mass": 333,
+        "predicted": [
+          95.27248199146875,
+          19.331849975980187
+        ],
+        "actual": [
+          144.64999999999998,
+          24.100000000000044
+        ],
+        "rate_percent": [
+          43.43843843843843,
+          7.237237237237251
+        ],
+        "predicted_percent": [
+          28.61035495239302,
+          5.805360353147203
+        ]
+      },
+      "only_gate": {
+        "mass": 151,
+        "predicted": [
+          27.056919099946647,
+          10.66807672247399
+        ],
+        "actual": [
+          43.35000000000001,
+          20.00000000000003
+        ],
+        "rate_percent": [
+          28.708609271523184,
+          13.2450331125828
+        ],
+        "predicted_percent": [
+          17.918489470163344,
+          7.0649514718370785
+        ]
+      },
+      "only_static": {
+        "mass": 129,
+        "predicted": [
+          5.810713807944166,
+          12.510003537219417
+        ],
+        "actual": [
+          49.50000000000002,
+          4.649999999999998
+        ],
+        "rate_percent": [
+          38.37209302325583,
+          3.604651162790696
+        ],
+        "predicted_percent": [
+          4.504429308483849,
+          9.697677160635205
+        ]
+      },
+      "gate_vs_static_points": -0.933159722222224,
+      "branches": {
+        "ineligible": {
+          "n": 1149,
+          "unanimous": 0,
+          "passive_errors": 432,
+          "direct_errors": [
+            343,
+            647
+          ],
+          "anchor_errors": [
+            367,
+            367
+          ],
+          "anchor_fix": [
+            240,
+            240
+          ],
+          "anchor_harm": [
+            175,
+            175
+          ]
+        },
+        "declined": {
+          "n": 822,
+          "unanimous": 0,
+          "passive_errors": 227,
+          "direct_errors": [
+            209,
+            622
+          ],
+          "anchor_errors": [
+            142,
+            680
+          ],
+          "anchor_fix": [
+            124,
+            103
+          ],
+          "anchor_harm": [
+            39,
+            556
+          ]
+        },
+        "accepted": {
+          "n": 333,
+          "unanimous": 0,
+          "passive_errors": 211,
+          "direct_errors": [
+            75,
+            298
+          ],
+          "anchor_errors": [
+            82,
+            251
+          ],
+          "anchor_fix": [
+            149,
+            62
+          ],
+          "anchor_harm": [
+            20,
+            102
+          ]
+        }
+      }
+    }
+  }
+}
