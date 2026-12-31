@@ -1,6 +1,6 @@
 # B45.18 · 选时与可辨识性的近邻工作
 
-2026-12-31，针对具体主张查新。检索组合包括 multi-target identity management、sensor scheduling、adaptive frame rate tracking、occlusion identity disambiguation、equivalence class determination 和 cost-sensitive classification reductions。下列文献用于确定贡献边界。没有找到完全相同的实验设计，检索范围不足以判定世界首创。
+2026-12-31，针对具体主张查新。检索组合包括 multi-target identity management、sensor scheduling、adaptive frame rate tracking、occlusion identity disambiguation、equivalence class determination、cost-sensitive classification reductions、query-driven tracking 和 pose ambiguity。下列文献用于确定贡献边界。没有找到完全相同的实验设计，检索范围不足以判定世界首创。
 
 | 已有工作 | 已经覆盖的思路 | 本轮应区别验证的部分 |
 |---|---|---|
@@ -12,6 +12,9 @@
 | [Golovin、Krause 和 Ray，NeurIPS 2010](https://arxiv.org/abs/1010.3091) | EC² 用观测排除跨类别假设边，在有噪声的测试中区分等价类。[原文的 EC² 算法](https://www.cs.cmu.edu/~dgolovin/papers/nips10.pdf) | 本轮只在一个同噪声、同场景、相反出口的配对上计算是否分离，再学习一步选时。没有对所有可能轨迹或全部假设后验做优化，也未继承原方法的近似保证。 |
 | [Beygelzimer 等，ICML 2005](https://icml.cc/Conferences/2005/proceedings/papers/007_Error_BeygelzimerEtAl.pdf) | Weighted All-Pairs 把不同代价的选择转为有权二分类。 | 两动作二值同图损失下，代价相等的比较权重为零。只训练能改变结果的样本是这一思想的特例。需与同输入的分叉分类对照，才能评估特定代价是否带来增量。 |
 | [Langford 和 Zadrozny，ICML 2005](https://icml.cc/Conferences/2005/proceedings/papers/060_Relating_LangfordZadrozny.pdf) | 把策略性能与动作的相对损失、分类性能联系起来。 | 本轮两个备选拍摄动作均可在训练时反事实重放，只有一次控制机会。没有解决任意多步的长期回报问题。 |
+| [Bastani 等，MIRIS，SIGMOD 2020](https://favyen.com/miris-sigmod.pdf) | 为视频库中的目标轨迹查询按需提高处理帧率，以降低查询开销。 | 这里在第六对图到达后就要选择尚未发生的曝光。未选中的时刻不能在事后取回。 |
+| [Manhardt 等，ICCV 2019](https://arxiv.org/abs/1812.00287) | 处理对称、遮挡和重复纹理带来的单图位姿与类别歧义，保留多个可能结果。 | 这里的歧义来自两条可行运动产生相同双目序列。终点是出口身份，同一对的两个真值互为相反，另查是否误删真值。 |
+| [Morrison 等，ICRA 2019](https://arxiv.org/abs/1809.08564) | 按抓取位姿的估计分布在线选择更有信息的视角，减少杂乱遮挡带来的不确定性。 | 本轮相机固定，预算相同，改变触发时间。尚未用机械臂或实物验证。 |
 
 ## 可以受检验的组合贡献
 

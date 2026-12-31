@@ -1,0 +1,20 @@
+{
+  "failed_groups": 0,
+  "failed_released": 0,
+  "groups": 400,
+  "lock": "ba3002d1c9870d592cc0c70800288029cc7d27915f1332547f67e2a74a9fc7f3",
+  "max_template_gap": 4.440892098500626e-15,
+  "passed": true,
+  "released": 360,
+  "sha256": {
+    "contrasts.csv": "b27995e71c0103ca22c96ab86c4edbf180abab32c6a0a02a938986347961e7df",
+    "groups.npz": "7c4ce057fec15bc213eafc2a9b5c1a2907222fa08395fb19f4ee59b4a45e8245",
+    "guard.csv": "455a5c7423c76e5a8b870615c15ee25fc26b528531d88c2570dec023ef58f2ce",
+    "results.csv": "1ab7db2756b12f52b4940c9f8c7b2ef35f7f3a7948ab5546d7bda01370eb90a8",
+    "strata.csv": "169bb4f919b51ff9df8980e1235d21641465ca640b4055c8c9bf289d55d7e067"
+  },
+  "shifted_fixed": true,
+  "shifted_specified": true,
+  "shifted_template": false,
+  "upper95": 0.008286950875235654
+}
