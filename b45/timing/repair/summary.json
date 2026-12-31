@@ -1,0 +1,27 @@
+{
+  "claims": {
+    "memory_Q": false,
+    "repair_Q": true,
+    "repair_both": false,
+    "rule_V_Q": false,
+    "specified_all": true,
+    "template_all": false
+  },
+  "comparisons": 68,
+  "failed_groups": 0,
+  "failed_released": 0,
+  "groups": 400,
+  "lock": "c89e1f929ea8dfda40455723fae21cc53d3f874091eb23b32bde1da608685fae",
+  "max_template_gap": 4.440892098500626e-15,
+  "passed": true,
+  "released": 360,
+  "sha256": {
+    "contrasts.csv": "fdeb1bb5d4be8c3b748765191b52126f33fa6b2e047fc8a62990b660e2cedba1",
+    "groups.npz": "63425a3669874db0670273642d15f4b72241290427c54e092d2e887817f9569d",
+    "guard.csv": "ec88104d768f6d483a18b30c50d9d19faf6af94fd1f707614c862f7a2407d810",
+    "pivotal.csv": "e769ebcb5b65dc9e5375bf8902f9bd0b0ec64761fdf0cc3e1a623038638d6080",
+    "results.csv": "59d90da083af86e0734c8ed669ccbae87370dea616b92488001b7daa3c96d0b8",
+    "strata.csv": "446a05c11467c84b797a19eea453e09d590f14559c0e40344785caffaff37ba6"
+  },
+  "upper95": 0.008286950875235654
+}

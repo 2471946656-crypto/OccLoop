@@ -1,0 +1,43 @@
+{
+  "checked": {
+    "014": 250,
+    "034": 150,
+    "conditional": 1600,
+    "fallback": 190,
+    "groups": 400,
+    "override": 55,
+    "return": 74
+  },
+  "examples": {
+    "override": {
+      "clock": "014",
+      "digest": "2b2f2c5cc8f32b5510aaa85d5e4a43134fad6fa40651cac47b51c29461015c67",
+      "fallback": false,
+      "index": 6,
+      "slot": [
+        6,
+        1,
+        0,
+        3,
+        0
+      ],
+      "stem": "F_00_N"
+    },
+    "return": {
+      "clock": "034",
+      "digest": "1b1457b382f1999b65365bbe16c2ad87055526e67f2af7f993fa8bcd665b6d1a",
+      "fallback": true,
+      "index": 21,
+      "slot": [
+        21,
+        0,
+        0,
+        1,
+        1
+      ],
+      "stem": "D_00_Q"
+    }
+  },
+  "manifest": "c89e1f929ea8dfda40455723fae21cc53d3f874091eb23b32bde1da608685fae",
+  "missing": []
+}
