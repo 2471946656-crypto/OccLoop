@@ -1,0 +1,38 @@
+{
+  "by_condition": {
+    "erased": 0,
+    "excluded": 0,
+    "inputs": 409600,
+    "paths": 809160
+  },
+  "claims": {
+    "degradation_M": true,
+    "simple": false,
+    "specified": true,
+    "template": false
+  },
+  "comparisons": 40,
+  "entry_order_changes": 0,
+  "failed": 0,
+  "lock": "bdbf5c09602b908a8cc378b746f15e082cc2764eb8ed90f8f9e7491067d72988",
+  "max_position": 0.016383063057884385,
+  "max_template_gap": 3.9968028886505635e-15,
+  "passed": true,
+  "released_failed": 0,
+  "sha256": {
+    "contrasts.csv": "a3e6de9fc8bc860b3770f0c2162e16752bd7f577093869b4322465d58971bffa",
+    "groups.npz": "a94fda7d81b244a77212781d49223c82b7103062344097ac9eb301c77f82f3ef",
+    "guard.csv": "d3e7cc3ffa7e9d1cc900745f97963b52b5b4b271297b426d609f91d3e630fa92",
+    "pairs.csv": "3acadd6c7841a0c3b5c7180d8c111120af1dd057f042d3a3cd9fd1d8a9538778",
+    "results.csv": "ed0c70ee907c4a7dabe0dc0710bc6e164fd98b952e43db0e9b8639c03bd0bfd5",
+    "strata.csv": "e22e3a612e3ad1d41c20655fc383002f5b6919c7d470e6d16e736b4ada5ca39d",
+    "swaps.csv": "5b34500906293bbc8ac33fb9d8fb85eefaaea413413138c36ee87de6b6617f5f"
+  },
+  "unique": {
+    "erased": 0,
+    "excluded": 0,
+    "inputs": 307200,
+    "paths": 609796
+  },
+  "upper95": 0.008286950875235654
+}

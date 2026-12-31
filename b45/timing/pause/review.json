@@ -1,0 +1,22 @@
+{
+  "answers": 3686400,
+  "comparisons": 40,
+  "decimal_rechecks": 2954,
+  "entry_order_changes": 0,
+  "local_centers": 460800,
+  "manifest": "bdbf5c09602b908a8cc378b746f15e082cc2764eb8ed90f8f9e7491067d72988",
+  "max_deviation": 1.1102230246251565e-15,
+  "max_limits": 2.1316282072803006e-14,
+  "max_prefix": 1.1102230246251565e-16,
+  "max_state": 4.1167069753100805e-13,
+  "max_tail": 1.1102230246251565e-16,
+  "max_template": 4.884981308350689e-15,
+  "nominal_images": 480000,
+  "packets": 307200,
+  "paired_entry_images": 3200,
+  "paths": 7372800,
+  "strict_conditional_differences": 0,
+  "strict_path_differences": 0,
+  "timing_checks": 153600,
+  "true_paths": 609796
+}
