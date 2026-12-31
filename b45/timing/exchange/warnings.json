@@ -1,0 +1,20 @@
+{
+  "example_flags": {
+    "A": false,
+    "S": false
+  },
+  "flags": [
+    "twice",
+    "low_J"
+  ],
+  "groups": "4c3977a5eec0a8bf774c64800f145ae16cf0c3f1f2dd804912afc2ec74386169",
+  "lock": "9850ed8a75a0950fe26ece34a9cf28989e55b64e11dac325434e33fadc36cf76",
+  "motion_order": [
+    "F",
+    "D",
+    "FT",
+    "DT"
+  ],
+  "program": "ad61ffb8f769bc336d0e57f4ea5f23066673b7a438b45300174b15928f502303",
+  "table": "5a3b24dfc8e628204183b3b870d19d00eacb4133188e9834127793a2a08a689d"
+}

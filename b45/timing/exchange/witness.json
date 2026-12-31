@@ -1,0 +1,109 @@
+{
+  "checks": {
+    "A_witnesses": 1600,
+    "S_witnesses": 1600,
+    "live": 400,
+    "live_late": 324
+  },
+  "examples": {
+    "A": {
+      "file": "example_A.npz",
+      "hash": "a7449d41ff9b9fd8eb0381f251259167af58105523a5934e24543f048fdc05b1",
+      "law": "F",
+      "mode": 1,
+      "request": {
+        "acute_degrees": 70.24051016267839,
+        "clock": "014",
+        "remaining_seconds": [
+          0.75,
+          1.625,
+          2.0
+        ]
+      },
+      "result": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "H": 1,
+          "J": 0,
+          "K": 1
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "rig": 0,
+      "rows": [
+        34,
+        41
+      ],
+      "seed": 1478800006,
+      "truth": [
+        1,
+        0
+      ],
+      "windows": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "S": {
+      "file": "example_S.npz",
+      "hash": "886a977f34a7014843a885de3c21ec804839a301437608fc622abbb613ae25aa",
+      "law": "F",
+      "mode": 1,
+      "request": {
+        "acute_degrees": 0.6135864832375701,
+        "clock": "034",
+        "remaining_seconds": [
+          1.25,
+          1.625,
+          2.0
+        ]
+      },
+      "result": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "H": 0,
+          "J": 0,
+          "K": 0
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "rig": 0,
+      "rows": [
+        32,
+        43
+      ],
+      "seed": 1478800006,
+      "truth": [
+        1,
+        0
+      ],
+      "windows": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "lock": "9850ed8a75a0950fe26ece34a9cf28989e55b64e11dac325434e33fadc36cf76"
+}
