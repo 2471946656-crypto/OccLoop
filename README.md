@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.17 · 四帧白光历史能帮助遮挡后恢复身份吗](b45/reference/README.md)　960 个新组，固定放行 864 组。稳定色差、常规成像时，强化动态规划配合历史校正，错认率从 14.51% 降到 7.77%。同图 Fisher 为 7.68%。退化时收益未通过检验，单镜头反向时历史可能有害。[云端复核](b45/reference/reproduction.md) · [逐帧程序与测速](b45/reference/online.md) · [下载离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/reference/view.html) · [原图](b45/reference/bank)
+
 [B45.16b · 相机触发有偏差时，遮挡多久会混淆身份](b45/duration/README.md)　固定放行 864 组。六次内部拍摄重新排时后，±8 ms 范围内的 27,648 份放行输入都唯一恢复。强化传统动态规划也全部答对。低估时钟偏差 2 ms 时，构造的整帧故障让一半判断只保留了错误身份。 [离线对照](https://github.com/zhegu-sky/OccLoop/raw/main/b45/duration/view.html) · [如何复算](b45/duration/reproduction.md) · [完整比较](b45/duration/contrasts.csv)
 
 [B45.16a · 触发时刻偏差](b45/trigger/README.md)　允许每次曝光的实际时刻有偏差。两秒内六次内部观测，原排程允许的偏差须小于 1.5 ms，重新排时可以放宽到小于 9 ms。给出边界、反例和无须精确时钟的身份恢复程序。限定在有界角度与故障模型。[下载交互计算器](https://github.com/zhegu-sky/OccLoop/raw/main/b45/trigger/limits.html)
