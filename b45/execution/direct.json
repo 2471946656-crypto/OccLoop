@@ -1,0 +1,171 @@
+{
+  "job": {
+    "name": "OccLoop B45.17a direct camera inference",
+    "run_id": 52940492991,
+    "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52940492991",
+    "commit": "79702bf6459c7bd9f46051334aa1c85518b73d8e",
+    "base": "3d362ffd9c13dc6c24b571285036f94b9157f9fe",
+    "branch": "refs/heads/test/b4517-exec-direct-3d362ff",
+    "workflow": ".github/workflows/b4517-exec-direct-3d362ff.yml",
+    "workflow_sha256": "9ba40a1be067bf0aafce9f0ae5616106f6ab06833ce49ae702bd44eea03967f6",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 163905205103,
+        "verdict": "success",
+        "steps": {
+          "Set up job": "success",
+          "Read pinned public sources": "success",
+          "Isolated CPU environment": "success",
+          "Verify inputs and expose only camera fields": "success",
+          "Compute fresh predictions without restoring intermediates": "success",
+          "Compare only after all outputs are sealed": "success",
+          "Complete job": "success"
+        }
+      }
+    ]
+  },
+  "environment": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] 2.5.5",
+  "export": [
+    "111 8 80"
+  ],
+  "inspect": [
+    "196"
+  ],
+  "digests": {
+    "F": [
+      "7e4c963f27791dc58e5c54f84544d5f642e606811283cd2a7a022f598a87931c",
+      "a4b76b7f636d921fc7ce06c8efea57dbb740a4abdf8dfa1acd16aed2bbef2512",
+      "cb5745bdf20d2d143ea3fdb60aff66e72f0e9be80702703ad9f500fad2a526c1",
+      "e538bdb7b99813c41a0bd667716d004dd9d68d1534e6080c98e79a43f068630f",
+      "31f0e80f8ff1147f9259847b1eaa0c19e405bd3d32785b19f5d10749407a98d3",
+      "b6758dffd0902961582b6dea10298d1f6c46d3e6283b519ba6355d8b0a99d9de",
+      "159bc04c2953179c985a06799f2e110ed454751d4072cc3d767cd9f30d0f8424",
+      "b0b1df0502c6cb9b07f31005bcb1092f65fc6b966b6154c8517dad77a2e36350",
+      "cb973c17387444270e3db01a49270331b8fdbd6437741c5d2e6b165d7d2456c6",
+      "b496bd3b3479292e43b4e171c1bc37a4ca8665a1b2412714bdb4cc6ca79dc0fb",
+      "987d54395bc5817469d7a80dda94d181b08546c5c83513b070fa2bc3caf092ce",
+      "5c3cefedec1ab53cd45ae745fa08f26c69debe689feacf03d10b0ec9b730d803",
+      "905b4fdeee303ff7f8be8855fe7e9f35904ff50723bdb995e487569e8874dce1",
+      "b76e6429589534fcb9e73ba92ad20446d1ff0c123a980a5e415b42a42339c2d9",
+      "d9c1b5a68709b855559e4654847ac3c76dd32133fc90595051caa60d5a52ecd5",
+      "74e11fb32e1e34331109a9d4c36247675c075ecb99c11472014ecef2e9ccf777",
+      "76f0b0250b1eaf0700cff5f09a123f894019d91fc8dda8cfcb05170923c04a4a",
+      "c5196071976d510e22e24571dd6525566a36a7fb597e9c8c551fbdf87818fda6",
+      "0830a16d2d9e1d3d630448bd0566462a8bd864a72c10f85a428dce1a90d02048",
+      "06b1f246d00053ff7653a561ce9e05c9e15aae633148555ca1cd96dc61890a82"
+    ],
+    "D": [
+      "08f8601e38bec96e02c48ed9172f0f2933356c7458802d88590d71c4eea3284f",
+      "c64ea23e63e6754d55b126518df52101f42ab146ff68af714330e2317310bde9",
+      "3baec1a9f6a6973cf52b08d572188141e1d2525d2243a3cef8e558d60e46d564",
+      "2a1ddbb377ed146c6a23ce97a5b968acaa9a2175f0f0b8d27b67c18b79c3fa5b",
+      "ece9fd1a6ff9284c6d1e1be2843c17ebd4206c25d7afe8bff7006f6f76e52d31",
+      "f0dbc5a35e573669a1a249b28033b2fc5d353276ab58adc93eefa613dfb46052",
+      "2740eb7d3f442ca54c90e1e7ff661da02edcbdd8532e6b6cf3d01c640b5fc9c6",
+      "d098db8665fc140c7f37744acc0bb9a24faa16e6798afde03703fc39ea64e654",
+      "48b4444713559efec2064575a2947c46ca4d8db43d68386983098a5fb8a518e4",
+      "99080edcbda5f59caec3172aacb654bfc1761ffa76d922b16dda535e4d5664b6",
+      "da3a437548ea7fa8e1673537b1a75b6fd7402a338e81237ef73d035328fc5779",
+      "9affa7b31b75ec1a1c647e15def6c745268594676d8f42dc078a1fad92b557f2",
+      "e521d48cae21499a9c709439d8efb54c1c328b3299d51d2465d761c77746098f",
+      "87eb181c71f1a8bf79105d3f13fb63dab5700bcf7307aeed4761646c0820b724",
+      "0b6db86063127c5b417317d7c15ab6f670a95c3d599cea5eb655e90202f51e3a",
+      "038ff8c7ea4d4d2421ca2b0298d357a200b45fa65a2d8fad29ac23d9fa206a8d",
+      "ac7dfdb56d33a64c1ecf30b809d1f4329a80b8e1967b5f80792b542f3caa78f7",
+      "3c4aa567bc1202e9cf5993dbd06d2efbbb30803182f02c07fbd13356da9dbbad",
+      "eecf5608d58ebbeebfd4468aa747be922b56d961f87660c38b445dd700feb095",
+      "8d76f65171bd53af3b8eac08633e6a5bfd22bfb9c12f0c3e41b25f94ac3a1777"
+    ],
+    "FT": [
+      "bdc70b07e4cba49a03e8a4fbff8f419519c032baa8454714c74d45a814bc81b2",
+      "aaef25edc2e11451348e33b929e52b9939ebfc457899172fb95de9abd653fbc2",
+      "28ab7549d4815965723554f25e2e2394a40f8eefb0f57cb62dddcc48ac757675",
+      "8e3e559ca1898fb30c202ce28798b86961050854df10577f9779909c02d93a6c",
+      "8ab17fc816404f5b53a017df7e7fe29e0fffdb5d042d4e8a29152662c2bc5529",
+      "ba37990b1c8aac941199db58d09002a0fff460a20e3f82e17654fc56cd483c24",
+      "5a34865f42e554092f10eef425bfaf404b697c711be6d292d996a87729c8ee51",
+      "baf60531855ba22b6fb6cbe18cb693549ca8d76188d536d4ff8d79b0c5eb82ad",
+      "dbb8fe05f1d47c55338d1d759bc22d7a1e6d50e2837f0d1ea00301843e3f3257",
+      "84aed69c9a89fac45970108e566106cab8a1e44690bfb098b0eb47367ed05d80",
+      "a7ce69e74e5c03052938f5d2b86cf1bb4ea594b569508d5624f094f76d94e71a",
+      "589886f11374e10dbf1ab3f0d0fc3764ffb0dce5c00a67dada9dce37aa54da11",
+      "efd815cb46209d278bac32bf313c9244cac1980dc5b3d0ec45c6c58f12afa38c",
+      "a10977ed61630a5f9351885b88efb028b13060bd233f3f3057a983fac52b24fe",
+      "3b2622954ef0103d575771a0c93b6b3b3bea3d36da1505e915624488baf10240",
+      "998fd703aa877243c98b8ddf7e0b876b7b72af87bc0fe9362d8218cf6b9b1f81",
+      "e2e335af2d907096fb695d4250cb6631683f85dd099506a6fdf56222c99cff88",
+      "cd43c1e3f081a036d8d6fdc3ab8a2571d2f655ac2e8796fd4ffcf3f803f93696",
+      "d1ff0a762ec1f1ee1fa89ef87d9b8f09d5e8d9a51006c4d38c3db8aeb75e6464",
+      "8743167282a921b3c4cd437e09791e9ce2970ce723432f1eff848bb1f41c7583"
+    ],
+    "DT": [
+      "845ee4c1298ac7586f80aa243d5266cfbaf461c738297bfb862d076cb45261ed",
+      "cf2425acf77a8f31a877c26b019965798a2e375d4b3c801516a1d2a75c21929e",
+      "cfdc4773792acfc1dd499daf28733e742f35761801c31176846f325e6d3cdbed",
+      "f3f98698fc68b81bed044faaab2aea92539f80619f75d145688459cf13ca0909",
+      "f12b8ad3b02884d05fce7b278aac3c80a2c47572ec81c92fd3086cbb50c4bbef",
+      "c6f25178d32ea492bacdf690e14561383f5ae37f372c73e1f17acc63273efcfc",
+      "ab6bb5d20120e9a3fab85799f38b27de30791162729364f7b762034f552764b7",
+      "b8bf57ba588f1bfbe109d5f55ff8847c945d8c893e6fe02894733f7953e082f8",
+      "05aa77c01f3af48f8e4fa05f5a5cde66a16862f9c06d9e7432b81bb1d4b38cb3",
+      "243aeb3503feb22394f41c17bef973574d8a35853cc23cdd05625efb1c66102f",
+      "c5f03ed479cc0e117b2782b968a5843e6ec356d7976e524192906c7604fe6cfa",
+      "4ea263e979433fe53c4d9bf459bddf0df1c98b91b51ea80b1eff4efd580fb36a",
+      "12d6850f2b44418ec8487db243ac9ece22538f67c39a5faaba6b537efa61af96",
+      "b2bb3af9bf226d3e0014dc5fa2c9758306ae65d97a9787c5512bb805b9564f19",
+      "7a7d0fbae02f230f9d88997a85015dfde317dec61d97d810d6dbc320076e8005",
+      "6589ea9d26a54c72c6d122ebcf8dbdda5d3c44c445634d9429215cc90f660e63",
+      "8e65f154f4d59a23ab9370c9b5bc5aa0c1c576702be0d497856528b3aaf0c3cd",
+      "cb0100c2ae83c4b44878d4b863b58b5f203c67c1e79073b8b61dbaaafc19c57a",
+      "135a8021cc12f8bb35b35633e2dad100b16e372c1a625aa4c3812b29b9ea24db",
+      "4a6e2b00b82b1bb19182facd04f3edfbc087d1ff8697ed7560d6ce30e07f9a91"
+    ]
+  },
+  "messages": [],
+  "summary": [
+    {
+      "answers": 14208000,
+      "blocks": 80,
+      "clocks": 6400,
+      "differences": {
+        "accept": 0,
+        "address": 0,
+        "advice": 0,
+        "angular": 0,
+        "available": 0,
+        "choice": 0,
+        "clock": 0,
+        "cuts": 0,
+        "mask": 0,
+        "moving": 0,
+        "policies": 0,
+        "potential": 0,
+        "replies": 0,
+        "routes": 0,
+        "safe": 0,
+        "signs": 0,
+        "strategies": 0,
+        "support": 0,
+        "table": 0
+      },
+      "discrete_sha256": "4909cfb2731bd97463599b9db07f1d3544b615316bae475a90f7a5f3001f7a44",
+      "lock": "f0918ef89f8e52d4b3f277eee24db71fabd1e041d6c45ff1a05ccbbae1093a10",
+      "maximum_absolute_difference": {
+        "center": 4.85722573273506e-16,
+        "gain": 1.4377388168895777e-14,
+        "margin": 1.2101430968414206e-13,
+        "moments": 2.90878432451791e-14,
+        "prefix_range": 1.1102230246251565e-15,
+        "reading": 2.2537527399890678e-13
+      },
+      "method_differences": {
+        "B": 0,
+        "G": 0,
+        "L": 0,
+        "P": 0
+      },
+      "packets": 64000
+    }
+  ]
+}
