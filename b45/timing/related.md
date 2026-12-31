@@ -6,6 +6,9 @@
 |---|---|---|
 | [Zhang 和 Hwang，European Journal of Control，2020](https://doi.org/10.1016/j.ejcon.2020.01.004) | 用主传感器跟踪，调度辅助传感器解决多目标身份问题，以信息量设计优化目标。此项依据[出版页摘要和检索摘录](https://www.sciencedirect.com/science/article/pii/S0947358019303036)。 | 这里没有可读出身份的辅助传感器。两台相机同步工作，额外一位只报告快门执行状态。要专门比较触发时间。 |
 | [Tang 等，FlexTrack，2026 预印本](https://arxiv.org/abs/2612.26504) | 根据跟踪状态在线改变多路视频的源端采样频率。 | 固定总帧数和结束时刻，只改变三个内点中的一个。测量相反身份能否产生相同的整段输入。 |
+| [Morton、Douillard 和 Underwood，ICRA 2013](https://www-personal.acfr.usyd.edu.au/p.morton/media/Morton2013_icra.pdf) | 用事件图保留目标合并、分离后的关联歧义，并能利用后续外观信息判定身份。 | 此处同形、无标记，出口没有可读外观线索。物理保留与强制作答仍然分开。 |
+| [Johns、Leutenegger 和 Davison，2016](https://arxiv.org/abs/1605.08359) | 对图像序列作成对分类，再训练网络由已见图像预测下一视角。 | 本轮的“对”是出口身份相反的模拟世界。相机不移动，操作变量是触发时刻。 |
+| [Gadgil、Covert 和 Lee，2023，2024 年修订](https://arxiv.org/abs/2306.03301) | 在给定已知输入的条件下估计互信息，按预算顺序选择特征。 | 这里的代价是对指定同噪声身份配对的判别损失，未估计全体身份的条件互信息。 |
 | [Golovin、Krause 和 Ray，NeurIPS 2010](https://arxiv.org/abs/1010.3091) | EC² 用观测排除跨类别假设边，在有噪声的测试中区分等价类。[原文的 EC² 算法](https://www.cs.cmu.edu/~dgolovin/papers/nips10.pdf) | 本轮只在一个同噪声、同场景、相反出口的配对上计算是否分离，再学习一步选时。没有对所有可能轨迹或全部假设后验做优化，也未继承原方法的近似保证。 |
 | [Beygelzimer 等，ICML 2005](https://icml.cc/Conferences/2005/proceedings/papers/007_Error_BeygelzimerEtAl.pdf) | Weighted All-Pairs 把不同代价的选择转为有权二分类。 | 两动作二值同图损失下，代价相等的比较权重为零。只训练能改变结果的样本是这一思想的特例。需与同输入的分叉分类对照，才能评估特定代价是否带来增量。 |
 | [Langford 和 Zadrozny，ICML 2005](https://icml.cc/Conferences/2005/proceedings/papers/060_Relating_LangfordZadrozny.pdf) | 把策略性能与动作的相对损失、分类性能联系起来。 | 本轮两个备选拍摄动作均可在训练时反事实重放，只有一次控制机会。没有解决任意多步的长期回报问题。 |
