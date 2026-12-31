@@ -1,0 +1,443 @@
+{
+  "protocol": "B45.17",
+  "platform": "GitHub Actions public standard ubuntu-24.04 x86_64",
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "base": "07d366e747ff9d430f411f903c859e436da18e04",
+  "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+  "runs": [
+    {
+      "name": "OccLoop B45.17 frozen stereo inputs",
+      "run_id": 52920281115,
+      "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52920281115",
+      "commit": "af419792442e9f11c1c2243c5023356ffc262b84",
+      "base": "07d366e747ff9d430f411f903c859e436da18e04",
+      "branch": "refs/heads/test/b4517-frozen-07d366e",
+      "workflow": ".github/workflows/b4517-frozen-07d366e.yml",
+      "workflow_sha256": "7a2bbef1a88be110b7b6e5631fe3383e37a6b42b7565dcda36ec3a2bf3110be1",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 163838451130,
+          "verdict": "success",
+          "steps": {
+            "Set up job": "success",
+            "Read pinned public sources": "success",
+            "Isolated CPU environment": "success",
+            "Check 164 input hashes and all stored schedule choices": "success",
+            "Reconstruct development choices and calibration": "success",
+            "Complete job": "success"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OccLoop B45.17 held-out identity score",
+      "run_id": 52920599605,
+      "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52920599605",
+      "commit": "243f837ebb5dd7458c45876f19a5cb56bb368180",
+      "base": "07d366e747ff9d430f411f903c859e436da18e04",
+      "branch": "refs/heads/test/b4517-score-07d366e",
+      "workflow": ".github/workflows/b4517-score-07d366e.yml",
+      "workflow_sha256": "f0dbdcd1d8b34b16662c3364caaae5036a3634954be73d8e63fcc39d6bacfdb7",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "id": 163839490966,
+          "verdict": "failure",
+          "steps": {
+            "Set up job": "success",
+            "Read pinned public sources": "success",
+            "Isolated CPU environment": "success",
+            "Verify public input bytes without local labels": "failure",
+            "Check the 22 registered tests and algebra": "skipped",
+            "Score all 64 conditions from the frozen raw bank": "skipped",
+            "Complete job": "success"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OccLoop B45.17 cross-platform identity score",
+      "run_id": 52920785462,
+      "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52920785462",
+      "commit": "d402871597222f00f35c4a9b7397e599dcc5e1f1",
+      "base": "07d366e747ff9d430f411f903c859e436da18e04",
+      "branch": "refs/heads/test/b4517-platform-07d366e",
+      "workflow": ".github/workflows/b4517-platform-07d366e.yml",
+      "workflow_sha256": "a1761d03cb720f8cbaaf16fcaf9192144e118aac99ff85fd2a34aa35d06579c5",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 163840080265,
+          "verdict": "success",
+          "steps": {
+            "Set up job": "success",
+            "Read pinned public sources": "success",
+            "Isolated CPU environment": "success",
+            "Verify public input bytes without local labels": "success",
+            "Check original tests, four portability tests and algebra": "success",
+            "Score all 64 conditions from the frozen raw bank": "success",
+            "Complete job": "success"
+          }
+        }
+      ]
+    }
+  ],
+  "smoke": {
+    "input_hashes": 164,
+    "conditional_decisions": 81838080,
+    "development_fits": 462,
+    "heldout_choices": 232320,
+    "rows": 363
+  },
+  "exact_design_failure": {
+    "during": "strict regeneration comparison before labeling",
+    "field": "radiometry",
+    "unequal": 111,
+    "entries": 11520,
+    "absolute": 1.38777878e-17,
+    "relative": 3.3536647e-16
+  },
+  "archived_design": {
+    "absolute": 1.3877787807814457e-17,
+    "components": [
+      0,
+      0,
+      0,
+      0,
+      51,
+      60
+    ],
+    "entries": 11520,
+    "ulp": 2,
+    "unequal": 111
+  },
+  "checks": 26,
+  "conditions_scored": 64,
+  "linux": {
+    "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+    "decisions": [
+      92,
+      46,
+      134
+    ],
+    "discrete_arrays": "4b7af733554242803afc0f86b4a4fe69a4beac758e8f060209647d9157a4b4d5",
+    "discrete_tables": "7e7ad0d52e24ae42589c9bd09d0240ac3a2449c8f12f302e9329c95440619a4d",
+    "flags": {
+      "adaptive": false,
+      "ambiguity": true,
+      "clock": true,
+      "clock_G": true,
+      "clock_H": true,
+      "clock_T": true,
+      "clock_X": true,
+      "fisher": false,
+      "fisher_G": false,
+      "fisher_H": false,
+      "fisher_T": false,
+      "fisher_X": false,
+      "informative": true,
+      "memory": false,
+      "memory_G": false,
+      "memory_H": false,
+      "memory_T": false,
+      "memory_X": false,
+      "new_lens": false,
+      "plug": false,
+      "plug_G": false,
+      "plug_H": false,
+      "plug_T": false,
+      "plug_X": false,
+      "readout": false,
+      "readout_G": false,
+      "readout_H": false,
+      "readout_T": false,
+      "readout_X": false,
+      "retention": true,
+      "system": false,
+      "system_G": false,
+      "system_H": false,
+      "system_T": false,
+      "system_X": false
+    },
+    "full_tables": "394545791b8333515a35c617e07aa5343850101923b22669cc8fa60f696abd1c",
+    "numeric_arrays": "575b6ee365eaa21a3f9a8bb0a0ac758b51cb1a50a5b66e67a1a6109a54f9851d",
+    "score": "aa683dce56d585e530736fda535b2c7a7dcd80cd345afd83083e5e792ddc4a6f"
+  },
+  "cells": {
+    "regular_G": {
+      "balance_between16": [
+        945,
+        983
+      ],
+      "current_logit48": [
+        424,
+        479
+      ],
+      "memory_fisher48": [
+        489,
+        539
+      ],
+      "memory_logit48": [
+        491,
+        541
+      ],
+      "paired_logit48": [
+        512,
+        563
+      ],
+      "plug_logit48": [
+        489,
+        540
+      ]
+    },
+    "regular_T": {
+      "balance_between16": [
+        951,
+        989
+      ],
+      "current_logit48": [
+        956,
+        1003
+      ],
+      "memory_fisher48": [
+        481,
+        531
+      ],
+      "memory_logit48": [
+        488,
+        537
+      ],
+      "paired_logit48": [
+        705,
+        750
+      ],
+      "plug_logit48": [
+        483,
+        534
+      ]
+    },
+    "regular_X": {
+      "balance_between16": [
+        952,
+        990
+      ],
+      "current_logit48": [
+        957,
+        1004
+      ],
+      "memory_fisher48": [
+        1205,
+        1246
+      ],
+      "memory_logit48": [
+        1198,
+        1238
+      ],
+      "paired_logit48": [
+        809,
+        858
+      ],
+      "plug_logit48": [
+        1210,
+        1250
+      ]
+    },
+    "regular_H": {
+      "balance_between16": [
+        951,
+        989
+      ],
+      "current_logit48": [
+        956,
+        1003
+      ],
+      "memory_fisher48": [
+        1346,
+        1385
+      ],
+      "memory_logit48": [
+        1354,
+        1393
+      ],
+      "paired_logit48": [
+        1296,
+        1335
+      ],
+      "plug_logit48": [
+        1349,
+        1387
+      ]
+    },
+    "degraded_G": {
+      "balance_between16": [
+        1197,
+        1452
+      ],
+      "current_logit48": [
+        988,
+        1265
+      ],
+      "memory_fisher48": [
+        1085,
+        1388
+      ],
+      "memory_logit48": [
+        1061,
+        1358
+      ],
+      "paired_logit48": [
+        1046,
+        1326
+      ],
+      "plug_logit48": [
+        1058,
+        1358
+      ]
+    },
+    "degraded_T": {
+      "balance_between16": [
+        1197,
+        1454
+      ],
+      "current_logit48": [
+        1129,
+        1386
+      ],
+      "memory_fisher48": [
+        1083,
+        1387
+      ],
+      "memory_logit48": [
+        1065,
+        1361
+      ],
+      "paired_logit48": [
+        1167,
+        1418
+      ],
+      "plug_logit48": [
+        1053,
+        1356
+      ]
+    },
+    "degraded_X": {
+      "balance_between16": [
+        1197,
+        1454
+      ],
+      "current_logit48": [
+        1130,
+        1387
+      ],
+      "memory_fisher48": [
+        1339,
+        1592
+      ],
+      "memory_logit48": [
+        1337,
+        1578
+      ],
+      "paired_logit48": [
+        1213,
+        1467
+      ],
+      "plug_logit48": [
+        1331,
+        1579
+      ]
+    },
+    "degraded_H": {
+      "balance_between16": [
+        1197,
+        1454
+      ],
+      "current_logit48": [
+        1129,
+        1386
+      ],
+      "memory_fisher48": [
+        1258,
+        1524
+      ],
+      "memory_logit48": [
+        1255,
+        1505
+      ],
+      "paired_logit48": [
+        1229,
+        1473
+      ],
+      "plug_logit48": [
+        1256,
+        1510
+      ]
+    }
+  },
+  "columns": [
+    "timing_errors_out_of_3456",
+    "dp_identity_errors_out_of_6912"
+  ],
+  "windows": {
+    "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+    "decisions": [
+      92,
+      46,
+      134
+    ],
+    "discrete_arrays": "4b7af733554242803afc0f86b4a4fe69a4beac758e8f060209647d9157a4b4d5",
+    "discrete_tables": "7e7ad0d52e24ae42589c9bd09d0240ac3a2449c8f12f302e9329c95440619a4d",
+    "flags": {
+      "adaptive": false,
+      "ambiguity": true,
+      "clock": true,
+      "clock_G": true,
+      "clock_H": true,
+      "clock_T": true,
+      "clock_X": true,
+      "fisher": false,
+      "fisher_G": false,
+      "fisher_H": false,
+      "fisher_T": false,
+      "fisher_X": false,
+      "informative": true,
+      "memory": false,
+      "memory_G": false,
+      "memory_H": false,
+      "memory_T": false,
+      "memory_X": false,
+      "new_lens": false,
+      "plug": false,
+      "plug_G": false,
+      "plug_H": false,
+      "plug_T": false,
+      "plug_X": false,
+      "readout": false,
+      "readout_G": false,
+      "readout_H": false,
+      "readout_T": false,
+      "readout_X": false,
+      "retention": true,
+      "system": false,
+      "system_G": false,
+      "system_H": false,
+      "system_T": false,
+      "system_X": false
+    },
+    "full_tables": "5397e870b85f11621feea52349702afa62e93f8a96ff7cee07ad14dbed8fd44a",
+    "numeric_arrays": "575b6ee365eaa21a3f9a8bb0a0ac758b51cb1a50a5b66e67a1a6109a54f9851d",
+    "score": "b4a905f5aa3c81761fa0bdce263be7b0270a7c6e851835eab1070af37276a035"
+  },
+  "matched": {
+    "bound": true,
+    "decisions": true,
+    "discrete_arrays": true,
+    "discrete_tables": true,
+    "flags": true,
+    "full_tables": false,
+    "numeric_arrays": true,
+    "score": false,
+    "cells": true
+  }
+}
