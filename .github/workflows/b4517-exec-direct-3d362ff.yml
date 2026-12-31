@@ -1,0 +1,79 @@
+name: OccLoop B45.17a direct camera inference
+on:
+  push:
+    branches: ['test/b4517-exec-direct-3d362ff']
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'zhegu-sky/OccLoop' && github.event.created == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 38
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read pinned public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin https://github.com/zhegu-sky/OccLoop.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git -c protocol.version=2 fetch --no-tags --depth=1 --filter=blob:none origin "3d362ffd9c13dc6c24b571285036f94b9157f9fe"
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /*.py
+          /b45/execution/bank/
+          /b45/execution/plan.md
+          /b45/execution/setup.json
+          /b45/execution/design.npz
+          /b45/execution/bound.json
+          /b45/**/design.npz
+          /b45/arrow/model.json
+          /b45/arrow/ties.json
+          /b45/reference/recover.py
+          /b45/reference/online.py
+          /b45/reference/calibration.json
+          /b45/value/model.json
+          /b45/gain/model.json
+          /b45/gain/fit/bound.json
+          /b45/gain/fit/J_labels.npz
+          /b45/gain/fit/R_labels.npz
+          /b45/gain/fit/T_labels.npz
+          PATHS
+          git -c core.autocrlf=false checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "3d362ffd9c13dc6c24b571285036f94b9157f9fe"
+          git rev-parse HEAD
+      - name: Isolated CPU environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.5.5 opencv-python-headless==4.11.0.86 Pillow==11.3.0 mujoco==3.3.7
+          "$RUNNER_TEMP/venv/bin/python" -c "import platform,sys,numpy;print(platform.platform(),sys.version,numpy.__version__)"
+      - name: Verify inputs and expose only camera fields
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -f b45/execution/F_labels.npz
+          test ! -f b45/execution/results.json
+          python -B -m unittest -v test_b4517a_direct
+          python -B b4517a_direct.py export "$RUNNER_TEMP/scene"
+      - name: Compute fresh predictions without restoring intermediates
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/scene"
+          unset PYTHONPATH
+          test ! -e b45/execution
+          test ! -d .git
+          python -B -E b4517a_direct.py inspect
+          printf '%s\n' F D FT DT | xargs -P4 -n1 python -B -E b4517a_direct.py infer
+      - name: Compare only after all outputs are sealed
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B b4517a_direct.py compare "$RUNNER_TEMP/scene"
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
