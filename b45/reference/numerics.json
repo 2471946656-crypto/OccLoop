@@ -1,0 +1,340 @@
+{
+  "protocol": "B45.17",
+  "protocol_head": "07d366e747ff9d430f411f903c859e436da18e04",
+  "score_head": "724667a9a231c9ace10be68bc77a3d4cf93d823a",
+  "tables_head": "bc2922aaaa6d7002a8af1264fbbec2743cadff7d",
+  "exact_head": "6a2b82f80b757e8f55b998b80463f5e807390e40",
+  "workflow_evidence": [
+    {
+      "name": "OccLoop B45.17 paired floating diagnostics",
+      "run_id": 52924312312,
+      "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52924312312",
+      "commit": "2cd030ed408380ad637f833d271b079b67e41a66",
+      "base": "bc2922aaaa6d7002a8af1264fbbec2743cadff7d",
+      "branch": "refs/heads/test/b4517-numerics-bc2922a",
+      "workflow": ".github/workflows/b4517-numerics-bc2922a.yml",
+      "workflow_sha256": "7649fb1d41cde43bbdf6360c29d6a9d68175cb1cf5752a8100287582f29ab20e",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "id": 163851631482,
+          "verdict": "failure",
+          "steps": {
+            "Set up job": "success",
+            "Read pinned public sources": "success",
+            "Isolated CPU environment": "success",
+            "Audit fixed-clock swaps and empirical shift bounds": "success",
+            "Explain the first Linux floating table from archived paired differences": "failure",
+            "Keep the runner fixed and match the Windows NumPy version": "success",
+            "Complete job": "success"
+          }
+        }
+      ]
+    },
+    {
+      "name": "OccLoop B45.17 integer bootstrap validation",
+      "run_id": 52924864252,
+      "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52924864252",
+      "commit": "a96252a334ae17ce14ef493ded8ccfb060193fab",
+      "base": "6a2b82f80b757e8f55b998b80463f5e807390e40",
+      "branch": "refs/heads/test/b4517-integer-bootstrap-6a2b82f",
+      "workflow": ".github/workflows/b4517-integer-bootstrap-6a2b82f.yml",
+      "workflow_sha256": "268c9e195a572c6179de6c5d13273981dbb67d37eeef0e31afe73ed9d3424951",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 163853429849,
+          "verdict": "success",
+          "steps": {
+            "Set up job": "success",
+            "Read pinned public sources": "success",
+            "Isolated CPU environment": "success",
+            "Verify Linux draw trace and exact empirical quantiles": "success",
+            "Pin the original Windows numerical library on the same Linux host": "success",
+            "Verify archived tables and eligibility decisions": "success",
+            "Check the portable example and project tests": "success",
+            "Complete job": "success"
+          }
+        }
+      ]
+    }
+  ],
+  "first_score": "cross-platform.json",
+  "runner": "GitHub public standard Ubuntu 24.04 x86_64 CPU",
+  "python": "3.12.3",
+  "reference_python": "3.12.14",
+  "reference_numpy": "2.5.5",
+  "floating_audit": {
+    "reference": {
+      "examples": {},
+      "fields": {
+        "all_upper": 192,
+        "ci_points": 544,
+        "gain_points": 272,
+        "max_error": 384,
+        "rate": 384,
+        "release_upper": 192
+      },
+      "full_tables": "5397e870b85f11621feea52349702afa62e93f8a96ff7cee07ad14dbed8fd44a",
+      "matches": [
+        "windows"
+      ],
+      "max_absolute": {}
+    },
+    "linux": [
+      {
+        "examples": {
+          "ci_points": [
+            [
+              -2.618634259259259,
+              -0.7957175925925926
+            ],
+            [
+              -2.6331018518518516,
+              -0.7957175925925926
+            ]
+          ]
+        },
+        "fields": {
+          "all_upper": 192,
+          "ci_points": 544,
+          "ci_points_changed": 10,
+          "gain_points": 272,
+          "max_error": 384,
+          "rate": 384,
+          "release_upper": 192
+        },
+        "full_tables": "394545791b8333515a35c617e07aa5343850101923b22669cc8fa60f696abd1c",
+        "matches": [
+          "linux"
+        ],
+        "max_absolute": {
+          "ci_points": 0.01446759259259256
+        }
+      },
+      {
+        "examples": {},
+        "fields": {
+          "all_upper": 192,
+          "ci_points": 544,
+          "gain_points": 272,
+          "max_error": 384,
+          "rate": 384,
+          "release_upper": 192
+        },
+        "full_tables": "5397e870b85f11621feea52349702afa62e93f8a96ff7cee07ad14dbed8fd44a",
+        "matches": [
+          "windows"
+        ],
+        "max_absolute": {}
+      }
+    ]
+  },
+  "draw_comparison": [
+    {
+      "affected_histograms": 10,
+      "changed_endpoints": [
+        [
+          56,
+          "low_pp",
+          -2.618634259259259,
+          -2.6331018518518516
+        ],
+        [
+          82,
+          "low_pp",
+          -0.8680555555555556,
+          -0.8539496527777773
+        ],
+        [
+          88,
+          "high_pp",
+          1.0706018518518519,
+          1.070963541666635
+        ],
+        [
+          104,
+          "low_pp",
+          -1.6062644675925921,
+          -1.6203703703703705
+        ],
+        [
+          107,
+          "high_pp",
+          3.7908709490740424,
+          3.8049768518518516
+        ],
+        [
+          120,
+          "high_pp",
+          1.6493055555555556,
+          1.6351996527777461
+        ],
+        [
+          170,
+          "low_pp",
+          0.9982638888888888,
+          0.9979021990740744
+        ],
+        [
+          178,
+          "high_pp",
+          1.88114872685182,
+          1.8952546296296295
+        ],
+        [
+          179,
+          "high_pp",
+          7.450810185185185,
+          7.436342592592593
+        ],
+        [
+          187,
+          "high_pp",
+          8.839699074074074,
+          8.854166666666666
+        ]
+      ],
+      "changed_histograms": 208,
+      "changed_sequences": 208,
+      "changed_verdicts": 0,
+      "digest": "394545791b8333515a35c617e07aa5343850101923b22669cc8fa60f696abd1c",
+      "original_table": "linux",
+      "version": "2.2.6"
+    },
+    {
+      "affected_histograms": 0,
+      "changed_endpoints": [],
+      "changed_histograms": 0,
+      "changed_sequences": 0,
+      "changed_verdicts": 0,
+      "digest": "5397e870b85f11621feea52349702afa62e93f8a96ff7cee07ad14dbed8fd44a",
+      "original_table": "windows",
+      "version": "2.5.5"
+    }
+  ],
+  "exact_quantiles": [
+    {
+      "changed": [],
+      "decisions": {
+        "better": 92,
+        "unresolved": 134,
+        "worse": 46
+      },
+      "exhaustive": 30,
+      "maximum_endpoint_gap_pp": 0.05787037037037024,
+      "tests": 272
+    },
+    {
+      "changed": [],
+      "decisions": {
+        "better": 92,
+        "unresolved": 134,
+        "worse": 46
+      },
+      "exhaustive": 30,
+      "maximum_endpoint_gap_pp": 0.05787037037037024,
+      "tests": 272
+    }
+  ],
+  "group_differences": "1ef35a3dd032937513717b65fb03eb5097aacc8e9c6b448f005ef2026d53ec6d",
+  "case_count": 864,
+  "all_conditional_answers": 81838080,
+  "physical_cells": 192,
+  "first_tests": 272,
+  "sensitivity_numbers": 41520,
+  "matched_pairs": 414720,
+  "matched_changes": {
+    "query": 0,
+    "path_set": 0,
+    "candidates": 0,
+    "normal_response": 0,
+    "flipped_response": 0,
+    "error_count": 0
+  },
+  "tables": {
+    "exact": {
+      "rows": 272,
+      "sha256": "b9d91da3b9f0632ed11a90b9189bc512931db7e49366d9caec3477d3e695ac08"
+    },
+    "matched": {
+      "rows": 240,
+      "sha256": "532f405455361efbd2804d983dce4fa9d23973d09a645e116b86c667a2949074"
+    },
+    "swaps": {
+      "rows": 80,
+      "sha256": "4dc231d59cbffa4d68fb83a8c415e5ef79d150fc5c20585d1245182dcbd96b92"
+    },
+    "sensitivity": {
+      "rows": 24,
+      "sha256": "97f8386cca037b0563ad5c4dc4d0d3e6061140075ff75b2fd463e39e590ef915"
+    },
+    "contrasts": {
+      "rows": 272,
+      "sha256": "4748a2860714c33d9b60a18d7e4a6cefe9c4bfc7810ad1dbcff0c7a822d5e03c"
+    },
+    "retention": {
+      "rows": 192,
+      "sha256": "a37fa68803dc2754ab8b3546e9a9d915dc1f7bd6baad7cfcec318f52c112f5d5"
+    },
+    "timing": {
+      "rows": 1024,
+      "sha256": "a4684655e9b8d0626db725ba060e0491456f910326921c40d8708cbe2a9864e9"
+    },
+    "directions": {
+      "rows": 96,
+      "sha256": "f4352bfddfe3c23ccd6d0228ce6394cd2ac15dd9bdd5c597c6e3dcf177ebb060"
+    },
+    "changes": {
+      "rows": 48,
+      "sha256": "3bf7a8cb89cd5873c87a09ab5a050ba23af32f3c13365ba4c9e3b741d78bbba6"
+    },
+    "effects": {
+      "rows": 48,
+      "sha256": "adae8a49e4397a0d1979595d391a99ba5257da106ff0762abb369a5d54563cb2"
+    }
+  },
+  "public_example_tests": 42,
+  "public_script_bytes": 42091,
+  "timing": {
+    "Windows": {
+      "columns": [
+        "schedule",
+        "query_including_recomputed_schedule"
+      ],
+      "median": [
+        85.0084,
+        104.2409
+      ],
+      "p95": [
+        110.29431,
+        119.3954
+      ],
+      "repeats": 120,
+      "units": "ms",
+      "warmup": 5
+    },
+    "Linux": {
+      "columns": [
+        "schedule",
+        "query_including_recomputed_schedule"
+      ],
+      "median": [
+        76.09460100000001,
+        93.0406475
+      ],
+      "p95": [
+        76.86470465000001,
+        94.70159345
+      ],
+      "repeats": 120,
+      "units": "ms",
+      "warmup": 5
+    }
+  },
+  "page_checks": {
+    "bytes": 14923,
+    "sha256": "e70edd47c896ded02f1af6d21b9111b2644026d26934fe21caabb67d0fd1c8c5",
+    "script_options_checked": 40
+  }
+}
