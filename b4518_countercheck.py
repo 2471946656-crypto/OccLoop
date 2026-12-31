@@ -14,7 +14,7 @@ import numpy as np
 from b4514_packets import references
 from b4515k_verify import maps
 from b4518_core import same, ROOT, REPO, digest, dump, load, check
-from b4518_audit import (measurements, load_models, recover_clock, alternate, tradition, neural, audit,
+from b4518_audit import (measurements, load_models, recover_clock, alternate, dual_pass, neural, audit,
                         TICKETS, gap, TIME)
 from b4518_optics import validate, poses, darkroom, close
 
@@ -149,8 +149,13 @@ def readouts(raw, pred, law, spec, old, stats):
         records = []
         for start in range(0, len(sample), 384):
             q = sample[start:start+384]
-            records.append(tradition(x[q], g[q], TIME[t], old))
-        query, mask, cuts, basis = (np.concatenate(a)[lookup.reshape(-1)] for a in zip(*records, strict=True))
+            records.append(dual_pass(x[q], g[q], TIME[t], old, stats))
+        query, mask, cuts, basis, strict, hard = (np.concatenate(a)[lookup.reshape(-1)] for a in zip(*records, strict=True))
+        different = cuts != strict
+        assert not (different & refs['true_paths']).any()
+        stats['strict_path_differences'] += int(different.sum())
+        stats['strict_conditional_differences'] += int((basis != hard).sum())
+        same(basis, hard)
         same(cuts, rec['cuts'][:, slot])
         same(mask, rec['mask'][:, slot])
         same(query, rec['address'][:, slot])
@@ -258,7 +263,7 @@ def main(lock, first, stop, name):
         print('STRESS_AUDIT', j, stats['packets'], round(perf_counter()-begin, 2), flush=True)
     if not name and first == 0 and stop == 10:
         stats_review(reference)
-        dump(HERE/'review.json', dict(manifest=lock, discrete_exact=True, **stats, contrasts=36))
+        dump(HERE/'review.json', dict(manifest=lock, exact_at_original_margin=True, **stats, contrasts=36))
     print('CHECKED', stats, flush=True)
 
 

@@ -20,6 +20,8 @@ import b4515m_sensorcheck as sensor
 import b4517_audit as engine
 import b4517_calcheck as calibration
 from b4517a_verify import load_models
+from b4518_margin import Margin
+from b4518_core import STATIC, CLOCKS
 from b4518_core import ROOT, LAWS, SIZE, check, require, dump, load, path, parts, scene, same
 
 TIME = np.array([-1., -.75, -.50, -.25, 0., .375, .75, 1., 1.25, 1.625, 2.])
@@ -198,7 +200,32 @@ def tradition(x, rate, t, models):
     return d['address'], mask, codes, base
 
 
-def block(raw, pred, law, spec, models, stats):
+
+def dual_pass(x, rate, t, models, stats):
+    """Retain strict and numerical-margin answers for a sensitivity check."""
+    margin = Margin()
+    with patch.object(geom, 'primal', margin):
+        kept = tradition(x, rate, t, models)
+    stats['decimal_rechecks'] += margin.rechecks
+    if not margin.retained:
+        return (*kept, *kept[2:])
+    strict = tradition(x, rate, t, models)
+    same(kept[0], strict[0])
+    same(kept[1], strict[1])
+    changed = kept[2] != strict[2]
+    assert (strict[2][changed] == 1).all()
+    affected = (kept[3] != strict[3]).any((1, 2))
+    assert not (affected & ~changed.any(1)).any()
+    for margins in margin.retained:
+        gap, limit = map(float, margins[0])
+        stats['max_gap_m'] = max(stats['max_gap_m'], gap)
+        stats['max_gap_fraction'] = max(stats['max_gap_fraction'], gap/limit)
+    return (*kept, *strict[2:])
+
+
+def block(raw, pred, law, spec, models, stats, contacts=None):
+    if contacts is None:
+        contacts = []
     state, past, tails = measurements(raw, pred, models[-1], stats)
     case = np.array(list(np.ndindex(SHAPE))).T
     i, r, mode, event, w = case
@@ -257,12 +284,30 @@ def block(raw, pred, law, spec, models, stats):
         data = []
         for j in range(0, len(take), 384):
             q = take[j:j+384]
-            data.append(tradition(center[q], rate[q], t, models))
-        query, bits, tests, older = (np.concatenate(v)[index] for v in zip(*data, strict=True))
+            data.append(dual_pass(center[q], rate[q], t, models, stats))
+        query, bits, tests, older, strict, hard = (np.concatenate(v)[index] for v in zip(*data, strict=True))
         same(query, address)
         same(bits, mask)
         same(tests, codes)
         same(older, record['policies'][:, k, :3])
+        boundary = tests != strict
+        if boundary.any():
+            assert not (ref & boundary).any()
+            stats['strict_path_differences'] += int(boundary.sum())
+            stats['strict_packet_differences'] += int(boundary.any(1).sum())
+            stats['strict_conditional_differences'] += int((older != hard).sum())
+            for a in np.flatnonzero(boundary.any(1)):
+                cols = np.flatnonzero(boundary[a])
+                decisions = np.flatnonzero(assigned[a] == k)
+                row = dict(seed=int(raw['seed'][i[a]]), released=bool(raw['keep'][i[a]]),
+                           law=law, rig='CJ'[r[a]], single=bool(mode[a]), event=int(event[a]),
+                           world=int(w[a]), slate=STATIC[k], paths=cols.tolist(),
+                           numerical=tests[a, cols].tolist(), strict=strict[a, cols].tolist(),
+                           chosen_by=[(CLOCKS+['Informed'])[j] for j in decisions],
+                           truth=int(truth[a]), mask=int(mask[a]), query=int(address[a]),
+                           actual_bit=int(bit[a]), original_answers=older[a].tolist(),
+                           strict_answers=hard[a].tolist())
+                contacts.append(row)
         assert record['available'][:, k].all()
         assert (mask[:, None, None] & (1 << record['policies'][:, k])).all()
         stats['packets'] += n
@@ -301,13 +346,13 @@ def review(split, lock, law, start, stop):
         assert require('bound') == lock
     spec = json.loads((ROOT/'model.json').read_bytes())
     models = load_models()
-    stats, totals = Counter(), {}
+    stats, totals, contacts = Counter(), {}, []
     full = law is None and start == 0 and stop is None
     for l, j in parts(split):
         if (law is not None and l != law) or j < start or (stop is not None and j >= stop):
             continue
         begin = perf_counter()
-        a = block(scene(split, l, j), load(path(split, l, j, 'out')), l, spec, models, stats)
+        a = block(scene(split, l, j), load(path(split, l, j, 'out')), l, spec, models, stats, contacts)
         for k, v in a.items():
             if k not in totals:
                 totals[k] = np.zeros((3, len(grid[split+'_seed']), *v.shape[2:]), dtype='i8')
@@ -320,7 +365,8 @@ def review(split, lock, law, start, stop):
         same(ref['seed'], grid['test_seed'])
         same(ref['keep'], grid['test_keep'])
         assert not ref['safety'].any()
-        dump(ROOT/'replay.json', dict(manifest=lock, **stats, exact_discrete=True))
+        dump(ROOT/'replay.json', dict(manifest=lock, **stats, exact_at_original_margin=True,
+                                      strict_equal=not contacts, contacts=contacts))
     if full and split == 'dev':
         dev = json.loads((ROOT/'develop.json').read_bytes())
         for j, tag in enumerate(('R', 'M')):
