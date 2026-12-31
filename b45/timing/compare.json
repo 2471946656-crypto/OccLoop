@@ -1,0 +1,682 @@
+[
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 0,
+    "reader": "-",
+    "reference": "012"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 1,
+    "reader": "-",
+    "reference": "013"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 2,
+    "reader": "-",
+    "reference": "014"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 3,
+    "reader": "-",
+    "reference": "023"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 4,
+    "reader": "-",
+    "reference": "024"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 5,
+    "reader": "-",
+    "reference": "034"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 6,
+    "reader": "-",
+    "reference": "123"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 7,
+    "reader": "-",
+    "reference": "124"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 8,
+    "reader": "-",
+    "reference": "134"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 9,
+    "reader": "-",
+    "reference": "234"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 10,
+    "reader": "-",
+    "reference": "Old"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 11,
+    "reader": "-",
+    "reference": "Memory"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 12,
+    "reader": "-",
+    "reference": "Fisher"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 13,
+    "reader": "-",
+    "reference": "Rule"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 14,
+    "reader": "-",
+    "reference": "Prefix"
+  },
+  {
+    "against": "-",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 15,
+    "reader": "-",
+    "reference": "Phase"
+  },
+  {
+    "against": "G",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 16,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "B",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 17,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "P",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 18,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "K",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 19,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "G",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 20,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "B",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 21,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "P",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 22,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "K",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 23,
+    "reader": "H",
+    "reference": "024"
+  },
+  {
+    "against": "H",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 24,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "G",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 25,
+    "reader": "P",
+    "reference": "C"
+  },
+  {
+    "against": "B",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 26,
+    "reader": "P",
+    "reference": "C"
+  },
+  {
+    "against": "G",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 27,
+    "reader": "G",
+    "reference": "Phase"
+  },
+  {
+    "against": "B",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 28,
+    "reader": "B",
+    "reference": "Phase"
+  },
+  {
+    "against": "P",
+    "arm": "R",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 29,
+    "reader": "P",
+    "reference": "Phase"
+  },
+  {
+    "against": "H",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 30,
+    "reader": "H",
+    "reference": "Memory"
+  },
+  {
+    "against": "H",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 31,
+    "reader": "H",
+    "reference": "Prefix"
+  },
+  {
+    "against": "H",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 32,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "H",
+    "arm": "R",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 33,
+    "reader": "H",
+    "reference": "Rule"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 34,
+    "reader": "-",
+    "reference": "012"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 35,
+    "reader": "-",
+    "reference": "013"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 36,
+    "reader": "-",
+    "reference": "014"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 37,
+    "reader": "-",
+    "reference": "023"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 38,
+    "reader": "-",
+    "reference": "024"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 39,
+    "reader": "-",
+    "reference": "034"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 40,
+    "reader": "-",
+    "reference": "123"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 41,
+    "reader": "-",
+    "reference": "124"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 42,
+    "reader": "-",
+    "reference": "134"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 43,
+    "reader": "-",
+    "reference": "234"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 44,
+    "reader": "-",
+    "reference": "Old"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 45,
+    "reader": "-",
+    "reference": "Memory"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 46,
+    "reader": "-",
+    "reference": "Fisher"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 47,
+    "reader": "-",
+    "reference": "Rule"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 48,
+    "reader": "-",
+    "reference": "Prefix"
+  },
+  {
+    "against": "-",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "twins",
+    "index": 49,
+    "reader": "-",
+    "reference": "Phase"
+  },
+  {
+    "against": "G",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 50,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "B",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 51,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "P",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 52,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "K",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 53,
+    "reader": "H",
+    "reference": "C"
+  },
+  {
+    "against": "G",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 54,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "B",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 55,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "P",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 56,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "K",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 57,
+    "reader": "H",
+    "reference": "Rule"
+  },
+  {
+    "against": "H",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 58,
+    "reader": "H",
+    "reference": "Rule"
+  },
+  {
+    "against": "G",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 59,
+    "reader": "P",
+    "reference": "C"
+  },
+  {
+    "against": "B",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 60,
+    "reader": "P",
+    "reference": "C"
+  },
+  {
+    "against": "G",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 61,
+    "reader": "G",
+    "reference": "Phase"
+  },
+  {
+    "against": "B",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 62,
+    "reader": "B",
+    "reference": "Phase"
+  },
+  {
+    "against": "P",
+    "arm": "M",
+    "clock": "C",
+    "development": true,
+    "endpoint": "error",
+    "index": 63,
+    "reader": "P",
+    "reference": "Phase"
+  },
+  {
+    "against": "H",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 64,
+    "reader": "H",
+    "reference": "Memory"
+  },
+  {
+    "against": "H",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 65,
+    "reader": "H",
+    "reference": "Prefix"
+  },
+  {
+    "against": "H",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 66,
+    "reader": "H",
+    "reference": "Phase"
+  },
+  {
+    "against": "H",
+    "arm": "M",
+    "clock": "C",
+    "development": false,
+    "endpoint": "error",
+    "index": 67,
+    "reader": "H",
+    "reference": "Rule"
+  }
+]

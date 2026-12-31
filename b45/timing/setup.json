@@ -1,0 +1,293 @@
+{
+  "design": "7a80055a2769b9b8eacccbf83592a2d52019611a9e4cf203e0755d2568ebb713",
+  "frozen": {
+    "b45/arrow/design.npz": "48c732b8072b8db04312b23c90e0859688472a32791d31c56717c80653bac8b5",
+    "b45/arrow/model.json": "3caa14bf2c986bfade0ffffd659ad466633853720232b6f90b13890d8b89307d",
+    "b45/arrow/ties.json": "5c14b3b539fb1e90c644a7820123de19d6723e9c8b56bb24d2098fabdc4c90fb",
+    "b45/gain/model.json": "5c5cf8b7b8a431f49882c648a9e23e5b4a12c9261fd4c82838870c708ebc0362",
+    "b45/reference/calibration.json": "a6883c10ae8428dcdb9f6376592494512961b43e7c6ebe112165d5a046d34277",
+    "b45/reference/recover.py": "c3a1f1980325343992527f0f4bc3b79ebdc2e26f0208c271487675c98c741eb0",
+    "b45/value/model.json": "fbfd9f987d9a1935bf8b73b24fc514e2d60d569356cd3eaabc60c1b9c6bfddbd",
+    "b4514_bank.py": "7cc23f5faf16a0c894e9abb2a221e3736950a14eff19f541577437b483cf6817",
+    "b4514_evidence.py": "dc8f4abef2cc480120eb78f5e3863ad94a71b20f848d07e841caa32d612ab0f2",
+    "b4514_packets.py": "9ef5fdb5afb0264786badc82bd59349f09deb9ec05d030bafdbc8bebdea6a441",
+    "b4515c_policy.py": "2084ef107f7161ac8d54c7ea361c5786e4d16604cfcc07bb1a61d73f2a211f38",
+    "b4515e_policy.py": "e0c67e79d2c25100bd58a11d9e1a9642ed43e919ac9ba443c5b460dd6ed9328e",
+    "b4515g_policy.py": "9aa9a3f292fc8243656af5871d97d6cfd508726d52ad499989486e1cbceddb4e",
+    "b4515h_policy.py": "0499d12d3b070ec758108ba79614427f0fdcad2dc8ac2df20daa1cc5f158daf2",
+    "b4515i_bank.py": "c89e12387e37d5612a37beba1de21d60f9e6b5b97ea4ccc1f88b57cfb2c55d87",
+    "b4515k_bank.py": "26049357b60da68b75c60e4823173c13c2ba15831df712520870aeeca623ae52",
+    "b4515m_camera.py": "5d6243b8b14dde53bc99c73f83b1f6a8427bbd94693e1eabc3d0c8e4d77daed1",
+    "b4515m_field.py": "128e029326c7d9e8f77aecb3acfa3049be6837cb81768c3b5fa2e72f944b6425",
+    "b4517_memory.py": "d659eae4bd8b94dd00e38f8208f373e290a4735bdcd0332ef8d6d41ba9f6413e",
+    "b4517_sensor.py": "f607a84249962b3ff8d2249b3885d2e174a4d8e1bde1c0771a7cad46d9565532",
+    "b4517a_capture.py": "9851f0cedc93dc3166f7c22bab922fc9b07716ed831af6ef021181b0e3d752ef",
+    "b4517a_core.py": "74ce817d83e8b080555a63280c07c6d79183cea0eb124f80f98057fd171dc98d"
+  },
+  "history": {
+    "b45/arrow/design.npz": {
+      "sha256": "48c732b8072b8db04312b23c90e0859688472a32791d31c56717c80653bac8b5",
+      "sizes": {
+        "fit_B_seed": 320,
+        "fit_R_seed": 320,
+        "fit_S_seed": 320,
+        "fit_T_seed": 640,
+        "select_B_seed": 160,
+        "select_R_seed": 160,
+        "select_S_seed": 160,
+        "select_T_seed": 320,
+        "test_B_seed": 640,
+        "test_J_seed": 640,
+        "test_L_seed": 640,
+        "test_Q_seed": 640,
+        "test_R_seed": 640,
+        "test_S_seed": 640,
+        "test_T_seed": 640,
+        "test_U_seed": 640,
+        "test_X_seed": 640
+      }
+    },
+    "b45/bursts/trial/design.npz": {
+      "sha256": "8515303097174fc7f48c5c0d83b9e55b84f8f910d5962413ed52f7a73f56b27f",
+      "sizes": {
+        "seed": 960
+      }
+    },
+    "b45/centering/design.npz": {
+      "sha256": "6c8f1c93b049d0d8c970fc9b500af357cbb3aa15df0889b56828936d914b1ad1",
+      "sizes": {
+        "seed": 720
+      }
+    },
+    "b45/certainty/design.npz": {
+      "sha256": "0cf0a81f88ad297c54ff8a9d89e377c2cfea76557e19a04d5c7a6c596133c3a7",
+      "sizes": {
+        "H_seed": 400,
+        "J_seed": 400,
+        "S_seed": 400,
+        "T_seed": 400,
+        "cal_seed": 200,
+        "guard_seed": 200,
+        "train_seed": 320
+      }
+    },
+    "b45/clock/design.npz": {
+      "sha256": "58794b35082e2e583a9618ac440cab8c790990ec3319ec112a15ddc7a286e365",
+      "sizes": {
+        "F_seed": 240,
+        "U_seed": 240
+      }
+    },
+    "b45/design.npz": {
+      "sha256": "ec2935658b1020c3fc663b08dd584fc6b0bffd1dab3737a2ef516acf57c8ab10",
+      "sizes": {
+        "A_seed": 240,
+        "B_seed": 240,
+        "C_seed": 240,
+        "D_seed": 240,
+        "cal_seed": 100,
+        "train_seed": 320
+      }
+    },
+    "b45/duration/trial/design.npz": {
+      "sha256": "a85e02b7b2fa8830a72c8cc82b636d6a386409e50233e6b9dff59f782464eabb",
+      "sizes": {
+        "seed": 960
+      }
+    },
+    "b45/execution/design.npz": {
+      "sha256": "f31130c6b932580032a75d00d0de222fafc6aa4152367b91e4df49f36cf5c410",
+      "sizes": {
+        "seed": 800
+      }
+    },
+    "b45/gain/design.npz": {
+      "sha256": "afe707a6fd561f663c10cdac1d825674b17f801993d8d6ff716ed278c31df571",
+      "sizes": {
+        "fit_J_seed": 320,
+        "fit_R_seed": 320,
+        "fit_T_seed": 320,
+        "test_J_seed": 640,
+        "test_L_seed": 640,
+        "test_Q_seed": 640,
+        "test_R_seed": 640,
+        "test_T_seed": 640
+      }
+    },
+    "b45/horizon/design.npz": {
+      "sha256": "9294732434292f0b42b0fe7993c55466219d5165b71022216bcdff52c36bd155",
+      "sizes": {
+        "C_seed": 240,
+        "E_seed": 240,
+        "U_seed": 240
+      }
+    },
+    "b45/lenses/design.npz": {
+      "sha256": "0e3326ed70acb68da483659a29c6f952c606070455e20c8e1ffb7f8cfda4dd56",
+      "sizes": {
+        "B_seed": 240,
+        "R_seed": 240
+      }
+    },
+    "b45/local/design.npz": {
+      "sha256": "813b4160ec29add391cdc856505ba60f5cb2f1e01dcc995c093feda23bd7ffd4",
+      "sizes": {
+        "J_seed": 640,
+        "L_seed": 640,
+        "Q_seed": 640,
+        "R_seed": 640,
+        "T_seed": 640
+      }
+    },
+    "b45/mosaic/design.npz": {
+      "sha256": "bac10070f1d9ba5e17b6c928643278f222c70d74eb85f674a83f21dd5c04e8f1",
+      "sizes": {
+        "seed": 880
+      }
+    },
+    "b45/onset/design.npz": {
+      "sha256": "6606876816f0a8f5695bc0d75beba9b54b61319a7b0efe0fd2a114d8018aa8ed",
+      "sizes": {
+        "development_seed": 320,
+        "seed": 720
+      }
+    },
+    "b45/polarity/design.npz": {
+      "sha256": "933c7a4c057f0f4c411a12bcfd61c54d919213fee22c9e8379ca9bbe1e0891c9",
+      "sizes": {
+        "J_seed": 640,
+        "L_seed": 640,
+        "Q_seed": 640,
+        "R_seed": 640,
+        "T_seed": 640
+      }
+    },
+    "b45/readback/design.npz": {
+      "sha256": "bdada9f6c2a7932b0ec33036816cb49649c8de0d03ecc211bdff045655a9b528",
+      "sizes": {
+        "J_seed": 640,
+        "L_seed": 640,
+        "Q_seed": 640,
+        "R_seed": 640,
+        "T_seed": 640
+      }
+    },
+    "b45/reference/design.npz": {
+      "sha256": "5437d93e7a4a15540c26c2d74f47a311c360dad4ef380c98fd6a551fe55a198d",
+      "sizes": {
+        "seed": 960
+      }
+    },
+    "b45/registration/design.npz": {
+      "sha256": "d493f5d87027b227e14a254b5497d245d555ba3fd47831ef4638f4268d33ac04",
+      "sizes": {
+        "seed": 800
+      }
+    },
+    "b45/rotor/design.npz": {
+      "sha256": "470cbc205823a3559f9b7ccb0640b08ab514fdf36edb3976ab110e8a467984a8",
+      "sizes": {
+        "G_seed": 240,
+        "I_seed": 240,
+        "R_seed": 240,
+        "X_seed": 240
+      }
+    },
+    "b45/sampling/design.npz": {
+      "sha256": "5eddc6793e8a8dd56b254f4fe657d550ea40fdf3c29e5744ed0871a194f3d7e7",
+      "sizes": {
+        "seed": 640
+      }
+    },
+    "b45/spectrum/design.npz": {
+      "sha256": "eaa94e5ae6fbd3af1a947a56db9333174813c55908f8336a48e48bcb18d111a6",
+      "sizes": {
+        "seed": 960
+      }
+    },
+    "b45/speed/design.npz": {
+      "sha256": "796739884f9b5075f2c4fe6211179cf6a49ace4c8ebfec00aceb16e844f64f25",
+      "sizes": {
+        "B_seed": 640,
+        "J_seed": 640,
+        "L_seed": 640,
+        "Q_seed": 640,
+        "R_seed": 640,
+        "S_seed": 640,
+        "T_seed": 640,
+        "U_seed": 640,
+        "X_seed": 640
+      }
+    },
+    "b45/translation/design.npz": {
+      "sha256": "2217110057fd094bc1fca12c25e74320a211e81f8539be393606af31bbc792f9",
+      "sizes": {
+        "T_seed": 400,
+        "W_seed": 400
+      }
+    },
+    "b45/trios/design.npz": {
+      "sha256": "05a199edc860f08e3cb5184b609c32e1a0b471fb4627c4b11a8095ba8b887481",
+      "sizes": {}
+    },
+    "b45/turncount/design.npz": {
+      "sha256": "d48e08af2fa8ebed09457a91a9b2074b1c3fa9e1585506a595980941b91d0611",
+      "sizes": {
+        "B_seed": 640,
+        "J_seed": 640,
+        "L_seed": 640,
+        "Q_seed": 640,
+        "R_seed": 640,
+        "S_seed": 640,
+        "T_seed": 640,
+        "U_seed": 640,
+        "W_seed": 640,
+        "X_seed": 640
+      }
+    },
+    "b45/turns/design.npz": {
+      "sha256": "8eafa17301b9ca2665eda3dcb0067dc7d6131b9bca0ce23c7df2a7800b564933",
+      "sizes": {
+        "fit_B_seed": 320,
+        "fit_R_seed": 320,
+        "select_B_seed": 160,
+        "select_R_seed": 160,
+        "test_B_seed": 720,
+        "test_R_seed": 720,
+        "test_S_seed": 720,
+        "test_U_seed": 720,
+        "test_X_seed": 720
+      }
+    },
+    "b45/turns/guard/design.npz": {
+      "sha256": "5db42a5e31b30cb56f79bd7db24749a83774c99d4ded10e43e6c25982e9a5f5c",
+      "sizes": {
+        "fit_S_seed": 320,
+        "select_S_seed": 160,
+        "test_B_seed": 640,
+        "test_J_seed": 640,
+        "test_L_seed": 240,
+        "test_R_seed": 640,
+        "test_S_seed": 640,
+        "test_U_seed": 640,
+        "test_X_seed": 640
+      }
+    },
+    "b45/value/design.npz": {
+      "sha256": "6626e049ec48a6ff8290f43fb6541015f16a9f87ec56ccdf985df3e81e966012",
+      "sizes": {
+        "J_seed": 640,
+        "L_seed": 640,
+        "Q_seed": 640,
+        "R_seed": 640,
+        "T_seed": 640
+      }
+    }
+  },
+  "plan": "76acd5cd9eea81e09cbbf24a411d45197162f77ecc860cb15234e9e6532449b3",
+  "splits": {
+    "dev": 240,
+    "fit": 480,
+    "test": 960
+  }
+}
