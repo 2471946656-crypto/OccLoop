@@ -1,0 +1,73 @@
+name: OccLoop B45.17 frozen stereo inputs
+on:
+  push:
+    branches: ['test/b4517-frozen-07d366e']
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'zhegu-sky/OccLoop' && github.event.created == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read pinned public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin https://github.com/zhegu-sky/OccLoop.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git -c protocol.version=2 fetch --no-tags --depth=1 --filter=blob:none origin "07d366e747ff9d430f411f903c859e436da18e04"
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /b4515l_calcheck.py
+          /b4515m_calcheck.py
+          /b4517_calcheck.py
+          /b45/reference/
+          PATHS
+          git -c core.autocrlf=false checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "07d366e747ff9d430f411f903c859e436da18e04"
+          git rev-parse HEAD
+      - name: Isolated CPU environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6
+          "$RUNNER_TEMP/venv/bin/python" -c "import platform,sys,numpy;print(platform.platform(),sys.version,numpy.__version__)"
+      - name: Check 164 input hashes and all stored schedule choices
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          import json,numpy as np
+          root=Path('b45/reference')
+          p=(root/'bound.json').read_bytes()
+          assert sha256(p).hexdigest()=='a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b'
+          doc=json.loads(p)
+          assert len(doc['sha256'])==164 and len(doc['conditions'])==64
+          for f,h in doc['sha256'].items():
+              assert sha256((root/f).read_bytes()).hexdigest()==h,f
+          with np.load(root/'design.npz') as f:
+              assert len(np.unique(f['seed']))==960 and (f['keep'].reshape(48,20).sum(1)==18).all()
+          assert not list(root.glob('*_labels.npz')) and not (root/'results.json').exists()
+          counts=0
+          for key in doc['conditions']:
+              with np.load(root/(key+'_potential.npz')) as r:
+                  assert r['policies'].shape==(960,3,2,111,2)
+                  assert np.isfinite(r['margins']).all()
+                  np.testing.assert_array_equal(r['choices'][:,3:],np.where(r['margins']>=0,2,1))
+                  counts+=r['policies'].size
+          assert counts==81838080
+          print('LOCK_VERIFIED',sha256(p).hexdigest(),len(doc['sha256']),counts)
+          PY
+      - name: Reconstruct development choices and calibration
+        shell: bash
+        run: |
+          set -euo pipefail
+          python b4517_calcheck.py
