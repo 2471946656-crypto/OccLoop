@@ -1,0 +1,185 @@
+{
+  "protocol": "B45.17",
+  "run": {
+    "name": "OccLoop B45.17 full streaming coverage and report faults",
+    "run_id": 52930149379,
+    "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52930149379",
+    "commit": "ca0f00f6bf61f12a5d968c3e3f118cc20c4d2841",
+    "base": "c46b01b68c3f71941cd1154aa64cb5eed1549728",
+    "branch": "refs/heads/test/b4517-buffer-c46b01b",
+    "workflow": ".github/workflows/b4517-buffer-c46b01b.yml",
+    "workflow_sha256": "897e6e173d2f397f294ca168dfa122596878462edb8f1b98c726b4ed4c061fc5",
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "id": 163870704343,
+        "verdict": "failure",
+        "steps": {
+          "Set up job": "success",
+          "Read pinned public sources": "success",
+          "Isolated CPU environment": "success",
+          "Check the frozen packet source without identity labels": "success",
+          "Check previously untimed sequences one pair at a time": "success",
+          "Read labels only now and check the archived reporting stress test": "failure",
+          "Complete job": "success"
+        }
+      }
+    ]
+  },
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "protocol_commit": "c46b01b68c3f71941cd1154aa64cb5eed1549728",
+  "previous_timed_run": "https://github.com/zhegu-sky/OccLoop/actions/runs/52926264374",
+  "shards": [
+    {
+      "law": "F",
+      "verified": 24
+    },
+    {
+      "law": "D",
+      "verified": 24
+    },
+    {
+      "law": "FT",
+      "verified": 24
+    },
+    {
+      "law": "DT",
+      "verified": 24
+    }
+  ],
+  "by_motion": [
+    {
+      "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+      "first": 0,
+      "law": "F",
+      "max_abs_margin_gap": 1.341149413747189e-13,
+      "outside": 0,
+      "packets": 15104,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 135936,
+      "released": 13568,
+      "replies": 30208,
+      "stop": 24,
+      "timed_elsewhere": 256,
+      "timing": "cf906932dd540cc9e60a69c5025d8bda4157094bd16388480b530dd482d72f31"
+    },
+    {
+      "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+      "first": 0,
+      "law": "D",
+      "max_abs_margin_gap": 1.2218004385999848e-13,
+      "outside": 0,
+      "packets": 15104,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 135936,
+      "released": 13568,
+      "replies": 30208,
+      "stop": 24,
+      "timed_elsewhere": 256,
+      "timing": "cf906932dd540cc9e60a69c5025d8bda4157094bd16388480b530dd482d72f31"
+    },
+    {
+      "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+      "first": 0,
+      "law": "FT",
+      "max_abs_margin_gap": 8.737455203799982e-14,
+      "outside": 0,
+      "packets": 15104,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 135936,
+      "released": 13568,
+      "replies": 30208,
+      "stop": 24,
+      "timed_elsewhere": 256,
+      "timing": "cf906932dd540cc9e60a69c5025d8bda4157094bd16388480b530dd482d72f31"
+    },
+    {
+      "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+      "first": 0,
+      "law": "DT",
+      "max_abs_margin_gap": 9.14823772291129e-14,
+      "outside": 0,
+      "packets": 15104,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 135936,
+      "released": 13568,
+      "replies": 30208,
+      "stop": 24,
+      "timed_elsewhere": 256,
+      "timing": "cf906932dd540cc9e60a69c5025d8bda4157094bd16388480b530dd482d72f31"
+    }
+  ],
+  "additional": {
+    "packets": 60416,
+    "released": 54272,
+    "timed_elsewhere": 1024,
+    "pushes": 543744,
+    "replies": 120832,
+    "outside": 0,
+    "coverage": "One reused camera buffer overwritten after every call. No B45.17 labels in checkout during streaming."
+  },
+  "max_additional_abs_margin_gap": 1.341149413747189e-13,
+  "combined_disjoint_samples": {
+    "packets": 61440,
+    "released": 55296,
+    "replies": 122880,
+    "coverage": "1,024 immutable paired timings plus 60,416 recycled-buffer inputs, counted once each. One planner and one guarded DP.",
+    "not_released": 6144
+  },
+  "status_checkout_error": "git sparse-checkout add rejected --no-cone before any status test ran (exit 129)",
+  "status_only_run": {
+    "name": "OccLoop B45.17 reporting faults only",
+    "run_id": 52932608637,
+    "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52932608637",
+    "commit": "90cad99cb8c5c2dce8d38ba67aead344cfa7c56d",
+    "base": "da8cb34b7620cb8c9ab1d7fa77c6ca7e3fab2874",
+    "branch": "refs/heads/test/b4517-status-da8cb34",
+    "workflow": ".github/workflows/b4517-status-da8cb34.yml",
+    "workflow_sha256": "5b6530c5ada35958f960dd981be688e1fe4345f6b345daec5347283b47a66b07",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 163878859519,
+        "verdict": "success",
+        "steps": {
+          "Set up job": "success",
+          "Read pinned public sources": "success",
+          "Isolated CPU environment": "success",
+          "Check the original status inputs and summary tables": "success",
+          "Complete job": "success"
+        }
+      }
+    ]
+  },
+  "status_audit": [
+    "TABLE status 24 96e1015819177dd36d16d7c31065dc180260546f6c992a3b24ce2fa82f174f85",
+    "TABLE status-paired 24 786243cdccd50650b5b542e53792723c7b3b59085cd78d9235a6c53765976e00",
+    "STATUS 24 165888 24 0beb99beb69cad0995cca88aa98475ab92b29bc0b98e7970e83137e680e587e7"
+  ],
+  "windows_release_checks": {
+    "code": "c46b01b68c3f71941cd1154aa64cb5eed1549728",
+    "clean_sparse_checkout": {
+      "files": 1014,
+      "working_file_bytes": 204758273,
+      "tests": 59,
+      "tests_passed": 59,
+      "verified": [
+        "frozen inputs",
+        "summary",
+        "recover.py export",
+        "online.py export",
+        "runtime.csv",
+        "status audit",
+        "viewer",
+        "example output"
+      ]
+    },
+    "b45_suite": {
+      "tests": 421,
+      "tests_passed": 421
+    },
+    "python": "3.12.14",
+    "numpy": "2.5.5"
+  }
+}

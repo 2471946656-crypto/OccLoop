@@ -16,6 +16,7 @@
 | [05f290b](https://github.com/zhegu-sky/OccLoop/commit/05f290bfc17a046c2b9ab43afbb6c02e9ced4d09) · [d6ef520](https://github.com/zhegu-sky/OccLoop/commit/d6ef5201c6d43a77da6a48a1a0c637bdba61bc06) | 逐帧工程测试计划与实现，在云端计时前发布 |
 | [a591981](https://github.com/zhegu-sky/OccLoop/commit/a59198121ade5bc452277aca9c505c2b18fae977) · [6a93863](https://github.com/zhegu-sky/OccLoop/commit/6a93863d6eedb340cd6852e72038ffd655edfefc) | 原始计时、误报压力和成对错误界 |
 | [c46b01b](https://github.com/zhegu-sky/OccLoop/commit/c46b01b68c3f71941cd1154aa64cb5eed1549728) | 补充覆盖计划、逐帧复核与读入测试 |
+| [da8cb34](https://github.com/zhegu-sky/OccLoop/commit/da8cb34b7620cb8c9ab1d7fa77c6ca7e3fab2874) | 主要结果、逐像素及批量程序核对、下载和复算方式 |
 
 ## 无需重新采集即可核对结果
 
@@ -61,6 +62,8 @@ git checkout --detach c46b01b68c3f71941cd1154aa64cb5eed1549728
 
 </details>
 
+按以上范围从 GitHub 重新取回公开版本，在本机逐项核对 1,014 个工作文件、204,758,273 字节。精简副本通过 59 项 B45.17 测试，以及输入与结果摘要、两套推断导出、计时表、误报压力、离线页面和单条示例检查。本机完整项目另通过 421 项 B45 系列测试。两组测试有重叠。
+
 在隔离的 Linux Python 3.12 环境中，仿照云端使用以下依赖。Linux 首评的 NumPy 版本为 2.2.6，**核对发布的 Windows 统计表请固定为 2.5.5**。无需以更宽容差替代版本记录。
 
 ```sh
@@ -93,7 +96,7 @@ python b4517_view.py
 
 ## 云端作业
 
-只使用公开仓库已有的 GitHub Actions 标准托管 CPU。工作流各自限定一次性测试分支的首次创建，读取指定公开提交，不配置定时触发、写权限、密钥或付费实例。以下链接对应原始作业，关键数值另按文件留档，避免依赖临时运行日志。
+只使用公开仓库已有的 GitHub Actions 标准托管 CPU。九次作业中五次成功，四次整体失败。下表保留每次原因、通过的分步检查和补充核验。工作流各自限定一次性测试分支的首次创建，读取指定公开提交，不配置定时触发、写权限、密钥或付费实例。以下链接对应原始作业，关键数值另按文件留档，避免依赖临时运行日志。
 
 | 记录 | 结果 |
 |---|---|
@@ -104,8 +107,10 @@ python b4517_view.py
 | [同机切换数值库](https://github.com/zhegu-sky/OccLoop/actions/runs/52924312312) | 整体失败。2.2.6 重现 Linux 表时相对 Windows 有 10 个区间端点偏差，严格检查拦截。2.5.5 核对通过 |
 | [精确分布和版本锁定](https://github.com/zhegu-sky/OccLoop/actions/runs/52924864252) | 通过。两版重抽样输出均吻合各自首评指纹，精确分位数一致，固定版本的全表核验和 42 项测试通过 |
 | [逐帧推断](https://github.com/zhegu-sky/OccLoop/actions/runs/52926264374) | 通过。8 项测试、1,024 个相同输入、2,048 个条件回答相符，记录所有逐次耗时 |
+| [补充逐帧覆盖](https://github.com/zhegu-sky/OccLoop/actions/runs/52930149379) | 整体失败。逐帧检验完成并通过，随后 `git sparse-checkout add` 不接受 `--no-cone`，未进入误报核对 |
+| [单独复核误报压力](https://github.com/zhegu-sky/OccLoop/actions/runs/52932608637) | 通过。一次性检出所需输入，6 项测试、24 行汇总与 24 行配对差核对一致。未重复图像实验 |
 
-[首评证据](cross-platform.json) · [两版数值及测试证据](numerics.json) · [后续回放](replay.json) · [逐帧计时](runtime.json)
+[首评证据](cross-platform.json) · [两版数值及测试证据](numerics.json) · [后续回放](replay.json) · [逐帧计时](runtime.json) · [补充验证](stream-check.json)
 
 ### 为什么 Linux 首评可以和本机比较
 
@@ -150,7 +155,7 @@ python b4517_livecheck.py FT
 python b4517_livecheck.py DT
 ```
 
-[逐帧补充计划](online-check-plan.md)按已发布的计时表排除 1,024 份记录。回放程序接收运动名，也支持 `--first`、`--stop` 划定分片。每个程序实例只看当前一对图，返回后外部立即覆盖输入缓冲区。只有在收到其选时结果后，测试端才选择后四对图。对两种可能回复分别验证同一查询。[补充验证作业](https://github.com/zhegu-sky/OccLoop/actions/runs/52930149379)另行记录。
+[逐帧补充计划](online-check-plan.md)按已发布的计时表排除 1,024 份记录。回放程序接收运动名，也支持 `--first`、`--stop` 划定分片。每个程序实例只看当前一对图，返回后外部立即覆盖输入缓冲区。只有在收到其选时结果后，测试端才选择后四对图。对两种可能回复分别验证同一查询。结果见[逐帧记录](online.md)。
 
 ## 文件约定
 
