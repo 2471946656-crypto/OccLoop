@@ -1,0 +1,281 @@
+{
+  "jobs": [
+    {
+      "name": "OccLoop B45.17a physical shutter test",
+      "run_id": 52937120646,
+      "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52937120646",
+      "commit": "56c974d6068ea50310dfba30602e24346c55c200",
+      "base": "c38b158e4c521d3d9eccfce2ef6a10c63af3713e",
+      "branch": "refs/heads/test/b4517-exec-c38b158",
+      "workflow": ".github/workflows/b4517-exec-c38b158.yml",
+      "workflow_sha256": "3c98303c658841055252908548da31976b04093993110216cc4295d4a5b960f2",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "id": 163893935073,
+          "verdict": "success",
+          "steps": {
+            "Set up job": "success",
+            "Read pinned public sources": "success",
+            "Isolated CPU environment": "success",
+            "Fixed inputs and synthetic fixtures": "success",
+            "Reveal references and score the frozen responses": "success",
+            "Independent group totals and randomization checks": "success",
+            "Reconstruct optical integration and 111 decision rules": "success",
+            "Play every continuation through the frozen streaming program": "success",
+            "Complete job": "success"
+          }
+        }
+      ]
+    }
+  ],
+  "score": {
+    "both_images_single_reversal": {
+      "G": false,
+      "L": true,
+      "P": true
+    },
+    "bound": "f0918ef89f8e52d4b3f277eee24db71fabd1e041d6c45ff1a05ccbbae1093a10",
+    "comparisons": [
+      [
+        "G",
+        "G0"
+      ],
+      [
+        "P",
+        "P0"
+      ],
+      [
+        "L",
+        "L0"
+      ],
+      [
+        "P",
+        "G"
+      ],
+      [
+        "P",
+        "B"
+      ],
+      [
+        "P",
+        "L"
+      ]
+    ],
+    "gain20": "58b7f7ff9cda6d50d9914454df3d67bd2c33ab4dd2b2b972218a53fb940dfeb7",
+    "law_order": [
+      "F",
+      "D",
+      "FT",
+      "DT"
+    ],
+    "learned_dominance": false,
+    "methods": [
+      "G",
+      "G0",
+      "P",
+      "P0",
+      "L",
+      "L0",
+      "B"
+    ],
+    "modes": [
+      "normal",
+      "single"
+    ],
+    "risk20": "6aa774c13df7e56170a27c2f2988d167c082e5dbd1c97af6d4ae6014e5b5c077",
+    "safety": true,
+    "tables": {
+      "contrasts": "dd3716d3a1208dc338e0e7e043a234ca70a64cd8635d561d73694a3d48f005e5",
+      "errors": "2bb0f86fb2f1fde2106694a4cbfe0834ca73d93375a9c99c551454a6f49c5b0a",
+      "execution": "81a8a1e5cdf0e56bb987bf06646430426e0e721543b1d7f71bbbc7985642e891",
+      "mixture": "4157da2f717c805f2de415d54df64021c63bf8656f123e7fb5da9db27784c735",
+      "retention": "0b478072ad21c88198b4dbb88afa82fdec9a42e286ce12dc859c05bab27d2378"
+    },
+    "wrong_clock_indistinguishable": true
+  },
+  "review": {
+    "bootstrap_totals": 480000,
+    "comparisons": 24,
+    "hashes": {
+      "DT_labels": "f1644004a393dbc822488fdf02beb2781d2693ac07e839705d21b923449e871b",
+      "D_labels": "0cc6781d37c0c73566cabcfaa1dd5f3cea42887c65cd85fedce2cbc225dbb760",
+      "FT_labels": "a277b0f9e21f313d35bde577b718230029419fd5b5ed6e45673b259c4a6151de",
+      "F_labels": "01b04b872cc2fdfdc1b33b8ba7ed1f844c15477c6fe869be234ba8c065b0d025",
+      "groups": "3d0c66d2d6015b8ed2bf3798a8f9881e269728118a28dc151d3f81a4f88957ad"
+    },
+    "summary": "e6e279cc5997a572aca7b180d871dc42e78a7340b705d405cd166bd2d9472e71",
+    "tables": {
+      "contrasts": "dd3716d3a1208dc338e0e7e043a234ca70a64cd8635d561d73694a3d48f005e5",
+      "errors": "2bb0f86fb2f1fde2106694a4cbfe0834ca73d93375a9c99c551454a6f49c5b0a",
+      "execution": "81a8a1e5cdf0e56bb987bf06646430426e0e721543b1d7f71bbbc7985642e891",
+      "mixture": "4157da2f717c805f2de415d54df64021c63bf8656f123e7fb5da9db27784c735",
+      "retention": "0b478072ad21c88198b4dbb88afa82fdec9a42e286ce12dc859c05bab27d2378"
+    }
+  },
+  "labels": {
+    "F": "81cea4c5dd8f9b4302379245b3715a576327aaff6ab546652f1ddcd622c0f2b1",
+    "D": "d0d662f73c53dea5cd781336e0d1b82390ffc1522b743ae122b8b617dc1764ee",
+    "FT": "ca93be02e0e0bbfbf12c150f1d94a77851bc7e7e9faf5d7eabe12d6cecd26241",
+    "DT": "34612cd43a58a40e7af6350a58e2c2fc19bdc87989620e18a90fda48fc2eefc6"
+  },
+  "optical": [
+    {
+      "blocks": 20,
+      "clocks": 1600,
+      "conditional_answers": 3552000,
+      "entry_images": 3200,
+      "first": 0,
+      "law": "D",
+      "local_centers": 153600,
+      "max_camera_gap": 2.842170943040401e-14,
+      "max_center_gap": 1.3877787807814457e-16,
+      "max_jitter_gap": 1.734723475976807e-18,
+      "max_label_gap": 0,
+      "max_moment_gap": 9.992007221626409e-16,
+      "max_normalized_margin_gap": 2.750768363091183e-13,
+      "max_parameter_gap": 2.168404344971009e-19,
+      "max_reading_gap": 1.8884893648873913e-13,
+      "packets": 16000,
+      "paths": 384000,
+      "pixels": 1658880000,
+      "prior_rows": 61460,
+      "stop": 20,
+      "tail_images": 76800,
+      "white_images": 6400
+    },
+    {
+      "blocks": 20,
+      "clocks": 1600,
+      "conditional_answers": 3552000,
+      "entry_images": 3200,
+      "first": 0,
+      "law": "DT",
+      "local_centers": 153600,
+      "max_camera_gap": 2.842170943040401e-14,
+      "max_center_gap": 1.249000902703301e-16,
+      "max_jitter_gap": 1.734723475976807e-18,
+      "max_label_gap": 0,
+      "max_moment_gap": 1.2212453270876722e-15,
+      "max_normalized_margin_gap": 2.6079138848444927e-13,
+      "max_parameter_gap": 2.168404344971009e-19,
+      "max_reading_gap": 2.10997885830011e-13,
+      "packets": 16000,
+      "paths": 384000,
+      "pixels": 1658880000,
+      "prior_rows": 61460,
+      "stop": 20,
+      "tail_images": 76800,
+      "white_images": 6400
+    },
+    {
+      "blocks": 20,
+      "clocks": 1600,
+      "conditional_answers": 3552000,
+      "entry_images": 3200,
+      "first": 0,
+      "law": "F",
+      "local_centers": 153600,
+      "max_camera_gap": 2.842170943040401e-14,
+      "max_center_gap": 1.249000902703301e-16,
+      "max_jitter_gap": 1.734723475976807e-18,
+      "max_label_gap": 0,
+      "max_moment_gap": 9.992007221626409e-16,
+      "max_normalized_margin_gap": 2.362277040646177e-13,
+      "max_parameter_gap": 2.168404344971009e-19,
+      "max_reading_gap": 1.9885482149817335e-13,
+      "packets": 16000,
+      "paths": 384000,
+      "pixels": 1658880000,
+      "prior_rows": 61460,
+      "stop": 20,
+      "tail_images": 76800,
+      "white_images": 6400
+    },
+    {
+      "blocks": 20,
+      "clocks": 1600,
+      "conditional_answers": 3552000,
+      "entry_images": 3200,
+      "first": 0,
+      "law": "FT",
+      "local_centers": 153600,
+      "max_camera_gap": 2.842170943040401e-14,
+      "max_center_gap": 1.1102230246251565e-16,
+      "max_jitter_gap": 1.734723475976807e-18,
+      "max_label_gap": 0,
+      "max_moment_gap": 1.3322676295501878e-15,
+      "max_normalized_margin_gap": 2.28050217598863e-13,
+      "max_parameter_gap": 2.168404344971009e-19,
+      "max_reading_gap": 2.1316282072803006e-13,
+      "packets": 16000,
+      "paths": 384000,
+      "pixels": 1658880000,
+      "prior_rows": 61460,
+      "stop": 20,
+      "tail_images": 76800,
+      "white_images": 6400
+    }
+  ],
+  "api": [
+    {
+      "answers": 32000,
+      "first": 0,
+      "histories": 1600,
+      "law": "D",
+      "max_abs_margin_gap": 6.661338147750939e-15,
+      "packets": 16000,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 72000,
+      "query_on_reversal": 3255,
+      "stop": 20
+    },
+    {
+      "answers": 32000,
+      "first": 0,
+      "histories": 1600,
+      "law": "DT",
+      "max_abs_margin_gap": 6.217248937900877e-15,
+      "packets": 16000,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 72000,
+      "query_on_reversal": 3128,
+      "stop": 20
+    },
+    {
+      "answers": 32000,
+      "first": 0,
+      "histories": 1600,
+      "law": "F",
+      "max_abs_margin_gap": 3.9968028886505635e-15,
+      "packets": 16000,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 72000,
+      "query_on_reversal": 3127,
+      "stop": 20
+    },
+    {
+      "answers": 32000,
+      "first": 0,
+      "histories": 1600,
+      "law": "FT",
+      "max_abs_margin_gap": 4.621303340002214e-15,
+      "packets": 16000,
+      "program": "007eb5903ccec4745dcbaa8ac6f26c1f9ef6911d848c6dffe1805e8f2dc78604",
+      "pushes": 72000,
+      "query_on_reversal": 3138,
+      "stop": 20
+    }
+  ],
+  "commit": "c38b158e4c521d3d9eccfce2ef6a10c63af3713e",
+  "published_labels": {
+    "F": "95eae70bad6a9942349a0b82e80a43280e99675455537f4e60c8d0cad674fd9c",
+    "D": "24c972088fc7cd290720dcfc7cf945a6eeb818f377055918cae3ce56e7bebfb9",
+    "FT": "461b8d635788f6cb81492fa6a34a84cfcf5cec43d142cb2bf4fba2b3dbcf9ddb",
+    "DT": "26cbbea7cce285e8adc53629b89067348672dd3d92523cb195b7b5fa59166dc1"
+  },
+  "environment": {
+    "cloud": "Ubuntu 24.04 x86_64, Python 3.12.3, NumPy 2.5.5",
+    "publication": "Windows, Python 3.12.14, NumPy 2.5.5"
+  }
+}

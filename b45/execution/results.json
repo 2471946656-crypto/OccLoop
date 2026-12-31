@@ -1,0 +1,65 @@
+{
+  "both_images_single_reversal": {
+    "G": false,
+    "L": true,
+    "P": true
+  },
+  "bound": "f0918ef89f8e52d4b3f277eee24db71fabd1e041d6c45ff1a05ccbbae1093a10",
+  "comparisons": [
+    [
+      "G",
+      "G0"
+    ],
+    [
+      "P",
+      "P0"
+    ],
+    [
+      "L",
+      "L0"
+    ],
+    [
+      "P",
+      "G"
+    ],
+    [
+      "P",
+      "B"
+    ],
+    [
+      "P",
+      "L"
+    ]
+  ],
+  "gain20": "58b7f7ff9cda6d50d9914454df3d67bd2c33ab4dd2b2b972218a53fb940dfeb7",
+  "law_order": [
+    "F",
+    "D",
+    "FT",
+    "DT"
+  ],
+  "learned_dominance": false,
+  "methods": [
+    "G",
+    "G0",
+    "P",
+    "P0",
+    "L",
+    "L0",
+    "B"
+  ],
+  "modes": [
+    "normal",
+    "single"
+  ],
+  "risk20": "6aa774c13df7e56170a27c2f2988d167c082e5dbd1c97af6d4ae6014e5b5c077",
+  "safety": true,
+  "tables": {
+    "contrasts": "dd3716d3a1208dc338e0e7e043a234ca70a64cd8635d561d73694a3d48f005e5",
+    "errors": "2bb0f86fb2f1fde2106694a4cbfe0834ca73d93375a9c99c551454a6f49c5b0a",
+    "execution": "81a8a1e5cdf0e56bb987bf06646430426e0e721543b1d7f71bbbc7985642e891",
+    "mixture": "4157da2f717c805f2de415d54df64021c63bf8656f123e7fb5da9db27784c735",
+    "retention": "0b478072ad21c88198b4dbb88afa82fdec9a42e286ce12dc859c05bab27d2378"
+  },
+  "wrong_clock_indistinguishable": true
+}
