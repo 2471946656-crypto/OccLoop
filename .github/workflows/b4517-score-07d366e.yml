@@ -1,0 +1,113 @@
+name: OccLoop B45.17 held-out identity score
+on:
+  push:
+    branches: ['test/b4517-score-07d366e']
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'zhegu-sky/OccLoop' && github.event.created == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read pinned public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin https://github.com/zhegu-sky/OccLoop.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git -c protocol.version=2 fetch --no-tags --depth=1 --filter=blob:none origin "$GITHUB_SHA"
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /*.py
+          /b45/reference/
+          /b45/arrow/design.npz
+          /b45/arrow/model.json
+          /b45/arrow/ties.json
+          /b45/bursts/trial/design.npz
+          /b45/centering/calibration.json
+          /b45/centering/design.npz
+          /b45/centering/dev/edge_00.npz
+          /b45/centering/dev/edge_01.npz
+          /b45/centering/dev/edge_02.npz
+          /b45/centering/dev/edge_03.npz
+          /b45/centering/dev/edge_04.npz
+          /b45/centering/dev/edge_05.npz
+          /b45/centering/dev/edge_06.npz
+          /b45/centering/dev/edge_07.npz
+          /b45/certainty/design.npz
+          /b45/clock/design.npz
+          /b45/design.npz
+          /b45/duration/trial/design.npz
+          /b45/gain/design.npz
+          /b45/gain/fit/J_labels.npz
+          /b45/gain/fit/R_labels.npz
+          /b45/gain/fit/T_labels.npz
+          /b45/gain/fit/bound.json
+          /b45/gain/model.json
+          /b45/horizon/design.npz
+          /b45/lenses/design.npz
+          /b45/local/design.npz
+          /b45/mosaic/design.npz
+          /b45/onset/calibration.json
+          /b45/onset/design.npz
+          /b45/onset/dev/prefix_00.npz
+          /b45/onset/dev/prefix_01.npz
+          /b45/onset/dev/prefix_02.npz
+          /b45/onset/dev/prefix_03.npz
+          /b45/onset/dev/prefix_04.npz
+          /b45/onset/dev/prefix_05.npz
+          /b45/onset/dev/prefix_06.npz
+          /b45/onset/dev/prefix_07.npz
+          /b45/onset/development.npz
+          /b45/polarity/design.npz
+          /b45/readback/design.npz
+          /b45/registration/calibration.json
+          /b45/registration/design.npz
+          /b45/registration/development.npz
+          /b45/rotor/design.npz
+          /b45/sampling/design.npz
+          /b45/spectrum/design.npz
+          /b45/speed/design.npz
+          /b45/translation/design.npz
+          /b45/trios/design.npz
+          /b45/turncount/design.npz
+          /b45/turns/design.npz
+          /b45/turns/guard/design.npz
+          /b45/value/design.npz
+          /b45/value/model.json
+          PATHS
+          git -c core.autocrlf=false checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD
+      - name: Isolated CPU environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 opencv-python-headless==4.11.0.86 Pillow==11.3.0 mujoco==3.3.7
+          "$RUNNER_TEMP/venv/bin/python" -c "import platform,sys,numpy;print(platform.platform(),sys.version,numpy.__version__)"
+      - name: Verify public input bytes without local labels
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -z "$(find b45/reference -name '*_labels.npz' -print -quit)"
+          test ! -f b45/reference/results.json
+          python -I b4517_cloud.py inputs
+          python b4517_bank.py design
+      - name: Check the 22 registered tests and algebra
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m unittest -v test_b4517 test_b4517_trial
+          python b4517_check.py
+      - name: Score all 64 conditions from the frozen raw bank
+        shell: bash
+        run: |
+          set -euo pipefail
+          python b4517_score.py
+          python -I b4517_cloud.py summary
