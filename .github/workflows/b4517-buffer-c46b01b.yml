@@ -1,0 +1,93 @@
+name: OccLoop B45.17 full streaming coverage and report faults
+on:
+  push:
+    branches: ['test/b4517-buffer-c46b01b']
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'zhegu-sky/OccLoop' && github.event.created == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read pinned public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin https://github.com/zhegu-sky/OccLoop.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git -c protocol.version=2 fetch --no-tags --depth=1 --filter=blob:none origin "c46b01b68c3f71941cd1154aa64cb5eed1549728"
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /b4517_stream.py
+          /test_b4517_stream.py
+          /b4517_bench.py
+          /b4517_cloud.py
+          /b45/reference/bound.json
+          /b45/reference/calibration.json
+          /b45/reference/pilot.csv
+          /b45/reference/pilot.npz
+          /b45/reference/design.npz
+          /b45/reference/*_potential.npz
+          /b45/reference/bank/
+          /b45/reference/recover.py
+          /b45/reference/online.py
+          /b45/reference/example.npz
+          /b45/reference/online-plan.md
+          /b4517_livecheck.py
+          /test_b4517_livecheck.py
+          /b45/reference/runtime.csv
+          PATHS
+          git -c core.autocrlf=false checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "c46b01b68c3f71941cd1154aa64cb5eed1549728"
+          git rev-parse HEAD
+      - name: Isolated CPU environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.5.5
+          "$RUNNER_TEMP/venv/bin/python" -c "import platform,sys,numpy;print(platform.platform(),sys.version,numpy.__version__)"
+      - name: Check the frozen packet source without identity labels
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -f b45/reference/results.json
+          test -z "$(find b45/reference -name '*_labels.npz' -print -quit)"
+          python -B -m unittest -v test_b4517_livecheck
+          python -B b4517_bench.py verify
+      - name: Check previously untimed sequences one pair at a time
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s\n' F D FT DT | xargs -n 1 -P 4 python -B b4517_livecheck.py
+          git diff --exit-code -- .
+      - name: Read labels only now and check the archived reporting stress test
+        shell: bash
+        run: |
+          set -euo pipefail
+          git sparse-checkout add --no-cone --stdin <<'MORE'
+          /b4515d_review.py
+          /b4515e_review.py
+          /b4515f_review.py
+          /b4515g_review.py
+          /b4515h_review.py
+          /b4515i_calcheck.py
+          /b4515j_calcheck.py
+          /b4515k_calcheck.py
+          /b4517_review.py
+          /b4517_status.py
+          /b4517_tables.py
+          /test_b4517_status.py
+          /b45/reference/results.json
+          /b45/reference/*_labels.npz
+          /b45/reference/status*.csv
+          /b45/reference/status-by-group.npz
+          MORE
+          python -B -m unittest -v test_b4517_status
+          python -B b4517_status.py
+          git diff --exit-code -- .
