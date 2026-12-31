@@ -1,0 +1,56 @@
+{
+  "all": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "failing_groups": 0,
+    "groups": 400,
+    "invalid": 0,
+    "max_error": 0.017295084964651562,
+    "outside": 0,
+    "packets": 819200,
+    "paths": 3239392,
+    "upper95_if_zero": 0.0074613555287995625
+  },
+  "axes": [
+    "group",
+    "arm RM",
+    "panel SA",
+    "clock",
+    "reader if applicable"
+  ],
+  "clocks": [
+    "014",
+    "034",
+    "U",
+    "Phase",
+    "C",
+    "V"
+  ],
+  "lock": "9b1bced7ff7c64a5a3cde0f202070b7c5c02494be84da3416f7168b252ee4173",
+  "readers": [
+    "G",
+    "B",
+    "H",
+    "K",
+    "J",
+    "T",
+    "T2",
+    "E"
+  ],
+  "released": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "failing_groups": 0,
+    "groups": 360,
+    "invalid": 0,
+    "max_error": 0.017295084964651562,
+    "outside": 0,
+    "packets": 737280,
+    "paths": 2915712,
+    "upper95_if_zero": 0.008286950875235677
+  }
+}

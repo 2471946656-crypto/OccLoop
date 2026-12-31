@@ -1,0 +1,57 @@
+{
+  "example": {
+    "arm": "M",
+    "examples": {
+      "split0": {
+        "file": "split0.npz",
+        "forced": [
+          1,
+          1,
+          1
+        ],
+        "right_changed_vs_S": [
+          7
+        ],
+        "row": 58,
+        "sha256": "6681637a3adc112d9762289c6a7c5ef5d2c0feb265f2c297a4a755d8562ecc82"
+      },
+      "split1": {
+        "file": "split1.npz",
+        "forced": [
+          1,
+          0,
+          0
+        ],
+        "right_changed_vs_S": [
+          7
+        ],
+        "row": 59,
+        "sha256": "38cf686dface6f7a0e5f38b44d6d397e78d20ffd496c008aee9615db4fdf00d8"
+      },
+      "sync": {
+        "file": "sync.npz",
+        "forced": [
+          1,
+          0,
+          0
+        ],
+        "right_changed_vs_S": [],
+        "row": 62,
+        "sha256": "b63fc787ac83a58d563949cafea5358e50671b6a65b97a3ecb819c7f4600587d"
+      }
+    },
+    "extra_identical_sync_row": 63,
+    "law": "D",
+    "mode": 0,
+    "rig": 0,
+    "seed": 1477800018
+  },
+  "lock": "9b1bced7ff7c64a5a3cde0f202070b7c5c02494be84da3416f7168b252ee4173",
+  "totals": {
+    "alarms": 0,
+    "buffer_bytes": 1224,
+    "conditional_picks": 9600,
+    "late": 196,
+    "takes": 1600
+  }
+}

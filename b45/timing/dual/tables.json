@@ -1,0 +1,12 @@
+{
+  "comparisons": 58,
+  "hashes": {
+    "contrasts.csv": "93ba9d56dfcece09a7d93f00e1bcc85a7ab28e2b41e32a6867a43287f57489cc",
+    "groups.npz": "af4eb5311460c766fc81ecaf4b6e1762502cdf3456a5b5b7d958c5f6a70c2100",
+    "results.csv": "b53ba7ca30071f435daf05191481ba526a068ea320c1b25551cda2019f15808a",
+    "safety.csv": "026d093250e992d7cae13842645eb7b18d0d60e55111ee762b878f116e198db1",
+    "summary.json": "dfb7b6ee5608f64abe2458d6d13b283ee32c2b06fe178ed95d0f2510c1bec319"
+  },
+  "lock": "9b1bced7ff7c64a5a3cde0f202070b7c5c02494be84da3416f7168b252ee4173",
+  "rows": 192
+}

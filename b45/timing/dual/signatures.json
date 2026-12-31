@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "D_shared": 0,
+    "D_tests": 25600,
+    "F_shared": 0,
+    "F_tests": 25600,
+    "mandatory_shared": 0,
+    "mandatory_tests": 25600
+  },
+  "lock": "9b1bced7ff7c64a5a3cde0f202070b7c5c02494be84da3416f7168b252ee4173"
+}

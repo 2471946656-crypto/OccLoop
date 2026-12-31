@@ -1,0 +1,32 @@
+{
+  "lock": "9b1bced7ff7c64a5a3cde0f202070b7c5c02494be84da3416f7168b252ee4173",
+  "measures": {
+    "clock_decisions": 245760,
+    "conditional_answers": 1310720,
+    "decimal_rechecks": 416,
+    "erased_eye_paths": 0,
+    "eye_decimal_rechecks": 601,
+    "eye_trajectories": 25217,
+    "fused_unique": 53436,
+    "fused_unique_with_dp": 53435,
+    "local_centers": 30720,
+    "max_each": 1.942890293094024e-16,
+    "max_network": 5.222489107836736e-13,
+    "max_position": 0.016603682626443055,
+    "max_prefix": 1.1102230246251565e-16,
+    "max_state": 3.4439118223872356e-13,
+    "max_tail": 1.1796119636642288e-16,
+    "max_template": 1.5631940186722204e-13,
+    "measured_stereo_pairs": 13173,
+    "nominal_images": 48000,
+    "packets": 81920,
+    "paused_inlets": 320,
+    "protected_failures": 0,
+    "strict_fused_differences": 0,
+    "strict_ranking_changes": 0,
+    "true_eye_paths": 326512
+  },
+  "program": "3be69cb04f5f289473beb833e3ea57c145f6aef1f7c9d82916109d9c8659ea7c",
+  "scores": "af4eb5311460c766fc81ecaf4b6e1762502cdf3456a5b5b7d958c5f6a70c2100",
+  "shard": 0
+}
