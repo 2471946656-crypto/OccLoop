@@ -78,7 +78,12 @@ aside{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:sp
 #times .pivot{border-bottom:3px solid var(--accent)}
 .inspect{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(256px,1fr);gap:22px;align-items:start}
 #plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-figure{position:relative}
+figure{position:relative;overflow:hidden;border-radius:7px;background:#000}
+#lens{display:flex;gap:9px;align-items:center;min-height:35px;font-size:14px;flex-wrap:wrap}
+#lens label{display:flex;align-items:center;gap:5px;color:var(--ink)}
+#lens input{width:17px;height:17px;accent-color:var(--accent)}
+#lens span{margin-left:auto}
+#lens input:focus-visible{outline-offset:1px}
 figcaption{position:absolute;top:6px;left:8px;color:#f2f5f5;font:12px/1.5 system-ui;text-shadow:0 1px 2px #000;background:#000a;padding:1px 5px;border-radius:3px}
 canvas{display:block;width:100%;height:auto;image-rendering:pixelated;background:#000;border-radius:7px}
 #detail{display:grid;gap:15px;min-width:0}
@@ -109,6 +114,7 @@ footer{border-top:1px solid var(--line);margin-top:18px;padding-top:15px;color:v
 <nav id="times" aria-label="查看某个时刻的图像"></nav>
 <div class="inspect">
 <section>
+<div id="lens"><label><input type="checkbox" id="zoom" checked>放大工件区域</label><span id="scale" class="meta"></span></div>
 <div id="plates"></div>
 <p id="frame-note" class="meta" aria-live="polite"></p>
 <p id="case-note"></p>
@@ -116,7 +122,7 @@ footer{border-top:1px solid var(--line);margin-top:18px;padding-top:15px;color:v
 <section id="detail">
 <div id="status" class="status" aria-live="polite"><h2 id="finding"></h2><p id="why"></p></div>
 <table><thead><tr><th>出口判断</th><th>轨迹甲</th><th>轨迹乙</th></tr></thead><tbody id="body"></tbody></table>
-<p class="meta">“同序”指入口图左侧工件到达出口图左侧，“换序”指到达右侧。位置以双目投影到工作平面后的左右顺序为准。H 给出强制判断，保留两个候选时仍有歧义。</p>
+<p class="meta">“同序”指入口图左侧工件到达出口图左侧，“换序”指到达右侧。位置以双目投影到工作平面后的左右顺序为准。上报 0 表示被查询的快门按指令执行，1 表示反序。H 和 B 忽略上报。保留两种候选时，强制选择仍有风险。</p>
 </section>
 </div>
 <footer><p>第六对图在 0.375 秒到达。模型用当时已有的六对图决定第七对图的时刻。切换排程仅用于离线比较，运行时看不到另一时刻的图像。</p>
@@ -128,7 +134,7 @@ const data=__DATA__;
 const $=id=>document.getElementById(id);
 const names={rescue:'选时分开两条轨迹',miss:'选错时刻仍然同图',residual:'图像不同仍然认错'};
 const episodes=data.cases.filter(d=>!d.missing);
-let item,plan=0,step=6;
+let item,plan=0,step=6,boxes;
 const options=['actual','other'];
 for(const v of episodes){
   const opt=document.createElement('option');
@@ -158,6 +164,27 @@ function image(c,encoded){
   }
   ctx.putImageData(p,0,0);
 }
+function extent(cam){
+  let a=160,b=0,c=120,d=0;
+  for(const pair of item.images){
+    const s=atob(pair[cam]);
+    for(let i=0;i<s.length/3;i++){
+      const p=s.charCodeAt(2*i)+256*s.charCodeAt(2*i+1),x=p%160,y=Math.floor(p/160);
+      a=Math.min(x,a);b=Math.max(x,b);c=Math.min(y,c);d=Math.max(y,d);
+    }
+  }
+  return {x:(a+b+1)/2,y:(c+d+1)/2,size:Math.max((b-a+1+10)/160,(d-c+1+12)/120,.24)};
+}
+function lens(){
+  const scale=$('zoom').checked?Math.max(1,Math.floor(1/Math.max(...boxes.map(v=>v.size)))):1;
+  for(const p of panels){
+    const b=boxes[p.cam];
+    p.c.style.transformOrigin='0 0';
+    p.c.style.transform=scale===1?'none':'translate('+(50-100*b.x*scale/160)+'%,'+(50-100*b.y*scale/120)+'%) scale('+scale+')';
+  }
+  $('scale').textContent=scale===1?'完整原图 · 160 × 120':scale+' 倍 · 两条轨迹共用取景框';
+}
+$('zoom').addEventListener('change',lens);
 function paint(){
   const ex=item.examples[plan],pair=ex.world,delta=ex.difference;
   const changed=delta.filter(x=>x>0).length;
@@ -174,14 +201,15 @@ function paint(){
     b.setAttribute('aria-pressed',String(i===step));
   });
   for(const p of panels)image(p.c,item.images[pair[p.world].frames[step]][p.cam]);
+  lens();
   $('status').dataset.ambiguous=String(!changed);
   $('finding').textContent=changed?'九对中有 '+changed+' 对图像不同':'九对图像全部相同';
-  $('why').textContent=changed?'像素中存在区分两种轨迹的线索。当前读出认对 '+pair.filter(d=>d.H===d.truth).length+' 种。':'两种轨迹的观测和查询状态相同。若两者等可能，强制选择至少错一半。';
+  $('why').textContent=changed?'像素中存在区分两种轨迹的线索。H 在两条轨迹中认对 '+pair.filter(d=>d.H===d.truth).length+' 条。':'两种轨迹的观测和查询状态相同。若两者等可能，强制选择至少错一半。';
   $('frame-note').textContent='第 '+(step+1)+' 对 · '+ex.times[step]+' 秒 · 两台相机合计 '+delta[step].toLocaleString('zh-CN')+' 个像素不同';
   $('case-note').textContent=step===6?'比较两个时刻时，只有这一对图会改变。':'这个时刻在两张排程里相同。第七对图决定此例能看到哪些额外证据。';
   $('body').replaceChildren();
   const asText=t=>t?'换序':'同序';
-  for(const [label,f] of [['模拟真值',d=>asText(d.truth)],['新读出 H',d=>asText(d.H)],['忽略上报 B',d=>asText(d.B)],['物理候选',d=>d.mask===3?'两种':asText(d.mask-1)]]){
+  for(const [label,f] of [['模拟真值',d=>asText(d.truth)],['新读出 H',d=>asText(d.H)],['动态规划 G · 上报 0',d=>asText(d.G[0])],['动态规划 G · 上报 1',d=>asText(d.G[1])],['忽略上报 B',d=>asText(d.B)],['物理候选',d=>d.mask===3?'两种':asText(d.mask-1)]]){
     const row=document.createElement('tr'),h=document.createElement('th');
     h.textContent=label;h.scope='row';row.append(h);
     for(const d of pair){
@@ -193,7 +221,7 @@ function paint(){
   const missing=data.cases.filter(x=>x.missing).map(d=>(d.arm==='M'?'拟态':'随机')+'的“'+names[d.kind]+'”');
   $('foot').textContent='样例按预定顺序取首个匹配的放行组，只用于解释。灰度像素与归档一致。'+(missing.length?'没有匹配样例的类别为'+missing.join('、')+'。':'');
 }
-function loadCase(){item=episodes[$('example').selectedIndex];plan=0;step=6;paint()}
+function loadCase(){item=episodes[$('example').selectedIndex];boxes=[extent(0),extent(1)];plan=0;step=6;paint()}
 $('example').addEventListener('change',loadCase);
 options.forEach((name,i)=>$(name).addEventListener('click',()=>{plan=i;step=6;paint()}));
 loadCase();

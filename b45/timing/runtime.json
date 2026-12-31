@@ -1,0 +1,56 @@
+{
+  "clocks": {
+    "014": 141,
+    "034": 99
+  },
+  "decisions": 960,
+  "gap_ms": 354,
+  "groups": 240,
+  "late_by_stage": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "numpy": "2.5.5",
+  "omp": "1",
+  "openblas": "1",
+  "over_shortest_gap": 0,
+  "python": "3.12.14",
+  "runtime_sha256": "b33c3d8840c2e768ac6a6e9796dfffd19bb1adda04ac31215634fac0ca8d392e",
+  "source": "development",
+  "source_sha256": {
+    "example_014.npz": "b0678a3f99e2d8e5b22a84e94fee361b9be02b3c0000663441c56fe2364377c8",
+    "example_034.npz": "7b3ebc138634802ca826a474020b327d2044bc586507611d346dd6e4f1af7849",
+    "network.json": "262bd04af62b3350dd2bba39fec40a27710a1e61948346aefc80dc19f1e73ac1",
+    "stream.py": "341298ef76f50920bf43dc15f51ed72a609e687388e9692a18835d3c393a46c2"
+  },
+  "state_bytes": 1032,
+  "system": "Windows",
+  "timings": {
+    "choice": {
+      "max_ms": 14.2854,
+      "median_ms": 1.03185,
+      "p95_ms": 1.5901999999999998
+    },
+    "entry": {
+      "max_ms": 53.0509,
+      "median_ms": 17.3508,
+      "p95_ms": 22.2211
+    },
+    "final": {
+      "max_ms": 36.0013,
+      "median_ms": 5.87285,
+      "p95_ms": 8.802
+    },
+    "total": {
+      "max_ms": 329.3187,
+      "median_ms": 93.83614999999999,
+      "p95_ms": 108.2478
+    }
+  }
+}

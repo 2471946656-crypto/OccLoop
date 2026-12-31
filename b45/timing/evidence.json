@@ -1,0 +1,13 @@
+{
+  "D_six_shared_R_M": 6912,
+  "F_D_entry_shared": 0,
+  "F_M_D_all_six_shared": 0,
+  "F_M_D_sixth_shared": 6912,
+  "F_R_D_sixth_shared": 0,
+  "available": 6,
+  "group_conditions": 1728,
+  "manifest": "8728121d60347b35dc3452ca988f81dcf0a674ca6f25991684d7b26be5476931",
+  "mismatches": 0,
+  "pairs": 6912,
+  "shared_history": 1728
+}

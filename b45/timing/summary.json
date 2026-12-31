@@ -1,0 +1,31 @@
+{
+  "comparisons": 68,
+  "failed_groups": 0,
+  "failed_released": 0,
+  "group_upper95": 0.0034612786405661964,
+  "joint_decisions": {
+    "fisher": false,
+    "memory": false,
+    "old": false,
+    "phase": false,
+    "prefix": false,
+    "readout_vs_ridge": true,
+    "rule": false,
+    "specified": true,
+    "static": true,
+    "timing_for_B": false,
+    "timing_for_G": false,
+    "timing_for_H": false,
+    "timing_for_P": false
+  },
+  "manifest": "8728121d60347b35dc3452ca988f81dcf0a674ca6f25991684d7b26be5476931",
+  "passed": true,
+  "released_groups": 864,
+  "sha256": {
+    "conditions.csv": "d1909450b23268c05e8325a31bcf5aa1a385f5e2b4cdd28adc87044fa18b92ba",
+    "contrasts.csv": "0fcf5aa0c2b2e58d543a3e8c967af72582a13472675e6d702f7bc71e4dca2665",
+    "groups.npz": "5ea1ae575b64992598b50b3616746a4d99e0928285c6f4aa75a5d04185581d92",
+    "results.csv": "d40b31dfe0794140ae110f54a5a31e0b6130b5090cd0c052d8e8b1e73d5276ff",
+    "retention.csv": "0d2cfcae99ef0a91e40aaf00a3f87edeaf71c5bdfc6d66a1bab3329fdb10cc7a"
+  }
+}

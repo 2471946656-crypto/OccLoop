@@ -116,8 +116,14 @@ def main():
             theoretical[arm+'_'+clock] = int((twins != expected).sum())
     assert not detail
     physical = rows('retention.csv')
-    assert len(physical) == 192
+    # Each row already pools both hidden worlds and all ten slates.
+    keys = [(r["arm"], r["law"], r["rig"], r["execution"], r["population"]) for r in physical]
+    expected = {(a, l, c, m, p) for a in "RMO" for l in ("F", "D", "FT", "DT")
+                for c in "CJ" for m in ("normal", "single") for p in ("all", "release")}
+    assert len(keys) == len(expected) and set(keys) == expected
     for row in physical:
+        groups = 960 if row['population'] == 'all' else 864
+        assert int(row['n']) == groups*10*2*(1 if row['arm'] == 'O' else 4)
         assert not any(int(row[k]) for k in ['invalid', 'excluded', 'empty', 'outside', 'removed', 'groups'])
         assert float(row['max_error']) <= .02
     comparisons = rows('contrasts.csv')
@@ -135,7 +141,7 @@ def main():
             return data['loss'][a, selected, c, decoders.index(name)]
         test(values(row['reference'], row['against'])-values(row['clock'], row['reader']),
              row, 864*64*(1 if degrees else 40))
-    print('B4518_AUDIT', len(comparisons), 'comparisons, 270 rows, 192 safety cells.',
+    print('B4518_AUDIT', len(comparisons), 'comparisons, 270 rows,', len(keys), 'safety rows.',
           'Contradictions to static formula:', {k:v for k, v in theoretical.items() if v})
 
 
