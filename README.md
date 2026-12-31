@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.18 · 遮挡后该在哪一刻再拍](b45/timing/README.md)　模型拿到第六对双目图，决定在 0.75 秒还是 1.25 秒补拍。960 个新组中预先放行 864 组，随机和拟态错检下，相反身份得到完全相同观测的比例从固定时刻最低 12.50% 降到 1.28% 和 6.22%。新系统的错认率低于强化动态规划和忽略上报的混合策略。[变速复验](b45/timing/stress.md)中，晚分叉关键机会有 93.68% 被选时器错过，系统优势主要来自身份读出。[逐帧示例](b45/timing/online.md) · [原图与复算](b45/timing/reproduction.md) · [下载六组交互样例](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/view.html)
+
 [B45.17a · 快门状态能减少错认吗](b45/execution/README.md)　800 个新组，固定放行 720 组。设状态上报有 5% 概率出错。快门每段反序一次时，学习解码器读取状态后，常规成像错认率从 13.71% 降到 10.58%，退化成像从 23.08% 降到 20.84%。快门正常时反而多错，未证整体优于强化动态规划。[云端复算](b45/execution/reproduction.md) · [下载离线交互图](https://github.com/zhegu-sky/OccLoop/raw/main/b45/execution/view.html) · [全部比较](b45/execution/contrasts.csv) · [仿真数据](b45/execution/bank)
 
 [B45.17 · 四帧白光历史能帮助遮挡后恢复身份吗](b45/reference/README.md)　960 个新组，固定放行 864 组。稳定色差、常规成像时，强化动态规划配合历史校正，错认率从 14.51% 降到 7.77%。同图 Fisher 为 7.68%。退化时收益未通过检验，单镜头反向时历史可能有害。[云端复核](b45/reference/reproduction.md) · [逐帧程序与测速](b45/reference/online.md) · [下载离线对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/reference/view.html) · [原图](b45/reference/bank)
