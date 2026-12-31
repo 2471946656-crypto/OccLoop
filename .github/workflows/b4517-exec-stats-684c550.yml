@@ -1,0 +1,64 @@
+name: OccLoop B45.17a portable group audit
+on:
+  push:
+    branches: ['test/b4517-exec-stats-684c550']
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'zhegu-sky/OccLoop' && github.event.created == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read pinned public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin https://github.com/zhegu-sky/OccLoop.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git -c protocol.version=2 fetch --no-tags --depth=1 --filter=blob:none origin "684c55026c4de8c10b6e9565ce9311a676b763f4"
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /*.py
+          /b45/execution/
+          /b45/reference/online.py
+          /b45/reference/recover.py
+          /b45/arrow/design.npz
+          /b45/arrow/model.json
+          /b45/arrow/ties.json
+          /b45/value/model.json
+          /b45/gain/model.json
+          PATHS
+          git -c core.autocrlf=false checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "684c55026c4de8c10b6e9565ce9311a676b763f4"
+          git rev-parse HEAD
+      - name: Isolated CPU environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6
+          "$RUNNER_TEMP/venv/bin/python" -c "import platform,sys,numpy;print(platform.platform(),sys.version,numpy.__version__)"
+      - name: Validate pinned tables and numerical cloud receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B -m unittest -v test_b4517a_public
+          python -B b4517a_receipt.py
+      - name: Recalculate group and exposure tables on the alternate NumPy version
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B b4517a_review.py --lock f0918ef89f8e52d4b3f277eee24db71fabd1e041d6c45ff1a05ccbbae1093a10
+      - name: Check descriptive decomposition and offline explorer
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -B b4517a_account.py
+          python -B b4517a_view.py
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
