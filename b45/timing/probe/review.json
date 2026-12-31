@@ -1,0 +1,18 @@
+{
+  "N_images": 480000,
+  "S_images": 480000,
+  "answers": 4915200,
+  "contrasts": 36,
+  "decimal_rechecks": 4385,
+  "exact_at_original_margin": true,
+  "local_centers": 614400,
+  "manifest": "ba3002d1c9870d592cc0c70800288029cc7d27915f1332547f67e2a74a9fc7f3",
+  "max_prefix": 1.1796119636642288e-16,
+  "max_state": 3.9312997301976793e-13,
+  "max_tail": 1.5265566588595902e-16,
+  "max_template": 4.6629367034256575e-15,
+  "packets": 409600,
+  "paths": 9830400,
+  "strict_conditional_differences": 0,
+  "strict_path_differences": 0
+}

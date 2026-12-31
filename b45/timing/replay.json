@@ -1,0 +1,873 @@
+{
+  "clock_assignments": 1935360,
+  "conditional": 27648000,
+  "contacts": [
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "013"
+      ],
+      "event": 1,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "013",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "013"
+      ],
+      "event": 3,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "013",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "013"
+      ],
+      "event": 4,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "013",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "013"
+      ],
+      "event": 5,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "013",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "013"
+      ],
+      "event": 7,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "013",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "023"
+      ],
+      "event": 1,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "023",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "023"
+      ],
+      "event": 3,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "023",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "023"
+      ],
+      "event": 4,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "023",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "023"
+      ],
+      "event": 5,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "023",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "023"
+      ],
+      "event": 7,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "paths": [
+        11
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "023",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "034",
+        "Memory",
+        "Fisher",
+        "Rule",
+        "Prefix",
+        "Phase",
+        "C",
+        "Informed"
+      ],
+      "event": 1,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "paths": [
+        19
+      ],
+      "query": 1,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "034",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "034",
+        "Memory",
+        "Fisher",
+        "Rule",
+        "Prefix",
+        "Phase",
+        "C",
+        "Informed"
+      ],
+      "event": 3,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "paths": [
+        19
+      ],
+      "query": 2,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "034",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "034",
+        "Memory",
+        "Fisher",
+        "Rule",
+        "Prefix",
+        "Phase",
+        "C",
+        "Informed"
+      ],
+      "event": 4,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "paths": [
+        19
+      ],
+      "query": 1,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "034",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "034",
+        "Memory",
+        "Fisher",
+        "Rule",
+        "Prefix",
+        "Phase",
+        "C",
+        "Informed"
+      ],
+      "event": 5,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "paths": [
+        19
+      ],
+      "query": 1,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "034",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    },
+    {
+      "actual_bit": 0,
+      "chosen_by": [
+        "034",
+        "Memory",
+        "Fisher",
+        "Rule",
+        "Prefix",
+        "Phase",
+        "C",
+        "Informed"
+      ],
+      "event": 7,
+      "law": "DT",
+      "mask": 3,
+      "numerical": [
+        8
+      ],
+      "original_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "paths": [
+        19
+      ],
+      "query": 1,
+      "released": true,
+      "rig": "J",
+      "seed": 1473802301,
+      "single": true,
+      "slate": "034",
+      "strict": [
+        1
+      ],
+      "strict_answers": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "truth": 1,
+      "world": 1
+    }
+  ],
+  "decimal_rechecks": 25936,
+  "exact_at_original_margin": true,
+  "forced_cases": 4976640,
+  "local_centers": 737280,
+  "manifest": "8728121d60347b35dc3452ca988f81dcf0a674ca6f25991684d7b26be5476931",
+  "max_gap_fraction": 0.9490668516526394,
+  "max_gap_m": 1.2017244265872083e-07,
+  "max_position": 0.016054861555949405,
+  "max_prefix": 1.3877787807814457e-16,
+  "max_readout": 1.8474111129762605e-13,
+  "max_state": 4.68070027181966e-13,
+  "max_tail": 1.6653345369377348e-16,
+  "max_timing": 7.86926079854311e-13,
+  "packets": 2764800,
+  "path_slots": 66355200,
+  "shards": 96,
+  "strict_conditional_differences": 10,
+  "strict_equal": false,
+  "strict_packet_differences": 15,
+  "strict_path_differences": 15,
+  "true_paths": 5898504,
+  "unique_packets": 1286082
+}
