@@ -1,0 +1,138 @@
+{
+  "protocol": "05f290bfc17a046c2b9ab43afbb6c02e9ced4d09",
+  "implementation": "d6ef5201c6d43a77da6a48a1a0c637bdba61bc06",
+  "run": {
+    "name": "OccLoop B45.17 paired streaming test",
+    "run_id": 52926264374,
+    "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52926264374",
+    "commit": "5ef3d52dee9d847264b5f512e5cbfc9b0ccc8de6",
+    "base": "d6ef5201c6d43a77da6a48a1a0c637bdba61bc06",
+    "branch": "refs/heads/test/b4517-stream-d6ef520",
+    "workflow": ".github/workflows/b4517-stream-d6ef520.yml",
+    "workflow_sha256": "1d78ac410c5542d96fa5718baacfcf645ca1867c94d3af0903182969781e1c96",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 163858003972,
+        "verdict": "success",
+        "steps": {
+          "Set up job": "success",
+          "Read pinned public sources": "success",
+          "Isolated CPU environment": "success",
+          "Check a clean export and the input boundary": "success",
+          "Compare both entry latencies on the same 1024 simulated packets": "success",
+          "Complete job": "success"
+        }
+      }
+    ]
+  },
+  "platform": "GitHub Actions ubuntu-24.04 x86_64 CPU",
+  "python": "3.12.3",
+  "cases": 1024,
+  "replies": 2048,
+  "max_abs_planning_margin_gap": 0,
+  "summary": {
+    "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+    "count": 1024,
+    "earlier_plan_count": 1024,
+    "faster_plan": true,
+    "lower_total_count": 1024,
+    "percentiles": [
+      50,
+      95,
+      100
+    ],
+    "sha256": "cf906932dd540cc9e60a69c5025d8bda4157094bd16388480b530dd482d72f31",
+    "times": {
+      "batch_plan": [
+        41.358999999999995,
+        42.90425,
+        46.835
+      ],
+      "batch_query": [
+        51.277,
+        52.9955,
+        56.276
+      ],
+      "batch_total": [
+        92.684,
+        95.57135,
+        100.034
+      ],
+      "stream_init_history": [
+        34.4765,
+        35.6634,
+        38.626
+      ],
+      "stream_plan": [
+        9.088,
+        9.42085,
+        11.581
+      ],
+      "stream_tail": [
+        4.8385,
+        5.13385,
+        8.533
+      ],
+      "stream_total": [
+        48.3995,
+        50.12475,
+        54.276
+      ]
+    },
+    "units": "ms",
+    "version": "2.5.5"
+  },
+  "windows_recomputed": {
+    "bound": "a6095289ce4ba93765620ac38c49fea2024c454780f44c1f62129bdaaae4d13b",
+    "count": 1024,
+    "earlier_plan_count": 1024,
+    "faster_plan": true,
+    "lower_total_count": 1024,
+    "percentiles": [
+      50,
+      95,
+      100
+    ],
+    "sha256": "cf906932dd540cc9e60a69c5025d8bda4157094bd16388480b530dd482d72f31",
+    "times": {
+      "batch_plan": [
+        41.358999999999995,
+        42.90425,
+        46.835
+      ],
+      "batch_query": [
+        51.277,
+        52.9955,
+        56.276
+      ],
+      "batch_total": [
+        92.684,
+        95.57135,
+        100.034
+      ],
+      "stream_init_history": [
+        34.4765,
+        35.6634,
+        38.626
+      ],
+      "stream_plan": [
+        9.088,
+        9.42085,
+        11.581
+      ],
+      "stream_tail": [
+        4.8385,
+        5.13385,
+        8.533
+      ],
+      "stream_total": [
+        48.3995,
+        50.12475,
+        54.276
+      ]
+    },
+    "units": "ms",
+    "version": "2.5.5"
+  }
+}
