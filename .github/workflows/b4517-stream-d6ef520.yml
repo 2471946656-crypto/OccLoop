@@ -1,0 +1,66 @@
+name: OccLoop B45.17 paired streaming test
+on:
+  push:
+    branches: ['test/b4517-stream-d6ef520']
+permissions: {}
+jobs:
+  test:
+    if: github.repository == 'zhegu-sky/OccLoop' && github.event.created == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Read pinned public sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git remote add origin https://github.com/zhegu-sky/OccLoop.git
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git -c protocol.version=2 fetch --no-tags --depth=1 --filter=blob:none origin "d6ef5201c6d43a77da6a48a1a0c637bdba61bc06"
+          git sparse-checkout set --no-cone --stdin <<'PATHS'
+          /b4517_stream.py
+          /test_b4517_stream.py
+          /b4517_bench.py
+          /b4517_cloud.py
+          /b45/reference/bound.json
+          /b45/reference/calibration.json
+          /b45/reference/pilot.csv
+          /b45/reference/pilot.npz
+          /b45/reference/design.npz
+          /b45/reference/*_potential.npz
+          /b45/reference/bank/
+          /b45/reference/recover.py
+          /b45/reference/online.py
+          /b45/reference/example.npz
+          /b45/reference/online-plan.md
+          PATHS
+          git -c core.autocrlf=false checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "d6ef5201c6d43a77da6a48a1a0c637bdba61bc06"
+          git rev-parse HEAD
+      - name: Isolated CPU environment
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP/venv/bin" >> "$GITHUB_PATH"
+          "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.5.5
+          "$RUNNER_TEMP/venv/bin/python" -c "import platform,sys,numpy;print(platform.platform(),sys.version,numpy.__version__)"
+      - name: Check a clean export and the input boundary
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -f b45/reference/results.json
+          test -z "$(find b45/reference -name '*_labels.npz' -print -quit)"
+          python b4517_stream.py
+          python -m unittest -v test_b4517_stream
+          python -I b45/reference/online.py b45/reference/example.npz --reported-flip 0
+      - name: Compare both entry latencies on the same 1024 simulated packets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python b4517_bench.py measure
+          git diff --exit-code -- .
