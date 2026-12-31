@@ -1,0 +1,55 @@
+{
+  "commit": "684c55026c4de8c10b6e9565ce9311a676b763f4",
+  "job": {
+    "name": "OccLoop B45.17a portable group audit",
+    "run_id": 52939235985,
+    "link": "https://github.com/zhegu-sky/OccLoop/actions/runs/52939235985",
+    "commit": "85cbe65df2eab8b2fea8df79ca37a064853400aa",
+    "base": "684c55026c4de8c10b6e9565ce9311a676b763f4",
+    "branch": "refs/heads/test/b4517-exec-stats-684c550",
+    "workflow": ".github/workflows/b4517-exec-stats-684c550.yml",
+    "workflow_sha256": "81ea8144165128b3d3c8bf6ea59c94ff69dbbd0c633299ccafdbc26ddf88ff44",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 163900976195,
+        "verdict": "success",
+        "steps": {
+          "Set up job": "success",
+          "Read pinned public sources": "success",
+          "Isolated CPU environment": "success",
+          "Validate pinned tables and numerical cloud receipt": "success",
+          "Recalculate group and exposure tables on the alternate NumPy version": "success",
+          "Check descriptive decomposition and offline explorer": "success",
+          "Complete job": "success"
+        }
+      }
+    ]
+  },
+  "environment": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0] 2.2.6",
+  "review": {
+    "bootstrap_totals": 480000,
+    "comparisons": 24,
+    "hashes": {
+      "DT_labels": "f1644004a393dbc822488fdf02beb2781d2693ac07e839705d21b923449e871b",
+      "D_labels": "0cc6781d37c0c73566cabcfaa1dd5f3cea42887c65cd85fedce2cbc225dbb760",
+      "FT_labels": "a277b0f9e21f313d35bde577b718230029419fd5b5ed6e45673b259c4a6151de",
+      "F_labels": "01b04b872cc2fdfdc1b33b8ba7ed1f844c15477c6fe869be234ba8c065b0d025",
+      "groups": "3d0c66d2d6015b8ed2bf3798a8f9881e269728118a28dc151d3f81a4f88957ad"
+    },
+    "summary": "e6e279cc5997a572aca7b180d871dc42e78a7340b705d405cd166bd2d9472e71",
+    "tables": {
+      "contrasts": "dd3716d3a1208dc338e0e7e043a234ca70a64cd8635d561d73694a3d48f005e5",
+      "errors": "2bb0f86fb2f1fde2106694a4cbfe0834ca73d93375a9c99c551454a6f49c5b0a",
+      "execution": "81a8a1e5cdf0e56bb987bf06646430426e0e721543b1d7f71bbbc7985642e891",
+      "mixture": "4157da2f717c805f2de415d54df64021c63bf8656f123e7fb5da9db27784c735",
+      "retention": "0b478072ad21c88198b4dbb88afa82fdec9a42e286ce12dc859c05bab27d2378"
+    }
+  },
+  "checks": [
+    "Ran 6 tests in 0.174s",
+    "Local arrays and all cloud measurements agree. f0918ef89f8e52d4b3f277eee24db71fabd1e041d6c45ff1a05ccbbae1093a10",
+    "B4517A_ACCOUNT 28 f13be69f5525051c0ad96871649eea56162272999ce425533bcb6fe38d4dc0f1",
+    "B4517A_VIEW 10403 9a4e3915053954550b661a6544a248eda7651cc165b0fe97f23a00309444ca0b"
+  ]
+}
