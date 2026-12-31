@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.18b-X · 看错的相机未知，如何选下一拍](b45/timing/exchange/README.md)　新取 400 组，用另一条可行轨迹的图模拟错检。错开时按方向分歧选时，J 的错认率从 14.716% 降到 8.333%，H 和稳健模板 E 也达到此界。两台同时看反时下界为 25%。按两台独立均匀错检合并，新选时相对 Phase 少错 3,184 次，高分误判却多 4,087 次。[同图反例](b45/timing/exchange/proof.md) · [错过了哪一拍](b45/timing/exchange/losses.md) · [风险代价](b45/timing/exchange/ranking.md) · [数据与复算](b45/timing/exchange/reproduction.md)
+
 [B45.18b · 两台相机错开时刻错检](b45/timing/dual/README.md)　在 400 个新组中，错检错开让固定故障时刻的相反世界不再同图，原网络的拟态错认率却从 6.25% 升到 16.40%。同样重训的两套网络在此条件都零错认。在随机错开时，三项双目方向差把重训网络错认率从 3.18% 降到 0.84%，仍高于稳健几何模板的 0.11%。[逐帧演示](b45/timing/dual/receiver.md) · [错误分解](b45/timing/dual/mechanism.md) · [下载观测对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/dual/evidence.html) · [数据复算](b45/timing/dual/reproduction.md)
 
 [B45.18a · 两件工件在入口都停转时，选时还能帮忙吗？](b45/timing/pause/README.md)　400 个新组，在两种运动分支的入口图完全相同、错检又模仿自然运动时，五个时刻中逐次选择三个也无法将同图异身份率降到 12.5% 以下。原入口线索消失后，模型错认从 2.78% 升到 6.25%，恰好达到这批配对的错误下界。随机错检下仍有改进空间。[下界与穷举](b45/timing/pause/limit.md) · [交换选时和读出](b45/timing/pause/changes.md) · [仿真数据与复算](b45/timing/pause/reproduction.md)
