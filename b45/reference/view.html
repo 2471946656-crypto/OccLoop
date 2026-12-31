@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四帧记忆能否减少错认 · OccLoop B45.17</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#15343d;background:#f4f6f3;font:16px/1.6 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:1040px;padding:32px 24px}h1{line-height:1.22;margin:8px 0;font-size:clamp(26px,4vw,42px);letter-spacing:-.035em}
+small,.muted{color:#50636a}b,small{font-weight:650}small{letter-spacing:.08em}p{margin:8px 0}
+fieldset{padding:0;border:0;margin:0}section{border-radius:14px;background:white;border:1px solid #dce5e0;padding:24px;margin:16px 0}
+nav,.stats{display:grid;grid-template-columns:1fr 1.3fr 1.5fr;gap:16px;margin:22px 0 16px}
+label{display:block;color:#4d6668;font-size:14px}select{display:block;width:100%;font:inherit;background:white;color:#15343d;
+ border:1px solid #a5b9b4;border-radius:7px;padding:10px;margin-top:4px}select:focus{outline:3px solid #4a9f9b}
+.row{display:grid;grid-template-columns:180px 1fr 142px;align-items:center;gap:16px;margin:14px 0}
+.row span:last-child{text-align:right}i{display:block;background:#ebefee;border-radius:3px;height:15px;overflow:hidden}
+i u{display:block;height:100%;border-radius:3px;background:#a1b5b7}.main i u{background:#007972}.ref i u{background:#8651ad}
+.main,.ref{font-weight:700}.stats div{border-left:3px solid #97c6b9;padding-left:12px}.stats div b{display:block;font-size:1.48em}
+h2{font-size:20px;margin:0 0 8px}.caption{font-size:14px;color:#50636a}#verdict{color:#765000;font-size:21px;font-weight:650}
+#verdict.better{color:#00645e}#verdict.worse{color:#9f3b26}
+@media(max-width:660px){main{padding:22px 13px}nav,.stats{grid-template-columns:1fr;gap:9px}section{padding:16px}
+.row{grid-template-columns:1fr 132px;gap:2px;margin:15px 0}.row i{grid-row:2;grid-column:1 / 3}.stats div b{display:inline;margin-right:10px}body{font-size:15px}}
+</style>
+<main>
+<small>OCCLOOP　/　B45.17　/　V003 双目仿真</small>
+<h1>四帧记忆能减少多少次错认？</h1>
+<p>固定 864 个放行组。每组包含两种运动和两种相机状态，每个场景有两个出口身份相反的世界。每次使用九对图和一次状态查询，均由同一套强化动态规划判断身份。</p>
+<nav aria-label="查看条件">
+<label>成像<select id="pop"><option value="FD">常规</option><option value="T">退化</option></select></label>
+<label>历史与入口的切向色差<select id="field"><option value="T">T　方向稳定</option><option value="H">H　单镜头反向</option>
+<option value="X">X　双镜头反向</option><option value="G">G　无附加切向色差</option></select></label>
+<label>比较对象<select id="ref"><option value="current_logit48">不使用色差记忆</option><option value="plug_logit48">四帧直接校正</option>
+<option value="memory_fisher48">同读数 Fisher 48</option><option value="balance_between16">白光整幅反向快门</option>
+<option value="paired_logit48">分别估计共同方向</option></select></label>
+</nav>
+<noscript>请启用本地脚本以查看各工况结果。全部原始表格与报告在同目录中。</noscript>
+<div aria-live="polite">
+<section><h2>强制判断错认次数 / 6,912</h2>
+<div id="chart"></div><div class="caption">横条采用固定 0 至 25% 错认率刻度。深绿为主方案，紫色为选定对照。白光对照改变了入口曝光，其他方法使用同图。</div></section>
+<section><div id="verdict"></div><div class="stats" id="stats"></div><p id="inference"></p>
+<p class="caption">按独立工件组配对，双侧精确符号检验要求 p &lt; 0.05 / 272，且总差、组胜负与重采样区间同向。未决不能说明等效。</p></section>
+<section><h2>错误发生在哪一步？</h2><p id="why"></p><p id="why2"></p>
+<p class="caption">选时错误按 3,456 次机会计算。选错时两个世界给出完全相同的观测，每对必错一次。选对时刻仍可能错认零、一或两个世界。</p></section>
+</div>
+<p class="muted">仿真只覆盖两个同形圆盘和设定的色差变化。候选身份保留与强制作答准确率分开评估。完整对照、误排除和其余控制器见同行发布的报告与 CSV。</p>
+</main>
+<script>
+const data={"FDG":{"count":{"balance_between16":[945,983,38,0],"memory_logit48":[491,541,50,0],"current_logit48":[424,479,55,0],"plug_logit48":[489,540,51,0],"memory_fisher48":[489,539,50,0],"paired_logit48":[512,563,51,0]},"tests":{"balance_between16":{"test":1,"p":"6.70076495453841666E-43","decision":"better","lo":5.541087962962963,"hi":7.233796296296297,"saved":782,"lost":340,"wins":514,"losses":164},"current_logit48":{"test":49,"p":"0.00574564715066560397","decision":"unresolved","lo":-1.490162037037037,"hi":-0.31828703703703703,"saved":98,"lost":160,"wins":67,"losses":104},"plug_logit48":{"test":73,"p":"1","decision":"unresolved","lo":-0.23148148148148148,"hi":0.2025462962962963,"saved":23,"lost":24,"wins":22,"losses":21},"memory_fisher48":{"test":153,"p":"0.893853094835021733","decision":"unresolved","lo":-0.27488425925925924,"hi":0.23148148148148148,"saved":31,"lost":33,"wins":29,"losses":27},"paired_logit48":{"test":105,"p":"0.445205330168126551","decision":"unresolved","lo":-0.4050925925925926,"hi":1.0416666666666667,"saved":206,"lost":184,"wins":130,"losses":117}}},"FDT":{"count":{"balance_between16":[951,989,38,0],"memory_logit48":[488,537,49,0],"current_logit48":[956,1003,47,0],"plug_logit48":[483,534,51,0],"memory_fisher48":[481,531,50,0],"paired_logit48":[705,750,45,0]},"tests":{"balance_between16":{"test":3,"p":"3.96225064062025986E-43","decision":"better","lo":5.685763888888889,"hi":7.378472222222222,"saved":784,"lost":332,"wins":517,"losses":165},"current_logit48":{"test":51,"p":"6.16236153106234647E-37","decision":"better","lo":5.758101851851852,"hi":7.740162037037037,"saved":661,"lost":195,"wins":356,"losses":94},"plug_logit48":{"test":75,"p":"1","decision":"unresolved","lo":-0.28935185185185186,"hi":0.1880787037037037,"saved":26,"lost":29,"wins":23,"losses":24},"memory_fisher48":{"test":155,"p":"1","decision":"unresolved","lo":-0.3761574074074074,"hi":0.2025462962962963,"saved":35,"lost":41,"wins":33,"losses":32},"paired_logit48":{"test":107,"p":"6.00333362326754184E-14","decision":"better","lo":2.3582175925925926,"hi":3.7908709490740424,"saved":327,"lost":114,"wins":180,"losses":64}}},"FDX":{"count":{"balance_between16":[952,990,38,0],"memory_logit48":[1198,1238,40,0],"current_logit48":[957,1004,47,0],"plug_logit48":[1210,1250,40,0],"memory_fisher48":[1205,1246,41,0],"paired_logit48":[809,858,49,0]},"tests":{"balance_between16":{"test":5,"p":"7.94307894127951508E-20","decision":"worse","lo":-4.470486111111111,"hi":-2.705439814814815,"saved":622,"lost":870,"wins":219,"losses":454},"current_logit48":{"test":53,"p":"1.37521177616399828E-26","decision":"worse","lo":-4.0219907407407405,"hi":-2.763310185185185,"saved":38,"lost":272,"wins":24,"losses":163},"plug_logit48":{"test":77,"p":"0.121449484955519438","decision":"unresolved","lo":-0.028935185185185185,"hi":0.3761574074074074,"saved":26,"lost":14,"wins":22,"losses":12},"memory_fisher48":{"test":157,"p":"0.336783635189931374","decision":"unresolved","lo":-0.10127314814814815,"hi":0.33275462962962965,"saved":27,"lost":19,"wins":23,"losses":16},"paired_logit48":{"test":109,"p":"5.04525455517733157E-28","decision":"worse","lo":-6.423611111111111,"hi":-4.5717592592592595,"saved":221,"lost":601,"wins":89,"losses":301}}},"FDH":{"count":{"balance_between16":[951,989,38,0],"memory_logit48":[1354,1393,39,0],"current_logit48":[956,1003,47,0],"plug_logit48":[1349,1387,38,0],"memory_fisher48":[1346,1385,39,0],"paired_logit48":[1296,1335,39,0]},"tests":{"balance_between16":{"test":7,"p":"8.08323815045078382E-48","decision":"worse","lo":-6.640625,"hi":-5.02025462962963,"saved":577,"lost":981,"wins":153,"losses":521},"current_logit48":{"test":55,"p":"2.47241630818151037E-26","decision":"worse","lo":-6.58275462962963,"hi":-4.6875,"saved":165,"lost":555,"wins":89,"losses":292},"plug_logit48":{"test":79,"p":"0.877614328752315487","decision":"unresolved","lo":-0.3038194444444444,"hi":0.13020833333333334,"saved":21,"lost":27,"wins":20,"losses":22},"memory_fisher48":{"test":159,"p":"0.401061991027937381","decision":"unresolved","lo":-0.3616898148148148,"hi":0.13020833333333334,"saved":25,"lost":33,"wins":22,"losses":29},"paired_logit48":{"test":111,"p":"0.0657455480875722364","decision":"unresolved","lo":-1.7361111111111112,"hi":0.05787037037037037,"saved":414,"lost":472,"wins":144,"losses":178}}},"TG":{"count":{"balance_between16":[1197,1452,255,0],"memory_logit48":[1061,1358,297,0],"current_logit48":[988,1265,277,0],"plug_logit48":[1058,1358,300,0],"memory_fisher48":[1085,1388,303,0],"paired_logit48":[1046,1326,280,0]},"tests":{"balance_between16":{"test":2,"p":"0.452103386217170894","decision":"unresolved","lo":0.4195601851851852,"hi":2.314814814814815,"saved":719,"lost":625,"wins":296,"losses":277},"current_logit48":{"test":50,"p":"0.00393333651282517711","decision":"unresolved","lo":-2.1846064814814814,"hi":-0.5063657407407407,"saved":203,"lost":296,"wins":120,"losses":170},"plug_logit48":{"test":74,"p":"1","decision":"unresolved","lo":-0.2604166666666667,"hi":0.2604166666666667,"saved":32,"lost":32,"wins":27,"losses":28},"memory_fisher48":{"test":154,"p":"0.0839666172439304089","decision":"unresolved","lo":-0.07233796296296297,"hi":0.9403935185185185,"saved":118,"lost":88,"wins":85,"losses":63},"paired_logit48":{"test":106,"p":"0.219416499222152203","decision":"unresolved","lo":-1.3165509259259258,"hi":0.3761574074074074,"saved":278,"lost":310,"wins":149,"losses":172}}},"TT":{"count":{"balance_between16":[1197,1454,257,0],"memory_logit48":[1065,1361,296,0],"current_logit48":[1129,1386,257,0],"plug_logit48":[1053,1356,303,0],"memory_fisher48":[1083,1387,304,0],"paired_logit48":[1167,1418,251,0]},"tests":{"balance_between16":{"test":4,"p":"0.474910922795823468","decision":"unresolved","lo":0.4340277777777778,"hi":2.271412037037037,"saved":708,"lost":615,"wins":292,"losses":274},"current_logit48":{"test":52,"p":"0.182614351870180152","decision":"unresolved","lo":-0.5642361111111112,"hi":1.2876157407407407,"saved":383,"lost":358,"wins":189,"losses":163},"plug_logit48":{"test":76,"p":"0.703536671355273388","decision":"unresolved","lo":-0.33275462962962965,"hi":0.1880787037037037,"saved":32,"lost":37,"wins":29,"losses":33},"memory_fisher48":{"test":156,"p":"0.261350296624950955","decision":"unresolved","lo":-0.10127314814814815,"hi":0.8535879629629629,"saved":103,"lost":77,"wins":74,"losses":60},"paired_logit48":{"test":108,"p":"0.138270586609303691","decision":"unresolved","lo":-0.043402777777777776,"hi":1.7071759259259258,"saved":363,"lost":306,"wins":180,"losses":152}}},"TX":{"count":{"balance_between16":[1197,1454,257,0],"memory_logit48":[1337,1578,241,0],"current_logit48":[1130,1387,257,0],"plug_logit48":[1331,1579,248,0],"memory_fisher48":[1339,1592,253,0],"paired_logit48":[1213,1467,254,0]},"tests":{"balance_between16":{"test":6,"p":"3.81650977316421298E-10","decision":"worse","lo":-2.6475694444444446,"hi":-0.9259259259259259,"saved":657,"lost":781,"wins":192,"losses":336},"current_logit48":{"test":54,"p":"1.76452177045349091E-12","decision":"worse","lo":-3.5300925925925926,"hi":-1.9965277777777777,"saved":142,"lost":333,"wins":72,"losses":184},"plug_logit48":{"test":78,"p":"0.473129659891128540","decision":"unresolved","lo":-0.2025462962962963,"hi":0.2170138888888889,"saved":20,"lost":19,"wins":18,"losses":13},"memory_fisher48":{"test":158,"p":"0.301872490487007709","decision":"unresolved","lo":-0.15914351851851852,"hi":0.5642361111111112,"saved":61,"lost":47,"wins":43,"losses":33},"paired_logit48":{"test":110,"p":"0.0000569730611387626218","decision":"worse","lo":-2.4450231481481484,"hi":-0.7667824074074074,"saved":296,"lost":407,"wins":117,"losses":188}}},"TH":{"count":{"balance_between16":[1197,1454,257,0],"memory_logit48":[1255,1505,250,0],"current_logit48":[1129,1386,257,0],"plug_logit48":[1256,1510,254,0],"memory_fisher48":[1258,1524,266,0],"paired_logit48":[1229,1473,244,0]},"tests":{"balance_between16":{"test":8,"p":"0.00162365519865084033","decision":"unresolved","lo":-1.6059027777777777,"hi":0.14467592592592593,"saved":681,"lost":732,"wins":232,"losses":306},"current_logit48":{"test":56,"p":"0.0000608655098548009130","decision":"worse","lo":-2.618634259259259,"hi":-0.7957175925925926,"saved":263,"lost":382,"wins":126,"losses":199},"plug_logit48":{"test":80,"p":"1","decision":"unresolved","lo":-0.14467592592592593,"hi":0.3038194444444444,"saved":27,"lost":22,"wins":21,"losses":20},"memory_fisher48":{"test":160,"p":"0.307089663649183489","decision":"unresolved","lo":-0.1736111111111111,"hi":0.7233796296296297,"saved":90,"lost":71,"wins":64,"losses":52},"paired_logit48":{"test":112,"p":"0.288160032194731859","decision":"unresolved","lo":-1.3458478009259256,"hi":0.4340277777777778,"saved":364,"lost":396,"wins":150,"losses":170}}}};
+const get=id=>document.getElementById(id);
+const labels={memory_logit48:"四帧联合估计",current_logit48:"无色差记忆",plug_logit48:"四帧直接校正",
+memory_fisher48:"同读数 Fisher 48",balance_between16:"白光反向快门",paired_logit48:"分别估计共同方向"};
+const model='memory_logit48';
+function draw(){
+ const key=get('pop').value+get('field').value,ref=get('ref').value;
+ const {count,tests}=data[key],r=tests[ref],diff=r.saved-r.lost;
+ const signed=x=>(x>0?'+':'')+x;
+ const fmt=x=>(x*100/6912).toFixed(2)+'%';
+ get('chart').innerHTML=Object.keys(labels).map(k=>{
+   const n=count[k][1];
+   return '<div class="row '+(k===model?'main':k===ref?'ref':'')+'"><span>'+labels[k]+'</span><i><u style="width:'+n*100/1728+'%"></u></i><span>'+n+' · '+fmt(n)+'</span></div>';
+ }).join('');
+ const decision={better:'主方案显著减少错认',worse:'主方案显著增加错认',unresolved:'差异未达到预设标准'};
+ get('verdict').textContent=decision[r.decision];
+ get('verdict').className=r.decision;
+ get('stats').innerHTML='<div><b>'+r.saved+'</b>纠正原有错认</div><div><b>'+r.lost+'</b>新增错认</div><div><b>'+signed(diff)+'</b>净减少次数</div>';
+ get('inference').textContent='检验 '+r.test+'　组胜 / 负为 '+r.wins+' / '+r.losses+'，p = '+Number(r.p).toPrecision(3)+'。对照错认率减去主方案错认率为 '+signed((diff*100/6912).toFixed(2))+' 个百分点，描述性 95% 区间为 ['+r.lo.toFixed(2)+', '+r.hi.toFixed(2)+']。';
+ function why(k){const [bad,total,one,two]=count[k];return labels[k]+'选错 '+bad+' 次。选对后仍有 '+one+' 对错一个、'+two+' 对错两个，共错 '+total+' 次。'}
+ get('why').textContent=why(model);
+ get('why2').textContent=why(ref);
+}
+for(const id of ['pop','field','ref'])get(id).addEventListener('change',draw);
+draw();
+</script>
+</html>
