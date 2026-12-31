@@ -1,0 +1,14 @@
+{
+  "lock": "63bf0b18a50d391342108ae967323374d3a292e5e17b61e38849f3b8869c2865",
+  "readers": [
+    "H",
+    "K",
+    "J",
+    "T2",
+    "E",
+    "E6"
+  ],
+  "released_pairs": 92160,
+  "verified_pairs": 102400,
+  "witness": true
+}

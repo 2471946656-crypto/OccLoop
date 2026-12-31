@@ -1,0 +1,85 @@
+{
+  "I": "034",
+  "example": [
+    {
+      "arm": "Y",
+      "forced": 1,
+      "left": "e",
+      "motion": "F",
+      "preference": 0.9977123466824225,
+      "right": "e",
+      "row": 62,
+      "truth": 1,
+      "world": 0
+    },
+    {
+      "arm": "Y",
+      "forced": 1,
+      "left": "e",
+      "motion": "C",
+      "preference": 0.9998747578962492,
+      "right": "e",
+      "row": 63,
+      "truth": 0,
+      "world": 1
+    }
+  ],
+  "execution": 0,
+  "group": 1480200019,
+  "members": [
+    {
+      "arm": "X",
+      "high_wrong": [
+        0,
+        1
+      ],
+      "motion": "F",
+      "n": 10,
+      "wrong": [
+        1,
+        1
+      ]
+    },
+    {
+      "arm": "X",
+      "high_wrong": [
+        8,
+        4
+      ],
+      "motion": "C",
+      "n": 32,
+      "wrong": [
+        8,
+        8
+      ]
+    },
+    {
+      "arm": "Y",
+      "high_wrong": [
+        0,
+        0
+      ],
+      "motion": "F",
+      "n": 9,
+      "wrong": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "Y",
+      "high_wrong": [
+        6,
+        4
+      ],
+      "motion": "C",
+      "n": 18,
+      "wrong": [
+        6,
+        6
+      ]
+    }
+  ],
+  "rig": 0,
+  "row_in_shard": 0
+}

@@ -1,0 +1,41 @@
+{
+  "C": {
+    "J": 1,
+    "J_preference": 0.9541801840388607,
+    "errors": {
+      "E": false,
+      "E6": false,
+      "H": true,
+      "J": true,
+      "K": false,
+      "T2": false
+    },
+    "law": "C",
+    "truth": 0
+  },
+  "D": {
+    "J": 0,
+    "J_preference": 0.9669388493077458,
+    "errors": {
+      "E": false,
+      "E6": false,
+      "H": false,
+      "J": false,
+      "K": false,
+      "T2": false
+    },
+    "law": "D",
+    "truth": 0
+  },
+  "arm": "Y",
+  "changed_pixels_in_pair_six": 161,
+  "clock": "034",
+  "inversion_mode": 0,
+  "left": "b",
+  "rig": 0,
+  "right": "e",
+  "row": 303,
+  "seed": 1480200011,
+  "shard": 0,
+  "world": 1
+}

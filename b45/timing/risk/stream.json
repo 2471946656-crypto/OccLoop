@@ -1,0 +1,23 @@
+{
+  "analytic_cells": 10,
+  "comparisons_ambiguous": 4800,
+  "comparisons_lower": 4800,
+  "comparisons_tied": 4800,
+  "conditional_answers": 14400,
+  "differences_ambiguous": 0,
+  "differences_lower": 0,
+  "differences_tied": 0,
+  "lock": "63bf0b18a50d391342108ae967323374d3a292e5e17b61e38849f3b8869c2865",
+  "selected_014": 544,
+  "selected_034": 1856,
+  "stepped": 2400,
+  "support": {
+    "certified": true,
+    "count": 307200,
+    "largest_forward_difference": 0.1451015806795688,
+    "smallest_peak_reverse": 0.4804099257396599,
+    "sufficient_forward": 0.8424096255807253,
+    "sufficient_reverse": 0.33779965094187653,
+    "unequal": 0
+  }
+}
