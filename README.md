@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.18b · 两台相机错开时刻错检](b45/timing/dual/README.md)　在 400 个新组中，错检错开让固定故障时刻的相反世界不再同图，原网络的拟态错认率却从 6.25% 升到 16.40%。同样重训的两套网络在此条件都零错认。在随机错开时，三项双目方向差把重训网络错认率从 3.18% 降到 0.84%，仍高于稳健几何模板的 0.11%。[逐帧演示](b45/timing/dual/receiver.md) · [错误分解](b45/timing/dual/mechanism.md) · [下载观测对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/dual/evidence.html) · [数据复算](b45/timing/dual/reproduction.md)
+
 [B45.18a · 两件工件在入口都停转时，选时还能帮忙吗？](b45/timing/pause/README.md)　400 个新组，在两种运动分支的入口图完全相同、错检又模仿自然运动时，五个时刻中逐次选择三个也无法将同图异身份率降到 12.5% 以下。原入口线索消失后，模型错认从 2.78% 升到 6.25%，恰好达到这批配对的错误下界。随机错检下仍有改进空间。[下界与穷举](b45/timing/pause/limit.md) · [交换选时和读出](b45/timing/pause/changes.md) · [仿真数据与复算](b45/timing/pause/reproduction.md)
 
 [B45.18 · 变速时何时该等到晚拍](b45/timing/repair/README.md)　另取 400 个新组，固定放行 360 组。第六对图给出不稳定的选时建议时，保留入口记忆的拍摄计划。新变速下，随机和拟态错检的错认率分别从 5.88% 降到 2.77%、从 5.45% 降到 2.96%。沿用原轨迹时，随机错检反而升高。一条简单规则给出了逐项相同的身份答案。[入口图的重要性](b45/timing/repair/entry.md) · [救回与损失](b45/timing/repair/changes.md) · [逐帧样例与复算](b45/timing/repair/replay.md)
