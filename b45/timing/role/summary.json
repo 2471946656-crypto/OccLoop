@@ -1,0 +1,81 @@
+{
+  "F_count_at_least_J": true,
+  "all": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "group_failure": 0,
+    "groups": 120,
+    "invalid": 0,
+    "max_error": 0.017027220006868005,
+    "outside": 0,
+    "packets": 368640,
+    "paths": 1655632,
+    "upper95_if_zero": 0.024655401055656334
+  },
+  "cells": [
+    "BothCorrect",
+    "CorrectWrong",
+    "WrongCorrect",
+    "BothWrong"
+  ],
+  "clocks": [
+    "014",
+    "034",
+    "I"
+  ],
+  "high": [
+    "J",
+    "Plain",
+    "Rnet"
+  ],
+  "laws": [
+    "F",
+    "L",
+    "R",
+    "FT",
+    "LT",
+    "RT"
+  ],
+  "lock": "d4bdcd9c1ff198932034db4e9104aa30eb6a964598d56330a5fdc955a13f22df",
+  "primary": {
+    "23": "better",
+    "34": "better",
+    "35": "better",
+    "37": "better"
+  },
+  "readers": [
+    "G",
+    "B",
+    "H",
+    "K",
+    "J",
+    "T",
+    "T2",
+    "E",
+    "E6",
+    "M6",
+    "V",
+    "Vote",
+    "Plain",
+    "Flat",
+    "Drop",
+    "Rnet"
+  ],
+  "released": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "group_failure": 0,
+    "groups": 108,
+    "invalid": 0,
+    "max_error": 0.017027220006868005,
+    "outside": 0,
+    "packets": 331776,
+    "paths": 1490384,
+    "upper95_if_zero": 0.027357088699751175
+  },
+  "success": true
+}

@@ -1,0 +1,43 @@
+{
+  "bound": [
+    "n",
+    "classes",
+    "mixed_rows",
+    "tied_rows",
+    "floor",
+    "Rnet_wrong",
+    "V_wrong"
+  ],
+  "cell": [
+    "different_stage",
+    "one_same",
+    "one_split",
+    "two_agree",
+    "two_conflict",
+    "two_parallel",
+    "two_crossed"
+  ],
+  "far": {
+    "changed": 0,
+    "max_abs": 0.14626301995201696,
+    "n": 330240
+  },
+  "lock": "d4bdcd9c1ff198932034db4e9104aa30eb6a964598d56330a5fdc955a13f22df",
+  "measure": [
+    "n",
+    "Rnet_wrong",
+    "V_wrong",
+    "Rnet_only_wrong",
+    "V_only_wrong",
+    "both_wrong",
+    "high",
+    "high_wrong",
+    "Rnet_wrong_stage",
+    "V_wrong_stage"
+  ],
+  "near": {
+    "changed": 0,
+    "max_abs": 0.14549520028220098,
+    "n": 368640
+  }
+}

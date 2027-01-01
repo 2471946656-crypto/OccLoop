@@ -1,0 +1,18 @@
+{
+  "lock": "d4bdcd9c1ff198932034db4e9104aa30eb6a964598d56330a5fdc955a13f22df",
+  "order": [
+    "Rnet_R",
+    "V_R",
+    "Rnet_V",
+    "V_V",
+    "Rnet_true",
+    "V_true"
+  ],
+  "scores": [
+    "both_high",
+    "J_only",
+    "Rnet_only",
+    "neither"
+  ],
+  "verified": true
+}
