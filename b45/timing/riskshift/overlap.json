@@ -1,0 +1,121 @@
+{
+  "base": "d781ba6d6041c66697443071236d4ce4c25a979f",
+  "corpus_sha256": "e35abaa6065a982f54efcbf013457919c1bc32aee469f61d8f216e0ad77a0f96",
+  "docs": {
+    "README.md": {
+      "historical": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 1920,
+        "spans": []
+      },
+      "internal": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 1920,
+        "spans": []
+      },
+      "sha256": "a6f37f8e074b57dc5a6121bcf7275e6982123df90e140c8fac97e37a7df1efe3"
+    },
+    "manuscript.md": {
+      "historical": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 2186,
+        "spans": []
+      },
+      "internal": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 2186,
+        "spans": []
+      },
+      "sha256": "c7aa17e3d73e403d386b9b36c0fafa5956985bbceedd255150453fee9f03462d"
+    },
+    "mechanism.md": {
+      "historical": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 2097,
+        "spans": []
+      },
+      "internal": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 2097,
+        "spans": []
+      },
+      "sha256": "c5824130ffad64ffe0c1467f7e1dd877c8dc3dc51fa02d7c46944e061a7d9878"
+    },
+    "method.md": {
+      "historical": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 2075,
+        "spans": []
+      },
+      "internal": {
+        "covered": 0,
+        "matching": {},
+        "minimum": 20,
+        "size": 2075,
+        "spans": []
+      },
+      "sha256": "bf1aa5d29e4ab7f6adb187d183694ef742660261c387ac88cf35427c1cc3f410"
+    }
+  },
+  "english": {
+    "covered": 0,
+    "matching": {},
+    "minimum": 8,
+    "size": 193,
+    "spans": []
+  },
+  "prior_characters": 825739,
+  "prior_files": 399,
+  "sources": {
+    "AdaFrame": {
+      "sha256": "7663bb9f988df27a29488112deded96592c099bb5f51b4b648280a02ef0b9c2d",
+      "words": 176
+    },
+    "Chaoge": {
+      "sha256": "d136c5e97856672722a33d467a06c10128c3ffb862680c2f68b923c2c8b6b801",
+      "words": 173
+    },
+    "Li": {
+      "sha256": "ca5f9b3d5284d0298eb99a355818f6886141bfdbf2c2da84529fd74c784cce07",
+      "words": 147
+    },
+    "SPIBB": {
+      "sha256": "fc664650e8f983669b35de8ceb5bce87152621237fb5a6fb44669a87d93c9523",
+      "words": 195
+    },
+    "Si": {
+      "sha256": "e51572ce1c20f46cc71527325aa375fca02fcb73bd8329942cc0c011580f19e8",
+      "words": 135
+    },
+    "Vaskov": {
+      "sha256": "52c24f1381534e6c89b5cf0a6ed645241fb2d9e623caff69ea6207683448cfce",
+      "words": 163
+    },
+    "ZhangHwang": {
+      "sha256": "e638eeb52ff6374326da8d6045594e9210daba2158b03a7274fe7cc4c99f6e51",
+      "words": 192
+    },
+    "Zhou": {
+      "sha256": "b6c4de95ccb3063b30ba07d25a66af28d19d509990983075c9b009448a8f0cac",
+      "words": 239
+    },
+    "vonKleist": {
+      "sha256": "1ad5c36f06a9ef3c113bc32cc1308f40debdf396a0a822b31d12c6b4786bc9d7",
+      "words": 199
+    }
+  }
+}

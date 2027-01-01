@@ -1,5 +1,7 @@
 # B45.18 · 何时补拍，才能分清遮挡后的两个工件？
 
+**[B45.19e · 什么时候该等到遮挡后段再拍？](riskshift/README.md)**　新验证组中，跨环境风险表减少了提前拍摄造成的错误，也漏掉了更多可纠正的判断。三面板平均时几何规则 Pair 的错认率更低。原始行等权时顺序反转。[误判机制](riskshift/mechanism.md) · [按组数据](riskshift/paired.csv) · [文字核查](riskshift/originality.md)
+
 [后续 B45.19d · 双目冲突改判与选时失效](joint/README.md)　新增共同转速、两档中停和同窗共模干扰。固定 A6，Joint 比角度投票 V 期望少错 660.95 次，较固定参数方法仅少错 9.40 次，后者未通过。跨时钟比较中，A6 的下界改善没有转化为总错认下降。[26 项比较](joint/contrasts.csv) · [失效分析](joint/diagnosis.md) · [公开复算](joint/reproduction.md)
 
 [后续 B45.19c · 选时与身份不可辨识](trust/README.md)　四种双目错检来源等权，331,776 次放行判断。新选时 A6 把同图错认下界从 864 次降到 498 次，固定 V 少错 348 次，固定 Rnet 少错 462 次。旧选时下，网络接管单对证据的收益随错检方向比例反转。[28 项检验](trust/contrasts.csv) · [错认分解](trust/diagnosis.md) · [公开复算](trust/reproduction.md)

@@ -1,5 +1,7 @@
 # OccLoop
 
+**[B45.19e · 提前补拍的代价](b45/timing/riskshift/README.md)**　相同九对图预算和固定放行名单下，跨运动风险表把旧选时方案的错认率从 0.6585% 降到 0.3065%。强化几何规则得到 0.2905%，没有观察到模型相对它的明确优势。保留了误伤、风险低估与最差工件组的反例。[论文段落](b45/timing/riskshift/manuscript.md) · [三文件复算](b45/timing/riskshift/reproduction.md)
+
 [B45.19d · 双目都前后矛盾时，能否选对身份？](b45/timing/joint/README.md)　在 72 个新放行组的 294,912 次双目判断中，固定 A6 选时，冲突改判把期望错认从 2,290 次降至 1,629.05 次。对相同条件下的固定参数方法，学习优势未证实。换运动规律后，A6 虽将同图下界降低 25 次，配 Joint 却比旧选时多错 307.10 次。[失效分析](b45/timing/joint/diagnosis.md) · [三文件复算](b45/timing/joint/reproduction.md) · [下载双目案例](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/joint/witness.html)
 
 [B45.19c · 只换一次补拍时刻](b45/timing/trust/README.md)　同一批 108 个放行组、每次九对图加一次查询。用双目冲突风险选择第七对的时刻，固定规则 V 的首选错认从 1,743 次降到 1,395 次，纠正 364 次，新增 16 次。反向和同向错检等权时，网络接管单对证据反而多错 484 次。[下界与反例](b45/timing/trust/diagnosis.md) · [三文件复算](b45/timing/trust/reproduction.md) · [下载逐帧对照](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/trust/witness.html)
