@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.19c · 只换一次补拍时刻](b45/timing/trust/README.md)　同一批 108 个放行组、每次九对图加一次查询。用双目冲突风险选择第七对的时刻，固定规则 V 的首选错认从 1,743 次降到 1,395 次，纠正 364 次，新增 16 次。反向和同向错检等权时，网络接管单对证据反而多错 484 次。[下界与反例](b45/timing/trust/diagnosis.md) · [三文件复算](b45/timing/trust/reproduction.md) · [下载逐帧对照](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/trust/witness.html)
+
 [B45.19b · 一帧有时该忽略，有时决定身份](b45/timing/role/README.md)　新取 120 组双相机仿真，固定放行 108 组。主条件下，同一选时和名单上，错认率从旧网络的 13.275% 降至 2.464%，高分错认从 5,706 次降到 31 次。共同转速改变时，晚拍的 27,648 对中答案零翻转，但有 606 对持续错认。针对性无训练规则错认率为 2.041%，学习优势未证实。[失效分析](b45/timing/role/diagnosis.md) · [三文件复算](b45/timing/role/reproduction.md) · [下载逐帧对照](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/role/pairs.html)
 
 [B45.19a · 选对补拍时刻，为什么仍会认错工件](b45/timing/risk/README.md)　双目仿真新取 200 组，固定放行 180 组。主条件下，学习选时和简单方向规则动作相同。冻结网络错认率 14.442%，强化动态规划 26.265%，原稳健几何法 5.961%。13,310 次错认中，10,177 次早拍晚拍都错。158 组即使逐条预知哪个时刻能救回，仍追不上原几何法。减少高分错误的联合目标未通过。[配对诊断](b45/timing/risk/diagnosis.md) · [下载逐帧对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/risk/comparison.html) · [数据与复算](b45/timing/risk/reproduction.md)
