@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.19a · 选对补拍时刻，为什么仍会认错工件](b45/timing/risk/README.md)　双目仿真新取 200 组，固定放行 180 组。主条件下，学习选时和简单方向规则动作相同。冻结网络错认率 14.442%，强化动态规划 26.265%，原稳健几何法 5.961%。13,310 次错认中，10,177 次早拍晚拍都错。158 组即使逐条预知哪个时刻能救回，仍追不上原几何法。减少高分错误的联合目标未通过。[配对诊断](b45/timing/risk/diagnosis.md) · [下载逐帧对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/risk/comparison.html) · [数据与复算](b45/timing/risk/reproduction.md)
+
 [B45.18b-X · 看错的相机未知，如何选下一拍](b45/timing/exchange/README.md)　新取 400 组，用另一条可行轨迹的图模拟错检。错开时按方向分歧选时，J 的错认率从 14.716% 降到 8.333%，H 和稳健模板 E 也达到此界。两台同时看反时下界为 25%。按两台独立均匀错检合并，新选时相对 Phase 少错 3,184 次，高分误判却多 4,087 次。[同图反例](b45/timing/exchange/proof.md) · [错过了哪一拍](b45/timing/exchange/losses.md) · [风险代价](b45/timing/exchange/ranking.md) · [数据与复算](b45/timing/exchange/reproduction.md)
 
 [B45.18b · 两台相机错开时刻错检](b45/timing/dual/README.md)　在 400 个新组中，错检错开让固定故障时刻的相反世界不再同图，原网络的拟态错认率却从 6.25% 升到 16.40%。同样重训的两套网络在此条件都零错认。在随机错开时，三项双目方向差把重训网络错认率从 3.18% 降到 0.84%，仍高于稳健几何模板的 0.11%。[逐帧演示](b45/timing/dual/receiver.md) · [错误分解](b45/timing/dual/mechanism.md) · [下载观测对照页](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/dual/evidence.html) · [数据复算](b45/timing/dual/reproduction.md)
