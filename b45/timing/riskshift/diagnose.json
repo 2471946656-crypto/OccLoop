@@ -1,0 +1,38 @@
+{
+  "classification": {
+    "allowed": [
+      104,
+      136,
+      137,
+      145,
+      170,
+      171,
+      173,
+      177,
+      179,
+      185,
+      186,
+      187,
+      188,
+      189
+    ],
+    "bins": 192,
+    "gate_implied": true,
+    "pooled_only": [
+      172,
+      178
+    ]
+  },
+  "lock": "7e69cdb5315383496287217fea478d8495400f41a2bd9fa260c409685c2c4aa2",
+  "records": [
+    655360,
+    589824,
+    0,
+    0
+  ],
+  "tail_events": 16,
+  "worst_increase60": 320,
+  "worst_seeds": [
+    1485200007
+  ]
+}

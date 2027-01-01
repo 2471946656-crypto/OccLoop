@@ -1,0 +1,7 @@
+reader,partition,unit,classes,mixed,opposing_phases,row_best,minimum,shield,early_regret,late_regret
+Fixed,Pixels,60,12672,142,0,8475,11911,57434,3931,41592
+Fixed,Residuals,60,12626,144,2,8475,12071,57434,3931,41432
+Fixed,DecisionState,60,70,45,39,8475,51971,57434,520,4943
+Joint,Pixels,60,12672,93,0,5573,8486,54243,2980,42777
+Joint,Residuals,60,12626,95,2,5573,8646,54243,2980,42617
+Joint,DecisionState,60,70,44,39,5573,48963,54243,280,5000
