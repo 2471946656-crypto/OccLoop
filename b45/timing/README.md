@@ -1,5 +1,7 @@
 # B45.18 · 何时补拍，才能分清遮挡后的两个工件？
 
+[后续 B45.19b · 让身份判断区分共同运动与分叉](role/README.md)　冻结 I 的 82,944 次 Y 判断中，Rnet 比 J 少错 8,967 次，比针对性规则 V 多错 351 次。第六对含有唯一分叉信息时，Rnet 在 13,824 对相反真值中两次都对 11,400 对。固定晚拍且真值不变时，Rnet 没有随共同速度翻转。[38 项检验](role/contrasts.csv) · [两台相机方向冲突](role/diagnosis.md) · [公开复算](role/reproduction.md)
+
 [后续 B45.19a · 选时与高分错误](risk/README.md)　改变速度和错检画面后，学习选时与无训练方向规则在所有输入上动作相同。主试验相对 Phase 少错 2,052 次，高分错认多 483 次。只改变第六对图时，Y 条件下 46,080 对晚分叉放行记录中，J 由对转错 3,531 次，由错转对 291 次。[两表错误下界](risk/diagnosis.md) · [逐对观察](risk/comparison.html) · [独立核对](risk/reproduction.md)
 
 [后续 B45.18b-X · 隐藏错检归属](exchange/README.md)　相反世界能通过调换两台故障位置产生完全相同的九对图。错开时以第六对的分歧决定下一拍，错认可降到 8.333%。同步故障时仍至少错 25%。[构造与下界](exchange/proof.md) · [选时损失](exchange/losses.md) · [歧义与高分错认](exchange/ranking.md)
