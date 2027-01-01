@@ -1,0 +1,717 @@
+{
+  "examples": {
+    "DA6O": {
+      "clock": "014",
+      "label": 1,
+      "law": "D",
+      "layer": "Single",
+      "method": "A6",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 1,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 0,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 1,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 0,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 1310,
+      "seed": 1483200004,
+      "shard": 0,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "DA6P": {
+      "clock": "014",
+      "label": 0,
+      "law": "D",
+      "layer": "Single",
+      "method": "A6",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 1,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 0,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 1,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 0,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 1343,
+      "seed": 1483200004,
+      "shard": 0,
+      "source": "PP",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "DIO": {
+      "clock": "034",
+      "label": 1,
+      "law": "D",
+      "layer": "Conflict",
+      "method": "I",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 1,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 0,
+            "J": 0,
+            "Joint": 1,
+            "K": 0,
+            "M8": 1,
+            "Mix": 1,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": -64.25867989354465,
+            "Cap": -29.953882692917922,
+            "Diag": -58.5336338637324,
+            "Fixed": -3.6581672036524253,
+            "Joint": -67.01711776179232,
+            "NoCo": -67.01711799165777,
+            "NoRef": -52.35223749988008,
+            "Solo": -55.59818721372543
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 1,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 0,
+            "J": 0,
+            "Joint": 1,
+            "K": 0,
+            "M8": 1,
+            "Mix": 1,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": -64.25867989354465,
+            "Cap": -25.685764735927165,
+            "Diag": -54.25836676796228,
+            "Fixed": -1.728691741459043,
+            "Joint": -62.75521738617664,
+            "NoCo": -62.75521761604209,
+            "NoRef": -48.07394095940222,
+            "Solo": -46.71063093329994
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 1310,
+      "seed": 1483200004,
+      "shard": 0,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "DIP": {
+      "clock": "034",
+      "label": 0,
+      "law": "D",
+      "layer": "Other",
+      "method": "I",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 0,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 0,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 1.625,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 1343,
+      "seed": 1483200004,
+      "shard": 0,
+      "source": "PP",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "FA6O": {
+      "clock": "014",
+      "label": 0,
+      "law": "F",
+      "layer": "Conflict",
+      "method": "A6",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 1,
+            "J": 1,
+            "Joint": 0,
+            "K": 1,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": -50.98836525909286,
+            "Cap": -23.42849686159209,
+            "Diag": -62.92160182184605,
+            "Fixed": -1.944515100611845,
+            "Joint": -53.10784837145714,
+            "NoCo": -55.50170042680674,
+            "NoRef": -71.83458579102545,
+            "Solo": -43.18153968847883
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 1,
+            "J": 1,
+            "Joint": 0,
+            "K": 1,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": -50.98836525909286,
+            "Cap": -21.023872277830947,
+            "Diag": -58.51407921401032,
+            "Fixed": -1.7986721111115838,
+            "Joint": -50.50072083470158,
+            "NoCo": -51.08171251333356,
+            "NoRef": -69.20149360942354,
+            "Solo": -40.109222780008835
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 1,
+      "seed": 1483200015,
+      "shard": 0,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "FA6P": {
+      "clock": "014",
+      "label": 1,
+      "law": "F",
+      "layer": "Other",
+      "method": "A6",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 1,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 1,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 1,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 1,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 32,
+      "seed": 1483200015,
+      "shard": 0,
+      "source": "PP",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "FIO": {
+      "clock": "034",
+      "label": 0,
+      "law": "F",
+      "layer": "Single",
+      "method": "I",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 0,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 0,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 1,
+      "seed": 1483200015,
+      "shard": 0,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0
+    },
+    "FIP": {
+      "clock": "034",
+      "label": 1,
+      "law": "F",
+      "layer": "Single",
+      "method": "I",
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 0,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 0,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.0,
+            "Cap": 0.0,
+            "Diag": 0.0,
+            "Fixed": 0.0,
+            "Joint": 0.0,
+            "NoCo": 0.0,
+            "NoRef": 0.0,
+            "Solo": 0.0
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "row": 32,
+      "seed": 1483200015,
+      "shard": 0,
+      "source": "PP",
+      "state_bytes": 1869,
+      "status": 0
+    }
+  },
+  "lock": "1b7aa8227acfa47399d609d65207dd0acb6090e08e3d2347104dd460accd9d1e"
+}

@@ -1,0 +1,112 @@
+{
+  "all": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "group_failure": 0,
+    "groups": 80,
+    "invalid": 0,
+    "max_error": 0.016984782987429437,
+    "outside": 0,
+    "packets": 655360,
+    "paths": 3422304,
+    "upper95_if_zero": 0.036754197779982345
+  },
+  "arms": [
+    "OO",
+    "PP",
+    "OP",
+    "PO"
+  ],
+  "bounds": [
+    "classes",
+    "ambiguous",
+    "tied",
+    "floor",
+    "witness_rows",
+    "missed"
+  ],
+  "clocks": [
+    "014",
+    "034",
+    "I",
+    "Z",
+    "D6",
+    "A6"
+  ],
+  "heads": [
+    "G",
+    "B",
+    "H",
+    "K",
+    "J",
+    "T",
+    "T2",
+    "E",
+    "E6",
+    "M6",
+    "V",
+    "Vote",
+    "Plain",
+    "Flat",
+    "Drop",
+    "Rnet",
+    "D",
+    "Mix",
+    "M8",
+    "Fixed",
+    "Cap",
+    "Diag",
+    "Solo",
+    "NoRef",
+    "NoCo",
+    "Blind",
+    "Joint"
+  ],
+  "laws": [
+    "F",
+    "D",
+    "FT",
+    "DT",
+    "FC",
+    "DC",
+    "FCT",
+    "DCT"
+  ],
+  "layers": [
+    "Disagree",
+    "Single",
+    "Conflict",
+    "Other"
+  ],
+  "lock": "1b7aa8227acfa47399d609d65207dd0acb6090e08e3d2347104dd460accd9d1e",
+  "metrics": [
+    "loss",
+    "inside",
+    "saved",
+    "lost",
+    "response",
+    "perfect",
+    "inverted"
+  ],
+  "outside_changes": 0,
+  "passed": true,
+  "reference_benefit": false,
+  "released": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "group_failure": 0,
+    "groups": 72,
+    "invalid": 0,
+    "max_error": 0.016984782987429437,
+    "outside": 0,
+    "packets": 589824,
+    "paths": 3078368,
+    "upper95_if_zero": 0.04075368623063991
+  },
+  "stronger": false,
+  "tests": 26
+}

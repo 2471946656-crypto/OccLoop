@@ -1,0 +1,487 @@
+{
+  "cases": {
+    "damaged": {
+      "block": 0,
+      "clock": "034",
+      "label": 0,
+      "law": "D",
+      "layer": "Conflict",
+      "left": "e",
+      "method": "A6",
+      "mode": 0,
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 0,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.5163381539295173,
+            "Cap": -1.2719666413548012,
+            "Diag": 0.5288915720496732,
+            "Fixed": -0.1164224697879952,
+            "Joint": 0.4994686128399213,
+            "NoCo": 0.4707836764017621,
+            "NoRef": 0.682024809725295,
+            "Solo": 1.6643007284604003
+          },
+          "query_seconds": 1.25,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 0.5163381539295173,
+            "Cap": -0.9380798646330497,
+            "Diag": 1.9055080677939138,
+            "Fixed": 0.0032183651060826435,
+            "Joint": 0.7923029253431437,
+            "NoCo": 1.8465767425111217,
+            "NoRef": 0.9988070220405358,
+            "Solo": 3.0068550438582458
+          },
+          "query_seconds": 1.25,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rig": 0,
+      "right": "e",
+      "row": 2846,
+      "seed": 1483200012,
+      "shard": 0,
+      "short": 1,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0,
+      "world": 0
+    },
+    "depends": {
+      "block": 0,
+      "clock": "014",
+      "label": 0,
+      "law": "F",
+      "layer": "Conflict",
+      "left": "b",
+      "method": "A6",
+      "mode": 1,
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 1,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 1,
+            "J": 1,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 1,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 1,
+            "Solo": 0,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": -1.473569804108422,
+            "Cap": -3.7454234891078713,
+            "Diag": -4.194904423757393,
+            "Fixed": -0.212223969610303,
+            "Joint": -4.416930865669,
+            "NoCo": -4.417066724506075,
+            "NoRef": -4.0421801625312614,
+            "Solo": -4.8867628355054755
+          },
+          "query_seconds": 0.75,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 1,
+            "D": 1,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 0,
+            "M8": 0,
+            "Mix": 1,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": -1.473569804108422,
+            "Cap": 1.9966609073415107,
+            "Diag": 1.6463936603364093,
+            "Fixed": 0.12341014177335197,
+            "Joint": 1.4555966079134048,
+            "NoCo": 1.4559776630439405,
+            "NoRef": 1.6962843631809097,
+            "Solo": 3.596690016003148
+          },
+          "query_seconds": 0.75,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rig": 0,
+      "right": "b",
+      "row": 10059,
+      "seed": 1483200113,
+      "shard": 0,
+      "short": 1,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0,
+      "world": 1
+    },
+    "misled": {
+      "block": 0,
+      "clock": "014",
+      "label": 1,
+      "law": "FC",
+      "layer": "Conflict",
+      "left": "a",
+      "method": "A6",
+      "mode": 1,
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 0,
+            "D": 1,
+            "Diag": 0,
+            "Fixed": 1,
+            "H": 0,
+            "J": 1,
+            "Joint": 0,
+            "K": 1,
+            "M8": 0,
+            "Mix": 1,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.11070667441207149,
+            "Cap": -0.006400362682406069,
+            "Diag": -0.19754176623237107,
+            "Fixed": 0.003024474219353479,
+            "Joint": -0.0420333091777394,
+            "NoCo": -0.0420333091777394,
+            "NoRef": -0.37318830689763516,
+            "Solo": 2.261169090798397
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 1,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 0,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 0,
+            "Mix": 1,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 1
+          },
+          "log_ratios": {
+            "Blind": 0.11070667441207149,
+            "Cap": 0.284423669371046,
+            "Diag": 0.5966695001955866,
+            "Fixed": 0.024198003602203144,
+            "Joint": 0.5192087553369937,
+            "NoCo": 0.5192087553369937,
+            "NoRef": 0.6962809840880428,
+            "Solo": 0.3774241871267954
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rig": 0,
+      "right": "b",
+      "row": 579,
+      "seed": 1483200005,
+      "shard": 0,
+      "short": 1,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0,
+      "world": 1
+    },
+    "remains": {
+      "block": 0,
+      "clock": "014",
+      "label": 1,
+      "law": "FC",
+      "layer": "Conflict",
+      "left": "a",
+      "method": "A6",
+      "mode": 0,
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 1,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": -1.0441475048304802,
+            "Cap": -1.2132446892979534,
+            "Diag": -1.8354411168261606,
+            "Fixed": -0.10126006410514421,
+            "Joint": -0.9847557295341964,
+            "NoCo": -1.9739387714695606,
+            "NoRef": -1.0435309789193106,
+            "Solo": -0.31130575292209883
+          },
+          "query_seconds": 0.75,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 0,
+            "Cap": 0,
+            "D": 0,
+            "Diag": 0,
+            "Fixed": 0,
+            "H": 0,
+            "J": 1,
+            "Joint": 0,
+            "K": 0,
+            "M8": 0,
+            "Mix": 0,
+            "NoCo": 0,
+            "NoRef": 0,
+            "Rnet": 0,
+            "Solo": 0,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": -1.0441475048304802,
+            "Cap": -2.126551863023618,
+            "Diag": -3.1929107434172703,
+            "Fixed": -0.3329698161989114,
+            "Joint": -1.7839808027787054,
+            "NoCo": -3.3303103463099877,
+            "NoRef": -1.6870294523396598,
+            "Solo": -1.6822930826442608
+          },
+          "query_seconds": 0.75,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rig": 0,
+      "right": "a",
+      "row": 513,
+      "seed": 1483200005,
+      "shard": 0,
+      "short": 1,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0,
+      "world": 1
+    },
+    "rescued": {
+      "block": 0,
+      "clock": "014",
+      "label": 1,
+      "law": "F",
+      "layer": "Conflict",
+      "left": "a",
+      "method": "A6",
+      "mode": 0,
+      "replies": [
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 133.49943063485767,
+            "Cap": 80.5325467742787,
+            "Diag": 124.95022094243667,
+            "Fixed": 9.115411394419183,
+            "Joint": 136.2434892020541,
+            "NoCo": 136.24354557868614,
+            "NoRef": 119.1959262766538,
+            "Solo": 124.09635515957073
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        },
+        {
+          "alarm": false,
+          "ambiguous": true,
+          "forced": {
+            "Blind": 1,
+            "Cap": 1,
+            "D": 0,
+            "Diag": 1,
+            "Fixed": 1,
+            "H": 1,
+            "J": 1,
+            "Joint": 1,
+            "K": 1,
+            "M8": 1,
+            "Mix": 0,
+            "NoCo": 1,
+            "NoRef": 1,
+            "Rnet": 1,
+            "Solo": 1,
+            "V": 0
+          },
+          "log_ratios": {
+            "Blind": 133.49943063485767,
+            "Cap": 76.35555138583179,
+            "Diag": 120.75683201193732,
+            "Fixed": 6.250700594204223,
+            "Joint": 132.04790299019928,
+            "NoCo": 132.04795936683132,
+            "NoRef": 114.99564505896764,
+            "Solo": 114.00992692266932
+          },
+          "query_seconds": 0.375,
+          "retained": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rig": 0,
+      "right": "a",
+      "row": 2049,
+      "seed": 1483200017,
+      "shard": 0,
+      "short": 1,
+      "source": "OO",
+      "state_bytes": 1869,
+      "status": 0,
+      "world": 1
+    }
+  },
+  "conflict": 16,
+  "lock": "1b7aa8227acfa47399d609d65207dd0acb6090e08e3d2347104dd460accd9d1e",
+  "random": 192
+}
