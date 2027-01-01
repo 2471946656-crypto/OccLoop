@@ -1,0 +1,16 @@
+case,motion,n,V_wrong,other_time_correct,other_time_still_wrong,M6_correct,Rnet_correct,neither_correct,in_better_prefix,in_tied_prefix,in_worse_prefix
+single_two_faults,F,996,498,468,30,0,201,297,468,30,0
+single_two_faults,L,0,0,0,0,0,0,0,0,0,0
+single_two_faults,R,0,0,0,0,0,0,0,0,0,0
+single_else,F,37956,0,0,0,0,0,0,0,0,0
+single_else,L,0,0,0,0,0,0,0,0,0,0
+single_else,R,3376,12,12,0,0,2,10,12,0,0
+conflict_same,F,2126,90,47,43,49,41,20,47,43,0
+conflict_same,L,3456,154,68,86,65,78,46,0,2,152
+conflict_same,R,3456,154,68,86,65,78,46,0,2,152
+conflict_different,F,3456,141,60,81,54,76,42,60,0,81
+conflict_different,L,3456,173,66,107,90,84,54,0,2,171
+conflict_different,R,3456,173,66,107,90,84,54,0,2,171
+other,F,66058,0,0,0,0,0,0,0,0,0
+other,L,103680,0,0,0,0,0,0,0,0,0
+other,R,100304,0,0,0,0,0,0,0,0,0

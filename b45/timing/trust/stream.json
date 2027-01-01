@@ -1,0 +1,276 @@
+{
+  "cases": {
+    "A6O": {
+      "answer": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "D": 0,
+          "H": 1,
+          "J": 1,
+          "K": 1,
+          "Mix": 0,
+          "Rnet": 0,
+          "V": 0
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "block": 0,
+      "clock": "014",
+      "condition": "OO",
+      "label": 0,
+      "law": "F",
+      "layer": "Conflict",
+      "left": "a",
+      "method": "A6",
+      "mode": 0,
+      "phase_hazard_common": [
+        5.490305644270613,
+        2.673303824850019,
+        2.2673241012609617
+      ],
+      "remaining_seconds": [
+        0.75,
+        1.625,
+        2.0
+      ],
+      "rig": 0,
+      "right": "a",
+      "row": 512,
+      "seed": 1482200011,
+      "shard": 0,
+      "true_world": 0
+    },
+    "A6P": {
+      "answer": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "D": 1,
+          "H": 1,
+          "J": 1,
+          "K": 1,
+          "Mix": 1,
+          "Rnet": 1,
+          "V": 1
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "block": 0,
+      "clock": "014",
+      "condition": "PP",
+      "label": 1,
+      "law": "F",
+      "layer": "Other",
+      "left": "a",
+      "method": "A6",
+      "mode": 0,
+      "phase_hazard_common": [
+        5.490305644270613,
+        2.673303824850019,
+        2.2673241012609617
+      ],
+      "remaining_seconds": [
+        0.75,
+        1.625,
+        2.0
+      ],
+      "rig": 0,
+      "right": "a",
+      "row": 545,
+      "seed": 1482200011,
+      "shard": 0,
+      "true_world": 1
+    },
+    "IO": {
+      "answer": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "D": 1,
+          "H": 1,
+          "J": 1,
+          "K": 1,
+          "Mix": 1,
+          "Rnet": 1,
+          "V": 1
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "block": 0,
+      "clock": "034",
+      "condition": "OO",
+      "label": 0,
+      "law": "F",
+      "layer": "Single",
+      "left": "a",
+      "method": "I",
+      "mode": 0,
+      "phase_hazard_common": [
+        5.490305644270613,
+        2.673303824850019,
+        2.2673241012609617
+      ],
+      "remaining_seconds": [
+        1.25,
+        1.625,
+        2.0
+      ],
+      "rig": 0,
+      "right": "a",
+      "row": 512,
+      "seed": 1482200011,
+      "shard": 0,
+      "true_world": 0
+    },
+    "IP": {
+      "answer": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "D": 1,
+          "H": 1,
+          "J": 1,
+          "K": 1,
+          "Mix": 1,
+          "Rnet": 1,
+          "V": 1
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "block": 0,
+      "clock": "034",
+      "condition": "PP",
+      "label": 1,
+      "law": "F",
+      "layer": "Single",
+      "left": "a",
+      "method": "I",
+      "mode": 0,
+      "phase_hazard_common": [
+        5.490305644270613,
+        2.673303824850019,
+        2.2673241012609617
+      ],
+      "remaining_seconds": [
+        1.25,
+        1.625,
+        2.0
+      ],
+      "rig": 0,
+      "right": "a",
+      "row": 545,
+      "seed": 1482200011,
+      "shard": 0,
+      "true_world": 1
+    },
+    "harmA": {
+      "answer": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "D": 0,
+          "H": 1,
+          "J": 1,
+          "K": 1,
+          "Mix": 0,
+          "Rnet": 0,
+          "V": 0
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "block": 0,
+      "clock": "014",
+      "condition": "OO",
+      "label": 1,
+      "law": "FT",
+      "layer": "Conflict",
+      "left": "b",
+      "method": "A6",
+      "mode": 0,
+      "phase_hazard_common": [
+        6.606897806523988,
+        4.0684225742618585,
+        2.34277462747599
+      ],
+      "remaining_seconds": [
+        0.75,
+        1.625,
+        2.0
+      ],
+      "rig": 0,
+      "right": "b",
+      "row": 3851,
+      "seed": 1482200016,
+      "shard": 0,
+      "true_world": 1
+    },
+    "harmI": {
+      "answer": {
+        "alarm": false,
+        "ambiguous": true,
+        "forced": {
+          "D": 0,
+          "H": 1,
+          "J": 1,
+          "K": 1,
+          "Mix": 1,
+          "Rnet": 1,
+          "V": 1
+        },
+        "query_seconds": 0.375,
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "block": 0,
+      "clock": "034",
+      "condition": "OO",
+      "label": 1,
+      "law": "FT",
+      "layer": "Single",
+      "left": "b",
+      "method": "I",
+      "mode": 0,
+      "phase_hazard_common": [
+        6.606897806523988,
+        4.0684225742618585,
+        2.34277462747599
+      ],
+      "remaining_seconds": [
+        1.25,
+        1.625,
+        2.0
+      ],
+      "rig": 0,
+      "right": "b",
+      "row": 3851,
+      "seed": 1482200016,
+      "shard": 0,
+      "true_world": 1
+    }
+  },
+  "chronological": 216,
+  "lock": "0274ed83d5158514de33d57521028d5e07220a83f903bc81968ae650c3d272b0"
+}

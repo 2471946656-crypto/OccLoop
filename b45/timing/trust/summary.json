@@ -1,0 +1,97 @@
+{
+  "all": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "group_failure": 0,
+    "groups": 120,
+    "invalid": 0,
+    "max_error": 0.016943801355431682,
+    "outside": 0,
+    "packets": 737280,
+    "paths": 3843824,
+    "upper95_if_zero": 0.024655401055656334
+  },
+  "arms": [
+    "OO",
+    "PP",
+    "OP",
+    "PO"
+  ],
+  "bounds": [
+    "classes",
+    "ambiguous",
+    "tied",
+    "floor",
+    "witness_rows",
+    "missed"
+  ],
+  "clocks": [
+    "014",
+    "034",
+    "I",
+    "Z",
+    "D6",
+    "A6"
+  ],
+  "heads": [
+    "G",
+    "B",
+    "H",
+    "K",
+    "J",
+    "T",
+    "T2",
+    "E",
+    "E6",
+    "M6",
+    "V",
+    "Vote",
+    "Plain",
+    "Flat",
+    "Drop",
+    "Rnet",
+    "D",
+    "Mix"
+  ],
+  "laws": [
+    "F",
+    "L",
+    "R",
+    "FT",
+    "LT",
+    "RT"
+  ],
+  "layers": [
+    "Disagree",
+    "Single",
+    "Conflict",
+    "Other"
+  ],
+  "lock": "0274ed83d5158514de33d57521028d5e07220a83f903bc81968ae650c3d272b0",
+  "part": [
+    "V",
+    "Rnet",
+    "D",
+    "Mix"
+  ],
+  "reader_pass": false,
+  "released": {
+    "alarm": 0,
+    "erased": 0,
+    "excluded": 0,
+    "failed": 0,
+    "group_failure": 0,
+    "groups": 108,
+    "invalid": 0,
+    "max_error": 0.01686301217752677,
+    "outside": 0,
+    "packets": 663552,
+    "paths": 3459056,
+    "upper95_if_zero": 0.027357088699751175
+  },
+  "tests": 28,
+  "timing_pass": true,
+  "vs_D6": true
+}
