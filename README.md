@@ -1,5 +1,7 @@
 # OccLoop
 
+[B45.19d · 双目都前后矛盾时，能否选对身份？](b45/timing/joint/README.md)　在 72 个新放行组的 294,912 次双目判断中，固定 A6 选时，冲突改判把期望错认从 2,290 次降至 1,629.05 次。对相同条件下的固定参数方法，学习优势未证实。换运动规律后，A6 虽将同图下界降低 25 次，配 Joint 却比旧选时多错 307.10 次。[失效分析](b45/timing/joint/diagnosis.md) · [三文件复算](b45/timing/joint/reproduction.md) · [下载双目案例](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/joint/witness.html)
+
 [B45.19c · 只换一次补拍时刻](b45/timing/trust/README.md)　同一批 108 个放行组、每次九对图加一次查询。用双目冲突风险选择第七对的时刻，固定规则 V 的首选错认从 1,743 次降到 1,395 次，纠正 364 次，新增 16 次。反向和同向错检等权时，网络接管单对证据反而多错 484 次。[下界与反例](b45/timing/trust/diagnosis.md) · [三文件复算](b45/timing/trust/reproduction.md) · [下载逐帧对照](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/trust/witness.html)
 
 [B45.19b · 一帧有时该忽略，有时决定身份](b45/timing/role/README.md)　新取 120 组双相机仿真，固定放行 108 组。主条件下，同一选时和名单上，错认率从旧网络的 13.275% 降至 2.464%，高分错认从 5,706 次降到 31 次。共同转速改变时，晚拍的 27,648 对中答案零翻转，但有 606 对持续错认。针对性无训练规则错认率为 2.041%，学习优势未证实。[失效分析](b45/timing/role/diagnosis.md) · [三文件复算](b45/timing/role/reproduction.md) · [下载逐帧对照](https://github.com/zhegu-sky/OccLoop/raw/main/b45/timing/role/pairs.html)

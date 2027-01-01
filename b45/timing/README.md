@@ -1,5 +1,7 @@
 # B45.18 · 何时补拍，才能分清遮挡后的两个工件？
 
+[后续 B45.19d · 双目冲突改判与选时失效](joint/README.md)　新增共同转速、两档中停和同窗共模干扰。固定 A6，Joint 比角度投票 V 期望少错 660.95 次，较固定参数方法仅少错 9.40 次，后者未通过。跨时钟比较中，A6 的下界改善没有转化为总错认下降。[26 项比较](joint/contrasts.csv) · [失效分析](joint/diagnosis.md) · [公开复算](joint/reproduction.md)
+
 [后续 B45.19c · 选时与身份不可辨识](trust/README.md)　四种双目错检来源等权，331,776 次放行判断。新选时 A6 把同图错认下界从 864 次降到 498 次，固定 V 少错 348 次，固定 Rnet 少错 462 次。旧选时下，网络接管单对证据的收益随错检方向比例反转。[28 项检验](trust/contrasts.csv) · [错认分解](trust/diagnosis.md) · [公开复算](trust/reproduction.md)
 
 [后续 B45.19b · 让身份判断区分共同运动与分叉](role/README.md)　冻结 I 的 82,944 次 Y 判断中，Rnet 比 J 少错 8,967 次，比针对性规则 V 多错 351 次。第六对含有唯一分叉信息时，Rnet 在 13,824 对相反真值中两次都对 11,400 对。固定晚拍且真值不变时，Rnet 没有随共同速度翻转。[38 项检验](role/contrasts.csv) · [两台相机方向冲突](role/diagnosis.md) · [公开复算](role/reproduction.md)
